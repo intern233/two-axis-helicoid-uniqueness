@@ -4,14 +4,14 @@
 
 This repository contains the paper on uniqueness of the two-axis genus-one helicoid and its accompanying Lean 4 formalization.
 The `two-axis-helicoid-uniqueness/` directory containing this file is the GitHub repository root.
-The complete manuscript entry point is [`TwoAxisHelicoidManuscript.lean`](TwoAxisHelicoidManuscript.lean), and the statements of the final paper are collected in [`TwoAxisHelicoidPaper.lean`](TwoAxisHelicoidPaper.lean); the repository has **11,385 project modules** and approximately **4.16 GiB** of source code.
+The complete manuscript entry point is [`TwoAxisHelicoidManuscript.lean`](TwoAxisHelicoidManuscript.lean), and the statements of the final paper are collected in [`TwoAxisHelicoidPaper.lean`](TwoAxisHelicoidPaper.lean); the repository has **11,386 project modules** and approximately **4.16 GiB** of source code.
 The many `TraceData*.lean` files contain computational certificates checked by the Lean kernel and are part of the proof source.
 
 ## Background
 
 Matthias Weber, David Hoffman and Michael Wolf proved embedded existence in *An embedded genus-one helicoid*, *Annals of Mathematics* **169** (2009), 347–448 ([DOI](https://doi.org/10.4007/annals.2009.169.347), [publisher PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v169-n2-p01.pdf)). Their Theorem 1 and Conjecture 1 on p. 351 give the existence result and state the corresponding embedded uniqueness conjecture; their definition (1) on p. 350 includes a vertical axis and a horizontal straight line.
 
-This project addresses that uniqueness problem with both axes retained and with the explicit C¹ graph-end condition of the class 𝒞 in Theorem 1.3 of the accompanying paper. See [Entry points and theorem scope](#entry-points-and-theorem-scope) for the precise formal hypotheses.
+This project addresses that uniqueness problem with both axes retained and with the explicit C¹ graph-end condition of the class 𝒞 in Theorem 1.5 of the accompanying paper. See [Entry points and theorem scope](#entry-points-and-theorem-scope) for the precise formal hypotheses.
 
 ## Paper
 
@@ -22,7 +22,7 @@ This project addresses that uniqueness problem with both axes retained and with 
 | [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | Complete typeset paper, 98 pages |
 | [Paper LaTeX source](paper/two-axis-helicoid-uniqueness.tex) | Self-contained LaTeX source of the PDF |
 
-The final version of the paper replaces the earlier working manuscript (`paper/two-axis-helicoid-uniqueness.md` and its PDF), which remains available in the history of this repository at commit `e5d5b1de`. The subsection "Formal verification" of the introduction and Appendix A of the paper describe the formal development at commit `e5d5b1de`. The modules added afterwards, which state Theorem 1.1, Corollary 1.2 and Theorem 1.3 of the final paper in Lean, are described in [Statements of the final paper](#statements-of-the-final-paper). Author and final citation information remain to be supplied.
+The final version of the paper replaces the earlier working manuscript (`paper/two-axis-helicoid-uniqueness.md` and its PDF), which remains available in the history of this repository at commit `e5d5b1de`. The subsection "Formal verification" of the introduction and Appendix A of the paper describe the formal development at commit `e5d5b1de`. The modules added afterwards, which state Theorem 1.2, Corollary 1.3, Remark 1.4 and Theorem 1.5 of the final paper in Lean, are described in [Statements of the final paper](#statements-of-the-final-paper). Author and final citation information remain to be supplied.
 
 ## Environment
 
@@ -82,7 +82,7 @@ A failed check causes Lean to return a nonzero exit code.
 | [`TwoAxisHelicoidPaper.lean`](TwoAxisHelicoidPaper.lean) | Entry point for the statements of the final paper and their proofs |
 | [`tools/CheckPaperTheorems.lean`](tools/CheckPaperTheorems.lean) | Acceptance check of the statements of the final paper |
 | [`tools/PaperAudit.lean`](tools/PaperAudit.lean) | Axiom audit of all declarations imported by `TwoAxisHelicoidPaper` |
-| [`source_inventory.json`](source_inventory.json) | Paths, sizes, SHA-256 hashes, and project imports for all 11,385 proof modules |
+| [`source_inventory.json`](source_inventory.json) | Paths, sizes, SHA-256 hashes, and project imports for all 11,386 proof modules |
 
 The main theorem `manuscript_geometric_theorem_one_one` concerns the surface class explicitly specified in Sections 1 and 2.2 of the earlier working manuscript (commit `e5d5b1de`): smooth, properly embedded minimal surfaces containing two complete straight axes, with the topology of a once-punctured torus and a single-sheeted C¹ helicoid normal graph outside compact sets.
 The types and proofs can be inspected directly in the Lean files above.
@@ -94,24 +94,25 @@ The modules `TwoAxisHelicoid/Paper*.lean` state the main results of the final ve
 
 | Paper | Lean statement | Lean proof | Scope |
 | --- | --- | --- | --- |
-| Theorem 1.1 (two orthogonal lines) | `Theorem11` ([`PaperStatements.lean`](TwoAxisHelicoid/PaperStatements.lean)) | `theorem_1_1_of_bernstein_breiner : BernsteinBreinerAsymptoticHelicoid → Theorem11` ([`PaperMainTheorems.lean`](TwoAxisHelicoid/PaperMainTheorems.lean)) | Uses Construction-Theorem 2.9(4) of the paper, i.e. Bernstein–Breiner's asymptotic helicoid [BB11a, Corollary 1.3], as an explicit hypothesis; `theorem_1_1_given_asymptotic_helicoids` is the unconditional version for surfaces that approach some helicoid |
-| Corollary 1.2 (Weber–Hoffman–Wolf conjecture, up to similarity) | `Corollary12`, `Corollary12AxisReading`, `Corollary12WHWHW` | `corollary_1_2`, `corollary_1_2_axis_reading`, `corollary_1_2_whw_hw_statement` | Unconditional; both readings of "(the axis)" |
-| Theorem 1.3(1) (`M₀ ∈ 𝒞`, every `M ∈ 𝒞` is similar to `M₀`, `X₀` is a proper embedding) | `Theorem13Part1` ([`PaperModelStatements.lean`](TwoAxisHelicoid/PaperModelStatements.lean)) | `theorem_1_3_part_1` ([`PaperTheorem13.lean`](TwoAxisHelicoid/PaperTheorem13.lean)) | Unconditional |
-| Theorem 1.3(2) (standard position, biholomorphism `X : 𝕋_{t₀} \ {0} → U(M)` with `g ∘ X = g₁`) | `Theorem13Part2` ([`PaperStandardStatements.lean`](TwoAxisHelicoid/PaperStandardStatements.lean)) | `theorem_1_3_part_2` ([`PaperStandardPosition.lean`](TwoAxisHelicoid/PaperStandardPosition.lean), [`PaperModelMarking.lean`](TwoAxisHelicoid/PaperModelMarking.lean)) | Unconditional |
-| Theorem 1.3(3) (`t₀`, `a₀` and their bounds) | `Theorem13Part3` ([`PaperModelStatements.lean`](TwoAxisHelicoid/PaperModelStatements.lean)) | `theorem_1_3_part_3` ([`PaperTheorem13.lean`](TwoAxisHelicoid/PaperTheorem13.lean)) | Unconditional |
+| Theorem 1.2 (two orthogonal lines) | `Theorem12` ([`PaperStatements.lean`](TwoAxisHelicoid/PaperStatements.lean)) | `theorem_1_2_of_bernstein_breiner : BernsteinBreinerAsymptoticHelicoid → Theorem12` ([`PaperMainTheorems.lean`](TwoAxisHelicoid/PaperMainTheorems.lean)) | Uses Construction-Theorem 2.9(4) of the paper, i.e. Bernstein–Breiner's asymptotic helicoid [BB11a, Corollary 1.3], as an explicit hypothesis; `theorem_1_2_given_asymptotic_helicoids` is the unconditional version for surfaces that approach some helicoid |
+| Corollary 1.3 (Weber–Hoffman–Wolf conjecture, up to similarity) | `Corollary13`, `Corollary13AxisReading` (first two sentences, both readings of "(the axis)"); `Corollary13HW08` ([`PaperStandardStatements.lean`](TwoAxisHelicoid/PaperStandardStatements.lean), last sentence, with the class of [HW08] as defined in the introduction, including the conformal type) | `corollary_1_3`, `corollary_1_3_axis_reading`, `corollary_1_3_hw08` ([`PaperStandardPosition.lean`](TwoAxisHelicoid/PaperStandardPosition.lean)) | Unconditional |
+| Remark 1.4 (similarities with `Ae₃ = ±e₃` preserve embedded `𝓗e₁`; `cM ≠ M` for some `c > 0`; more than one embedded `𝓗e₁`) | `RemarkWHWScope` ([`PaperStandardStatements.lean`](TwoAxisHelicoid/PaperStandardStatements.lean)) | `remark_whw_scope` ([`PaperRemark.lean`](TwoAxisHelicoid/PaperRemark.lean)) | Unconditional |
+| Theorem 1.5(1) (`M₀ ∈ 𝒞`, every `M ∈ 𝒞` is similar to `M₀`, `X₀` is a proper smooth embedding) | `Theorem15Part1` ([`PaperModelStatements.lean`](TwoAxisHelicoid/PaperModelStatements.lean)) | `theorem_1_5_part_1` ([`PaperTheorem15.lean`](TwoAxisHelicoid/PaperTheorem15.lean)) | Unconditional |
+| Theorem 1.5(2) (such a `U` exists; `U(M)` is in standard position; unit normal `N` and biholomorphism `X : 𝕋_{t₀} \ {0} → U(M)` for the complex structure of `(U(M),N)`, extending to `𝕋_{t₀} → M̄`, with `g ∘ X = g₁`) | `Theorem15Part2` ([`PaperStandardStatements.lean`](TwoAxisHelicoid/PaperStandardStatements.lean)) | `theorem_1_5_part_2` ([`PaperStandardPosition.lean`](TwoAxisHelicoid/PaperStandardPosition.lean), [`PaperModelMarking.lean`](TwoAxisHelicoid/PaperModelMarking.lean)) | Unconditional |
+| Theorem 1.5(3) (`t₀`, `a₀` and their bounds) | `Theorem15Part3` ([`PaperModelStatements.lean`](TwoAxisHelicoid/PaperModelStatements.lean)) | `theorem_1_5_part_3` ([`PaperTheorem15.lean`](TwoAxisHelicoid/PaperTheorem15.lean)) | Unconditional |
 
-Each statement module contains only definitions, and its docstrings record how each clause of the paper is encoded. For example, the biholomorphism of Theorem 1.3(2) is stated as a homeomorphism that, in the coordinate of the torus, is a conformal immersion positively oriented by the unit normal `N`. The compactification `M̄ = M ∪ {E}` is the one-point compactification.
+Each statement module contains only definitions, and its docstrings record how each clause of the paper is encoded. Standard position uses a `C¹` graph end over `H_p` itself (Definition `defn:standard`). The complex structure of `(M,N)` is a holomorphic atlas on `M` whose inverse charts are conformal immersions positively oriented by `N` (Definition `defn:weierstrass`); `X` and its extension `X̄ : 𝕋_{t₀} → M̄` are holomorphic in both directions, where `M̄ = M ∪ {E}` is the one-point compactification with a compact Riemann surface structure for which the inclusion `M → M̄` is holomorphic (Construction-Theorem 2.9(2)). The auxiliary `Corollary13WHWHW` states the last sentence of Corollary 1.3 for the larger class with the topological type in place of the conformal type.
 
 ## Source snapshot
 
 This directory contains the complete dependency graph of the manuscript entry point, with module and namespace names based on the mathematical subject. After a file-by-file check of the uniform renaming, a full server rebuild found an unfinished additive simplification. An explicit `add_assoc` was added in `SpinGeneratorCoreRetraction.lean`, and the module was successfully recompiled. Mathematical definitions and theorem statements were unchanged.
-`source_inventory.json` covers the 11,385 proof modules, excluding the standalone check files in `tools/`.
+`source_inventory.json` covers the 11,386 proof modules, excluding the standalone check files in `tools/`.
 Historical experiments, unused older certificate modules, logs, build outputs, and machine configuration from the original workspace are not included.
 Build outputs and local caches are listed in `.gitignore`.
 
 On 27 November 2026, all 8,419 project modules were compiled from source under the publication names using standard Lake on a Linux server. The build started with an empty project output directory; resumed runs reused only project outputs produced during that build. mathlib used its pinned precompiled dependency cache.
 The five main statement checks, the axiom audit of 368,507 project declarations, and all 617 manuscript witness checks subsequently passed, using only the three standard axioms above. A final `lake --no-build build` confirmed that all targets were up to date.
-On 1 December 2026, all 11,385 project modules of this snapshot were compiled from source on a 16-core Linux server, starting from an empty project output directory. The build invoked `lean -o` in dependency order with the pinned toolchain and the pinned precompiled mathlib; the lakefile sets no extra Lean options, so this is the compilation that `lake build` performs. Then `CheckPaperTheorems.lean` printed `PAPER_ACCEPTANCE_PASSED`, `StatementCheck.lean` passed, `Audit.lean` passed the axiom audit of 368,507 declarations and all 617 manuscript witness checks, and `PaperAudit.lean` passed the axiom audit of the 352,636 declarations imported by `TwoAxisHelicoidPaper`.
+On 1 December 2026, all 11,386 project modules of this snapshot were compiled from source on a 16-core Linux server, starting from an empty project output directory; after the last source changes the affected modules were recompiled incrementally. The build invoked `lean -o` in dependency order with the pinned toolchain and the pinned precompiled mathlib; the lakefile sets no extra Lean options, so this is the compilation that `lake build` performs. Then `CheckPaperTheorems.lean` printed `PAPER_ACCEPTANCE_PASSED`, `StatementCheck.lean` passed, `Audit.lean` passed the axiom audit of 368,507 declarations and all 617 manuscript witness checks, and `PaperAudit.lean` passed the axiom audit of the 352,695 declarations imported by `TwoAxisHelicoidPaper`.
 Use the commands above to reproduce the checks. Concurrency can be set with `LEAN_NUM_THREADS`; the later stages of the recorded build used 64 worker threads.
 
 ## Publication metadata

@@ -1,4 +1,5 @@
 import TwoAxisHelicoid.PaperModelMarking
+import TwoAxisHelicoid.PuncturedBiholomorphicFilling
 import TwoAxisHelicoid.AsymptoticHorizontalRuling
 import TwoAxisHelicoid.CertifiedEmbeddedRepresentative
 import TwoAxisHelicoid.UniqueAsymptoticVerticalAxis
@@ -8,12 +9,12 @@ import TwoAxisHelicoid.OriginalSurfaceSchwarz
 import TwoAxisHelicoid.SimilaritySymmetry
 
 /-!
-# Theorem `thm:class`(2)
+# Theorem 1.5 (`thm:class`)(2)
 
 Proposition `prop:standard`(3) (a surface of `𝓒` moved by `U` with `U(Z_H) = x₃`-axis and
 `U(ℓ) = x₁`-axis is in standard position), the classification of the surfaces in standard
 position as dilations `κ M₀` of the model surface (lines of `M`, half-turn symmetries of `M₀`,
-and the impossibility of exchanging the two axes), and Theorem `thm:class`(2).
+and the impossibility of exchanging the two axes), and Theorem 1.5 (`thm:class`)(2).
 -/
 
 set_option autoImplicit false
@@ -22,7 +23,7 @@ noncomputable section
 
 namespace TwoAxisHelicoid.Paper
 open Complex Set Function Filter Metric Topology Bornology Matrix
-open scoped Topology ContDiff Manifold RealInnerProductSpace
+open scoped Topology ContDiff Manifold RealInnerProductSpace ComplexConjugate
 
 theorem graphEnd_dist' {M H : Set E3} (hM : IsEmbeddedMinimalPuncturedTorus M)
     (h : HasC1GraphEnd M H) : DistTendsToZero M H := by
@@ -133,10 +134,12 @@ theorem isometry_fix_x3 (V : E3 ≃ᵢ E3) (hV : V '' x3Axis = x3Axis) :
     rw [ha3, hc3, hd3, h13, h23]
     ring
 
-theorem helicoid_image_fix_x3 (V : E3 ≃ᵢ E3) (hV : V '' x3Axis = x3Axis) (q : ℝ) (hq : q ≠ 0) :
-    ∃ (q' c : ℝ), q' ≠ 0 ∧
-      V '' helicoidSurface q = (fun x => x + coordinateToEuclidean ![0, 0, c]) '' helicoidSurface q' := by
-  obtain ⟨β, ε, δ, b, hε, hδ, hf⟩ := isometry_fix_x3 V hV
+theorem helicoid_image_frame (V : E3 ≃ᵢ E3) {β ε δ b : ℝ} (hε : ε = 1 ∨ ε = -1)
+    (hf : ∀ v : Fin 3 → ℝ, WithLp.ofLp (V (coordinateToEuclidean v)) =
+      ![Real.cos β * v 0 - ε * Real.sin β * v 1, Real.sin β * v 0 + ε * Real.cos β * v 1,
+        δ * v 2 + b]) (q : ℝ) :
+    V '' helicoidSurface q = (fun x => x + coordinateToEuclidean ![0, 0, b - δ * ε * q * β]) ''
+      helicoidSurface (δ * ε * q) := by
   have hεε : ε * ε = 1 := by rcases hε with rfl | rfl <;> norm_num
   have hcs (θ : ℝ) : Real.cos (β + ε * θ) = Real.cos β * Real.cos θ - ε * Real.sin β * Real.sin θ ∧
       Real.sin (β + ε * θ) = Real.sin β * Real.cos θ + ε * Real.cos β * Real.sin θ := by
@@ -152,9 +155,6 @@ theorem helicoid_image_fix_x3 (V : E3 ≃ᵢ E3) (hV : V '' x3Axis = x3Axis) (q 
     · simp [(hcs θ).1]; ring
     · simp [(hcs θ).2]; ring
     · simp; linear_combination (-(δ * q * θ)) * hεε
-  refine ⟨δ * ε * q, b - δ * ε * q * β, ?_, ?_⟩
-  · have : δ * ε ≠ 0 := by rcases hε with rfl | rfl <;> rcases hδ with rfl | rfl <;> norm_num
-    exact mul_ne_zero this hq
   ext x
   constructor
   · rintro ⟨_, ⟨⟨r, θ⟩, rfl⟩, rfl⟩
@@ -237,27 +237,397 @@ theorem helicoid_translate_pi (q : ℝ) (k : ℤ) :
     simp only
     rw [key, e1, e2]
 
-/-- Proposition `prop:standard`(3) and the first assertion of Theorem `thm:class`(2). -/
+/-! ### Lines on a helicoid; the axis is determined by the helicoid (Definition-Lemma `deflem:axis`) -/
+
+theorem line_eq_of_subset {L₁ L₂ : Set E3} {v₁ v₂ : E3} (h₁ : IsLineWithDirection L₁ v₁)
+    (h₂ : IsLineWithDirection L₂ v₂) (h : L₁ ⊆ L₂) : L₁ = L₂ := by
+  obtain ⟨hv₁, a, rfl⟩ := h₁
+  obtain ⟨-, b, rfl⟩ := h₂
+  obtain ⟨s₀, hs₀⟩ := h ⟨0, rfl⟩
+  obtain ⟨s₁, hs₁⟩ := h ⟨1, rfl⟩
+  simp only [zero_smul, add_zero, one_smul] at hs₀ hs₁
+  have hv : v₁ = (s₁ - s₀) • v₂ := by
+    rw [sub_smul]
+    have := congrArg (fun x => x - a) hs₁
+    simp only [add_sub_cancel_left] at this
+    rw [← this, ← hs₀]
+    abel
+  have hd : s₁ - s₀ ≠ 0 := fun h0 => hv₁ (by rw [hv, h0, zero_smul])
+  apply Subset.antisymm h
+  rintro _ ⟨s, rfl⟩
+  refine ⟨(s - s₀) / (s₁ - s₀), ?_⟩
+  dsimp only
+  rw [hv, smul_smul, div_mul_cancel₀ _ hd, ← hs₀, sub_smul]
+  abel
+
+/-- The ruling of `H_p` at height `h`. -/
+def helicoidRuling (p h : ℝ) : Set E3 := range fun r : ℝ => helicoidMap p (r, h / p)
+
+theorem helicoidRuling_line (p h : ℝ) :
+    IsLineWithDirection (helicoidRuling p h)
+      (coordinateToEuclidean ![Real.cos (h / p), Real.sin (h / p), 0]) := by
+  refine ⟨?_, coordinateToEuclidean ![0, 0, p * (h / p)], ?_⟩
+  · intro h0
+    have e0 := congrArg (fun x : E3 => WithLp.ofLp x 0) h0
+    have e1 := congrArg (fun x : E3 => WithLp.ofLp x 1) h0
+    simp at e0 e1
+    have := Real.sin_sq_add_cos_sq (h / p)
+    rw [e0, e1] at this
+    norm_num at this
+  · unfold helicoidRuling
+    congr 1
+    funext r
+    simp only [helicoidMap]
+    rw [← map_smul, ← map_add]
+    apply congrArg coordinateToEuclidean
+    ext j; fin_cases j <;> simp
+
+theorem x3Axis_sub_helicoid {p : ℝ} (hp : p ≠ 0) : x3Axis ⊆ helicoidSurface p := by
+  rintro _ ⟨s, rfl⟩
+  refine ⟨(0, s / p), ?_⟩
+  simp only [helicoidMap]
+  apply congrArg coordinateToEuclidean
+  ext j; fin_cases j <;> simp [mul_div_cancel₀ s hp]
+
+theorem helicoidRuling_sub {p : ℝ} (h : ℝ) : helicoidRuling p h ⊆ helicoidSurface p := by
+  rintro _ ⟨r, rfl⟩
+  exact ⟨_, rfl⟩
+
+theorem helicoidRuling_height {p h : ℝ} (hp : p ≠ 0) {x : E3} (hx : x ∈ helicoidRuling p h) :
+    WithLp.ofLp x 2 = h := by
+  obtain ⟨r, rfl⟩ := hx
+  simp [helicoidMap, mul_div_cancel₀ h hp]
+
+/-- A straight line contained in `H_p` is the axis or a ruling. -/
+theorem helicoid_line_cases {p : ℝ} (hp : p ≠ 0) {L : Set E3} {v : E3}
+    (hL : IsLineWithDirection L v) (hs : L ⊆ helicoidSurface p) :
+    L = x3Axis ∨ ∃ h : ℝ, L = helicoidRuling p h := by
+  have hS : ApproachesSetAtInfinity (range (axisRuledHelicoid I p⁻¹ 0))
+      (range (axisRuledHelicoid I p⁻¹ 0)) := fun ε hε => ⟨0, fun x hx _ => ⟨x, hx, by simpa⟩⟩
+  obtain ⟨hv, a, rfl⟩ := hL
+  have l : ∀ t : ℝ, WithLp.ofLp a + t • WithLp.ofLp v ∈ range (axisRuledHelicoid I p⁻¹ 0) := by
+    intro t
+    rw [← helicoid_preimage p hp]
+    exact hs ⟨t, rfl⟩
+  rcases line_approaching_helicoid_horizontal_or_vertical (inv_ne_zero hp) hS _ _ l with
+    h2 | ⟨h0, h1⟩
+  · right
+    refine ⟨WithLp.ofLp a 2, line_eq_of_subset ⟨hv, a, rfl⟩ (helicoidRuling_line p _) ?_⟩
+    rintro _ ⟨t, rfl⟩
+    obtain ⟨⟨r, θ⟩, hrθ⟩ := hs ⟨t, rfl⟩
+    have e2 := congrArg (fun x : E3 => WithLp.ofLp x 2) hrθ
+    simp [helicoidMap, h2] at e2
+    refine ⟨r, ?_⟩
+    have hrθ' : helicoidMap p (r, θ) = a + t • v := hrθ
+    dsimp only
+    rw [← hrθ']
+    congr 2
+    field_simp
+    linarith
+  · left
+    have hv2 : WithLp.ofLp v 2 ≠ 0 := by
+      intro h2
+      apply hv
+      rw [← coord_ofLp v]
+      have : WithLp.ofLp v = 0 := by ext j; fin_cases j <;> simp [h0, h1, h2]
+      rw [this, map_zero]
+    have hall (z : ℝ) : (![WithLp.ofLp a 0, WithLp.ofLp a 1, z] : Fin 3 → ℝ) ∈
+        range (axisRuledHelicoid I p⁻¹ 0) := by
+      have e : (![WithLp.ofLp a 0, WithLp.ofLp a 1, z] : Fin 3 → ℝ) =
+          WithLp.ofLp a + ((z - WithLp.ofLp a 2) / WithLp.ofLp v 2) • WithLp.ofLp v := by
+        ext j; fin_cases j <;> simp [h0, h1]; field_simp; ring
+      rw [e]; exact l _
+    obtain ⟨ha0, ha1⟩ := vertical_line_in_helicoid_end_is_central (inv_ne_zero hp) hS _ _ hall
+    have hve : v = WithLp.ofLp v 2 • e3 := by
+      rw [← coord_ofLp v, e3, ← map_smul]
+      apply congrArg coordinateToEuclidean
+      ext j; fin_cases j <;> simp [h0, h1]
+    rw [hve, range_line_reparam a e3 _ hv2]
+    ext x
+    constructor
+    · rintro ⟨t, rfl⟩
+      refine ⟨WithLp.ofLp a 2 + t, ?_⟩
+      dsimp only
+      rw [e3]
+      conv_rhs => rw [← coord_ofLp a]
+      rw [← map_smul, ← map_add]
+      apply congrArg coordinateToEuclidean
+      ext j; fin_cases j <;> simp [ha0, ha1]
+    · rintro ⟨z, rfl⟩
+      refine ⟨z - WithLp.ofLp a 2, ?_⟩
+      dsimp only
+      rw [e3]
+      conv_lhs => rw [← coord_ofLp a]
+      rw [← map_smul, ← map_add]
+      apply congrArg coordinateToEuclidean
+      ext j; fin_cases j <;> simp [ha0, ha1]
+
+/-- The axis of `H_p` is the set of points of `H_p` lying on two different lines of `H_p`. -/
+theorem axis_iff_two_lines {p : ℝ} (hp : p ≠ 0) (x : E3) :
+    x ∈ x3Axis ↔ ∃ (L₁ L₂ : Set E3) (v₁ v₂ : E3), IsLineWithDirection L₁ v₁ ∧
+      IsLineWithDirection L₂ v₂ ∧ L₁ ⊆ helicoidSurface p ∧ L₂ ⊆ helicoidSurface p ∧
+      x ∈ L₁ ∧ x ∈ L₂ ∧ L₁ ≠ L₂ := by
+  constructor
+  · rintro ⟨z, rfl⟩
+    refine ⟨x3Axis, helicoidRuling p z, e3, _, x3Axis_vertical, helicoidRuling_line p z,
+      x3Axis_sub_helicoid hp, helicoidRuling_sub z, ⟨z, rfl⟩, ⟨0, ?_⟩, fun h => ?_⟩
+    · simp only [helicoidMap]
+      apply congrArg coordinateToEuclidean
+      ext j; fin_cases j <;> simp [mul_div_cancel₀ z hp]
+    · have hm : helicoidMap p (1, z / p) ∈ x3Axis := h ▸ ⟨1, rfl⟩
+      rw [mem_x3Axis_iff] at hm
+      simp [helicoidMap] at hm
+      have := Real.sin_sq_add_cos_sq (z / p)
+      rw [hm.1, hm.2] at this
+      norm_num at this
+  · rintro ⟨L₁, L₂, v₁, v₂, h₁, h₂, s₁, s₂, x₁, x₂, hne⟩
+    rcases helicoid_line_cases hp h₁ s₁ with e | ⟨k₁, e₁⟩
+    · exact e ▸ x₁
+    rcases helicoid_line_cases hp h₂ s₂ with e | ⟨k₂, e₂⟩
+    · exact e ▸ x₂
+    exfalso
+    apply hne
+    have hk₁ := helicoidRuling_height hp (e₁ ▸ x₁)
+    have hk₂ := helicoidRuling_height hp (e₂ ▸ x₂)
+    rw [e₁, e₂, ← hk₁, ← hk₂]
+
+/-- Definition-Lemma `deflem:axis`: a Euclidean isometry carrying `H_q` onto `H_p` carries the
+axis onto the axis. -/
+theorem helicoid_isometry_axis {p q : ℝ} (hp : p ≠ 0) (hq : q ≠ 0) (V : E3 ≃ᵢ E3)
+    (hV : V '' helicoidSurface q = helicoidSurface p) : V '' x3Axis = x3Axis := by
+  have step (V : E3 ≃ᵢ E3) {p q : ℝ} (hp : p ≠ 0) (hq : q ≠ 0)
+      (hV : V '' helicoidSurface q = helicoidSurface p) : V '' x3Axis ⊆ x3Axis := by
+    rintro _ ⟨x, hx, rfl⟩
+    obtain ⟨L₁, L₂, v₁, v₂, h₁, h₂, s₁, s₂, x₁, x₂, hne⟩ := (axis_iff_two_lines hq x).mp hx
+    refine (axis_iff_two_lines hp (V x)).mpr ⟨V '' L₁, V '' L₂, _, _, line_isometry V h₁,
+      line_isometry V h₂, hV ▸ image_mono s₁, hV ▸ image_mono s₂, mem_image_of_mem V x₁,
+      mem_image_of_mem V x₂, fun h => hne (V.injective.image_injective h)⟩
+  apply Subset.antisymm (step V hp hq hV)
+  intro y hy
+  have hV' : V.symm '' helicoidSurface p = helicoidSurface q := by
+    rw [← hV, image_image]; simp
+  refine ⟨V.symm y, step V.symm hq hp hV' ⟨y, hy, rfl⟩, V.apply_symm_apply y⟩
+
+/-! ### Graph ends under symmetries of helicoids (Lemma `lem:graph-end-invariance`(1)) -/
+
+/-- If an isometry `V` carries `H_q(φ⁻¹ b) + t N_q(φ⁻¹ b)` to `H_p(b) + s t N_p(b)` for the
+affine map `φ⁻¹(b) = (σ b₁, ε b₂ + γ)`, then `V` carries `C¹` graph ends over `H_q` to `C¹`
+graph ends over `H_p`. -/
+theorem graphEnd_reparam {S : Set E3} {q p σ ε s γ : ℝ} (V : E3 ≃ᵢ E3)
+    (hσ : σ * σ = 1) (hε : ε * ε = 1) (hs : s * s = 1) (hpq : p ^ 2 = q ^ 2)
+    (hV : ∀ (b : ℝ × ℝ) (t : ℝ),
+      V (helicoidMap q (σ * b.1, ε * b.2 + γ) + t • helicoidNormal q (σ * b.1, ε * b.2 + γ)) =
+        helicoidMap p b + (s * t) • helicoidNormal p b)
+    (h : HasC1GraphEndOverStandard S q) : HasC1GraphEndOverStandard (V '' S) p := by
+  obtain ⟨K, W, u, hK, hKS, hWo, hWc, hu, ⟨e, he⟩, hdec⟩ := h
+  let A : (ℝ × ℝ) →L[ℝ] (ℝ × ℝ) :=
+    (σ • ContinuousLinearMap.fst ℝ ℝ ℝ).prod (ε • ContinuousLinearMap.snd ℝ ℝ ℝ)
+  have hA (b : ℝ × ℝ) : A b = (σ * b.1, ε * b.2) := by simp [A]
+  let fi : ℝ × ℝ → ℝ × ℝ := fun b => A b + (0, γ)
+  have hfi (b : ℝ × ℝ) : fi b = (σ * b.1, ε * b.2 + γ) := by
+    simp only [fi, hA, Prod.mk_add_mk, add_zero]
+  let fo : ℝ × ℝ → ℝ × ℝ := fun b => (σ * b.1, ε * (b.2 - γ))
+  have fo_fi (b : ℝ × ℝ) : fo (fi b) = b := by
+    rw [hfi]; ext
+    · simp only [fo]; linear_combination b.1 * hσ
+    · simp only [fo]; linear_combination b.2 * hε
+  have fi_fo (b : ℝ × ℝ) : fi (fo b) = b := by
+    rw [hfi]; ext
+    · simp only [fo]; linear_combination b.1 * hσ
+    · simp only [fo]; linear_combination (b.2 - γ) * hε
+  have cfi : Continuous fi := A.continuous.add continuous_const
+  have cfo : Continuous fo :=
+    (continuous_const.mul continuous_fst).prodMk
+      (continuous_const.mul (continuous_snd.sub continuous_const))
+  let W' := fi ⁻¹' W
+  have hWo' : IsOpen W' := hWo.preimage cfi
+  have hWc' : IsCompact W'ᶜ := by
+    have : W'ᶜ = fo '' Wᶜ := by
+      ext b
+      constructor
+      · intro hb; exact ⟨fi b, hb, fo_fi b⟩
+      · rintro ⟨y, hy, rfl⟩
+        change fi (fo y) ∉ W
+        rw [fi_fo]; exact hy
+    rw [this]; exact hWc.image cfo
+  let u' : ℝ × ℝ → ℝ := fun b => s * u (fi b)
+  let φ : W' ≃ₜ W :=
+    { toFun := fun b => ⟨fi b, b.2⟩
+      invFun := fun b => ⟨fo b, show fi (fo b) ∈ W by rw [fi_fo]; exact b.2⟩
+      left_inv := fun b => Subtype.ext (fo_fi b)
+      right_inv := fun b => Subtype.ext (fi_fo b)
+      continuous_toFun := continuous_induced_rng.2 (cfi.comp continuous_subtype_val)
+      continuous_invFun := continuous_induced_rng.2 (cfo.comp continuous_subtype_val) }
+  have hdiff : V '' S \ V '' K = V '' (S \ K) := (image_diff V.injective S K).symm
+  let ψ : (S \ K : Set E3) ≃ₜ (V '' S \ V '' K : Set E3) :=
+    { toFun := fun x => ⟨V x, by rw [hdiff]; exact mem_image_of_mem V x.2⟩
+      invFun := fun y => ⟨V.symm y, by
+        have hy : (y : E3) ∈ V '' (S \ K) := by rw [← hdiff]; exact y.2
+        obtain ⟨x, hx, hxy⟩ := hy
+        rw [← hxy, V.symm_apply_apply]
+        exact hx⟩
+      left_inv := fun x => Subtype.ext (V.symm_apply_apply x)
+      right_inv := fun y => Subtype.ext (V.apply_symm_apply y)
+      continuous_toFun := continuous_induced_rng.2 (V.continuous.comp continuous_subtype_val)
+      continuous_invFun := continuous_induced_rng.2
+        (V.symm.continuous.comp continuous_subtype_val) }
+  have hdiffAt (b : ℝ × ℝ) (hb : b ∈ W') : DifferentiableAt ℝ u (fi b) :=
+    (hu.differentiableOn one_ne_zero).differentiableAt (hWo.mem_nhds hb)
+  have hfd (b : ℝ × ℝ) (hb : b ∈ W') : fderiv ℝ u' b = s • (fderiv ℝ u (fi b)).comp A :=
+    (((hdiffAt b hb).hasFDerivAt.comp b (A.hasFDerivAt.add_const (0, γ))).const_mul s).fderiv
+  have hgrad (b : ℝ × ℝ) (hb : b ∈ W') :
+      helicoidGradNorm p u' b = helicoidGradNorm q u (fi b) := by
+    unfold helicoidGradNorm
+    rw [hfd b hb]
+    congr 1
+    have e1 : A (1, 0) = σ • ((1 : ℝ), (0 : ℝ)) := by rw [hA]; simp
+    have e2 : A (0, 1) = ε • ((0 : ℝ), (1 : ℝ)) := by rw [hA]; simp
+    simp only [ContinuousLinearMap.smul_apply, ContinuousLinearMap.comp_apply, e1, e2, map_smul,
+      smul_eq_mul]
+    rw [hfi]
+    have d : (σ * b.1) ^ 2 + q ^ 2 = b.1 ^ 2 + p ^ 2 := by
+      linear_combination b.1 ^ 2 * hσ - hpq
+    rw [d]
+    have n1 (x : ℝ) : (s * (σ * x)) ^ 2 = x ^ 2 := by
+      linear_combination x ^ 2 * σ * σ * hs + x ^ 2 * hσ
+    have n2 (x : ℝ) : (s * (ε * x)) ^ 2 = x ^ 2 := by
+      linear_combination x ^ 2 * ε * ε * hs + x ^ 2 * hε
+    rw [n1, n2]
+  have habs : |s| = 1 := by
+    rcases mul_self_eq_one_iff.mp hs with h | h <;> simp [h]
+  refine ⟨V '' K, W', u', hK.image V.continuous, image_mono hKS, hWo', hWc',
+    contDiffOn_const.mul (hu.comp (A.contDiff.add contDiff_const).contDiffOn (fun b hb => hb)),
+    ⟨φ.trans (e.trans ψ), fun b => ?_⟩, ?_⟩
+  · change V (e (φ b) : E3) = _
+    rw [he]
+    change V (helicoidMap q (fi b) + u (fi b) • helicoidNormal q (fi b)) = _
+    rw [hfi, hV]
+    simp only [u', hfi]
+  · have hL : Tendsto fi (cobounded (ℝ × ℝ) ⊓ 𝓟 W') (cobounded (ℝ × ℝ) ⊓ 𝓟 W) := by
+      refine Tendsto.inf ?_ (tendsto_principal_principal.mpr fun b hb => hb)
+      rw [← tendsto_norm_atTop_iff_cobounded]
+      have hb0 : Tendsto (fun b : ℝ × ℝ => ‖b‖ + -|γ|) (cobounded (ℝ × ℝ)) atTop :=
+        tendsto_atTop_add_const_right _ _ tendsto_norm_cobounded_atTop
+      refine tendsto_atTop_mono (fun b => ?_) hb0
+      rw [hfi]
+      have hσ1 : |σ| = 1 := by rcases mul_self_eq_one_iff.mp hσ with h | h <;> simp [h]
+      have hε1 : |ε| = 1 := by rcases mul_self_eq_one_iff.mp hε with h | h <;> simp [h]
+      simp only [Prod.norm_def, Real.norm_eq_abs, abs_mul, hσ1, one_mul]
+      have t1 : |b.2| - |γ| ≤ |ε * b.2 + γ| := by
+        have := abs_sub_abs_le_abs_sub (ε * b.2) (-γ)
+        rw [abs_mul, hε1, one_mul, abs_neg, sub_neg_eq_add] at this
+        exact this
+      rcases le_total |b.1| |b.2| with hb | hb
+      · rw [max_eq_right hb]
+        exact (by linarith : |b.2| + -|γ| ≤ |ε * b.2 + γ|).trans (le_max_right _ _)
+      · rw [max_eq_left hb]
+        exact (by linarith [abs_nonneg γ] : |b.1| + -|γ| ≤ |b.1|).trans (le_max_left _ _)
+    have hcomp := hdec.comp hL
+    refine hcomp.congr' ?_
+    filter_upwards [inf_le_right (a := cobounded (ℝ × ℝ)) (mem_principal_self W')] with b hb
+    simp only [Function.comp_apply]
+    rw [hgrad b hb]
+    simp only [u', abs_mul, habs, one_mul]
+
+/-- The explicit symmetry: an isometry preserving the `x₃`-axis with phase `kπ`. -/
+theorem frame_reparam (V : E3 ≃ᵢ E3) {β ε δ b q k σ : ℝ} (hε : ε = 1 ∨ ε = -1)
+    (hδ : δ = 1 ∨ δ = -1) (hσ : σ = 1 ∨ σ = -1)
+    (hf : ∀ v : Fin 3 → ℝ, WithLp.ofLp (V (coordinateToEuclidean v)) =
+      ![Real.cos β * v 0 - ε * Real.sin β * v 1, Real.sin β * v 0 + ε * Real.cos β * v 1,
+        δ * v 2 + b])
+    (hc : b - δ * ε * q * β = k * Real.pi * (δ * ε * q))
+    (hcos : Real.cos (k * Real.pi) = σ) (hsin : Real.sin (k * Real.pi) = 0)
+    (r θ t : ℝ) :
+    V (helicoidMap q (σ * r, ε * (θ - β - k * Real.pi)) +
+        t • helicoidNormal q (σ * r, ε * (θ - β - k * Real.pi))) =
+      helicoidMap (δ * ε * q) (r, θ) + ((δ * σ) * t) • helicoidNormal (δ * ε * q) (r, θ) := by
+  set x := θ - β - k * Real.pi with hx
+  have hθ : θ = β + x + k * Real.pi := by rw [hx]; ring
+  have cθ : Real.cos θ = σ * (Real.cos β * Real.cos x - Real.sin β * Real.sin x) := by
+    rw [hθ, Real.cos_add, Real.cos_add, Real.sin_add, hcos, hsin]; ring
+  have sθ : Real.sin θ = σ * (Real.sin β * Real.cos x + Real.cos β * Real.sin x) := by
+    rw [hθ, Real.sin_add, Real.sin_add, Real.cos_add, hcos, hsin]; ring
+  have hρ : (σ * r) ^ 2 + q ^ 2 = r ^ 2 + (δ * ε * q) ^ 2 := by
+    rcases hσ with rfl | rfl <;> rcases hδ with rfl | rfl <;> rcases hε with rfl | rfl <;> ring
+  simp only [helicoidMap, helicoidNormal]
+  rw [hρ]
+  set ρ := (Real.sqrt (r ^ 2 + (δ * ε * q) ^ 2))⁻¹
+  rw [smul_smul, smul_smul, ← map_smul, ← map_smul, ← map_add, ← map_add,
+    ← coord_ofLp (V _), hf]
+  apply congrArg coordinateToEuclidean
+  rw [cθ, sθ]
+  ext j
+  fin_cases j
+  · rcases hσ with rfl | rfl <;> rcases hδ with rfl | rfl <;> rcases hε with rfl | rfl <;>
+      simp <;> ring
+  · rcases hσ with rfl | rfl <;> rcases hδ with rfl | rfl <;> rcases hε with rfl | rfl <;>
+      simp <;> ring
+  · simp only [Fin.reduceFinMk, Fin.isValue, Matrix.cons_val_two, Matrix.tail_cons,
+      Matrix.head_cons, Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+    rcases hσ with rfl | rfl <;> rcases hδ with rfl | rfl <;> rcases hε with rfl | rfl <;>
+      linear_combination hc
+
+theorem graphEnd_of_standard {M : Set E3} {p : ℝ} (hp : p ≠ 0)
+    (h : HasC1GraphEndOverStandard M p) : HasC1GraphEnd M (helicoidSurface p) :=
+  ⟨IsometryEquiv.refl E3, p, hp, (image_id _).symm, by
+    rw [show ⇑(IsometryEquiv.refl E3).symm = id from rfl, image_id]
+    exact h⟩
+
+/-- Proposition `prop:standard`(3) and the first assertion of Theorem 1.5 (`thm:class`)(2): `U(M)` has a
+`C¹` graph end over `H_p` itself and contains the `x₃`-axis and the `x₁`-axis. -/
 theorem standard_position {M H Z ℓ : Set E3} (hM : InClassC M) (hd : IsClassCData M H Z ℓ)
     (U : E3 ≃ᵢ E3) (hZ : U '' Z = x3Axis) (hℓ : U '' ℓ = x1Axis) :
     ∃ p, InStandardPosition (U '' M) p ∧ U '' H = helicoidSurface p := by
   obtain ⟨w, v, ⟨W, q, hq, rfl, rfl⟩, hg, hZM, -, -, hℓM, -⟩ := hd
-  have hWU : ⇑(W.trans U) = U ∘ W := rfl
-  have hV : (W.trans U) '' x3Axis = x3Axis := by
-    rw [hWU, image_comp, hZ]
-  obtain ⟨q', c, hq', himg⟩ := helicoid_image_fix_x3 (W.trans U) hV q hq
-  have hC := classC_isometry U hM
-  have hg' := graphEnd_isometry U hg
-  have hdist := graphEnd_dist' hC.1 hg'
+  obtain ⟨W₀, q₀, hq₀, hH₀, hgs⟩ := hg
+  -- the frame of the graph end has the same axis (Definition-Lemma `deflem:axis`)
+  have hax : (W₀.trans W.symm) '' x3Axis = x3Axis := by
+    refine helicoid_isometry_axis hq hq₀ _ ?_
+    have e : ⇑(W₀.trans W.symm) = W.symm ∘ W₀ := rfl
+    rw [e, image_comp, ← hH₀, image_image]
+    simp
+  have hW₀ : W₀ '' x3Axis = W '' x3Axis := by
+    have e : ⇑(W₀.trans W.symm) = W.symm ∘ W₀ := rfl
+    rw [e, image_comp] at hax
+    have h2 := congrArg (fun S => W '' S) hax
+    simp only [image_image, IsometryEquiv.apply_symm_apply] at h2
+    exact h2
+  set V := W₀.trans U with hVdef
+  have hVc : ⇑V = U ∘ W₀ := rfl
+  have hV : V '' x3Axis = x3Axis := by rw [hVc, image_comp, hW₀, hZ]
+  obtain ⟨β, ε, δ, b, hε, hδ, hf⟩ := isometry_fix_x3 V hV
+  have hδε : δ * ε ≠ 0 := by rcases hε with rfl | rfl <;> rcases hδ with rfl | rfl <;> norm_num
+  have hq' : δ * ε * q₀ ≠ 0 := mul_ne_zero hδε hq₀
   have hUH : U '' (W '' helicoidSurface q) =
-      (fun x => x + coordinateToEuclidean ![0, 0, c]) '' helicoidSurface q' := by
-    rw [← himg, hWU, image_comp]
+      (fun x => x + coordinateToEuclidean ![0, 0, b - δ * ε * q₀ * β]) ''
+        helicoidSurface (δ * ε * q₀) := by
+    rw [hH₀, ← helicoid_image_frame V hε hf q₀, hVc, image_comp]
+  have hC := classC_isometry U hM
+  have hg' := graphEnd_isometry U ⟨W₀, q₀, hq₀, hH₀, hgs⟩
+  have hdist := graphEnd_dist' hC.1 hg'
   rw [hUH] at hdist
   obtain ⟨s1, hs1⟩ := hC.1
   have h1 : x1Axis ⊆ U '' M := hℓ ▸ image_mono hℓM
   obtain ⟨k, hk⟩ := phase_of_x1 s1 hs1 hq' hdist h1
+  have hsin : Real.sin (k * Real.pi) = 0 := Real.sin_int_mul_pi k
+  obtain ⟨σ, hcos, hσ⟩ : ∃ σ, Real.cos (k * Real.pi) = σ ∧ (σ = 1 ∨ σ = -1) :=
+    ⟨_, rfl, mul_self_eq_one_iff.mp (by nlinarith [Real.sin_sq_add_cos_sq (k * Real.pi)])⟩
+  have pm (x : ℝ) (hx : x = 1 ∨ x = -1) : x * x = 1 := by rcases hx with rfl | rfl <;> norm_num
+  have hgo : HasC1GraphEndOverStandard (V '' (W₀.symm '' M)) (δ * ε * q₀) := by
+    refine graphEnd_reparam (σ := σ) (ε := ε) (s := δ * σ) (γ := -(ε * (β + k * Real.pi))) V
+      (pm σ hσ) (pm ε hε) (by linear_combination σ * σ * pm δ hδ + pm σ hσ)
+      (by linear_combination q₀ ^ 2 * ε * ε * pm δ hδ + q₀ ^ 2 * pm ε hε) (fun c t => ?_) hgs
+    have e : ε * c.2 + -(ε * (β + k * Real.pi)) = ε * (c.2 - β - k * Real.pi) := by ring
+    rw [e]
+    exact frame_reparam V hε hδ hσ hf hk hcos hsin c.1 c.2 t
+  have hM' : V '' (W₀.symm '' M) = U '' M := by
+    rw [image_image]
+    congr 1
+    funext m
+    rw [hVc, Function.comp_apply, W₀.apply_symm_apply]
+  rw [hM'] at hgo
   rw [hk, helicoid_translate_pi] at hUH
-  refine ⟨q', ⟨hC, hq', by rw [← hUH]; exact hg', hZ ▸ image_mono hZM, h1⟩, hUH⟩
+  exact ⟨δ * ε * q₀, ⟨hC, hq', hgo, hZ ▸ image_mono hZM, h1⟩, hUH⟩
 
 /-! ### Positional surfaces whose horizontal line is the `x₁`-axis -/
 
@@ -365,7 +735,7 @@ theorem std_opah {M : Set E3} {p : ℝ} (h : InStandardPosition M p) :
       σ.axes.horizontalDirection = 1 := by
   obtain ⟨hC, hp, hg, h3, h1⟩ := h
   obtain ⟨s, rfl⟩ := hC.1
-  have hd := graphEnd_dist' ⟨s, rfl⟩ hg
+  have hd := graphEnd_dist' ⟨s, rfl⟩ (graphEnd_of_standard hp hg)
   have ha : ApproachesSetAtInfinity (range s.position)
       (coordinateToEuclidean ⁻¹' helicoidSurface p) :=
     approaches_of_dist s (Set.range_nonempty (helicoidMap p)) hd
@@ -719,7 +1089,7 @@ theorem standard_eq_scaled_model {M : Set E3} {p : ℝ} (h : InStandardPosition 
     ∃ κ : ℝ, κ ≠ 0 ∧ M = (fun x => κ • x) '' paperM0 := by
   obtain ⟨σ1, hσ1, h10, h11⟩ := std_opah h
   obtain ⟨σ0, hσ0, h00, h01⟩ := model_opah
-  have hC0 : InClassC paperM0 := theorem_1_3_part_1.1
+  have hC0 : InClassC paperM0 := theorem_1_5_part_1.1
   obtain ⟨c, U', hc, hM⟩ := classC_similar hC0 h.1
   have ax0 := opah_axes σ0 h00 h01
   rw [hσ0] at ax0
@@ -833,17 +1203,256 @@ theorem standard_eq_scaled_model {M : Set E3} {p : ℝ} (h : InStandardPosition 
       apply congrArg coordinateToEuclidean
       ext j; fin_cases j <;> simp
     rw [hK] at hd
-    obtain ⟨-, -, hg, -, -⟩ := h
-    exact no_swap (inv_ne_zero σ0.axes.pitch_ne) hc hs₁ hs₂ hs₃ hg hd
+    obtain ⟨-, hp, hg, -, -⟩ := h
+    exact no_swap (inv_ne_zero σ0.axes.pitch_ne) hc hs₁ hs₂ hs₃ (graphEnd_of_standard hp hg) hd
   · exact absurd (hinj.image_injective (e3'.trans e1'.symm)) hne
 
-/-- Theorem `thm:class`(2). -/
-theorem theorem_1_3_part_2 : Theorem13Part2 := by
-  intro M H Z ℓ hM hd U hZ hℓ
+/-- The Euclidean isometry `x ↦ R_{c̄}(x - P)`: it carries the horizontal line through `P` with
+unit direction `(Re c, Im c, 0)` onto the `x₁`-axis. -/
+def lineFrame (c : ℂ) (hc : ‖c‖ = 1) (P : Fin 3 → ℝ) : E3 ≃ᵢ E3 where
+  toFun x := coordinateToEuclidean (lineAxisCoordinates c hc P (WithLp.ofLp x))
+  invFun y := coordinateToEuclidean ((lineAxisCoordinates c hc P).symm (WithLp.ofLp y))
+  left_inv x := by
+    change coordinateToEuclidean ((lineAxisCoordinates c hc P).symm
+      (lineAxisCoordinates c hc P (WithLp.ofLp x))) = x
+    rw [Homeomorph.symm_apply_apply]; rfl
+  right_inv y := by
+    change coordinateToEuclidean (lineAxisCoordinates c hc P
+      ((lineAxisCoordinates c hc P).symm (WithLp.ofLp y))) = y
+    rw [Homeomorph.apply_symm_apply]; rfl
+  isometry_toFun := Isometry.of_dist_eq fun x y => by
+    rw [dist_eq_norm, dist_eq_norm]
+    have e : coordinateToEuclidean (lineAxisCoordinates c hc P (WithLp.ofLp x)) -
+        coordinateToEuclidean (lineAxisCoordinates c hc P (WithLp.ofLp y)) =
+        coordinateToEuclidean (verticalRotation (conj c) (WithLp.ofLp x - WithLp.ofLp y)) := by
+      rw [← map_sub]
+      apply congrArg coordinateToEuclidean
+      change verticalRotation (conj c) (WithLp.ofLp x - P) -
+        verticalRotation (conj c) (WithLp.ofLp y - P) = _
+      rw [← map_sub]
+      congr 1
+      abel
+    have e2 : x - y = coordinateToEuclidean (WithLp.ofLp x - WithLp.ofLp y) := by
+      rw [map_sub]; rfl
+    rw [e, e2]
+    have hs := verticalRotation_preserves_squared_length (c := conj c) (by simpa using hc)
+      (WithLp.ofLp x - WithLp.ofLp y)
+    simp only [Fin.sum_univ_three] at hs
+    have h1 := norm_coord_sq (verticalRotation (conj c) (WithLp.ofLp x - WithLp.ofLp y))
+    have h2 := norm_coord_sq (WithLp.ofLp x - WithLp.ofLp y)
+    have hsq : ‖coordinateToEuclidean (verticalRotation (conj c) (WithLp.ofLp x - WithLp.ofLp y))‖ ^ 2
+        = ‖coordinateToEuclidean (WithLp.ofLp x - WithLp.ofLp y)‖ ^ 2 := by
+      rw [h1, h2]; linarith
+    calc _ = Real.sqrt (‖coordinateToEuclidean
+          (verticalRotation (conj c) (WithLp.ofLp x - WithLp.ofLp y))‖ ^ 2) :=
+          (Real.sqrt_sq (norm_nonneg _)).symm
+      _ = Real.sqrt (‖coordinateToEuclidean (WithLp.ofLp x - WithLp.ofLp y)‖ ^ 2) := by rw [hsq]
+      _ = _ := Real.sqrt_sq (norm_nonneg _)
+
+theorem lineFrame_coord (c : ℂ) (hc : ‖c‖ = 1) (P v : Fin 3 → ℝ) :
+    lineFrame c hc P (coordinateToEuclidean v) =
+      coordinateToEuclidean (lineAxisCoordinates c hc P v) := rfl
+
+/-- The parenthetical claim of Theorem 1.5 (`thm:class`)(2) (Proposition `prop:standard`(3), first
+sentence): for `M ∈ 𝓒` with `H`, its axis `Z`, and `ℓ` as in Definition `defn:class`, there is a
+Euclidean isometry `U` with `U(Z) = x₃`-axis and `U(ℓ) = x₁`-axis. -/
+theorem exists_standard_isometry {M H Z ℓ : Set E3} (hM : InClassC M)
+    (hd : IsClassCData M H Z ℓ) : ∃ U : E3 ≃ᵢ E3, U '' Z = x3Axis ∧ U '' ℓ = x1Axis := by
+  obtain ⟨w, v, ⟨W, q, hq, rfl, rfl⟩, hg, hZM, hZw, hℓv, hℓM, hvw⟩ := hd
+  have hWW (S : Set E3) : W.symm '' (W '' S) = S := by rw [image_image]; simp
+  have hC' := classC_isometry W.symm hM
+  obtain ⟨s, hs⟩ := hC'.1
+  have hg' : HasC1GraphEnd (W.symm '' M) (helicoidSurface q) := by
+    have := graphEnd_isometry W.symm hg
+    rwa [hWW] at this
+  have hd' := graphEnd_dist' hC'.1 hg'
+  rw [← hs] at hd'
+  have ha : ApproachesSetAtInfinity (range s.position)
+      (coordinateToEuclidean ⁻¹' helicoidSurface q) :=
+    approaches_of_dist s (Set.range_nonempty (helicoidMap q)) hd'
+  rw [helicoid_preimage q hq] at ha
+  have h3 : ∀ z : ℝ, (![0, 0, z] : Fin 3 → ℝ) ∈ range s.position := by
+    intro z
+    have hm0 : coordinateToEuclidean ![0, 0, z] ∈ W.symm '' (W '' x3Axis) := by
+      rw [hWW]; exact mem_x3Axis z
+    have hm : coordinateToEuclidean ![0, 0, z] ∈ W.symm '' M := image_mono hZM hm0
+    rw [← hs] at hm
+    obtain ⟨p, hp⟩ := hm
+    exact ⟨p, congrArg WithLp.ofLp hp⟩
+  -- the direction of `W⁻¹(Z)` is vertical, that of `W⁻¹(ℓ)` horizontal
+  set L := W.symm.toRealAffineIsometryEquiv.linearIsometryEquiv
+  have hz' := line_isometry W.symm hZw
+  rw [hWW] at hz'
+  obtain ⟨hLw0, a3, ha3⟩ := hz'
+  have m0 : a3 ∈ x3Axis := by rw [ha3]; exact ⟨0, by simp⟩
+  have m1 : a3 + L w ∈ x3Axis := by rw [ha3]; exact ⟨1, by simp [L]⟩
+  rw [mem_x3Axis_iff] at m0 m1
+  simp only [WithLp.ofLp_add, Pi.add_apply, m0.1, m0.2, zero_add] at m1
+  have hw2 : WithLp.ofLp (L w) 2 ≠ 0 := by
+    intro h2
+    apply hLw0
+    rw [← coord_ofLp (L w)]
+    have : WithLp.ofLp (L w) = 0 := by ext j; fin_cases j <;> simp [m1.1, m1.2, h2]
+    rw [this, map_zero]
+  have hLv : ⟪L v, L w⟫ = 0 := by rw [LinearIsometryEquiv.inner_map_map]; exact hvw
+  rw [inner_eq_dot] at hLv
+  simp only [dotProduct, Fin.sum_univ_three, m1.1, m1.2, mul_zero, zero_add] at hLv
+  have hv2 : WithLp.ofLp (L v) 2 = 0 := (mul_eq_zero.mp hLv).resolve_right hw2
+  obtain ⟨hLv0, a, ha'⟩ := line_isometry W.symm hℓv
+  set A := WithLp.ofLp a
+  set V := WithLp.ofLp (L v)
+  have hlin : ∀ t : ℝ, A + t • V ∈ range s.position :=
+    line_coords' s (by rw [hs, ← ha']; exact image_mono hℓM)
+  -- unit horizontal direction
+  have hV01 : V 0 ^ 2 + V 1 ^ 2 ≠ 0 := by
+    intro h0
+    have e0 : V 0 = 0 := by nlinarith [sq_nonneg (V 0), sq_nonneg (V 1)]
+    have e1 : V 1 = 0 := by nlinarith [sq_nonneg (V 0), sq_nonneg (V 1)]
+    apply hLv0
+    rw [← coord_ofLp (L v)]
+    have : WithLp.ofLp (L v) = 0 := by ext j; fin_cases j <;> simp [V, e0, e1, hv2] at *
+    rw [this, map_zero]
+  set n := Real.sqrt (V 0 ^ 2 + V 1 ^ 2)
+  have hn : 0 < n := Real.sqrt_pos.mpr (lt_of_le_of_ne (by positivity) (Ne.symm hV01))
+  set c : ℂ := ⟨V 0 / n, V 1 / n⟩
+  have hc : ‖c‖ = 1 := by
+    rw [Complex.norm_def, Complex.normSq_mk, Real.sqrt_eq_one]
+    have hn2 : n ^ 2 = V 0 ^ 2 + V 1 ^ 2 := Real.sq_sqrt (by positivity)
+    field_simp
+    linarith
+  have hVn : V = n • ![c.re, c.im, 0] := by
+    ext j; fin_cases j <;> simp [c, hv2] <;> field_simp
+  have hline : ∀ r : ℝ, A + r • ![c.re, c.im, 0] ∈ range s.position := by
+    intro r
+    have := hlin (r / n)
+    rwa [hVn, smul_smul, div_mul_cancel₀ r hn.ne'] at this
+  have hSym : MapsTo (horizontalLineHalfTurn A ![c.re, c.im, 0]) (range s.position)
+      (range s.position) := by
+    intro x hx
+    rw [← halfTurn_preserves s A c hc hline]
+    exact mem_image_of_mem _ hx
+  obtain ⟨t₀, ht₀⟩ := horizontal_half_turn_line_intersects_vertical_axis (inv_ne_zero hq) ha h3
+    A ![c.re, c.im, 0] (by simp) hSym
+  set P₀ : Fin 3 → ℝ := ![0, 0, A 2]
+  refine ⟨W.symm.trans (lineFrame c hc P₀), ?_, ?_⟩
+  · have e : ⇑(W.symm.trans (lineFrame c hc P₀)) = lineFrame c hc P₀ ∘ W.symm := rfl
+    rw [e, image_comp, hWW]
+    have key (z : ℝ) : lineFrame c hc P₀ (coordinateToEuclidean ![0, 0, z]) =
+        coordinateToEuclidean ![0, 0, z - A 2] := by
+      rw [lineFrame_coord]
+      apply congrArg coordinateToEuclidean
+      change verticalRotation (conj c) (![0, 0, z] - P₀) = _
+      ext j; fin_cases j <;> simp [P₀]
+    ext x
+    constructor
+    · rintro ⟨_, ⟨z, rfl⟩, rfl⟩
+      exact ⟨z - A 2, (key z).symm⟩
+    · rintro ⟨z, rfl⟩
+      refine ⟨coordinateToEuclidean ![0, 0, z + A 2], mem_x3Axis _, ?_⟩
+      rw [key]; congr 2; ring_nf
+  · have e : ⇑(W.symm.trans (lineFrame c hc P₀)) = lineFrame c hc P₀ ∘ W.symm := rfl
+    rw [e, image_comp, ha']
+    have pt (t : ℝ) : a + t • L v = coordinateToEuclidean (P₀ + (t * n - t₀) • ![c.re, c.im, 0]) := by
+      rw [← coord_ofLp a, ← coord_ofLp (L v), ← map_smul, ← map_add]
+      apply congrArg coordinateToEuclidean
+      change A + t • V = _
+      rw [hVn, ← ht₀, smul_smul, add_assoc, ← add_smul]
+      congr 2; ring_nf
+    ext x
+    constructor
+    · rintro ⟨_, ⟨t, rfl⟩, rfl⟩
+      refine ⟨t * n - t₀, ?_⟩
+      dsimp only
+      rw [pt, lineFrame_coord, lineAxisCoordinates_line]
+    · rintro ⟨r, rfl⟩
+      refine ⟨a + ((r + t₀) / n) • L v, ⟨(r + t₀) / n, rfl⟩, ?_⟩
+      rw [pt, lineFrame_coord]
+      have : (r + t₀) / n * n - t₀ = r := by field_simp; ring
+      rw [this, lineAxisCoordinates_line]
+
+theorem puncturedTorus_chart_symm {L : PeriodPair} {c : OpenPartialHomeomorph (PuncturedPeriodTorus L) ℂ}
+    (hc : c ∈ atlas ℂ (PuncturedPeriodTorus L)) {w : ℂ} (hw : w ∈ c.target) :
+    ((c.symm w : PuncturedPeriodTorus L) : PeriodTorus L) = periodTorusProjection L w := by
+  change c ∈ atlas ℂ (puncturedPeriodTorusOpen L) at hc
+  obtain ⟨x, hx⟩ := mem_iUnion.mp hc
+  have hx' : c = (chartAt ℂ x.1).subtypeRestr ⟨x⟩ := hx
+  subst hx'
+  have e := (chartAt ℂ x.1).subtypeRestr_symm_eqOn ⟨x⟩ hw
+  simp only [Function.comp] at e
+  change (((chartAt ℂ x.1).subtypeRestr ⟨x⟩).symm w : PeriodTorus L) = _
+  rw [← e]
+  exact congrFun (periodTorus_chart_symm_eq_projection L x.1) w
+
+theorem complexMarking_of_modelMarking {M : Set E3} (h : HasModelMarking M) :
+    HasComplexMarking M := by
+  obtain ⟨N, Xg, X, hNc, hN1, hemb, hrange, hXg, hD, h0, hG, -⟩ := h
+  let X' : PuncturedPeriodTorus certifiedPeriodPair ≃ₜ M :=
+    hemb.isEmbedding.toHomeomorph.trans (Homeomorph.setCongr hrange)
+  have hX' (q : PuncturedPeriodTorus certifiedPeriodPair) : ((X' q : M) : E3) = X q := rfl
+  let U : M ≃ₜ PuncturedPeriodTorus certifiedPeriodPair := X'.symm
+  have hloc : IsLocalHomeomorph U := U.isOpenEmbedding.isLocalHomeomorph
+  let S : ChartedSpace ℂ M := holomorphicCoverAtlas hloc
+  let _ := S
+  have hman : IsManifold 𝓘(ℂ, ℂ) ω M := holomorphicCoverAtlas_isManifold hloc
+  have hld := holomorphicCoverAtlas_localDiffeomorph hloc
+  have hUc : ContMDiff 𝓘(ℂ, ℂ) 𝓘(ℂ, ℂ) ω U := hld.contMDiff
+  let Dm := hld.diffeomorphOfBijective U.bijective
+  have hDm : (Dm.symm : PuncturedPeriodTorus certifiedPeriodPair → M) = X' := by
+    funext q
+    apply U.injective
+    exact (Dm.apply_symm_apply q).trans (U.apply_symm_apply q).symm
+  have hXc : ContMDiff 𝓘(ℂ, ℂ) 𝓘(ℂ, ℂ) ω X' := hDm ▸ Dm.symm.contMDiff
+  obtain ⟨T, hT, H, hH0, hHc, hHi, hsome, hHx⟩ := punctured_biholomorphic_identification_fills U hUc
+  have hproj (z : ℂ) (hz : periodTorusProjection certifiedPeriodPair z ≠ 0) :
+      z ∉ certifiedPeriodPair.lattice := fun hl =>
+    hz ((periodTorusProjection_eq_zero certifiedPeriodPair z).mpr hl)
+  have charts : ∀ φ ∈ atlas ℂ M, ∀ w ∈ φ.target, ∃ D : ℂ →L[ℝ] E3,
+      HasFDerivAt (fun w => ((φ.symm w : M) : E3)) D w ∧ D 1 ≠ 0 ∧ ⟪D 1, D I⟫ = 0 ∧
+        ‖D 1‖ = ‖D I‖ ∧ ∃ c : ℝ, 0 < c ∧ cross3 (D 1) (D I) = c • N (φ.symm w) := by
+    rintro _ ⟨d, c, hd, hc, rfl⟩
+    have key : ∀ w ∈ (d.trans c).target, ∃ hw : w ∉ certifiedPeriodPair.lattice,
+        (((d.trans c).symm w : M) : E3) = Xg w := by
+      intro w hw
+      have hw1 : w ∈ c.target := hw.1
+      have hw2 : c.symm w ∈ d.target := hw.2
+      have hcw := puncturedTorus_chart_symm hc hw1
+      have hnz : w ∉ certifiedPeriodPair.lattice := hproj w (hcw ▸ (c.symm w).2)
+      refine ⟨hnz, ?_⟩
+      have e1 : d.symm (c.symm w) = X' (c.symm w) := by
+        apply U.injective
+        rw [show U (d.symm (c.symm w)) = d (d.symm (c.symm w)) from congrFun hd _,
+          d.right_inv hw2]
+        exact (U.apply_symm_apply _).symm
+      have e2 : c.symm w = torusPoint w hnz := Subtype.ext hcw
+      change ((d.symm (c.symm w) : M) : E3) = Xg w
+      rw [e1, hX', e2, hXg]
+    intro w hw
+    obtain ⟨hnz, hkw⟩ := key w hw
+    obtain ⟨D, hDf, hD1, hDo, hDn, c', hc', hcr⟩ := hD w hnz
+    refine ⟨D, hDf.congr_of_eventuallyEq ?_, hD1, hDo, hDn, c', hc', by rw [hkw]; exact hcr⟩
+    filter_upwards [(d.trans c).open_target.mem_nhds hw] with v hv
+    exact (key v hv).2
+  refine ⟨N, S, hNc, hN1, ⟨hman, charts⟩, X', hXc, hUc, by rw [hX']; exact h0, fun z hz => ?_,
+    T, hT, hsome, H.symm, hHi, hHc, ?_, fun q => ?_⟩
+  · rw [hX', hXg]
+    exact hG z hz
+  · rw [← hH0, H.symm_apply_apply]
+  · apply H.injective
+    rw [H.apply_symm_apply, hHx]
+    exact congrArg Subtype.val (X'.symm_apply_apply q).symm
+
+/-- Theorem 1.5 (`thm:class`)(2). -/
+theorem theorem_1_5_part_2 : Theorem15Part2 := by
+  intro M H Z ℓ hM hd
+  refine ⟨exists_standard_isometry hM hd, fun U hZ hℓ => ?_⟩
   obtain ⟨p, hstd, -⟩ := standard_position hM hd U hZ hℓ
   obtain ⟨κ, hκ, hMκ⟩ := standard_eq_scaled_model hstd
   refine ⟨⟨p, hstd⟩, ?_⟩
   rw [hMκ]
-  exact model_marking κ hκ
+  exact complexMarking_of_modelMarking (model_marking κ hκ)
+
+/-- Corollary 1.3 (`cor:whw`), last sentence. -/
+theorem corollary_1_3_hw08 : Corollary13HW08 :=
+  fun _ _ h h' => corollary_1_3_whw_hw h ⟨h'.1, h'.2.2⟩
 
 end TwoAxisHelicoid.Paper

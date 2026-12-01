@@ -2,7 +2,7 @@ import TwoAxisHelicoid.PaperTwoLinesGeometry
 import TwoAxisHelicoid.OriginalAnnalsTheorem
 
 /-!
-# Theorem `thm:two-lines` and Corollary `cor:whw` of the final paper
+# Theorem 1.2 (`thm:two-lines`) and Corollary 1.3 (`cor:whw`) of the final paper
 -/
 
 set_option autoImplicit false
@@ -17,7 +17,7 @@ theorem positional_images_related (σ τ : OriginalPositionallyAsymptoticHelicoi
   obtain ⟨⟨c, -, uniq⟩, -⟩ := original_annals_theorem_one_one
   exact Quotient.exact ((uniq _ ⟨σ, rfl⟩).trans (uniq _ ⟨τ, rfl⟩).symm)
 
-/-- Theorem `thm:two-lines` for surfaces already known to approach some helicoid at
+/-- Theorem 1.2 (`thm:two-lines`) for surfaces already known to approach some helicoid at
 infinity: no published input is used. -/
 theorem two_lines_similar_of_asymptotic {M₁ M₂ : Set E3}
     (h₁ : IsEmbeddedMinimalPuncturedTorus M₁) (o₁ : ContainsOrthogonalLines M₁)
@@ -37,35 +37,35 @@ theorem two_lines_similar_of_asymptotic {M₁ M₂ : Set E3}
     ((spatialSimilaritySetoid E3).iseqv.trans (positional_images_related σ₁ σ₂)
       ((spatialSimilaritySetoid E3).iseqv.symm r₂))
 
-/-- Theorem `thm:two-lines`, from the published input of the paper's proof,
+/-- Theorem 1.2 (`thm:two-lines`), from the published input of the paper's proof,
 Construction-Theorem `consthm:bb`(4) ([BB11a, Corollary 1.3]). -/
-theorem theorem_1_1_of_bernstein_breiner (bb : BernsteinBreinerAsymptoticHelicoid) : Theorem11 := by
+theorem theorem_1_2_of_bernstein_breiner (bb : BernsteinBreinerAsymptoticHelicoid) : Theorem12 := by
   intro M₁ M₂ h₁ o₁ h₂ o₂
   obtain ⟨c, U, hc, e⟩ := two_lines_similar_of_asymptotic h₁ o₁ (bb M₁ h₁) h₂ o₂ (bb M₂ h₂)
   exact ⟨c, U, hc, e⟩
 
-/-- Uniqueness in Corollary `cor:whw`: any two embedded `𝓗e₁` are similar. -/
+/-- Uniqueness in Corollary 1.3 (`cor:whw`): any two embedded `𝓗e₁` are similar. -/
 theorem he1_similar {M M' : Set E3} (h : IsEmbeddedHe1 M) (h' : IsEmbeddedHe1 M') : IsSimilar M M' :=
   two_lines_similar_of_asymptotic h.1 (orthogonal_lines_of_he1 h.2.2.1.exists h.2.2.2.exists) h.2.1
     h'.1 (orthogonal_lines_of_he1 h'.2.2.1.exists h'.2.2.2.exists) h'.2.1
 
-/-- **Corollary `cor:whw`** (first two sentences), weakest reading of
+/-- **Corollary 1.3 (`cor:whw`)** (first two sentences), weakest reading of
 ``asymptotic to the helicoid'': there exists an embedded `𝓗e₁`, and any two
 embedded `𝓗e₁` are similar. No hypotheses. -/
-theorem corollary_1_2 : Corollary12 := by
+theorem corollary_1_3 : Corollary13 := by
   obtain ⟨-, ⟨σ, -⟩, -⟩ := original_annals_theorem_one_one
   exact ⟨⟨σ.image, he1_of_axis_reading (positional_he1 σ)⟩, fun _ _ h h' => he1_similar h h'⟩
 
-/-- **Corollary `cor:whw`** with the words ``(the axis)'' read as the requirement that
-the vertical line be the axis of `H` (Remark `rem:whw-scope`). No hypotheses. -/
-theorem corollary_1_2_axis_reading : Corollary12AxisReading := by
+/-- **Corollary 1.3 (`cor:whw`)** with the words ``(the axis)'' read as the requirement that
+the vertical line be the axis of `H` (Remark 1.4 (`rem:whw-scope`)). No hypotheses. -/
+theorem corollary_1_3_axis_reading : Corollary13AxisReading := by
   obtain ⟨-, ⟨σ, -⟩, -⟩ := original_annals_theorem_one_one
   exact ⟨⟨σ.image, positional_he1 σ⟩,
     fun _ _ h h' => he1_similar (he1_of_axis_reading h) (he1_of_axis_reading h')⟩
 
-/-- **Corollary `cor:whw`**, last sentence: an embedded `𝓗e₁` and an embedded symmetric
+/-- **Corollary 1.3 (`cor:whw`)**, last sentence: an embedded `𝓗e₁` and an embedded symmetric
 nonperiodic genus-`1` helicoid of [HW08] are similar. No hypotheses. -/
-theorem corollary_1_2_whw_hw {M M' : Set E3} (h : IsEmbeddedHe1 M)
+theorem corollary_1_3_whw_hw {M M' : Set E3} (h : IsEmbeddedHe1 M)
     (h' : IsEmbeddedSymmetricNonperiodicHW M') : IsSimilar M M' := by
   obtain ⟨hs', hd', h1', h3'⟩ := h'
   have o' : ContainsOrthogonalLines M' := by
@@ -76,13 +76,13 @@ theorem corollary_1_2_whw_hw {M M' : Set E3} (h : IsEmbeddedHe1 M)
     h.2.1 hs' o' ⟨helicoidSurface 1, ⟨x3Axis, IsometryEquiv.refl E3, 1, one_ne_zero,
       (image_id _).symm, (image_id _).symm⟩, hd'⟩
 
-/-- Theorem `thm:two-lines` for surfaces known to approach some helicoid at infinity
+/-- Theorem 1.2 (`thm:two-lines`) for surfaces known to approach some helicoid at infinity
 (no published input). -/
-theorem theorem_1_1_given_asymptotic_helicoids : Theorem11GivenAsymptoticHelicoids :=
+theorem theorem_1_2_given_asymptotic_helicoids : Theorem12GivenAsymptoticHelicoids :=
   fun _ _ h₁ o₁ a₁ h₂ o₂ a₂ => two_lines_similar_of_asymptotic h₁ o₁ a₁ h₂ o₂ a₂
 
-/-- Corollary `cor:whw`, last sentence, as a statement. -/
-theorem corollary_1_2_whw_hw_statement : Corollary12WHWHW :=
-  fun _ _ h h' => corollary_1_2_whw_hw h h'
+/-- Corollary 1.3 (`cor:whw`), last sentence, as a statement. -/
+theorem corollary_1_3_whw_hw_statement : Corollary13WHWHW :=
+  fun _ _ h h' => corollary_1_3_whw_hw h h'
 
 end TwoAxisHelicoid.Paper

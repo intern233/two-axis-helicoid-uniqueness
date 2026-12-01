@@ -50,11 +50,11 @@ the paper's `X₀`, see the paper's introduction), as a subset of `ℝ³`. -/
 def leanModelSurface : Set E3 := range certifiedTorusImmersion
 
 
-/-- Theorem `thm:class`(1), clause ``any `M ∈ 𝓒` is similar to `M₀`'', with the model
+/-- Theorem 1.5 (`thm:class`)(1), clause ``any `M ∈ 𝓒` is similar to `M₀`'', with the model
 surface of Lean. -/
-def Theorem13SimilarToModel : Prop := ∀ M : Set E3, InClassC M → IsSimilar M leanModelSurface
+def Theorem15SimilarToModel : Prop := ∀ M : Set E3, InClassC M → IsSimilar M leanModelSurface
 
 /-- Any two surfaces of the class `𝓒` are similar. -/
-def Theorem13ClassSimilar : Prop := ∀ M M' : Set E3, InClassC M → InClassC M' → IsSimilar M M'
+def Theorem15ClassSimilar : Prop := ∀ M M' : Set E3, InClassC M → InClassC M' → IsSimilar M M'
 
 end TwoAxisHelicoid.Paper

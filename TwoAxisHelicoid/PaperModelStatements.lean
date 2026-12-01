@@ -11,7 +11,7 @@ import TwoAxisHelicoid.VerticalBranchContinuity
 import TwoAxisHelicoid.ZetaHalfPeriod
 
 /-!
-# Theorem `thm:class`(1),(3): the model surface and the parameters (statements)
+# Theorem 1.5 (`thm:class`)(1),(3): the model surface and the parameters (statements)
 
 Definition-Theorem `defthm:model`, Definition-Theorem `defthm:zero`; no proofs.
 -/
@@ -26,7 +26,7 @@ open scoped Topology ContDiff Manifold RealInnerProductSpace
 
 /-! ### The model surface `M₀ = X₀(𝕋_{t₀} \ {0})` (Definition-Theorem `defthm:model`) -/
 
-/-- `t₀` (Theorem `thm:class`(3) identifies it as the unique zero of `𝓗` on `(0,T_*)`). -/
+/-- `t₀` (Theorem 1.5 (`thm:class`)(3) identifies it as the unique zero of `𝓗` on `(0,T_*)`). -/
 abbrev t0 : ℝ := certifiedClosedParameters.t
 /-- `a₀ = a(t₀)`. -/
 abbrev a0 : ℝ := certifiedClosedParameters.a
@@ -57,10 +57,10 @@ def paperX0 (q : PuncturedPeriodTorus certifiedPeriodPair) : E3 :=
 /-- `M₀ = X₀(𝕋_{t₀} \ {0})`. -/
 def paperM0 : Set E3 := range paperX0
 
-/-- Theorem `thm:class`(1): `M₀ ∈ 𝓒`, every `M ∈ 𝓒` is similar to `M₀`, and `X₀` is a proper
+/-- Theorem 1.5 (`thm:class`)(1): `M₀ ∈ 𝓒`, every `M ∈ 𝓒` is similar to `M₀`, and `X₀` is a proper
 embedding with image `M₀` (real-analytic, with injective differential); together with the characterization of `X₀ = Re ∫₁^z Φ₀`:
 `X₀(1) = O` and `dX₀ = Re Φ₀` (at the points where the displayed formula of `Φ₀` is defined). -/
-def Theorem13Part1 : Prop :=
+def Theorem15Part1 : Prop :=
   InClassC paperM0 ∧ (∀ M : Set E3, InClassC M → IsSimilar M paperM0) ∧
     IsClosedEmbedding paperX0 ∧ paperX0 onePt = 0 ∧
     AnalyticOnNhd ℝ X0global certifiedPeriodPair.latticeᶜ ∧
@@ -72,11 +72,11 @@ def Theorem13Part1 : Prop :=
       z + a0 ∉ certifiedPeriodPair.lattice → ∀ j : Fin 3,
         HasFDerivAt (fun w => X0global w j) (realCoefficientDerivative (Phi0 z j)) z)
 
-/-- Theorem `thm:class`(3), with `t₀` the unique zero of the period function `𝓗`
+/-- Theorem 1.5 (`thm:class`)(3), with `t₀` the unique zero of the period function `𝓗`
 (`originalPeriodAlong`) on `(0, T_*)` (Definition-Theorem `defthm:zero`) and `a₀ ∈ (0,1)` the
 unique solution of `℘_{t₀}(a) = ν(t₀) = π/t₀ - ζ_{t₀}(1)` (Definition-Proposition `defprop:root`);
 these are the parameters of the model surface of Lean. -/
-def Theorem13Part3 : Prop :=
+def Theorem15Part3 : Prop :=
   ∃ (t₀ a₀ : ℝ) (ht₀ : 0 < t₀),
     (∀ t : ℝ, (t ∈ Ioo (0 : ℝ) ellipticVerticalUpper ∧ originalPeriodAlong t = 0) ↔ t = t₀) ∧
     a₀ ∈ Ioo (0 : ℝ) 1 ∧

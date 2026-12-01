@@ -1,12 +1,12 @@
 import TwoAxisHelicoid.PaperStandardStatements
-import TwoAxisHelicoid.PaperTheorem13
+import TwoAxisHelicoid.PaperTheorem15
 import TwoAxisHelicoid.CompactPunctureHomeomorphism
 import TwoAxisHelicoid.ThetaKernelRegular
 import TwoAxisHelicoid.HolomorphicNullImmersion
 import TwoAxisHelicoid.ActualTorusManifoldImmersion
 
 /-!
-# Theorem `thm:class`(2): the conformal marking of the scaled model surfaces `κ M₀`
+# Theorem 1.5 (`thm:class`)(2): the conformal marking of the scaled model surfaces `κ M₀`
 -/
 
 set_option autoImplicit false
@@ -294,7 +294,7 @@ theorem modelNormal_continuousAt {z : ℂ} (hz : z ∉ certifiedPeriodPair.latti
 
 theorem model_marking (κ : ℝ) (hκ : κ ≠ 0) : HasModelMarking ((fun x : E3 => κ • x) '' paperM0) := by
   classical
-  obtain ⟨-, -, hemb, h1, -, -, hcoord, -⟩ := theorem_1_3_part_1
+  obtain ⟨-, -, hemb, h1, -, -, hcoord, -⟩ := theorem_1_5_part_1
   set M := (fun x : E3 => κ • x) '' paperM0 with hMdef
   let L := certifiedPeriodPair
   let X : PuncturedPeriodTorus L → E3 := fun q => κ • paperX0 q

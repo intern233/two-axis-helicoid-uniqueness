@@ -16,7 +16,7 @@ import TwoAxisHelicoid.VerticalBranchContinuity
 import TwoAxisHelicoid.ZetaHalfPeriod
 
 /-!
-# Theorem `thm:class`(1),(3) of the final paper
+# Theorem 1.5 (`thm:class`)(1),(3) of the final paper
 
 Lemma `lem:class-invariance` (similarity invariance of `𝓒`), membership of the model surface in
 `𝓒`, the characterization of `X₀`, and the parameters `t₀`, `a₀`.
@@ -554,7 +554,7 @@ theorem normalized_classC (σ : OriginalSmoothHelicoid) (hg : σ.HasManuscriptGr
   rw [inner_e3, ofLp_coord, hN]
   simp
 
-/-- Theorem `thm:class`(1), clause `M₀ ∈ 𝓒` (with Lean's model surface). -/
+/-- Theorem 1.5 (`thm:class`)(1), clause `M₀ ∈ 𝓒` (with Lean's model surface). -/
 theorem model_in_classC : InClassC leanModelSurface := by
   obtain ⟨-, ⟨s, U, hsU⟩, -⟩ := manuscript_theorem_one_one
   obtain ⟨P, c, V, hc, hP, hC⟩ := normalized_classC s.1 s.2
@@ -567,7 +567,7 @@ theorem model_in_classC : InClassC leanModelSurface := by
   rw [leanModelSurface, ← e]
   exact classC_similarity hk f hC
 
-theorem theorem_1_3_part_1 : Theorem13Part1 := by
+theorem theorem_1_5_part_1 : Theorem15Part1 := by
   have hemb : IsClosedEmbedding certifiedTorusImmersion := manuscript_theorem_one_one.2.2.1
   let x₁ := certifiedTorusImmersion onePt
   have hM0 : paperM0 = (IsometryEquiv.addRight (-x₁)) '' leanModelSurface := by
@@ -610,7 +610,7 @@ theorem theorem_1_3_part_1 : Theorem13Part1 := by
     rw [← hcoef]
     exact h2
 
-theorem theorem_1_3_part_3 : Theorem13Part3 := by
+theorem theorem_1_5_part_3 : Theorem15Part3 := by
   let p := certifiedClosedParameters
   obtain ⟨hbt, hba⟩ := certifiedClosedParameters_bounds
   have hT := ellipticVerticalUpper_location

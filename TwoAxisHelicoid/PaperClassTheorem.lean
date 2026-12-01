@@ -3,7 +3,7 @@ import TwoAxisHelicoid.PaperMainTheorems
 import TwoAxisHelicoid.ExteriorHeightEscape
 
 /-!
-# Theorem `thm:class`(1): similarity of the surfaces of `𝓒`
+# Theorem 1.5 (`thm:class`)(1): similarity of the surfaces of `𝓒`
 
 Lemma `lem:graph-end-exterior`(4) and the classification of `𝓒` up to similarity.
 -/
@@ -280,12 +280,12 @@ theorem classC_asymptotic {M : Set E3} (h : InClassC M) :
   have := dist_isometry_image U.symm hd
   rwa [IsometryEquiv.symm_symm, ← hH] at this
 
-/-- Theorem `thm:class`(1), similarity clause: any two surfaces of `𝓒` are similar. -/
+/-- Theorem 1.5 (`thm:class`)(1), similarity clause: any two surfaces of `𝓒` are similar. -/
 theorem classC_similar {M M' : Set E3} (h : InClassC M) (h' : InClassC M') : IsSimilar M M' :=
   two_lines_similar_of_asymptotic h.1 (classC_asymptotic h).2 (classC_asymptotic h).1
     h'.1 (classC_asymptotic h').2 (classC_asymptotic h').1
 
-/-- Theorem `thm:class`(1), clause ``any `M ∈ 𝓒` is similar to `M₀`'' (with Lean's model). -/
+/-- Theorem 1.5 (`thm:class`)(1), clause ``any `M ∈ 𝓒` is similar to `M₀`'' (with Lean's model). -/
 theorem classC_similar_model {M : Set E3} (h : InClassC M) : IsSimilar M leanModelSurface := by
   obtain ⟨-, ⟨σ₀, hσ₀⟩, -⟩ := original_annals_theorem_one_one
   obtain ⟨⟨H, hH, hd⟩, l⟩ := classC_asymptotic h
@@ -297,8 +297,8 @@ theorem classC_similar_model {M : Set E3} (h : InClassC M) : IsSimilar M leanMod
     ((spatialSimilaritySetoid E3).iseqv.trans (positional_images_related σ σ₀) (Quotient.exact hσ₀))
 
 
-theorem theorem_1_3_similar_to_model : Theorem13SimilarToModel := fun _ h => classC_similar_model h
+theorem theorem_1_5_similar_to_model : Theorem15SimilarToModel := fun _ h => classC_similar_model h
 
-theorem theorem_1_3_class_similar : Theorem13ClassSimilar := fun _ _ h h' => classC_similar h h'
+theorem theorem_1_5_class_similar : Theorem15ClassSimilar := fun _ _ h h' => classC_similar h h'
 
 end TwoAxisHelicoid.Paper

@@ -4,14 +4,14 @@
 
 本仓库提供双轴亏格一螺旋面唯一性论文及其配套的 Lean 4 形式化源码。
 本文件所在的 `two-axis-helicoid-uniqueness/` 文件夹是 GitHub 仓库根目录。
-整稿入口为 [`TwoAxisHelicoidManuscript.lean`](TwoAxisHelicoidManuscript.lean)，最终版论文的命题汇总于 [`TwoAxisHelicoidPaper.lean`](TwoAxisHelicoidPaper.lean)；仓库共 **11,385 个项目模块**，约 **4.16 GiB** 源码。
+整稿入口为 [`TwoAxisHelicoidManuscript.lean`](TwoAxisHelicoidManuscript.lean)，最终版论文的命题汇总于 [`TwoAxisHelicoidPaper.lean`](TwoAxisHelicoidPaper.lean)；仓库共 **11,386 个项目模块**，约 **4.16 GiB** 源码。
 其中大量 `TraceData*.lean` 文件是由 Lean 内核检查的计算证书，属于证明源码。
 
 ## 问题背景
 
 Matthias Weber、David Hoffman 和 Michael Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathematics* **169** (2009), 347–448）中证明了嵌入亏格一螺旋面的存在性（[DOI](https://doi.org/10.4007/annals.2009.169.347)、[期刊原文 PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v169-n2-p01.pdf)）。原文第 351 页的 Theorem 1 给出存在性结果，紧接着的 Conjecture 1 提出对应的嵌入情形唯一性猜想；第 350 页的定义 (1) 包含竖直轴和水平直线。
 
-本项目研究这一唯一性问题，保留双轴条件，并采用配套论文定理 1.3 中曲面类 𝒞 明确规定的 C¹ 图端条件。准确的形式化假设见[主要入口与命题范围](#主要入口与命题范围)。
+本项目研究这一唯一性问题，保留双轴条件，并采用配套论文定理 1.5 中曲面类 𝒞 明确规定的 C¹ 图端条件。准确的形式化假设见[主要入口与命题范围](#主要入口与命题范围)。
 
 ## 论文
 
@@ -22,7 +22,7 @@ Matthias Weber、David Hoffman 和 Michael Wolf 在 *An embedded genus-one helic
 | [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | 排版后的完整论文，98 页 |
 | [论文 LaTeX 源码](paper/two-axis-helicoid-uniqueness.tex) | 生成该 PDF 的自包含 LaTeX 源码 |
 
-英文论文定稿放在仓库内的 `paper/` 目录，取代此前的工作稿（`paper/two-axis-helicoid-uniqueness.md` 及其 PDF）；工作稿仍可在本仓库历史提交 `e5d5b1de` 中查看。论文引言的 “Formal verification” 小节和附录 A 描述的是提交 `e5d5b1de` 时的形式化；此后新增的、在 Lean 中陈述定稿定理 1.1、推论 1.2 和定理 1.3 的模块，见[最终版论文的命题](#最终版论文的命题)。作者与正式引用信息待补。
+英文论文定稿放在仓库内的 `paper/` 目录，取代此前的工作稿（`paper/two-axis-helicoid-uniqueness.md` 及其 PDF）；工作稿仍可在本仓库历史提交 `e5d5b1de` 中查看。论文引言的 “Formal verification” 小节和附录 A 描述的是提交 `e5d5b1de` 时的形式化；此后新增的、在 Lean 中陈述定稿定理 1.2、推论 1.3、注记 1.4 和定理 1.5 的模块，见[最终版论文的命题](#最终版论文的命题)。作者与正式引用信息待补。
 
 ## 环境
 
@@ -82,7 +82,7 @@ CURL_CA_BUNDLE=/etc/pki/tls/certs/ca-bundle.crt lake exe cache get
 | [`TwoAxisHelicoidPaper.lean`](TwoAxisHelicoidPaper.lean) | 最终版论文命题及其证明的入口 |
 | [`tools/CheckPaperTheorems.lean`](tools/CheckPaperTheorems.lean) | 最终版论文命题的验收检查 |
 | [`tools/PaperAudit.lean`](tools/PaperAudit.lean) | `TwoAxisHelicoidPaper` 导入的全部声明的公理审计 |
-| [`source_inventory.json`](source_inventory.json) | 11,385 个证明模块的路径、大小、SHA-256 和项目内依赖 |
+| [`source_inventory.json`](source_inventory.json) | 11,386 个证明模块的路径、大小、SHA-256 和项目内依赖 |
 
 主定理 `manuscript_geometric_theorem_one_one` 针对早期工作稿（提交 `e5d5b1de`）§1 与 §2.2 明确规定的曲面类：具有完整双轴、一次穿孔环面拓扑、光滑适当嵌入的极小曲面，且紧集外具有单层 C¹ 螺旋法向图。
 类型与证明可直接在上述 Lean 文件中检查。
@@ -94,24 +94,25 @@ CURL_CA_BUNDLE=/etc/pki/tls/certs/ca-bundle.crt lake exe cache get
 
 | 论文 | Lean 命题 | Lean 证明 | 范围 |
 | --- | --- | --- | --- |
-| 定理 1.1（两条正交直线） | `Theorem11`（[`PaperStatements.lean`](TwoAxisHelicoid/PaperStatements.lean)） | `theorem_1_1_of_bernstein_breiner : BernsteinBreinerAsymptoticHelicoid → Theorem11`（[`PaperMainTheorems.lean`](TwoAxisHelicoid/PaperMainTheorems.lean)） | 以论文构造定理 2.9(4)，即 Bernstein–Breiner 的渐近螺旋面结论 [BB11a, Corollary 1.3]，作为显式前提；`theorem_1_1_given_asymptotic_helicoids` 是对已知趋近某螺旋面的曲面的无条件版本 |
-| 推论 1.2（Weber–Hoffman–Wolf 猜想，相似意义下） | `Corollary12`、`Corollary12AxisReading`、`Corollary12WHWHW` | `corollary_1_2`、`corollary_1_2_axis_reading`、`corollary_1_2_whw_hw_statement` | 无条件；“(the axis)” 的两种读法 |
-| 定理 1.3(1)（`M₀ ∈ 𝒞`，`𝒞` 中曲面均与 `M₀` 相似，`X₀` 为适当嵌入） | `Theorem13Part1`（[`PaperModelStatements.lean`](TwoAxisHelicoid/PaperModelStatements.lean)） | `theorem_1_3_part_1`（[`PaperTheorem13.lean`](TwoAxisHelicoid/PaperTheorem13.lean)） | 无条件 |
-| 定理 1.3(2)（标准位置；双全纯映射 `X : 𝕋_{t₀} \ {0} → U(M)`，`g ∘ X = g₁`） | `Theorem13Part2`（[`PaperStandardStatements.lean`](TwoAxisHelicoid/PaperStandardStatements.lean)） | `theorem_1_3_part_2`（[`PaperStandardPosition.lean`](TwoAxisHelicoid/PaperStandardPosition.lean)、[`PaperModelMarking.lean`](TwoAxisHelicoid/PaperModelMarking.lean)） | 无条件 |
-| 定理 1.3(3)（`t₀`、`a₀` 及其界） | `Theorem13Part3`（[`PaperModelStatements.lean`](TwoAxisHelicoid/PaperModelStatements.lean)） | `theorem_1_3_part_3`（[`PaperTheorem13.lean`](TwoAxisHelicoid/PaperTheorem13.lean)） | 无条件 |
+| 定理 1.2（两条正交直线） | `Theorem12`（[`PaperStatements.lean`](TwoAxisHelicoid/PaperStatements.lean)） | `theorem_1_2_of_bernstein_breiner : BernsteinBreinerAsymptoticHelicoid → Theorem12`（[`PaperMainTheorems.lean`](TwoAxisHelicoid/PaperMainTheorems.lean)） | 以论文构造定理 2.9(4)，即 Bernstein–Breiner 的渐近螺旋面结论 [BB11a, Corollary 1.3]，作为显式前提；`theorem_1_2_given_asymptotic_helicoids` 是对已知趋近某螺旋面的曲面的无条件版本 |
+| 推论 1.3（Weber–Hoffman–Wolf 猜想，相似意义下） | `Corollary13`、`Corollary13AxisReading`（前两句，“(the axis)” 的两种读法）；`Corollary13HW08`（[`PaperStandardStatements.lean`](TwoAxisHelicoid/PaperStandardStatements.lean)，最后一句，[HW08] 曲面类按引言定义，含共形型） | `corollary_1_3`、`corollary_1_3_axis_reading`、`corollary_1_3_hw08`（[`PaperStandardPosition.lean`](TwoAxisHelicoid/PaperStandardPosition.lean)） | 无条件 |
+| 注记 1.4（`Ae₃ = ±e₃` 的相似变换保持嵌入 `𝓗e₁`；某个 `c > 0` 使 `cM ≠ M`；嵌入 `𝓗e₁` 不止一个） | `RemarkWHWScope`（[`PaperStandardStatements.lean`](TwoAxisHelicoid/PaperStandardStatements.lean)） | `remark_whw_scope`（[`PaperRemark.lean`](TwoAxisHelicoid/PaperRemark.lean)） | 无条件 |
+| 定理 1.5(1)（`M₀ ∈ 𝒞`，`𝒞` 中曲面均与 `M₀` 相似，`X₀` 为适当光滑嵌入） | `Theorem15Part1`（[`PaperModelStatements.lean`](TwoAxisHelicoid/PaperModelStatements.lean)） | `theorem_1_5_part_1`（[`PaperTheorem15.lean`](TwoAxisHelicoid/PaperTheorem15.lean)） | 无条件 |
+| 定理 1.5(2)（这样的 `U` 存在；`U(M)` 处于标准位置；单位法向 `N` 与关于 `(U(M),N)` 复结构的双全纯映射 `X : 𝕋_{t₀} \ {0} → U(M)`，延拓到 `𝕋_{t₀} → M̄`，且 `g ∘ X = g₁`） | `Theorem15Part2`（[`PaperStandardStatements.lean`](TwoAxisHelicoid/PaperStandardStatements.lean)） | `theorem_1_5_part_2`（[`PaperStandardPosition.lean`](TwoAxisHelicoid/PaperStandardPosition.lean)、[`PaperModelMarking.lean`](TwoAxisHelicoid/PaperModelMarking.lean)） | 无条件 |
+| 定理 1.5(3)（`t₀`、`a₀` 及其界） | `Theorem15Part3`（[`PaperModelStatements.lean`](TwoAxisHelicoid/PaperModelStatements.lean)） | `theorem_1_5_part_3`（[`PaperTheorem15.lean`](TwoAxisHelicoid/PaperTheorem15.lean)） | 无条件 |
 
-各命题模块只含定义，其文档注释说明论文每一条款的编码方式。例如定理 1.3(2) 的双全纯映射表述为：在环面坐标下是共形浸入、并由单位法向 `N` 给出正定向的同胚；紧化 `M̄ = M ∪ {E}` 取为单点紧化。
+各命题模块只含定义，其文档注释说明论文每一条款的编码方式。标准位置要求在 `H_p` 本身上的 `C¹` 图端（定义 `defn:standard`）。`(M,N)` 的复结构是 `M` 上的全纯图册，其图卡的逆是由 `N` 给出正定向的共形浸入（定义 `defn:weierstrass`）；`X` 及其延拓 `X̄ : 𝕋_{t₀} → M̄` 双向全纯，其中 `M̄ = M ∪ {E}` 是单点紧化，带有使包含映射 `M → M̄` 全纯的紧黎曼面结构（构造定理 2.9(2)）。辅助命题 `Corollary13WHWHW` 对把共形型换成拓扑型的更大曲面类陈述推论 1.3 的最后一句。
 
 ## 源码快照
 
 本目录按整稿入口的完整依赖图整理，模块和命名空间统一采用数学主题名称。逐文件检查完成一致的命名替换后，服务器全量重编发现一处加法化简未闭合；已在 `SpinGeneratorCoreRetraction.lean` 中显式补入 `add_assoc`，并通过该模块的重新编译。数学定义和定理陈述保持原样。
-`source_inventory.json` 记录全部 11,385 个证明模块，不含 `tools/` 中的独立检查入口。
+`source_inventory.json` 记录全部 11,386 个证明模块，不含 `tools/` 中的独立检查入口。
 原工程的历史实验文件、未使用的旧证书模块、日志、编译产物及机器配置未收录。
 构建输出和本机缓存已列入 `.gitignore`。
 
 2026 年 11 月 27 日，发布命名下的全部 8,419 个项目模块已在 Linux 服务器上通过标准 Lake 从源码编译。构建从空的项目产物目录开始，续编时仅复用本次已经生成的项目产物；mathlib 使用固定版本的预编译依赖缓存。
 随后五项主要结论检查、368,507 个项目声明的公理审计和 617 个原稿见证检查全部通过，仅使用上述三项标准公理。最后执行 `lake --no-build build`，确认所有目标均为最新。
-2026 年 12 月 1 日，本快照全部 11,385 个项目模块在一台 16 核 Linux 服务器上从空的项目产物目录开始重新从源码编译：按依赖顺序以固定版本的工具链调用 `lean -o`，mathlib 使用固定版本的预编译缓存；lakefile 未设置额外的 Lean 选项，因此这与 `lake build` 执行的编译相同。随后 `CheckPaperTheorems.lean` 输出 `PAPER_ACCEPTANCE_PASSED`，`StatementCheck.lean` 通过，`Audit.lean` 完成 368,507 个声明的公理审计和全部 617 个原稿见证检查，`PaperAudit.lean` 完成 `TwoAxisHelicoidPaper` 导入的 352,636 个声明的公理审计。
+2026 年 12 月 1 日，本快照全部 11,386 个项目模块在一台 16 核 Linux 服务器上从空的项目产物目录开始重新从源码编译（最后一次源码修改后，受影响的模块增量重编）：按依赖顺序以固定版本的工具链调用 `lean -o`，mathlib 使用固定版本的预编译缓存；lakefile 未设置额外的 Lean 选项，因此这与 `lake build` 执行的编译相同。随后 `CheckPaperTheorems.lean` 输出 `PAPER_ACCEPTANCE_PASSED`，`StatementCheck.lean` 通过，`Audit.lean` 完成 368,507 个声明的公理审计和全部 617 个原稿见证检查，`PaperAudit.lean` 完成 `TwoAxisHelicoidPaper` 导入的 352,695 个声明的公理审计。
 独立复现请运行上面的编译和审计命令。并行量可通过 `LEAN_NUM_THREADS` 设置；本次后段构建使用 64 个工作线程。
 
 ## 发布前事项

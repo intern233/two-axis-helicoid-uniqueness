@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
-  "created_utc": "2026-11-30T19:46:00.332007+00:00",
-  "module_count": 11385,
-  "total_source_bytes": 4463517963,
+  "created_utc": "2026-12-01T04:27:27.122417+00:00",
+  "module_count": 11386,
+  "total_source_bytes": 4463573646,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -77765,6 +77765,17 @@
         "TwoAxisHelicoid.ZetaAxisDerivativeAndEndpointError"
       ]
     },
+    "TwoAxisHelicoidPaper.lean": {
+      "module": "TwoAxisHelicoidPaper",
+      "bytes": 671,
+      "sha256": "4f20d9877d9dfc39803dabb66a04089d95101939182791d975fe7281d0266ff2",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperMainTheorems",
+        "TwoAxisHelicoid.PaperTheorem15",
+        "TwoAxisHelicoid.PaperStandardPosition",
+        "TwoAxisHelicoid.PaperRemark"
+      ]
+    },
     "TwoAxisHelicoid/AccessibleComponentsPath.lean": {
       "module": "TwoAxisHelicoid.AccessibleComponentsPath",
       "bytes": 1988,
@@ -83467,8 +83478,8 @@
     },
     "TwoAxisHelicoid/PaperClassStatements.lean": {
       "module": "TwoAxisHelicoid.PaperClassStatements",
-      "bytes": 2963,
-      "sha256": "672004ea8f89d06f01c808a072b297c79db9a831fa69d10de64831ff6b1b67be",
+      "bytes": 2969,
+      "sha256": "1249f8e7ed510247f14d2a65d89690b20a76c230fb2c63f19a8d453cffbd9a59",
       "project_imports": [
         "TwoAxisHelicoid.PaperStatements",
         "TwoAxisHelicoid.CertifiedGlobalImmersion"
@@ -83476,8 +83487,8 @@
     },
     "TwoAxisHelicoid/PaperClassTheorem.lean": {
       "module": "TwoAxisHelicoid.PaperClassTheorem",
-      "bytes": 15415,
-      "sha256": "d0a88e3bfc7257d3d9b0b22384fd3c6dd7333651c9d47018d5d2b706e1c0b57e",
+      "bytes": 15433,
+      "sha256": "996a09f1679020a8a447d7a2cbf4abe15751ee7f88ed8f05a3bd20f197eabfbe",
       "project_imports": [
         "TwoAxisHelicoid.PaperClassStatements",
         "TwoAxisHelicoid.PaperMainTheorems",
@@ -83486,8 +83497,8 @@
     },
     "TwoAxisHelicoid/PaperMainTheorems.lean": {
       "module": "TwoAxisHelicoid.PaperMainTheorems",
-      "bytes": 4774,
-      "sha256": "47481657a0ab8c215a237bcb9b43226e10f30073467cd59323ea76afe6b43003",
+      "bytes": 4840,
+      "sha256": "e6f448c7232b73424ce92342a9cc592538abb23ec20216be797214238f8d4be6",
       "project_imports": [
         "TwoAxisHelicoid.PaperTwoLinesGeometry",
         "TwoAxisHelicoid.OriginalAnnalsTheorem"
@@ -83495,11 +83506,11 @@
     },
     "TwoAxisHelicoid/PaperModelMarking.lean": {
       "module": "TwoAxisHelicoid.PaperModelMarking",
-      "bytes": 18836,
-      "sha256": "054e5d5ffd6782c1c2ec0e0f1a779d0abbc013786d875cf7fc1a82b2090baa98",
+      "bytes": 18842,
+      "sha256": "bfcfa55a1c9906db086ab9499983e4244f86240f9a7eec5b27723bda7b19e5a5",
       "project_imports": [
         "TwoAxisHelicoid.PaperStandardStatements",
-        "TwoAxisHelicoid.PaperTheorem13",
+        "TwoAxisHelicoid.PaperTheorem15",
         "TwoAxisHelicoid.CompactPunctureHomeomorphism",
         "TwoAxisHelicoid.ThetaKernelRegular",
         "TwoAxisHelicoid.HolomorphicNullImmersion",
@@ -83508,8 +83519,8 @@
     },
     "TwoAxisHelicoid/PaperModelStatements.lean": {
       "module": "TwoAxisHelicoid.PaperModelStatements",
-      "bytes": 4656,
-      "sha256": "748f5cb691995fcbe5cf09132ed68f134fee3e3bb20225949908d85244a1b080",
+      "bytes": 4680,
+      "sha256": "fb9e1253a2e1d3ce44b99a20d79a850d3426be93d176c4af6af0abc029b83386",
       "project_imports": [
         "TwoAxisHelicoid.PaperClassStatements",
         "TwoAxisHelicoid.CertifiedGlobalImmersion",
@@ -83524,12 +83535,21 @@
         "TwoAxisHelicoid.ZetaHalfPeriod"
       ]
     },
+    "TwoAxisHelicoid/PaperRemark.lean": {
+      "module": "TwoAxisHelicoid.PaperRemark",
+      "bytes": 17575,
+      "sha256": "a83523d49f4143946511443e13151b3f56e1105ec588fa7773463a8383f0cb1a",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperStandardPosition"
+      ]
+    },
     "TwoAxisHelicoid/PaperStandardPosition.lean": {
       "module": "TwoAxisHelicoid.PaperStandardPosition",
-      "bytes": 40492,
-      "sha256": "06190ce693f211672ce0d44e079b4841f06bf24973d323b6649a22a20419d3aa",
+      "bytes": 71900,
+      "sha256": "5cea537bb6174cde1e1a921d43baafb64c673803fd0ce181a190be1cf3aabc3c",
       "project_imports": [
         "TwoAxisHelicoid.PaperModelMarking",
+        "TwoAxisHelicoid.PuncturedBiholomorphicFilling",
         "TwoAxisHelicoid.AsymptoticHorizontalRuling",
         "TwoAxisHelicoid.CertifiedEmbeddedRepresentative",
         "TwoAxisHelicoid.UniqueAsymptoticVerticalAxis",
@@ -83541,24 +83561,25 @@
     },
     "TwoAxisHelicoid/PaperStandardStatements.lean": {
       "module": "TwoAxisHelicoid.PaperStandardStatements",
-      "bytes": 5388,
-      "sha256": "b00f3b1852ebec46a3557033fc0b386b305d9de497320687545c0962fe95aa33",
+      "bytes": 11714,
+      "sha256": "8685b98caef7d6908d2a1e778555f12c2e549a052a5be650540fe442ff466d2e",
       "project_imports": [
-        "TwoAxisHelicoid.PaperModelStatements"
+        "TwoAxisHelicoid.PaperModelStatements",
+        "TwoAxisHelicoid.ActualTorusManifoldImmersion"
       ]
     },
     "TwoAxisHelicoid/PaperStatements.lean": {
       "module": "TwoAxisHelicoid.PaperStatements",
-      "bytes": 8004,
-      "sha256": "96a1244ba674b3833df105126e12e1befeb1e1d5f51fdfda6583ba853b856ffd",
+      "bytes": 8199,
+      "sha256": "c1ef7f47f2f0c579c3e7b3cab10ad1540d9c405941435579c41aa132515fb3a9",
       "project_imports": [
         "TwoAxisHelicoid.GeometricHelicoidHypotheses"
       ]
     },
-    "TwoAxisHelicoid/PaperTheorem13.lean": {
-      "module": "TwoAxisHelicoid.PaperTheorem13",
-      "bytes": 32657,
-      "sha256": "130cf18f856a730ec7f48a21d2fe90601a2350a90532e487ebddaec721c14dd6",
+    "TwoAxisHelicoid/PaperTheorem15.lean": {
+      "module": "TwoAxisHelicoid.PaperTheorem15",
+      "bytes": 32669,
+      "sha256": "0fd483fd8e5a31aa1f5cce2b7c2849863adec99cc72b54b8c22e9a6c1641497e",
       "project_imports": [
         "TwoAxisHelicoid.PaperModelStatements",
         "TwoAxisHelicoid.PaperClassTheorem",
@@ -105968,19 +105989,9 @@
         "TwoAxisHelicoid.LocalJacobiMass",
         "TwoAxisHelicoid.FiniteExponentialMetricMass"
       ]
-    },
-    "TwoAxisHelicoidPaper.lean": {
-      "module": "TwoAxisHelicoidPaper",
-      "bytes": 624,
-      "sha256": "cb8b7e44efa91d56d062f49df018265334a83416da83bfae2f260fd64a5337e7",
-      "project_imports": [
-        "TwoAxisHelicoid.PaperMainTheorems",
-        "TwoAxisHelicoid.PaperTheorem13",
-        "TwoAxisHelicoid.PaperStandardPosition"
-      ]
     }
   },
-  "scope": "Complete manuscript dependency graph under mathematical module and namespace names. Includes an explicit associativity simplification in SpinGeneratorCoreRetraction discovered during the publication build; all mathematical definitions and theorem statements are unchanged. Extended on 1 December 2026 with the Paper* modules, which state Theorem 1.1, Corollary 1.2 and Theorem 1.3 of the final paper and prove them, and their dependency closure.",
+  "scope": "Complete manuscript dependency graph under mathematical module and namespace names. Includes an explicit associativity simplification in SpinGeneratorCoreRetraction discovered during the publication build; all mathematical definitions and theorem statements are unchanged. Extended on 1 December 2026 with the Paper* modules, which state Theorem 1.2, Corollary 1.3, Remark 1.4 and Theorem 1.5 of the final paper and prove them, and their dependency closure (entry point TwoAxisHelicoidPaper).",
   "entrypoints": [
     "TwoAxisHelicoidManuscript",
     "TwoAxisHelicoidPaper"
