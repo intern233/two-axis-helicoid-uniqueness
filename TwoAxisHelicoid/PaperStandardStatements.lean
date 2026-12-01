@@ -146,6 +146,19 @@ similar; stated for all surfaces of the two classes. -/
 def Corollary13HW08 : Prop :=
   ∀ M M' : Set E3, IsEmbeddedHe1 M → IsHW08SymmetricNonperiodic M' → IsSimilar M M'
 
+/-- The part of Construction-Theorem 2.9(4) (`consthm:bb`(4), [BB11a, Corollary 1.3]) that the proof
+of Theorem 1.2 (`thm:two-lines`) uses: every connected, properly embedded minimal surface
+homeomorphic to a torus with one point removed that contains two straight lines with orthogonal
+directions has distance tending to `0` from some helicoid. It follows from
+`BernsteinBreinerAsymptoticHelicoid` and is the only input of Theorem 1.2 not proved in Lean. -/
+def TwoLinesAsymptoticHelicoid : Prop :=
+  ∀ M : Set E3, IsEmbeddedMinimalPuncturedTorus M → ContainsOrthogonalLines M →
+    ∃ H, IsHelicoid H ∧ DistTendsToZero M H
+
+/-- Existence of an embedded, symmetric, nonperiodic genus-`1` helicoid in the sense of [HW08]
+([HW08, Theorem 1.1]), presupposed by the last sentence of Corollary 1.3 (`cor:whw`). -/
+def HW08ClassNonempty : Prop := ∃ M : Set E3, IsHW08SymmetricNonperiodic M
+
 /-- Theorem 1.5 (`thm:class`)(2). Let `M ∈ 𝓒`, let `H` (with axis `Z`) and `ℓ` be a helicoid and a
 straight line for `M` as in the definition of `𝓒`. Then a Euclidean isometry `U` with
 `U(Z) = x₃`-axis and `U(ℓ) = x₁`-axis exists (Proposition `prop:standard`(3)), and for every such

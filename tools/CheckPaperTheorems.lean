@@ -30,9 +30,12 @@ run_cmd do
     (`TwoAxisHelicoid.Paper.corollary_1_3_axis_reading, mkConst `TwoAxisHelicoid.Paper.Corollary13AxisReading),
     (`TwoAxisHelicoid.Paper.corollary_1_3_whw_hw_statement, mkConst `TwoAxisHelicoid.Paper.Corollary13WHWHW),
     (`TwoAxisHelicoid.Paper.corollary_1_3_hw08, mkConst `TwoAxisHelicoid.Paper.Corollary13HW08),
+    (`TwoAxisHelicoid.Paper.hw08_class_nonempty, mkConst `TwoAxisHelicoid.Paper.HW08ClassNonempty),
     (`TwoAxisHelicoid.Paper.remark_whw_scope, mkConst `TwoAxisHelicoid.Paper.RemarkWHWScope),
     (`TwoAxisHelicoid.Paper.theorem_1_2_given_asymptotic_helicoids, mkConst `TwoAxisHelicoid.Paper.Theorem12GivenAsymptoticHelicoids),
     (`TwoAxisHelicoid.Paper.theorem_1_2_of_bernstein_breiner, mkForall `bb .default bb (mkConst `TwoAxisHelicoid.Paper.Theorem12)),
+    (`TwoAxisHelicoid.Paper.theorem_1_2_of_two_lines_asymptotic, mkForall `ta .default
+      (mkConst `TwoAxisHelicoid.Paper.TwoLinesAsymptoticHelicoid) (mkConst `TwoAxisHelicoid.Paper.Theorem12)),
     (`TwoAxisHelicoid.Paper.theorem_1_5_part_1, mkConst `TwoAxisHelicoid.Paper.Theorem15Part1),
     (`TwoAxisHelicoid.Paper.theorem_1_5_part_2, mkConst `TwoAxisHelicoid.Paper.Theorem15Part2),
     (`TwoAxisHelicoid.Paper.theorem_1_5_part_3, mkConst `TwoAxisHelicoid.Paper.Theorem15Part3),
@@ -63,7 +66,7 @@ run_cmd do
       `TwoAxisHelicoid.Paper.helicoidGradNorm, `TwoAxisHelicoid.Paper.leanModelSurface, `TwoAxisHelicoid.Paper.Theorem15Part1,
       `TwoAxisHelicoid.Paper.Theorem15Part3, `TwoAxisHelicoid.Paper.Theorem15Part2, `TwoAxisHelicoid.Paper.HasComplexMarking,
       `TwoAxisHelicoid.Paper.IsComplexStructureOf, `TwoAxisHelicoid.Paper.Corollary13HW08, `TwoAxisHelicoid.Paper.IsHW08SymmetricNonperiodic,
-      `TwoAxisHelicoid.Paper.IsConformallyPuncturedTorus, `TwoAxisHelicoid.Paper.RemarkWHWScope,
+      `TwoAxisHelicoid.Paper.IsConformallyPuncturedTorus, `TwoAxisHelicoid.Paper.RemarkWHWScope, `TwoAxisHelicoid.Paper.HW08ClassNonempty, `TwoAxisHelicoid.Paper.TwoLinesAsymptoticHelicoid,
       `TwoAxisHelicoid.Paper.InStandardPosition, `TwoAxisHelicoid.Paper.IsClassCData, `TwoAxisHelicoid.Paper.stereoGauss, `TwoAxisHelicoid.Paper.cross3,
       `TwoAxisHelicoid.Paper.Phi0, `TwoAxisHelicoid.Paper.paperX0, `TwoAxisHelicoid.Paper.g1, `TwoAxisHelicoid.Paper.dh0] do
     let some (.defnInfo d) := env.find? n | throwError "missing definition {n}"

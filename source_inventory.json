@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
-  "created_utc": "2026-12-01T04:27:27.122417+00:00",
+  "created_utc": "2026-12-01T05:39:36.725632+00:00",
   "module_count": 11386,
-  "total_source_bytes": 4463573646,
+  "total_source_bytes": 4463579491,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -83537,8 +83537,8 @@
     },
     "TwoAxisHelicoid/PaperRemark.lean": {
       "module": "TwoAxisHelicoid.PaperRemark",
-      "bytes": 17575,
-      "sha256": "a83523d49f4143946511443e13151b3f56e1105ec588fa7773463a8383f0cb1a",
+      "bytes": 22523,
+      "sha256": "3c1725ceec9f05bca2291d4eda5c6ece1ae23089d5608d7c90fe36567408aac8",
       "project_imports": [
         "TwoAxisHelicoid.PaperStandardPosition"
       ]
@@ -83561,8 +83561,8 @@
     },
     "TwoAxisHelicoid/PaperStandardStatements.lean": {
       "module": "TwoAxisHelicoid.PaperStandardStatements",
-      "bytes": 11714,
-      "sha256": "8685b98caef7d6908d2a1e778555f12c2e549a052a5be650540fe442ff466d2e",
+      "bytes": 12611,
+      "sha256": "0541ff92e4ac51b1ffd0683929d8529a6c7f3d2edfa9e96ebb5556e00ad66a1e",
       "project_imports": [
         "TwoAxisHelicoid.PaperModelStatements",
         "TwoAxisHelicoid.ActualTorusManifoldImmersion"

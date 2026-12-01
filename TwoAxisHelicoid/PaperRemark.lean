@@ -337,4 +337,109 @@ theorem he1_not_cone {M : Set E3} (hM : IsEmbeddedHe1 M) :
 theorem remark_whw_scope : RemarkWHWScope :=
   ⟨fun _ _ U hc hU => he1_similarity hc U hU, fun _ hM => he1_not_cone hM, he1_not_single⟩
 
+/-! ### [HW08, Theorem 1.1]: the class of Corollary 1.3, last sentence, is not empty -/
+
+theorem neg_helicoid : (fun x : E3 => -x) '' helicoidSurface (-1) = helicoidSurface 1 := by
+  ext x
+  constructor
+  · rintro ⟨_, ⟨⟨r, θ⟩, rfl⟩, rfl⟩
+    refine ⟨(-r, θ), ?_⟩
+    simp only [helicoidMap]
+    rw [← map_neg]
+    apply congrArg coordinateToEuclidean
+    ext j; fin_cases j <;> simp
+  · rintro ⟨⟨r, θ⟩, rfl⟩
+    refine ⟨helicoidMap (-1) (-r, θ), ⟨_, rfl⟩, ?_⟩
+    simp only [helicoidMap]
+    rw [← map_neg]
+    apply congrArg coordinateToEuclidean
+    ext j; fin_cases j <;> simp
+
+theorem axes_scaled_model {l : ℝ} (hl : l ≠ 0) :
+    x3Axis ⊆ (fun x : E3 => l • x) '' paperM0 ∧ x1Axis ⊆ (fun x : E3 => l • x) '' paperM0 := by
+  obtain ⟨σ0, hσ0, h00, h01⟩ := model_opah
+  have ax := opah_axes σ0 h00 h01
+  rw [hσ0] at ax
+  constructor
+  · rintro _ ⟨s, rfl⟩
+    refine ⟨coordinateToEuclidean ![0, 0, s / l], ax.1 ⟨s / l, rfl⟩, ?_⟩
+    dsimp only
+    rw [← map_smul]
+    apply congrArg coordinateToEuclidean
+    ext j; fin_cases j <;> simp [mul_div_cancel₀ s hl]
+  · rintro _ ⟨s, rfl⟩
+    refine ⟨coordinateToEuclidean ![s / l, 0, 0], ax.2 ⟨s / l, rfl⟩, ?_⟩
+    dsimp only
+    rw [← map_smul]
+    apply congrArg coordinateToEuclidean
+    ext j; fin_cases j <;> simp [mul_div_cancel₀ s hl]
+
+theorem classC_scaled_model {l : ℝ} (hl : l ≠ 0) :
+    InClassC ((fun x : E3 => l • x) '' paperM0) := by
+  have hC0 : InClassC paperM0 := theorem_1_5_part_1.1
+  rcases lt_or_gt_of_ne hl with h | h
+  · have := classC_similarity (neg_pos.mpr h) (IsometryEquiv.neg E3) hC0
+    convert this using 2
+    simp
+  · have := classC_similarity h (IsometryEquiv.refl E3) hC0
+    convert this using 2
+    rfl
+
+theorem conformal_scaled_model {l : ℝ} (hl : l ≠ 0) :
+    IsConformallyPuncturedTorus ((fun x : E3 => l • x) '' paperM0) := by
+  obtain ⟨N, S, hN, hN1, hcs, X, hX, hXs, -⟩ :=
+    complexMarking_of_modelMarking (model_marking l hl)
+  exact ⟨N, S, certifiedPeriodPair, hN, hN1, hcs, X, hX, hXs⟩
+
+/-- [HW08, Theorem 1.1] in Lean (under the reading of ``asymptotic to `H₁`'' of Remark 1.4):
+a dilation of the model surface `M₀` is an embedded, symmetric, nonperiodic genus-`1` helicoid in
+the sense of [HW08]. -/
+theorem hw08_class_nonempty : HW08ClassNonempty := by
+  have hC0 : InClassC paperM0 := theorem_1_5_part_1.1
+  obtain ⟨hE0, H, Z, ℓ, w, v, hd0⟩ := hC0
+  have hdat : IsClassCData paperM0 H Z ℓ := ⟨w, v, hd0⟩
+  obtain ⟨U, hZ, hℓ⟩ := exists_standard_isometry ⟨hE0, H, Z, ℓ, w, v, hd0⟩ hdat
+  obtain ⟨p, hN, -⟩ := standard_position ⟨hE0, H, Z, ℓ, w, v, hd0⟩ hdat U hZ hℓ
+  obtain ⟨κ, hκ, hNκ⟩ := standard_eq_scaled_model hN
+  have hdN := graphEnd_dist' hN.1.1 (graphEnd_of_standard hN.2.1 hN.2.2.1)
+  have hp := hN.2.1
+  set t := |p|⁻¹ with ht
+  have htp : 0 < t := inv_pos.mpr (abs_pos.mpr hp)
+  have hne : (helicoidSurface p).Nonempty := Set.range_nonempty (helicoidMap p)
+  have hd1 := dist_smul_image htp hne hdN
+  rw [helicoidSurface_smul t p htp, hNκ, image_image] at hd1
+  have hsc : (fun x : E3 => t • κ • x) = fun x => (t * κ) • x := by funext x; rw [smul_smul]
+  rw [hsc] at hd1
+  have htκ : t * κ ≠ 0 := mul_ne_zero htp.ne' hκ
+  rcases lt_or_gt_of_ne hp with hneg | hpos
+  · have e : t * p = -1 := by rw [ht, abs_of_neg hneg]; field_simp
+    rw [e] at hd1
+    have hd2 := dist_isometry_image' (IsometryEquiv.neg E3) hd1
+    have e2 : (IsometryEquiv.neg E3 : E3 ≃ᵢ E3) '' ((fun x : E3 => (t * κ) • x) '' paperM0) =
+        (fun x : E3 => (-(t * κ)) • x) '' paperM0 := by
+      rw [image_image]; congr 1; funext x; simp [neg_smul]
+    have e3' : (IsometryEquiv.neg E3 : E3 ≃ᵢ E3) '' helicoidSurface (-1) = helicoidSurface 1 := by
+      rw [← neg_helicoid]; rfl
+    rw [e2, e3'] at hd2
+    have hl : -(t * κ) ≠ 0 := neg_ne_zero.mpr htκ
+    exact ⟨_, (classC_scaled_model hl).1, conformal_scaled_model hl, hd2,
+      (axes_scaled_model hl).2, (axes_scaled_model hl).1⟩
+  · have e : t * p = 1 := by rw [ht, abs_of_pos hpos]; field_simp
+    rw [e] at hd1
+    exact ⟨_, (classC_scaled_model htκ).1, conformal_scaled_model htκ, hd1,
+      (axes_scaled_model htκ).2, (axes_scaled_model htκ).1⟩
+
+/-! ### Theorem 1.2 from its asymptotic input -/
+
+/-- The input `TwoLinesAsymptoticHelicoid` follows from [BB11a, Corollary 1.3]. -/
+theorem two_lines_asymptotic_of_bb (bb : BernsteinBreinerAsymptoticHelicoid) :
+    TwoLinesAsymptoticHelicoid :=
+  fun M h _ => bb M h
+
+/-- Theorem 1.2 (`thm:two-lines`) from the asymptotic input restricted to its own class. -/
+theorem theorem_1_2_of_two_lines_asymptotic (ta : TwoLinesAsymptoticHelicoid) : Theorem12 := by
+  intro M₁ M₂ h₁ o₁ h₂ o₂
+  obtain ⟨c, U, hc, e⟩ := two_lines_similar_of_asymptotic h₁ o₁ (ta M₁ h₁ o₁) h₂ o₂ (ta M₂ h₂ o₂)
+  exact ⟨c, U, hc, e⟩
+
 end TwoAxisHelicoid.Paper
