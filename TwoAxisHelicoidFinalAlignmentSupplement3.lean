@@ -1,0 +1,26 @@
+import TwoAxisHelicoid.PaperHeightEndComponents
+import TwoAxisHelicoid.PaperLargeEndMultiGraphs
+import TwoAxisHelicoid.PaperProposition44
+import TwoAxisHelicoid.PaperOneEndBallExterior
+import TwoAxisHelicoid.PaperRegularEndDisks
+import TwoAxisHelicoid.PaperHeightEndLoops
+import TwoAxisHelicoid.PaperTwoAxesHeight
+import TwoAxisHelicoid.PaperComparisonChord
+import TwoAxisHelicoid.PaperStandardAxesFrame
+import TwoAxisHelicoid.PaperClassCompactCap
+import TwoAxisHelicoid.FourPlaneLinesJordan
+import TwoAxisHelicoid.PaperAsymptoticLineRuling
+import TwoAxisHelicoid.PaperTwoLinesExact
+import TwoAxisHelicoid.PaperSingularCurvaturePairs
+import TwoAxisHelicoid.PaperOriginalGraphDistance
+import TwoAxisHelicoid.PaperProposition45
+import TwoAxisHelicoid.PaperSingularLargeMultigraphs
+import TwoAxisHelicoid.PaperRegularNormalizedPatchAlong
+import TwoAxisHelicoid.RestoreNormalizedPatchIndices
+import TwoAxisHelicoid.PaperCenteredLimitPatchAlong
+import TwoAxisHelicoid.PaperTailAngleTheorem
+
+/-! One peer of the complete final-paper alignment source union.
+All peer roots are compiled and audited independently to respect the per-process
+Linux memory-map limit. This is not a mathematical assumption or an omitted proof.
+The broader final-paper Theorem 1.2 remains a separately checked open obligation. -/

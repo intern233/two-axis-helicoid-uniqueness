@@ -68,7 +68,8 @@ theorem spinSquareTorusMap_right (L : PeriodPair) (x : unitInterval) : spinSquar
   rw [← spinSquareTorusMap_left L x]
   change periodTorusProjection L (spinSquareLift L (1,x)) = periodTorusProjection L (spinSquareLift L (0,x))
   have he : spinSquareLift L (1,x) = spinSquareLift L (0,x) + L.ω₁ := by
-    simp [spinSquareLift,spinSquareLinear,add_comm,add_left_comm,add_assoc]
+    simp [spinSquareLift,spinSquareLinear]
+    ring
   rw [he,periodTorusProjection_add_lattice L _ _ L.ω₁_mem_lattice]
 
 theorem perpendicular_square_side_mem_core (L : PeriodPair) (z : SpinPuncturedSquare) (hz : SpinSquarePerimeter z.1) :

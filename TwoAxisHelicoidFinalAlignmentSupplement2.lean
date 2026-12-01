@@ -1,0 +1,22 @@
+import TwoAxisHelicoid.PaperContinuousPeriodCriterion
+import TwoAxisHelicoid.PaperModelIntegralFormula
+import TwoAxisHelicoid.PaperGaussSphereTransformations
+import TwoAxisHelicoid.PaperAllMultiplierSections
+import TwoAxisHelicoid.PaperNormalModelRigidity
+import TwoAxisHelicoid.PaperFullNormalForm
+import TwoAxisHelicoid.PaperFaithfulNormalForm
+import TwoAxisHelicoid.PaperAnalyticNormalFormRigidity
+import TwoAxisHelicoid.PaperGeometricNormalFormRigidity
+import TwoAxisHelicoid.TorusBetweenAffine
+import TwoAxisHelicoid.PaperCompactifiedSchwarz
+import TwoAxisHelicoid.PaperActualRhombicExistence
+import TwoAxisHelicoid.PaperStandardInducedMarking
+import TwoAxisHelicoid.PaperIntegerBranchTheorem
+import TwoAxisHelicoid.PaperGaussDivisor
+import TwoAxisHelicoid.PaperGaussLogarithm
+import TwoAxisHelicoid.PaperHalfTurnWeierstrass
+
+/-! One peer of the complete final-paper alignment source union.
+All peer roots are compiled and audited independently to respect the per-process
+Linux memory-map limit. This is not a mathematical assumption or an omitted proof.
+The broader final-paper Theorem 1.2 remains a separately checked open obligation. -/

@@ -1,0 +1,32 @@
+import TwoAxisHelicoid.PaperHelicoidGradient
+import TwoAxisHelicoid.PaperHelicoidEmbedding
+import TwoAxisHelicoid.PaperSpinorBundleSection
+import TwoAxisHelicoid.PaperTorusDoubleCoverClassification
+import TwoAxisHelicoid.PaperLocalQuadraticRoot
+import TwoAxisHelicoid.PaperQuadraticLineRootCover
+import TwoAxisHelicoid.PaperTorusSpinRootClassification
+import TwoAxisHelicoid.PaperComplexLineRootExtension
+import TwoAxisHelicoid.PaperHelicoidDifferential
+import TwoAxisHelicoid.PaperHelicoidNormal
+import TwoAxisHelicoid.PaperHelicoidSymmetries
+import TwoAxisHelicoid.PaperTubeHessianOperator
+import TwoAxisHelicoid.PaperTubeProjection
+import TwoAxisHelicoid.PaperHelicoidTubeTheorem
+import TwoAxisHelicoid.PaperQuadraticLineHolomorphicEquiv
+import TwoAxisHelicoid.PaperPuncturedSpinModelUniqueness
+import TwoAxisHelicoid.PaperPuncturedDoubleCoverCoreEquiv
+import TwoAxisHelicoid.PaperGraphParameterCompactness
+import TwoAxisHelicoid.PaperGraphRoundRestrictions
+import TwoAxisHelicoid.PaperGraphEuclideanExterior
+import TwoAxisHelicoid.PaperOriginalGraphEndClauses
+import TwoAxisHelicoid.PaperPuncturedSmoothSpinExtension
+import TwoAxisHelicoid.PaperPuncturedHolomorphicSpinExtension
+import TwoAxisHelicoid.PaperGeometricIntegerSpin
+import TwoAxisHelicoid.PaperAxisNormal
+import TwoAxisHelicoid.PaperAxisNormalGeometric
+import TwoAxisHelicoid.PaperStandardPositionClauses
+
+/-! One peer of the complete final-paper alignment source union.
+All peer roots are compiled and audited independently to respect the per-process
+Linux memory-map limit. This is not a mathematical assumption or an omitted proof.
+The broader final-paper Theorem 1.2 remains a separately checked open obligation. -/
