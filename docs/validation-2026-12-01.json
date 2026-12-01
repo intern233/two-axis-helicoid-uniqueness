@@ -217,6 +217,278 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "commit": "4d1a1e91f005c4c048a1c025cc639f96788e34d5",
+      "build_exit_code": 0,
+      "verifier_exit_code": 1,
+      "final_source_integrity": "passed",
+      "checks": [
+        {
+          "name": "LeanVersion",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:19:08.279219+00:00",
+          "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+        },
+        {
+          "name": "ContentAddressedBuild",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:19:49.310582+00:00"
+        },
+        {
+          "name": "StatementCheck",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:19:58.145212+00:00",
+          "log_sha256": "c3cf7686a282f450a9742888a75ddb9ab929fc912020cfa99f86bcef420791f8"
+        },
+        {
+          "name": "Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:20:54.285121+00:00",
+          "log_sha256": "3f461d007ea97461bfdb9480ef0df69e46942070f17e8407cc62ad0c3e83221a"
+        },
+        {
+          "name": "CheckPaperTheorems",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:21:05.862254+00:00",
+          "log_sha256": "36dcdf4b016b59259b9cd274730a2581f9c7c9295360df2f439d845d45052cff"
+        },
+        {
+          "name": "PaperAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:22:37.291620+00:00",
+          "log_sha256": "7310c63bb68d17a9afe7e9601bd8bdf708ae3d6209106e353f0070b28d83e417"
+        },
+        {
+          "name": "CheckFinalAlignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:22:52.331793+00:00",
+          "log_sha256": "ef77564284b56a88e61f985648c43ba7b43ed4a55d32dffe417a9d45bbd404a6"
+        },
+        {
+          "name": "AlignmentAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:24:25.168107+00:00",
+          "log_sha256": "f6f3be9a33ef4372f8a23ae11dc031654b59063eb43dbe892f496d59695ee21d"
+        },
+        {
+          "name": "AlignmentSupplementAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:25:54.977297+00:00",
+          "log_sha256": "2cc55a7447e9d3deb679bdf4d745ecb8dcac6b33007970c8e88cbf4b0a39c91b"
+        },
+        {
+          "name": "AlignmentSupplement2Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:27:25.103971+00:00",
+          "log_sha256": "5b7e2e63ba6b5b87e8e9118fa4a400fa73e59cd8f0a1571369addf5b28bd4f69"
+        },
+        {
+          "name": "AlignmentSupplement3Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:28:59.008170+00:00",
+          "log_sha256": "b3171f5e3666ba66631818bf00aceaf7e13fe91f55babb046752072a6b6c9c95"
+        },
+        {
+          "name": "AlignmentSupplement4Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:30:31.783178+00:00",
+          "log_sha256": "5bc028b333397c11c0bcf64d3c55917df93081cd314e30f2be3602c924bb41a0"
+        },
+        {
+          "name": "AlignmentSupplement5Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:32:02.632988+00:00",
+          "log_sha256": "9954ae2b65a2b5ded29a29cdea4dbc4023288264201bd96520fbbf533daca6c3"
+        },
+        {
+          "name": "AlignmentSupplement6Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T17:32:38.042510+00:00",
+          "log_sha256": "8ab82346339093b12c5d9df3435fd2d0300c94eafb7ee60f7a19b9eb2c9481d2"
+        },
+        {
+          "name": "FinalPaperAcceptance",
+          "exit_code": 1,
+          "status": "incomplete",
+          "finished_utc": "2026-12-01T17:32:49.814902+00:00",
+          "log_sha256": "e5c5c62c9c2eea54ed151baa48596e5cbdab4648b7552af1317fefc6c9fa9b12"
+        }
+      ],
+      "scope": "Exact GitHub commit validation. All positive build, exact-type, and ownership-audit gates passed with only [propext, Classical.choice, Quot.sound]; FinalPaperAcceptance returned incomplete (exit 1) solely for missing closed Paper.theorem_1_2 : Paper.Theorem12.",
+      "server_only": true,
+      "source_modules": 11985,
+      "source_inventory_sha256": "287170ccf7db20218c5e0ef05b775380a888df7141f48385007c43e75f435c69",
+      "audit_inventory_sha256": "032be5a00f2611cc0fe037993c8c5c658a1f9a09cbfae77321b8159776092d87",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "commit": "47894e036246d0dff59ad7813139673a9fafe883",
+      "build_exit_code": 0,
+      "verifier_exit_code": 1,
+      "final_source_integrity": "passed",
+      "checks": [
+        {
+          "name": "LeanVersion",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:43:22.972007+00:00",
+          "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+        },
+        {
+          "name": "ContentAddressedBuild",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:44:00.330832+00:00"
+        },
+        {
+          "name": "StatementCheck",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:44:09.117172+00:00",
+          "log_sha256": "c3cf7686a282f450a9742888a75ddb9ab929fc912020cfa99f86bcef420791f8"
+        },
+        {
+          "name": "Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:45:01.907544+00:00",
+          "log_sha256": "3f461d007ea97461bfdb9480ef0df69e46942070f17e8407cc62ad0c3e83221a"
+        },
+        {
+          "name": "CheckPaperTheorems",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:45:15.510181+00:00",
+          "log_sha256": "36dcdf4b016b59259b9cd274730a2581f9c7c9295360df2f439d845d45052cff"
+        },
+        {
+          "name": "PaperAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:46:49.191079+00:00",
+          "log_sha256": "7310c63bb68d17a9afe7e9601bd8bdf708ae3d6209106e353f0070b28d83e417"
+        },
+        {
+          "name": "CheckFinalAlignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:47:03.893582+00:00",
+          "log_sha256": "ef77564284b56a88e61f985648c43ba7b43ed4a55d32dffe417a9d45bbd404a6"
+        },
+        {
+          "name": "CheckFaithfulAlignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:47:14.851834+00:00",
+          "log_sha256": "1b617c8bae86615d4add4be91e23ec259cc9ac7b6a1f17e58e39084599122090"
+        },
+        {
+          "name": "CheckSection8Alignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:47:22.312194+00:00",
+          "log_sha256": "57d4f8635d542ca6da0cc2ce54cd20c28a40d14ddbc0a6345fd61292f3e67d70"
+        },
+        {
+          "name": "CheckSection8IntegerSpin",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:47:34.042425+00:00",
+          "log_sha256": "e8f19bf00f294b5037e7d456fded1e0eda5efce45ff2604d1936dbc8d1dcc4cd"
+        },
+        {
+          "name": "AlignmentAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:49:05.615913+00:00",
+          "log_sha256": "f6f3be9a33ef4372f8a23ae11dc031654b59063eb43dbe892f496d59695ee21d"
+        },
+        {
+          "name": "AlignmentSupplementAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:50:35.784481+00:00",
+          "log_sha256": "82a68d4001a8968e63a08c42c61b449eb47bb294c99d7c3ad4fa16086a89d6d0"
+        },
+        {
+          "name": "AlignmentSupplement2Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:52:14.029656+00:00",
+          "log_sha256": "c69d6f354bdf9974cd50ac0e3cc2ff611374aed2dbf0acd656f798c311153e3c"
+        },
+        {
+          "name": "AlignmentSupplement3Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:53:44.504821+00:00",
+          "log_sha256": "c34a4fcaf48475fb8653a874cdfcdf62980f80bf855adc6bca2eaca69e5aa0b6"
+        },
+        {
+          "name": "AlignmentSupplement4Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:55:18.714725+00:00",
+          "log_sha256": "7e4c10e08a47485947136a93edaef190ea1157934ede48d4129144f6ea100f15"
+        },
+        {
+          "name": "AlignmentSupplement5Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:56:47.074961+00:00",
+          "log_sha256": "0964e624172a906fadb6525996dd6410027d1ff71c62d1882dea4c385c2e23cb"
+        },
+        {
+          "name": "AlignmentSupplement6Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:58:20.380356+00:00",
+          "log_sha256": "6eb130e4f992be1a8eb935f83bdd10756a2a3c52d4101f470d3600f8ae8bb577"
+        },
+        {
+          "name": "AlignmentSupplement7Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-01T18:58:58.680597+00:00",
+          "log_sha256": "5c56ec2103f5983a547f416a378d58a5e58b1221aa52d345b7caf87ff823c778"
+        },
+        {
+          "name": "FinalPaperAcceptance",
+          "exit_code": 1,
+          "status": "incomplete",
+          "finished_utc": "2026-12-01T18:59:10.173893+00:00",
+          "log_sha256": "e5c5c62c9c2eea54ed151baa48596e5cbdab4648b7552af1317fefc6c9fa9b12"
+        }
+      ],
+      "scope": "Exact GitHub commit validation. All positive build, exact-type, and ownership-audit gates passed with only [propext, Classical.choice, Quot.sound]; FinalPaperAcceptance returned incomplete (exit 1) solely for missing closed Paper.theorem_1_2 : Paper.Theorem12.",
+      "server_only": true,
+      "source_modules": 11990,
+      "source_inventory_sha256": "509135affeadb3d6b95746fe4650eb735bc550b7a4d09e9ac9a6ad72c24002e9",
+      "audit_inventory_sha256": "5f2c3ed0ac4bae7c794ab4b815fedf1402e0f815c58f6d400d033a4428b5f487",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }
