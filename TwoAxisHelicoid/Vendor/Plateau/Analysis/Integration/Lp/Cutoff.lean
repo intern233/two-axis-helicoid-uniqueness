@@ -1,0 +1,40 @@
+/- Local adaptation, 2026-11-27: copied under Apache-2.0 from
+qinz1yang/differential-geometry at 13c41a632efb8fbf93101c8a20f2a9214ab33240.
+Import paths are relocated and autoImplicit=false is made explicit,
+matching the upstream lakefile; mathematical namespaces and theorem
+statements are retained. See SOURCE_MAP.json and
+MODIFICATIONS.md at TwoAxisHelicoid/Vendor/Plateau. -/
+import TwoAxisHelicoid.PlateauMeasurableIndicators
+import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
+import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
+
+set_option autoImplicit false
+
+noncomputable section
+
+open Set
+open scoped ENNReal
+
+namespace MeasureTheory
+
+variable {X 𝕜 E : Type*} [TopologicalSpace X] [MeasurableSpace X]
+  [OpensMeasurableSpace X] [NormedRing 𝕜] [NormedAddCommGroup E]
+  [MulActionWithZero 𝕜 E] [IsBoundedSMul 𝕜 E]
+
+theorem MemLp.continuous_smul_of_tsupport_subset
+    {Ω : Set X} {μ : Measure X} {u : X → E} {η : X → 𝕜} {p : ℝ≥0∞}
+    (hu : MemLp u p (μ.restrict Ω)) (hΩ : MeasurableSet Ω)
+    (hη : Continuous η) (hηc : HasCompactSupport η) (hηs : tsupport η ⊆ Ω) :
+    MemLp (fun x => η x • u x) p μ := by
+  have hm : MemLp (fun x => η x • u x) p (μ.restrict Ω) :=
+    ((hη.memLp_top_of_hasCompactSupport hηc μ).restrict Ω).smul hu
+  have hi := (TwoAxisHelicoid.plateau_memLp_indicator_restrict hΩ).mpr hm
+  have heq : Ω.indicator (fun x => η x • u x) = fun x => η x • u x := by
+    funext x
+    by_cases hx : x ∈ Ω
+    · rw [indicator_of_mem hx]
+    · rw [indicator_of_notMem hx,
+        image_eq_zero_of_notMem_tsupport (fun h => hx (hηs h)), zero_smul]
+  rwa [heq] at hi
+
+end MeasureTheory

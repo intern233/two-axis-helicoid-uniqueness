@@ -1,0 +1,121 @@
+/- Local adaptation, 2026-11-27: copied under Apache-2.0 from
+qinz1yang/differential-geometry at 13c41a632efb8fbf93101c8a20f2a9214ab33240.
+Import paths are relocated and autoImplicit=false is made explicit,
+matching the upstream lakefile; mathematical namespaces and theorem
+statements are retained. See SOURCE_MAP.json and
+MODIFICATIONS.md at TwoAxisHelicoid/Vendor/Plateau. -/
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Bundle.Basis
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Bundle.Defs
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.Alternating.Composition
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Composition
+import Mathlib.Analysis.Calculus.ContDiff.CPolynomial
+import Mathlib.Analysis.Calculus.ContDiff.Basic
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.LinearAlgebra.Multilinear.FiniteDimensional
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Smoothness.LinearIsometry
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.Normed.Module.Alternating.Basic
+import Mathlib.RingTheory.Finiteness.Defs
+import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+import Mathlib.Geometry.Manifold.VectorBundle.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.Geometry.Manifold.VectorBundle.Tangent
+import Mathlib.Data.Bundle
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.LinearAlgebra.Dimension.Free
+import Mathlib.Topology.Algebra.Module.FiniteDimension
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.RSTensor.Defs
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Bundle.Fiber
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Curry.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import TwoAxisHelicoid.Vendor.Plateau.Tensor.RSTensor.Coordinates.CoordinateBasis
+
+set_option autoImplicit false
+
+set_option autoImplicit false
+
+noncomputable section
+
+
+namespace DifferentialGeometry
+namespace Tensor0SBundle
+
+open Bundle Module
+open scoped Manifold BigOperators
+
+variable {𝕜 : Type*} [NontriviallyNormedField 𝕜] [CompleteSpace 𝕜]
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [FiniteDimensional 𝕜 E]
+variable {H : Type*} [TopologicalSpace H]
+variable {I : ModelWithCorners 𝕜 E H}
+variable {M : Type*} [TopologicalSpace M] [ChartedSpace H M] [IsManifold I 1 M]
+
+section ModelBasis
+
+variable {V : Type*} [NormedAddCommGroup V] [NormedSpace 𝕜 V] [FiniteDimensional 𝕜 V]
+variable {Idx : Type*} [Fintype Idx] [DecidableEq Idx]
+
+end ModelBasis
+
+section Tensor0S
+
+variable {Idx : Type*} [Fintype Idx] [DecidableEq Idx]
+variable {s : Nat} {x : M}
+
+omit [CompleteSpace 𝕜] [FiniteDimensional 𝕜 E] in
+theorem tensor0S_sum_apply {ι : Type*} [Fintype ι]
+    (T : ι -> Tensor0SSpace s I x) (v : Fin s -> TangentSpace I x) :
+    ((∑ i : ι, T i) v) = ∑ i : ι, (T i) v := by
+  classical
+  let S : Finset ι := Finset.univ
+  change ((∑ i ∈ S, T i) v) = ∑ i ∈ S, (T i) v
+  induction S using Finset.induction_on with
+  | empty =>
+      exact Tensor0SSpace.zero_apply s x v
+  | insert a S ha ih =>
+      rw [Finset.sum_insert ha, Finset.sum_insert ha]
+      change T a v + (∑ i ∈ S, T i) v = T a v + ∑ i ∈ S, T i v
+      rw [ih]
+
+omit [DecidableEq Idx] in
+theorem basisTensor0S_apply
+    (basis : Module.Basis Idx 𝕜 (TangentSpace I x))
+    (slots : Fin s -> Idx) (v : Fin s -> TangentSpace I x) :
+    basisTensor0S (I := I) basis slots v =
+      ∏ a : Fin s, basis.coord (slots a) (v a) := by
+  classical
+  change (continuousMultilinearMapBasis basis s slots) v =
+    ∏ a : Fin s, basis.coord (slots a) (v a)
+  rw [continuousMultilinearMapBasis_apply]
+  simp [continuousMultilinearMapBasisElem]
+
+omit [DecidableEq Idx] in
+theorem tensor0S_apply_eq_sum
+    (basis : Module.Basis Idx 𝕜 (TangentSpace I x))
+    (A : Tensor0SSpace s I x) (v : Fin s -> TangentSpace I x) :
+    A v =
+      ∑ slots : Fin s -> Idx,
+        component0S (I := I) basis A slots *
+          ∏ a : Fin s, basis.coord (slots a) (v a) := by
+  classical
+  conv_lhs => rw [← (tensor0SBasis (I := I) basis s).sum_repr A]
+  rw [tensor0S_sum_apply]
+  refine Finset.sum_congr rfl ?_
+  intro slots _hslots
+  rw [tensor0SBasis_repr]
+  change component0S (I := I) basis A slots *
+      ((tensor0SBasis (I := I) basis s) slots) v =
+    component0S (I := I) basis A slots *
+      ∏ a : Fin s, basis.coord (slots a) (v a)
+  have hb :
+      ((tensor0SBasis (I := I) basis s) slots) v =
+        ∏ a : Fin s, basis.coord (slots a) (v a) := by
+    change basisTensor0S (I := I) basis slots v =
+      ∏ a : Fin s, basis.coord (slots a) (v a)
+    exact basisTensor0S_apply (I := I) basis slots v
+  rw [hb]
+
+end Tensor0S
+
+end Tensor0SBundle
+end DifferentialGeometry
