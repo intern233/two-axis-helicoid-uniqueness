@@ -28,12 +28,16 @@ ROOT = Path(__file__).resolve().parents[1]
 TOOLCHAIN = "leanprover/lean4:v4.35.0"
 MATHLIB_REV = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 CHECKS = ["StatementCheck", "Audit", "CheckPaperTheorems", "PaperAudit",
-          "CheckFinalAlignment", "FinalPaperAcceptance"]
+          "CheckFinalAlignment", "CheckFaithfulAlignment", "CheckSection8Alignment",
+          "CheckSection8IntegerSpin", "FinalPaperAcceptance"]
 MARKERS = {
     "Audit": "OWNED_AXIOM_AUDIT_PASSED",
     "CheckPaperTheorems": "PAPER_PROGRESS_CHECK_PASSED",
     "PaperAudit": "OWNED_AXIOM_AUDIT_PASSED",
     "CheckFinalAlignment": "FINAL_ALIGNMENT_TYPES_CHECKED",
+    "CheckFaithfulAlignment": "FAITHFUL_ALIGNMENT_TYPES_CHECKED",
+    "CheckSection8Alignment": "SECTION8_ALIGNMENT_TYPES_CHECKED",
+    "CheckSection8IntegerSpin": "SECTION8_INT_SPIN_TYPES_CHECKED",
     "FinalPaperAcceptance": "FINAL_PAPER_ACCEPTANCE_PASSED",
 }
 

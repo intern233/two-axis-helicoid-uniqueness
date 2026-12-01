@@ -4,7 +4,7 @@
 
 本仓库包含论文 *Proof of the Weber–Hoffman–Wolf conjecture* 及配套 Lean 4 代码。
 
-**形式化状态：**包含渐近螺旋端题设的原始 Annals 猜想已有闭合 Lean 证明。终稿定理 1.2 针对更宽的曲面类，**尚未闭合**：现有证明仍把“存在渐近螺旋面”作为额外参数。终稿全部编号命题的逐项形式化也尚未全部完成（主要剩余定理 1.2、构造定理 2.9(2)–(4)，以及定义 8.1(4)–(5) 与引理 8.2(2)–(6) 的高亏格 `g ≥ 2` 范围）。编译通过或公理审计通过，不会自动消除这些额外参数。
+**形式化状态：**包含渐近螺旋端题设的原始 Annals 猜想已有闭合 Lean 证明。终稿定理 1.2 针对更宽的曲面类，**尚未闭合**：现有证明仍把“存在渐近螺旋面”作为额外参数。终稿全部编号命题的逐项形式化也尚未全部完成（主要剩余定理 1.2、构造定理 2.9(2)–(4)，以及定义 8.1(4)–(5) 与引理 8.2(2)–(6) 的高亏格 `g ≥ 2` 及一般开子集 `Y' ⊂ Y` 范围）。编译通过或公理审计通过，不会自动消除这些额外参数。
 
 ## 问题背景与论文
 
@@ -34,7 +34,7 @@ Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathema
 
 原始弱位置渐近读法的结论还以 `original_annals_theorem_one_one : OriginalPositionalTheoremOneOne` 和 `placed_original_annals_theorem_one_one : PlacedPositionalJointTheoremOneOne` 独立验收。曲面定义本身的题设是正常假设；把关于所有这类曲面的未证明定理作为额外参数，是另一回事，完整性验收会拒绝后者。
 
-本轮对齐补充了第 3–8 节的精确几何与自旋命题，包括 Claim 3.3(1)–(2)、带字面常数的尾部角度估计、一般单端图判据、命题 4.6、实际轴反射、Weierstrass 端阶数、高度与 Gauss 除子、整数对数微分公式和整数唯一性，以及 7.2 的实际高度微分同胚、端部螺距、相位增量与切平面判据。一般构造定理 2.9(1) 已在没有端部或轴线前提下证明；(2)–(4) 仍未闭合。第 8 节中，定义 8.1(1)–(3) 与 8.1(6)、引理 8.2(1) 与 8.2(7)、引理 8.3(1)–(4) 以及命题 8.7（任意 `M ∈ 𝒞` 的紧致帽奇偶性 `Arf = +1`，经由诱导自旋的相似不变性）已在任意黎曼面 / 任意抽象紧致亏格 1 黎曼面上闭合；定义 8.1(4)–(5) 与引理 8.2(2)–(6) 已在任意抽象紧致与穿孔亏格 1 黎曼面上证明（含 8.1(5) 的任意维有限高斯和代数），仅余高亏格 `g ≥ 2` 范围标注为部分完成。请查看中英文[形式化状态](docs/FORMALIZATION_STATUS.zh-CN.md)及[完整逐条对应表](docs/paper-alignment.json)，其中覆盖全部 92 个编号环境、228 个子项及上下文。这些数量不表示完成百分比。
+本轮对齐补充了第 3–12 节的精确几何、解析与自旋命题，包括引理 3.2(1)–(2)、Claim 3.3(1)–(2)、引理 3.5、命题 3.10(5)、带字面常数的尾部角度估计、一般单端图判据、命题 4.6、实际轴反射、Weierstrass 端阶数、高度与 Gauss 除子、整数对数微分公式和整数唯一性、7.2 的六项实际几何与相位结论，以及 9.1(3)、10.5(2)、10.8、10.11、11.3、11.9、11.10 与 12.1(1) 的字面陈述补全。一般构造定理 2.9(1) 已在没有端部或轴线前提下证明；(2)–(4) 仍未闭合。第 8 节中，定义 8.1(1)–(3) 与 8.1(6)、引理 8.2(1) 与 8.2(7)、引理 8.3(1)–(4)（含真实几何 Weierstrass 数据 `g dh / 4`）、定义-命题 8.5(1)–(4)（含任意 `m : ℤ` 的字面诱导自旋同构 `𝓢_{ι_M ∘ X} ≅ 𝓢_m|_{𝕋_t \ {0}}`）以及命题 8.7（任意 `M ∈ 𝒞` 的紧致帽奇偶性 `Arf = +1`）均已在任意黎曼面 / 任意抽象紧致亏格 1 黎曼面上闭合；定义 8.1(4)–(5)（含提升与旋量场选择的无关性及 `Arf ∈ {1, -1}`）与引理 8.2(2)–(6)（含基于可去奇点延拓的内蕴穿孔自然性）已在任意抽象紧致与穿孔亏格 1 黎曼面上证明（含任意维有限高斯和代数及紧致亏格 1 开子集 `U ⊂ Y` 上的曲线局部性），仅余高亏格 `g ≥ 2` 范围及 8.2(3)–(4) 中超出 `Y \ {y₀}` 的一般连通开子集 `Y' ⊂ Y` 标注为部分完成。请查看中英文[形式化状态](docs/FORMALIZATION_STATUS.zh-CN.md)及[完整逐条对应表](docs/paper-alignment.json)，其中覆盖全部 92 个编号环境、228 个子项及上下文。这些数量不表示完成百分比。
 
 ## 复现编译与审计
 
@@ -63,7 +63,7 @@ lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
 
 公理审计按声明所属模块检查，覆盖私有声明和第三方命名空间，并检查清单中的全部导入模块，包括不产生声明的模块。仅允许 `propext`、`Classical.choice`、`Quot.sound`。`Audit.lean` 另外检查 617 个历史原稿见证声明。源码清单、类型检查与公理审计需要配合使用。
 
-独立根模块为 `TwoAxisHelicoid`、`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper`，以及 `source_inventory.json` 中列出的七个 `TwoAxisHelicoidFinalAlignment*` 入口。验证脚本执行全部九个模块归属审计，包含每个对齐入口。分开大型导入闭包是为了避免超出 Linux 内存映射上限。`LEAN_NUM_THREADS` 控制 Lean 运行时线程，并不表示 Lake 同时编译的模块数。保留 `lake-manifest.json` 即可，无需 `lake update`。
+独立根模块为 `TwoAxisHelicoid`、`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper`，以及 `source_inventory.json` 中列出的八个 `TwoAxisHelicoidFinalAlignment*` 入口。验证脚本执行全部十个模块归属审计（包含每个对齐入口），以及四个独立的精确类型检查器（`CheckFinalAlignment.lean`、`CheckFaithfulAlignment.lean`、`CheckSection8Alignment.lean`、`CheckSection8IntegerSpin.lean`）。分开大型导入闭包是为了避免超出 Linux 内存映射上限。`LEAN_NUM_THREADS` 控制 Lean 运行时线程，并不表示 Lake 同时编译的模块数。保留 `lake-manifest.json` 即可，无需 `lake update`。
 
 ## 源码与验证记录
 
