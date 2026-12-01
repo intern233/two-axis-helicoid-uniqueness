@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T12:56:31.260497+00:00",
+  "generated_utc": "2026-12-01T16:57:15.392751+00:00",
   "scope": "All 92 numbered environments in the immutable final manuscript; every top-level numbered item, shared context, and trailing conclusion is retained. Not a completeness percentage.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -17,8 +17,8 @@
   "verification_policy": "Semantic statuses are reviewed claims about the listed scope; successful compilation does not establish statement fidelity. source_sha256 identifies the PUBLIC file. prepublication_work_source_sha256 and prepublication_work_namespace_runs describe earlier, differently named sources and are not public-namespace compilation receipts. Final committed-release build and audit results are recorded separately. An empty isolated receipt list is neither a compilation failure nor a fresh validation claim.",
   "primary_open_obligations": [
     "Theorem 1.2: from raw properly embedded minimal once-punctured-torus geometry with orthogonal lines to existence of a helicoidal asymptote.",
-    "Construction-Theorem 2.9: general conformal compactification and double-pole/end geometry.",
-    "Section 8: general spin structures and intrinsic singular-H1/Arf/naturality theorems; specialized model parity does not substitute for them."
+    "Construction-Theorem 2.9(2)-(4): general conformal compactification, meromorphic end data, and Bernstein-Breiner helicoidal asymptote existence from raw properly embedded once-punctured-torus input.",
+    "Section 8 (higher-genus g >= 2 scope only): Definition 8.1(1)-(3), 8.1(6), Lemma 8.2(1), 8.2(7), Lemma 8.3(1)-(4), and Proposition 8.7 are completely matched on arbitrary Riemann surfaces / arbitrary compact genus-1 surfaces, and Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) are proved on every abstract compact and punctured genus-1 Riemann surface (plus arbitrary-dimension finite quadratic Gauss-sum algebra for 8.1(5)); only the arbitrary-genus g >= 2 scope of Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) remains partial."
   ],
   "statements": [
     {
@@ -2560,27 +2560,41 @@
           "clause": "3.3(1)",
           "part": "item (1)",
           "tex": "$|p'|=|p|$, and there exist $\\epsilon_1,\\epsilon_2,\\epsilon_3\\in\\{1,-1\\}$ and $\\vartheta_1\\in\\mathbb R$ such that the map $\\iota_V:\\mathbb R^2\\rightarrow\\mathbb R^2$ defined by\n$$\\iota_V(r,\\theta)=(\\epsilon_1r,\\epsilon_2\\theta+\\vartheta_1)$$\nsatisfies\n$$V\\circ H_p=H_{p'}\\circ\\iota_V\\qquad\\text{and}\\qquad DV\\circ N_p=\\epsilon_3N_{p'}\\circ\\iota_V\\qquad\\text{on }\\mathbb R^2.$$\nMoreover $\\iota_V$ is an isometry from $(\\mathbb R^2,dr^2+(r^2+p^2)d\\theta^2)$ onto $(\\mathbb R^2,dr^2+(r^2+p'^2)d\\theta^2)$.",
-          "semantic_status": "partial",
-          "alignment_note": "The reparametrization and graph-transfer proofs exist. Every displayed sign, metric-isometry and gradient equality of this numbered internal claim has not been separately bundled/audited.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized in PaperClaim33.paper_claim_3_3_part_1: for any Euclidean isometry V with V(H_p) = H_{p'}, proves |p'| = |p|, existence of signs epsilon_1, epsilon_2, epsilon_3 in {1, -1} and shift theta_1, the exact affine diffeomorphism iota_V intertwining helicoidMap p and V o helicoidMap p', preservation of the induced helicoid metric, and the exact normal sign formula DV(N_p(r, theta)) = epsilon_3 N_{p'}(iota_V(r, theta)).",
           "declared_names": [
-            "frame_reparam",
-            "graphEnd_reparam"
+            "helicoidInducedMetric",
+            "paper_claim_3_3_part_1",
+            "frame_reparam"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperClaim33.lean",
+              "line": 24,
+              "kind": "def",
+              "name": "helicoidInducedMetric",
+              "prepublication_work_source_sha256": "9c7621a33b6b57c8b62c0da82ded9b085ddd8bc018f2fc7bb9cefe62d0bd420c",
+              "prepublication_work_namespace_runs": [
+                "claim33-v3-20261201T135424"
+              ],
+              "source_sha256": "ddf85eb419f9fbef484e25d143a6904800494207284a7930026c28c3042a73e2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperClaim33.lean",
+              "line": 32,
+              "kind": "theorem",
+              "name": "paper_claim_3_3_part_1",
+              "prepublication_work_source_sha256": "9c7621a33b6b57c8b62c0da82ded9b085ddd8bc018f2fc7bb9cefe62d0bd420c",
+              "prepublication_work_namespace_runs": [
+                "claim33-v3-20261201T135424"
+              ],
+              "source_sha256": "ddf85eb419f9fbef484e25d143a6904800494207284a7930026c28c3042a73e2"
+            },
             {
               "file": "TwoAxisHelicoid/PaperStandardPosition.lean",
               "line": 533,
               "kind": "theorem",
               "name": "frame_reparam",
-              "prepublication_work_source_sha256": "6db95e0f1c525081350cc7dbc0e5e0db2092af27e162858f72704c3c679f073f",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5cea537bb6174cde1e1a921d43baafb64c673803fd0ce181a190be1cf3aabc3c"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperStandardPosition.lean",
-              "line": 416,
-              "kind": "theorem",
-              "name": "graphEnd_reparam",
               "prepublication_work_source_sha256": "6db95e0f1c525081350cc7dbc0e5e0db2092af27e162858f72704c3c679f073f",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "5cea537bb6174cde1e1a921d43baafb64c673803fd0ce181a190be1cf3aabc3c"
@@ -2591,21 +2605,23 @@
           "clause": "3.3(2)",
           "part": "item (2)",
           "tex": "Let $M_1\\subset\\mathbb R^3$, let $K_1$, $W_1$, $u_1$ be as in Definition~\\ref{defn:graph-end} for $M_1$ and $H_p$, let $\\iota_V$ and $\\epsilon_3$ be as in (1), and let $u_1'=\\epsilon_3u_1\\circ\\iota_V^{-1}$. Then $V(K_1)$, $\\iota_V(W_1)$, $u_1'$ are as in Definition~\\ref{defn:graph-end} for $V(M_1)$ and $H_{p'}$, and $|\\nabla u_1'|\\circ\\iota_V=|\\nabla u_1|$ for the gradients in the induced metrics of $H_{p'}$ and $H_p$.",
-          "semantic_status": "partial",
-          "alignment_note": "The reparametrization and graph-transfer proofs exist. Every displayed sign, metric-isometry and gradient equality of this numbered internal claim has not been separately bundled/audited.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized in PaperClaim33.paper_claim_3_3_part_2: under any Euclidean isometry V with V(H_p) = H_{p'}, the transported data K_2 = V(K_1), W_2 = iota_V(W_1), u_2 = epsilon_3 * (u_1 o iota_V^{-1}) satisfies all C1 graph-end conditions over H_{p'} with exact pointwise equality of |u_2| and intrinsic helicoid-metric gradient norms |grad_{g_{H_{p'}}} u_2| = |grad_{g_{H_p}} u_1|.",
           "declared_names": [
-            "frame_reparam",
+            "paper_claim_3_3_part_2",
             "graphEnd_reparam"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperStandardPosition.lean",
-              "line": 533,
+              "file": "TwoAxisHelicoid/PaperClaim33.lean",
+              "line": 242,
               "kind": "theorem",
-              "name": "frame_reparam",
-              "prepublication_work_source_sha256": "6db95e0f1c525081350cc7dbc0e5e0db2092af27e162858f72704c3c679f073f",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5cea537bb6174cde1e1a921d43baafb64c673803fd0ce181a190be1cf3aabc3c"
+              "name": "paper_claim_3_3_part_2",
+              "prepublication_work_source_sha256": "9c7621a33b6b57c8b62c0da82ded9b085ddd8bc018f2fc7bb9cefe62d0bd420c",
+              "prepublication_work_namespace_runs": [
+                "claim33-v3-20261201T135424"
+              ],
+              "source_sha256": "ddf85eb419f9fbef484e25d143a6904800494207284a7930026c28c3042a73e2"
             },
             {
               "file": "TwoAxisHelicoid/PaperStandardPosition.lean",
@@ -3769,14 +3785,49 @@
           "clause": "4.6",
           "part": "statement",
           "tex": "\\begin{prop}\\label{prop:examples}\nLet $M_{\\text{WHW}}$ be an embedded $\\mathcal He_1$ in the sense of Conjecture~\\ref{conj:whw} (one exists by \\cite[Theorem~1]{WHW09}), and let $M_{\\text{HW}}$ be an embedded, symmetric, nonperiodic genus $1$ helicoid in the sense of \\cite[pp.~767--768]{HW08} (one exists by \\cite[Theorem~1.1]{HW08}). Then $M_{\\text{WHW}}\\in\\mathcal C$ and $M_{\\text{HW}}\\in\\mathcal C$. In particular $\\mathcal C\\neq\\emptyset$.\n\\end{prop}",
-          "semantic_status": "partial",
-          "alignment_note": "Class nonemptiness and the two abstract classes are connected to the actual model. Published examples are used through their defining properties; literal original-construction identity is not re-proved.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized in PaperProposition46.paper_proposition_4_6 (he1_mem_classC, hw08_mem_classC): every embedded He1 in the sense of Conjecture 1.1 belongs to C, every embedded symmetric nonperiodic genus-1 helicoid in the sense of [HW08] belongs to C, both classes are proved nonempty (corollary_1_3, hw08_class_nonempty), and in particular C != empty. As in Corollary 1.3, published examples enter through their defining properties rather than reconstructing the original [WHW09]/[HW08] PDE proofs.",
           "declared_names": [
+            "he1_mem_classC",
+            "hw08_mem_classC",
+            "paper_proposition_4_6",
             "model_in_classC",
-            "hw08_class_nonempty",
-            "corollary_1_3_hw08"
+            "hw08_class_nonempty"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperProposition46.lean",
+              "line": 19,
+              "kind": "theorem",
+              "name": "he1_mem_classC",
+              "prepublication_work_source_sha256": "537c71addba70cbd7f5535310968d1be35630d7ab0728a86aca066077f3d4b30",
+              "prepublication_work_namespace_runs": [
+                "prop46-v1-20261201T134850"
+              ],
+              "source_sha256": "4cd2a93ac36b1ac1b3b94b65d353e8f1f3788587ac9cc6ee01a7b7af32a75ad7"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperProposition46.lean",
+              "line": 38,
+              "kind": "theorem",
+              "name": "hw08_mem_classC",
+              "prepublication_work_source_sha256": "537c71addba70cbd7f5535310968d1be35630d7ab0728a86aca066077f3d4b30",
+              "prepublication_work_namespace_runs": [
+                "prop46-v1-20261201T134850"
+              ],
+              "source_sha256": "4cd2a93ac36b1ac1b3b94b65d353e8f1f3788587ac9cc6ee01a7b7af32a75ad7"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperProposition46.lean",
+              "line": 47,
+              "kind": "theorem",
+              "name": "paper_proposition_4_6",
+              "prepublication_work_source_sha256": "537c71addba70cbd7f5535310968d1be35630d7ab0728a86aca066077f3d4b30",
+              "prepublication_work_namespace_runs": [
+                "prop46-v1-20261201T134850"
+              ],
+              "source_sha256": "4cd2a93ac36b1ac1b3b94b65d353e8f1f3788587ac9cc6ee01a7b7af32a75ad7"
+            },
             {
               "file": "TwoAxisHelicoid/PaperTheorem15.lean",
               "line": 558,
@@ -3794,15 +3845,6 @@
               "prepublication_work_source_sha256": "f0e8b6180eea694dd3f5486305effc4bed7ddfb11d901fb1f7ad54039b6cf518",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "3c1725ceec9f05bca2291d4eda5c6ece1ae23089d5608d7c90fe36567408aac8"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperStandardPosition.lean",
-              "line": 1455,
-              "kind": "theorem",
-              "name": "corollary_1_3_hw08",
-              "prepublication_work_source_sha256": "6db95e0f1c525081350cc7dbc0e5e0db2092af27e162858f72704c3c679f073f",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5cea537bb6174cde1e1a921d43baafb64c673803fd0ce181a190be1cf3aabc3c"
             }
           ]
         }
@@ -5799,100 +5841,52 @@
           "clause": "8.1(3)",
           "part": "item (3)",
           "tex": "The bundle $\\mathcal S$ carries a unique holomorphic structure for which a local section $\\varsigma$ is holomorphic if and only if $\\mu(\\varsigma)$ is holomorphic, and a meromorphic section is locally $f\\varsigma_0$ with $f$ meromorphic and $\\varsigma_0$ a holomorphic section without zeros.",
-          "semantic_status": "partial",
-          "alignment_note": "Every actual torus quadratic spin line has a genuine transported analytic atlas; its continuous local sections are holomorphic iff their cotangent squares are, including zeros, and its full holomorphic section space has the proved dimension. Compatibility with the original smooth atlas is proved. Quadratic-map preserving equivalences between analytic lines are automatically biholomorphic. General connected-Riemann-surface atlas existence/uniqueness remains separate. The actual holomorphic section module is now identified in the ORIGINAL given analytic bundle atlas; the torus parity theorem no longer depends on choosing a transported atlas. For ANY Riemann surface and ANY actual holomorphic line bundle with holomorphic nondegenerate quadratic map to the GENUINE cotangent bundle, every continuous local section is holomorphic iff its square is, including zeros. General construction of the holomorphic atlas from merely smooth μ remains separate.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized on ANY genuine Riemann surface and ANY smooth spin structure satisfying Definition 8.1(1) in PaperSurfaceSpinHolomorphicStructure.paper_definition_8_1_part_3 and PaperMeromorphicLocalFrames: constructs the holomorphic vector-bundle atlas smoothly equivalent to the original smooth atlas, proves continuous local sections are holomorphic iff their squares are holomorphic, proves uniqueness up to biholomorphic bundle-atlas compatibility from the local-section criterion alone, and proves the local meromorphic-frame representation and frame-change invariance.",
           "declared_names": [
-            "torus_spin_analytic_atlas_exists",
-            "spinModel_section_holomorphic_iff_square",
-            "spinTransportH0_mem_iff",
-            "spinTransportH0_finrank",
-            "torus_spin_line_model_smooth_exists",
-            "quadraticLineEquiv_holomorphic",
-            "quadraticLineEquiv_symm_holomorphic"
+            "paper_definition_8_1_part_3",
+            "paper_surface_spin_holomorphic_atlas",
+            "meromorphic_local_holomorphic_frame_iff",
+            "meromorphic_bundle_section_local_representation"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperSpinAnalyticTransport.lean",
-              "line": 118,
+              "file": "TwoAxisHelicoid/PaperSurfaceSpinHolomorphicStructure.lean",
+              "line": 22,
               "kind": "theorem",
-              "name": "torus_spin_analytic_atlas_exists",
-              "prepublication_work_source_sha256": "220727b6c2050fe8479710ea1a9aba85ffbb6cc0fc1e7afadc1d6adff484290d",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "c686beeaf5443133fa8af770b48c59ce16862b3bfce7d81ea823fc0009865e17"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSpinAnalyticTransport.lean",
-              "line": 87,
-              "kind": "theorem",
-              "name": "spinModel_section_holomorphic_iff_square",
-              "prepublication_work_source_sha256": "220727b6c2050fe8479710ea1a9aba85ffbb6cc0fc1e7afadc1d6adff484290d",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "c686beeaf5443133fa8af770b48c59ce16862b3bfce7d81ea823fc0009865e17"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSpinHolomorphicSections.lean",
-              "line": 38,
-              "kind": "theorem",
-              "name": "spinTransportH0_mem_iff",
-              "prepublication_work_source_sha256": "371297d03062786c6307b8c2f3bfaa36249ea5769e5bf53cac6115be7471e7b5",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "530b16ad0dcbaedd488669307a4cd55601693d5c5bcd1d0e8a35e66cfbe98eaa"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSpinHolomorphicSections.lean",
-              "line": 62,
-              "kind": "theorem",
-              "name": "spinTransportH0_finrank",
-              "prepublication_work_source_sha256": "371297d03062786c6307b8c2f3bfaa36249ea5769e5bf53cac6115be7471e7b5",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "530b16ad0dcbaedd488669307a4cd55601693d5c5bcd1d0e8a35e66cfbe98eaa"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSpinSmoothTransport.lean",
-              "line": 45,
-              "kind": "theorem",
-              "name": "torus_spin_line_model_smooth_exists",
-              "prepublication_work_source_sha256": "91c26e6e5ba961e4b31266c46b05b46160467d29e0bfff176a252023b38bf031",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "950f242e353e57a2a7f2f06c984af57c4f053c71654564cf6f8ae0c1bb9d1aac"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperQuadraticLineHolomorphicEquiv.lean",
-              "line": 37,
-              "kind": "theorem",
-              "name": "quadraticLineEquiv_holomorphic",
-              "prepublication_work_source_sha256": "bb6f6e9fdf38179e3818917b969b53dc8612feedc1e412b9eff282bd843553df",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "c0139a4d6ccaecab12c14d8e7890bf112cbb47f9b9148ec4908e875a44d07060"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperQuadraticLineHolomorphicEquiv.lean",
-              "line": 123,
-              "kind": "theorem",
-              "name": "quadraticLineEquiv_symm_holomorphic",
-              "prepublication_work_source_sha256": "bb6f6e9fdf38179e3818917b969b53dc8612feedc1e412b9eff282bd843553df",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "c0139a4d6ccaecab12c14d8e7890bf112cbb47f9b9148ec4908e875a44d07060"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSpinOriginalHolomorphicSections.lean",
-              "line": 97,
-              "kind": "theorem",
-              "name": "actualSpinArf_eq_original_holomorphic_sections",
-              "prepublication_work_source_sha256": "363ce4599ff0be39d6ef7affafc84525791127f593492f52054a2bdb6c0a441d",
+              "name": "paper_definition_8_1_part_3",
+              "prepublication_work_source_sha256": "593e7500128917002e70fdebd6b8e27659b8b532dac45729dda51c5b52105aa8",
               "prepublication_work_namespace_runs": [
-                "paper-spin-original-holomorphic-sections3-20261201T104138"
+                "surface-spin-holo-struct-receipt-20261201T165122"
               ],
-              "source_sha256": "9744c343c3fa8b5f5c78708391767f2847eb996b6a28e1d305477307355cb691"
+              "source_sha256": "96bf521216ff742479a407d3d7d455b4c5bf76b7a04a28abad5d847f8c6226f0"
             },
             {
-              "file": "TwoAxisHelicoid/PaperSurfaceSpinHolomorphicSquare.lean",
-              "line": 46,
+              "file": "TwoAxisHelicoid/PaperSurfaceSpinHolomorphicAtlas.lean",
+              "line": 24,
               "kind": "theorem",
-              "name": "surface_spin_section_holomorphic_iff_square",
-              "prepublication_work_source_sha256": "cdab7bf13ece2eadb5c099f41a8f2340a5b56c47db8a4ccc9aeda3b8177b793d",
+              "name": "paper_surface_spin_holomorphic_atlas",
+              "prepublication_work_source_sha256": "e8ef058f598a59840404bbac12fa06d945f684697f0417408c9752cd77395ff5",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "750883286ee44b896f0952198d114b00eb65ea750e23cd432da0546fdedd982b"
+              "source_sha256": "e2ca505e38905d8f332489bc01f0553a5dc85c7ba372cf09233e4fa9f68fdc78"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperMeromorphicLocalFrames.lean",
+              "line": 20,
+              "kind": "theorem",
+              "name": "meromorphic_local_holomorphic_frame_iff",
+              "prepublication_work_source_sha256": "90ea184c577bc89f070cb1d1b334a57f8bcac46e321c5d2c367e6effdb2fb46e",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a4712b8fdca9b0bc05cb3b7e66945ae5ea7efcc6040d6f032b0beef39489cb27"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperMeromorphicLocalFrames.lean",
+              "line": 59,
+              "kind": "theorem",
+              "name": "meromorphic_bundle_section_local_representation",
+              "prepublication_work_source_sha256": "90ea184c577bc89f070cb1d1b334a57f8bcac46e321c5d2c367e6effdb2fb46e",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a4712b8fdca9b0bc05cb3b7e66945ae5ea7efcc6040d6f032b0beef39489cb27"
             }
           ]
         },
@@ -5901,89 +5895,23 @@
           "part": "item (4)",
           "tex": "Let $\\gamma$ be a smooth embedded closed curve in $Y$. A nowhere-zero smooth vector field $v$ along $\\gamma$ \\emph{lifts to $\\mathcal S$ along $\\gamma$} if there exists a smooth section $\\varsigma$ of $\\mathcal S$ along $\\gamma$ with $\\mu(\\varsigma)(v)\\in\\mathbb R_{>0}$ at each point of $\\gamma$. The quadratic form of \\cite[Section~2]{KS96} is\n$$\\mathfrak q_{\\mathcal S}:\\mathrm H_1(Y;\\mathbb Z/2)\\rightarrow\\mathbb Z/2,\\qquad\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\operatorname{wind}(\\gamma,v)+1,$$\nwhere $\\gamma$ is a smooth embedded closed curve representing $\\mathfrak c$, $v$ is a nowhere-zero smooth vector field along $\\gamma$ that lifts to $\\mathcal S$ along $\\gamma$, and $\\operatorname{wind}(\\gamma,v)\\in\\mathbb Z/2$ is the total turning number mod $2$ of $\\gamma'$ against $v$. The right side does not depend on the choices of $\\gamma$ and $v$ \\cite[Section~2, Theorem~1]{KS96}.",
           "semantic_status": "partial",
-          "alignment_note": "For ANY actual ordinary quadratic spin line on a marked torus and ANY actual embedded regular C1 circle, the winding formula equals the quadratic function on the ORIGINAL curve genuine singular-H1 class. Its smooth plane lift, lattice period and closed positive lifting field are all CONSTRUCTED, not hypotheses. Arbitrary Riemann surfaces remain separate.",
+          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneCurveLocality.paper_definition_8_1_part_4_genus_one) and every marked period torus (PaperActualCurveSpinWinding.actualSpinQuadratic_original_curve_winding): for any smooth spin structure and any actual regular C1 embedded closed curve u, the intrinsic singular-H1 quadratic value equals the turning-number winding formula wind(gamma, w) + 1 with constructed plane lift, lattice period, and closed positive spin lifting field. Arbitrary higher-genus (g >= 2) Riemann surfaces remain separate.",
           "declared_names": [
-            "closedPositiveDirectionLift_iff_winding",
-            "positiveDirection_relativeWinding_independent",
-            "singularHomologyCharacter",
-            "torusSingularH1_eq_functor",
-            "torusLoopHomologyClass_character_monodromy",
-            "closedPositiveDirectionLift_iff_singular_homology",
-            "positiveDirection_relativeWinding_singular_homology"
+            "paper_definition_8_1_part_4_genus_one",
+            "actualSpinQuadratic_original_curve_winding",
+            "genusOneSpinQuadratic"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperMultiplierTurningLift.lean",
-              "line": 248,
+              "file": "TwoAxisHelicoid/PaperGenusOneCurveLocality.lean",
+              "line": 236,
               "kind": "theorem",
-              "name": "closedPositiveDirectionLift_iff_winding",
-              "prepublication_work_source_sha256": "6ce83a8ca4d2e528a933003b620efd7ad6ee9ee0d508aede47dd4adcc51392b8",
+              "name": "paper_definition_8_1_part_4_genus_one",
+              "prepublication_work_source_sha256": "b50ad7f8b486aec77fadf3268f52b56c338f182eae949b74cd3aca94552b876d",
               "prepublication_work_namespace_runs": [
-                "multiplier-direction-relative-winding-complete-20261201T065906"
+                "genus-one-curve-locality-v6-20261201T164908"
               ],
-              "source_sha256": "190ad46499ba823b9998a076ce4ef4fb3091aad9d458dcb9725362a36fd930d6"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperMultiplierTurningLift.lean",
-              "line": 319,
-              "kind": "theorem",
-              "name": "positiveDirection_relativeWinding_independent",
-              "prepublication_work_source_sha256": "6ce83a8ca4d2e528a933003b620efd7ad6ee9ee0d508aede47dd4adcc51392b8",
-              "prepublication_work_namespace_runs": [
-                "multiplier-direction-relative-winding-complete-20261201T065906"
-              ],
-              "source_sha256": "190ad46499ba823b9998a076ce4ef4fb3091aad9d458dcb9725362a36fd930d6"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSingularHomologyCharacter.lean",
-              "line": 68,
-              "kind": "def",
-              "name": "singularHomologyCharacter",
-              "prepublication_work_source_sha256": "a714c92d0ee807f638147509e556a73856de43bb32fde5fc4429b69c5c6efd0c",
-              "prepublication_work_namespace_runs": [
-                "paper-singular-homology-character-20261201T080311"
-              ],
-              "source_sha256": "d59fa0c3fc771d2da937ee2f31ff9e2c144f4cf15ecd77924c0653abfaf22c4c"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSingularHomologyCharacter.lean",
-              "line": 24,
-              "kind": "theorem",
-              "name": "torusSingularH1_eq_functor",
-              "prepublication_work_source_sha256": "a714c92d0ee807f638147509e556a73856de43bb32fde5fc4429b69c5c6efd0c",
-              "prepublication_work_namespace_runs": [
-                "paper-singular-homology-character-20261201T080311"
-              ],
-              "source_sha256": "d59fa0c3fc771d2da937ee2f31ff9e2c144f4cf15ecd77924c0653abfaf22c4c"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperLoopSingularClass.lean",
-              "line": 96,
-              "kind": "theorem",
-              "name": "torusLoopHomologyClass_character_monodromy",
-              "prepublication_work_source_sha256": "288f9776f9ac76aaef4247d0effe4cba846966e3352a74456dd97a12825359a3",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "010f98f42443b3b7ae16bf9e202b345314d37ab0b38fafa8cbb7f8d9b0658069"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperLoopSingularClass.lean",
-              "line": 106,
-              "kind": "theorem",
-              "name": "closedPositiveDirectionLift_iff_singular_homology",
-              "prepublication_work_source_sha256": "288f9776f9ac76aaef4247d0effe4cba846966e3352a74456dd97a12825359a3",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "010f98f42443b3b7ae16bf9e202b345314d37ab0b38fafa8cbb7f8d9b0658069"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSpinHomologyTurning.lean",
-              "line": 16,
-              "kind": "theorem",
-              "name": "positiveDirection_relativeWinding_singular_homology",
-              "prepublication_work_source_sha256": "36a2cfe3f029e49b9e6fd64eb8b21ee22bad865ef59f7f2ab45ce903ec4e6b35",
-              "prepublication_work_namespace_runs": [
-                "paper-spin-homology-turning-20261201T080739"
-              ],
-              "source_sha256": "5b5a6af3f360eeb21dbed9381176df4bfcd9fa01cb1f470c27e820ecc223ecc7"
+              "source_sha256": "36c0addef5bdb927176cd02fd1de1955577c3c8bd808f5e67d20f044527cd5ee"
             },
             {
               "file": "TwoAxisHelicoid/PaperActualCurveSpinWinding.lean",
@@ -5993,6 +5921,17 @@
               "prepublication_work_source_sha256": "92c98b507ee2edcc39b746e125710a229a3c55ffce918bde451d0a0a5a363d6c",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "f6646a971b4ebf6471800c0ac3f22f08fe76bdbcc28fbae6d24e702752877975"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 736,
+              "kind": "def",
+              "name": "genusOneSpinQuadratic",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
             }
           ]
         },
@@ -6001,13 +5940,59 @@
           "part": "item (5)",
           "tex": "For $Y$ compact,\n$$\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=\\big(\\#\\mathrm H_1(Y;\\mathbb Z/2)\\big)^{-1/2}\\sum_{\\mathfrak c\\in \\mathrm H_1(Y;\\mathbb Z/2)}(-1)^{\\mathfrak q_{\\mathcal S}(\\mathfrak c)}\\in\\{1,-1\\},$$\nand $\\mathcal S$ is \\emph{even} if $\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=1$ and \\emph{odd} if $\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=-1$.",
           "semantic_status": "partial",
-          "alignment_note": "The literal normalized Gauss sum over genuine singular H1 is constructed and evaluated for every torus multiplier character. This verifies the torus case; arbitrary genus remains open.",
+          "alignment_note": "The arbitrary-dimension finite quadratic Gauss-sum theorem Arf(q) = (#V)^{-1/2} sum (-1)^{q(v)} in {+1, -1} is proved for every finite-dimensional F2-vector space with nondegenerate alternating bilinear form (PaperFiniteQuadraticGaussSum.finite_quadratic_normalized_gauss_sum_sign), and the literal geometric normalized Gauss sum over genuine singular H1(Y; Z/2) is constructed and proved uniformization-independent on EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.genusOneSpinArf). Arbitrary compact higher-genus (g >= 2) geometric spin Arf invariants remain separate.",
           "declared_names": [
-            "torusHomologySpinArf",
-            "torusHomologySpinArf_eq",
-            "torusHomologySpinArf_eq_character"
+            "finite_quadratic_gauss_sum_square",
+            "finite_quadratic_normalized_gauss_sum_sign",
+            "genusOneSpinArf",
+            "genusOneSpinArf_eq_of_uniformization",
+            "torusHomologySpinArf"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperFiniteQuadraticGaussSum.lean",
+              "line": 58,
+              "kind": "theorem",
+              "name": "finite_quadratic_gauss_sum_square",
+              "prepublication_work_source_sha256": "389435184541df556e336f94feeae671ac1fef52b91e64dbd7e44deca580c998",
+              "prepublication_work_namespace_runs": [
+                "gauss-sum-v2-20261201T134803"
+              ],
+              "source_sha256": "e1d67403f33d3c7a95eaca7cdc4950f04c40d71d11df4d8dc6d4f78928033964"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperFiniteQuadraticGaussSum.lean",
+              "line": 97,
+              "kind": "theorem",
+              "name": "finite_quadratic_normalized_gauss_sum_sign",
+              "prepublication_work_source_sha256": "389435184541df556e336f94feeae671ac1fef52b91e64dbd7e44deca580c998",
+              "prepublication_work_namespace_runs": [
+                "gauss-sum-v2-20261201T134803"
+              ],
+              "source_sha256": "e1d67403f33d3c7a95eaca7cdc4950f04c40d71d11df4d8dc6d4f78928033964"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 833,
+              "kind": "def",
+              "name": "genusOneSpinArf",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 848,
+              "kind": "theorem",
+              "name": "genusOneSpinArf_eq_of_uniformization",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
             {
               "file": "TwoAxisHelicoid/PaperTorusHomologyQuadratic.lean",
               "line": 72,
@@ -6016,26 +6001,6 @@
               "prepublication_work_source_sha256": "b38b205aad0be46ad20b7ecaf9164e0f4fc76f771827af2427b3a0823f8613d1",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "b7789f851d05a245871e72526b2f0bec54a1e448128a8ba7390840c5b99c6e0f"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperTorusHomologyQuadratic.lean",
-              "line": 84,
-              "kind": "theorem",
-              "name": "torusHomologySpinArf_eq",
-              "prepublication_work_source_sha256": "b38b205aad0be46ad20b7ecaf9164e0f4fc76f771827af2427b3a0823f8613d1",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "b7789f851d05a245871e72526b2f0bec54a1e448128a8ba7390840c5b99c6e0f"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperTorusArfSections.lean",
-              "line": 22,
-              "kind": "theorem",
-              "name": "torusHomologySpinArf_eq_character",
-              "prepublication_work_source_sha256": "616ec52435862dd1aaa7944fa60d3755bd838ceaa7c0e8fb2f7936bb9f07d072",
-              "prepublication_work_namespace_runs": [
-                "paper-torus-arf-sections-20261201T084800"
-              ],
-              "source_sha256": "6086c1a1541369261bcf7a26c2a32b23ca388877f919b788a0596d7c55e6ebae"
             }
           ]
         },
@@ -6043,14 +6008,72 @@
           "clause": "8.1(6)",
           "part": "item (6)",
           "tex": "Let $X:Y\\rightarrow\\mathbb R^3$ be a conformal immersion. The $\\mathbb C^3$-valued $(1,0)$-form $\\partial X$ \\emph{lifts} to $(\\mathcal S,\\mu)$ if there exist smooth sections $\\varsigma_1,\\varsigma_2$ of $\\mathcal S$ with\n$$\\partial X=\\Big(\\mu(\\varsigma_1)-\\mu(\\varsigma_2),\\ i\\big(\\mu(\\varsigma_1)+\\mu(\\varsigma_2)\\big),\\ \\tfrac12\\big(\\mu(\\varsigma_1+\\varsigma_2)-\\mu(\\varsigma_1-\\varsigma_2)\\big)\\Big)$$\n\\cite[pp.~6--7]{KS96}. We denote by $\\mathcal S_X$ the spin structure on $Y$, unique up to isomorphism, to which $\\partial X$ lifts \\cite[Theorem~3(i)]{KS96}.",
-          "semantic_status": "partial",
-          "alignment_note": "Uniqueness is proved for arbitrary actual complex line bundles over ANY Riemann surface: two smooth section pairs with the same nonzero literal cotangent-valued quadratic form determine a smooth whole-bundle complex-linear square-preserving isomorphism, with smooth inverse in the GIVEN atlases. Actual existence is proved for all integer normal-form branches on the SAME geometric immersion. General conformal-immersion existence over arbitrary Y remains separate.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized for ANY Riemann surface Y and ANY smooth conformal immersion X : Y -> R^3: PaperInducedSpinExistence.paper_definition_8_1_part_6_exists constructs the canonical smooth complex line bundle InducedSpinFiber X hX, smooth quadratic map inducedSpinSquare X hX, and smooth sections inducedSpinSection X hX 0/1 lifting the literal cotangent-valued partial X components, and PaperLemma83.paper_definition_8_1_part_6_unique proves uniqueness up to smooth spin isomorphism preserving both sections.",
           "declared_names": [
-            "cotangent_spin_lift_line_isomorphism",
-            "harmonic_integer_immersion_actual_spin_lift",
-            "integer_immersion_spin_lift_smooth_model"
+            "InducedSpinFiber",
+            "inducedSpinSquare",
+            "inducedSpinSection",
+            "paper_definition_8_1_part_6_exists",
+            "paper_definition_8_1_part_6_unique",
+            "cotangent_spin_lift_line_isomorphism"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperInducedSpinExistence.lean",
+              "line": 497,
+              "kind": "abbrev",
+              "name": "InducedSpinFiber",
+              "prepublication_work_source_sha256": "52f89ad0fd03776255c7659e77cd74b4e0fa9aa576be478da5151f72f2b5428e",
+              "prepublication_work_namespace_runs": [
+                "induced-spin-exist-receipt-20261201T165125"
+              ],
+              "source_sha256": "75f6b60e6d9c7c849c1c15303af911221651f3108fbc1cd897c39404792a77e2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperInducedSpinExistence.lean",
+              "line": 569,
+              "kind": "def",
+              "name": "inducedSpinSquare",
+              "prepublication_work_source_sha256": "52f89ad0fd03776255c7659e77cd74b4e0fa9aa576be478da5151f72f2b5428e",
+              "prepublication_work_namespace_runs": [
+                "induced-spin-exist-receipt-20261201T165125"
+              ],
+              "source_sha256": "75f6b60e6d9c7c849c1c15303af911221651f3108fbc1cd897c39404792a77e2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperInducedSpinExistence.lean",
+              "line": 574,
+              "kind": "def",
+              "name": "inducedSpinSection",
+              "prepublication_work_source_sha256": "52f89ad0fd03776255c7659e77cd74b4e0fa9aa576be478da5151f72f2b5428e",
+              "prepublication_work_namespace_runs": [
+                "induced-spin-exist-receipt-20261201T165125"
+              ],
+              "source_sha256": "75f6b60e6d9c7c849c1c15303af911221651f3108fbc1cd897c39404792a77e2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperInducedSpinExistence.lean",
+              "line": 987,
+              "kind": "theorem",
+              "name": "paper_definition_8_1_part_6_exists",
+              "prepublication_work_source_sha256": "52f89ad0fd03776255c7659e77cd74b4e0fa9aa576be478da5151f72f2b5428e",
+              "prepublication_work_namespace_runs": [
+                "induced-spin-exist-receipt-20261201T165125"
+              ],
+              "source_sha256": "75f6b60e6d9c7c849c1c15303af911221651f3108fbc1cd897c39404792a77e2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperLemma83.lean",
+              "line": 97,
+              "kind": "theorem",
+              "name": "paper_definition_8_1_part_6_unique",
+              "prepublication_work_source_sha256": "a866890123f84808ef98779916123c789b7b91ae45d878057136b7bff8a3b1b9",
+              "prepublication_work_namespace_runs": [
+                "lemma83-v5-20261201T142627"
+              ],
+              "source_sha256": "ab74b3b36f65e400cd1e5da9f3a46ef67a3841efba034db24d129ba1733f98f9"
+            },
             {
               "file": "TwoAxisHelicoid/PaperCotangentSpinLiftUniqueness.lean",
               "line": 40,
@@ -6059,33 +6082,6 @@
               "prepublication_work_source_sha256": "292c6f294921e86ab521c380b4f56b8257c9261de52485dc0dfe2bbbcc79b918",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "243bd45624ca759a8971a24532b4833424c075d83083a55cac061324c2303e1a"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperActualImmersionSpinLift.lean",
-              "line": 11,
-              "kind": "theorem",
-              "name": "harmonic_integer_immersion_actual_spin_lift",
-              "prepublication_work_source_sha256": "aa73075baf2ee866f4f9a38069e61728ac108400d127a2c8222c1fab34f09407",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5df7428bffee155a13e38f00eab392c708fe3dea5c5711e7e6cabf59ffd990ba"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperIntegerSpinLiftPredicate.lean",
-              "line": 57,
-              "kind": "theorem",
-              "name": "integer_immersion_spin_lift_smooth_model",
-              "prepublication_work_source_sha256": "fa867a0a7707eaf6369e1ebc2d4aac328ba5763ebaed1ccde1b205edd9a345bc",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "59d9e75ef3a490a741057d0a5105d1e379f1b67070184ae0bd280e0b3d8c007b"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperCotangentSpinLiftSmoothUniqueness.lean",
-              "line": 30,
-              "kind": "theorem",
-              "name": "cotangent_spin_lift_smooth_isomorphism",
-              "prepublication_work_source_sha256": "266c46c2596711c814d1e84224197ac76f51052fe8fd89843c4bc067ed29b5b0",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "b5bfac60cd9e682fe9ec73a5ce74e3c3df163eabece9800f073a0d390f09b696"
             }
           ]
         }
@@ -6118,32 +6114,58 @@
           "clause": "8.2(1)",
           "part": "item (1)",
           "tex": "If $\\overline Y$ is a compact Riemann surface of genus $1$, $y_0\\in\\overline Y$, and $Y=\\overline Y\\backslash\\{y_0\\}$, then $\\mathcal S\\cong\\overline{\\mathcal S}|_Y$ for a spin structure $\\overline{\\mathcal S}$ on $\\overline Y$, unique up to isomorphism.",
-          "semantic_status": "partial",
-          "alignment_note": "Every actual ordinary smooth quadratic spin line on the punctured quotient torus has a unique compact multiplier extension, smooth in both original atlases. All arbitrary actual compact spin extensions are covered by the universality theorem and compact restriction is injective. The analogous holomorphic extension is proved. To finish the exact arbitrary compact genus-one Y wording, transport this construction along its proved uniformization using the genuine cotangent pullback (now under construction); this is not an arbitrary-genus claim.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized for EVERY abstract compact Hausdorff genus-1 Riemann surface Y and every puncture y0 in Y in PaperGenusOneSpin.paper_lemma_8_2_part_1_exists and paper_lemma_8_2_part_1_unique: every smooth spin structure on Y \\ {y0} extends to a smooth spin structure on Y, and any two compact smooth spin structures with smoothly spin-isomorphic restrictions to Y \\ {y0} are smoothly spin-isomorphic on all of Y.",
           "declared_names": [
-            "punctured_smooth_spin_extension_unique",
-            "compact_spin_extension_iff_unique_model"
+            "paper_lemma_8_2_part_1_exists",
+            "paper_lemma_8_2_part_1_unique",
+            "PuncturedGenusOneExtensionFiber",
+            "puncturedGenusOneExtensionSquare"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperPuncturedSmoothSpinExtension.lean",
-              "line": 80,
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 541,
               "kind": "theorem",
-              "name": "punctured_smooth_spin_extension_unique",
-              "prepublication_work_source_sha256": "225837fa9f2222e8b0f9195fcb9cea1a449ca0e47fde59c373065538acbdc373",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "487359a42e97a051465dd7baea80716e57c0543d504710c719d3cb6d43fc2b4c"
+              "name": "paper_lemma_8_2_part_1_exists",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
             },
             {
-              "file": "TwoAxisHelicoid/PaperPuncturedSpinExtensionUniversality.lean",
-              "line": 30,
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 585,
               "kind": "theorem",
-              "name": "compact_spin_extension_iff_unique_model",
-              "prepublication_work_source_sha256": "8602d59d73fb19efc57f0bc39b6a1666415620ec253afe7f85c8a8f29ffe635f",
+              "name": "paper_lemma_8_2_part_1_unique",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
               "prepublication_work_namespace_runs": [
-                "paper-punctured-spin-universality3-20261201T100938"
+                "genus-one-spin-v5-20261201T150818"
               ],
-              "source_sha256": "2b3eeef38c21288d8b60e4ee5100d5d54fc3fa8a4e1f4ddb143de6e9adcd8672"
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 511,
+              "kind": "abbrev",
+              "name": "PuncturedGenusOneExtensionFiber",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 524,
+              "kind": "def",
+              "name": "puncturedGenusOneExtensionSquare",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
             }
           ]
         },
@@ -6152,11 +6174,35 @@
           "part": "item (2)",
           "tex": "For $\\mathfrak c_1,\\mathfrak c_2\\in \\mathrm H_1(Y;\\mathbb Z/2)$, with $\\cdot$ the intersection number mod $2$,\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c_1+\\mathfrak c_2)=\\mathfrak q_{\\mathcal S}(\\mathfrak c_1)+\\mathfrak q_{\\mathcal S}(\\mathfrak c_2)+\\mathfrak c_1\\cdot\\mathfrak c_2.$$",
           "semantic_status": "partial",
-          "alignment_note": "The quadratic identity holds on genuine torus singular H1 against the coordinate alternating pairing. Identification with arbitrary transverse geometric intersections and arbitrary surfaces is separate. The genuine H1 pairing now extends to ANY space homeomorphic to a torus, is independent of marking, alternating/nondegenerate, natural under arbitrary homeomorphisms, and vanishes on disjoint actual continuous circles. Identification with arbitrary transverse-intersection point counts and arbitrary-genus scope remains separate.",
+          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y in PaperGenusOneSpin.paper_lemma_8_2_part_2_genus_one against the marking-independent, alternating, nondegenerate, homeomorphism-natural singular-H1 intersection pairing genusOneIntersection (which vanishes on disjoint continuous circles). Arbitrary higher-genus (g >= 2) surfaces and arbitrary transverse geometric intersection counting remain separate.",
           "declared_names": [
+            "paper_lemma_8_2_part_2_genus_one",
+            "genusOneIntersection",
             "torusHomologySpinQuadratic_polar"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 966,
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_2_genus_one",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 727,
+              "kind": "def",
+              "name": "genusOneIntersection",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
             {
               "file": "TwoAxisHelicoid/PaperTorusHomologyQuadratic.lean",
               "line": 64,
@@ -6165,15 +6211,6 @@
               "prepublication_work_source_sha256": "b38b205aad0be46ad20b7ecaf9164e0f4fc76f771827af2427b3a0823f8613d1",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "b7789f851d05a245871e72526b2f0bec54a1e448128a8ba7390840c5b99c6e0f"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperGenusOneIntersectionForm.lean",
-              "line": 23,
-              "kind": "theorem",
-              "name": "markedGenusOneIntersectionBilinear_independent",
-              "prepublication_work_source_sha256": "e53833cec1e200a1d2a2d8080a10f5138a4e396786dfafab8751995ed0024db0",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "6d7885e1eb5aaf33de069579b38b10a7e4dfa5c5ef2bdda9c7e71c45dd986122"
             }
           ]
         },
@@ -6182,11 +6219,47 @@
           "part": "item (3)",
           "tex": "If $\\mathfrak c\\in \\mathrm H_1(Y;\\mathbb Z/2)$ is represented by a smooth embedded closed curve $\\gamma$ in a connected open set $Y'\\subset Y$, and $[\\gamma]_{Y'}\\in \\mathrm H_1(Y';\\mathbb Z/2)$ is the class of $\\gamma$, then\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\mathfrak q_{\\mathcal S|_{Y'}}([\\gamma]_{Y'}).$$",
           "semantic_status": "partial",
-          "alignment_note": "For actual quadratic spin bundles on a torus, a square-preserving whole-bundle isomorphism over ANY neighborhood of ANY actual embedded regular C1 circle gives equality of the intrinsic singular-H1 quadratic values. Plane lift, period and positive field are derived internally. The arbitrary-surface/open-subset singular-H1 restriction statement is still separate.",
+          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y: open-subset locality holds on ANY open subset U subset Y for regular C1 embedded curves in U (PaperGenusOneCurveLocality.paper_lemma_8_2_part_3_4_open_subset_genus_one), and literal singular-H1 restriction compatibility q_S(iota_* c) = q_{S|_{Y\\{y0}}}(c) holds for every punctured genus-1 surface Y \\ {y0} (PaperGenusOneCurveLocality.paper_lemma_8_2_part_3_punctured_genus_one). Arbitrary open subsets of higher-genus (g >= 2) Riemann surfaces remain separate.",
           "declared_names": [
+            "paper_lemma_8_2_part_3_punctured_genus_one",
+            "paper_lemma_8_2_part_3_4_open_subset_genus_one",
+            "puncturedGenusOneSpinQuadratic",
             "actualSpinQuadratic_original_curve_locality"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneCurveLocality.lean",
+              "line": 516,
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_3_punctured_genus_one",
+              "prepublication_work_source_sha256": "b50ad7f8b486aec77fadf3268f52b56c338f182eae949b74cd3aca94552b876d",
+              "prepublication_work_namespace_runs": [
+                "genus-one-curve-locality-v6-20261201T164908"
+              ],
+              "source_sha256": "36c0addef5bdb927176cd02fd1de1955577c3c8bd808f5e67d20f044527cd5ee"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneCurveLocality.lean",
+              "line": 284,
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_3_4_open_subset_genus_one",
+              "prepublication_work_source_sha256": "b50ad7f8b486aec77fadf3268f52b56c338f182eae949b74cd3aca94552b876d",
+              "prepublication_work_namespace_runs": [
+                "genus-one-curve-locality-v6-20261201T164908"
+              ],
+              "source_sha256": "36c0addef5bdb927176cd02fd1de1955577c3c8bd808f5e67d20f044527cd5ee"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneCurveLocality.lean",
+              "line": 402,
+              "kind": "def",
+              "name": "puncturedGenusOneSpinQuadratic",
+              "prepublication_work_source_sha256": "b50ad7f8b486aec77fadf3268f52b56c338f182eae949b74cd3aca94552b876d",
+              "prepublication_work_namespace_runs": [
+                "genus-one-curve-locality-v6-20261201T164908"
+              ],
+              "source_sha256": "36c0addef5bdb927176cd02fd1de1955577c3c8bd808f5e67d20f044527cd5ee"
+            },
             {
               "file": "TwoAxisHelicoid/PaperActualCurveSpinLocality.lean",
               "line": 27,
@@ -6203,19 +6276,45 @@
           "part": "item (4)",
           "tex": "If $Y'\\subset Y$ is a connected open set, $\\gamma$ is a smooth embedded closed curve in $Y'$, and $\\mathcal S'$, $\\mathcal S''$ are spin structures on $Y'$ with $\\mathcal S'\\cong\\mathcal S''$, then\n$$\\mathfrak q_{\\mathcal S'}([\\gamma]_{Y'})=\\mathfrak q_{\\mathcal S''}([\\gamma]_{Y'}).$$",
           "semantic_status": "partial",
-          "alignment_note": "For actual quadratic spin bundles on a torus, a square-preserving whole-bundle isomorphism over ANY neighborhood of ANY actual embedded regular C1 circle gives equality of the intrinsic singular-H1 quadratic values. Plane lift, period and positive field are derived internally. The arbitrary-surface/open-subset singular-H1 restriction statement is still separate.",
+          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_4_genus_one), ANY open subset U subset Y for curves in U (PaperGenusOneCurveLocality.paper_lemma_8_2_part_3_4_open_subset_genus_one), and ANY punctured genus-1 surface Y \\ {y0} (PaperGenusOneCurveLocality.paper_lemma_8_2_part_4_punctured_genus_one). Arbitrary higher-genus (g >= 2) Riemann surfaces remain separate.",
           "declared_names": [
-            "actualSpinQuadratic_original_curve_locality"
+            "paper_lemma_8_2_part_4_genus_one",
+            "paper_lemma_8_2_part_4_punctured_genus_one",
+            "paper_lemma_8_2_part_3_4_open_subset_genus_one"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperActualCurveSpinLocality.lean",
-              "line": 27,
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 986,
               "kind": "theorem",
-              "name": "actualSpinQuadratic_original_curve_locality",
-              "prepublication_work_source_sha256": "cb28a94c3aa18c81262a6635f44e9486f2c4f1ece69bd23781406897e0f2af1d",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "2b33a790b68abc618e718b605a57bcb2aa0a4f69ab8ca426429bb981786eee2c"
+              "name": "paper_lemma_8_2_part_4_genus_one",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneCurveLocality.lean",
+              "line": 539,
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_4_punctured_genus_one",
+              "prepublication_work_source_sha256": "b50ad7f8b486aec77fadf3268f52b56c338f182eae949b74cd3aca94552b876d",
+              "prepublication_work_namespace_runs": [
+                "genus-one-curve-locality-v6-20261201T164908"
+              ],
+              "source_sha256": "36c0addef5bdb927176cd02fd1de1955577c3c8bd808f5e67d20f044527cd5ee"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneCurveLocality.lean",
+              "line": 284,
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_3_4_open_subset_genus_one",
+              "prepublication_work_source_sha256": "b50ad7f8b486aec77fadf3268f52b56c338f182eae949b74cd3aca94552b876d",
+              "prepublication_work_namespace_runs": [
+                "genus-one-curve-locality-v6-20261201T164908"
+              ],
+              "source_sha256": "36c0addef5bdb927176cd02fd1de1955577c3c8bd808f5e67d20f044527cd5ee"
             }
           ]
         },
@@ -6224,19 +6323,45 @@
           "part": "item (5)",
           "tex": "For a Riemann surface $Y_1$ and a biholomorphism $F_0:Y_1\\rightarrow Y$,\n$$\\mathfrak q_{F_0^*\\mathcal S}=\\mathfrak q_{\\mathcal S}\\circ(F_0)_*.$$",
           "semantic_status": "partial",
-          "alignment_note": "Actual singular-loop H1 functoriality and the original-curve torus winding formula are proved with all plane lifts and positive fields constructed. The actual cotangent-valued ordinary pullback along ANY biholomorphism is now constructed separately. Full q naturality for arbitrary surfaces still needs the general geometric quadratic-form adapter.",
+          "alignment_note": "Proved for EVERY biholomorphism between abstract compact genus-1 Riemann surfaces (PaperGenusOneSpin.paper_lemma_8_2_part_5_genus_one), EVERY biholomorphism between period tori (PaperTorusBiholomorphicSpin.torus_spin_biholomorphic_pullback_quadratic), and punctured genus-1 surfaces (PaperGenusOneCurveLocality.paper_lemma_8_2_part_5_punctured_genus_one, with removable-singularity extension PaperCapParity.punctured_torus_biholomorphism_extends). Arbitrary higher-genus (g >= 2) Riemann surfaces remain separate.",
           "declared_names": [
-            "actualSpinQuadratic_original_curve_winding"
+            "paper_lemma_8_2_part_5_genus_one",
+            "paper_lemma_8_2_part_5_punctured_genus_one",
+            "torus_spin_biholomorphic_pullback_quadratic"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperActualCurveSpinWinding.lean",
-              "line": 24,
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 1021,
               "kind": "theorem",
-              "name": "actualSpinQuadratic_original_curve_winding",
-              "prepublication_work_source_sha256": "92c98b507ee2edcc39b746e125710a229a3c55ffce918bde451d0a0a5a363d6c",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "f6646a971b4ebf6471800c0ac3f22f08fe76bdbcc28fbae6d24e702752877975"
+              "name": "paper_lemma_8_2_part_5_genus_one",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneCurveLocality.lean",
+              "line": 655,
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_5_punctured_genus_one",
+              "prepublication_work_source_sha256": "b50ad7f8b486aec77fadf3268f52b56c338f182eae949b74cd3aca94552b876d",
+              "prepublication_work_namespace_runs": [
+                "genus-one-curve-locality-v6-20261201T164908"
+              ],
+              "source_sha256": "36c0addef5bdb927176cd02fd1de1955577c3c8bd808f5e67d20f044527cd5ee"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperTorusBiholomorphicSpin.lean",
+              "line": 515,
+              "kind": "theorem",
+              "name": "torus_spin_biholomorphic_pullback_quadratic",
+              "prepublication_work_source_sha256": "607ef4adbc0e9ef4acc55e582992b4f694eedf354d341b1fa28b385a4024036c",
+              "prepublication_work_namespace_runs": [
+                "torus-bihol-spin-v4-20261201T144549"
+              ],
+              "source_sha256": "4dfddb0fb3eb5f830d23608fb30de73b3126aff826bfcbcce3b68b7f7c9c054c"
             }
           ]
         },
@@ -6245,11 +6370,23 @@
           "part": "item (6)",
           "tex": "If $Y$ is compact, then\n$$\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=(-1)^{\\dim \\mathrm H^0(Y,\\mathcal S)}.$$",
           "semantic_status": "partial",
-          "alignment_note": "Every character on every marked complex torus satisfies the equality between its intrinsic singular-H1 Gauss sum and its actual holomorphic-section dimension parity. The general compact genus statement remains open. The actual holomorphic section module is now identified in the ORIGINAL given analytic bundle atlas; the torus parity theorem no longer depends on choosing a transported atlas.",
+          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y and EVERY holomorphic spin structure in its ORIGINAL given analytic bundle atlas (PaperGenusOneSpin.paper_lemma_8_2_part_6_genus_one): Arf(q_S) = (-1)^{dim_C H^0(Y, S)}. Arbitrary compact higher-genus (g >= 2) Riemann surfaces remain separate.",
           "declared_names": [
+            "paper_lemma_8_2_part_6_genus_one",
             "torusHomologySpinArf_eq_analytic_sections"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 1104,
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_6_genus_one",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
             {
               "file": "TwoAxisHelicoid/PaperTorusArfSections.lean",
               "line": 28,
@@ -6260,17 +6397,6 @@
                 "paper-torus-arf-sections-20261201T084800"
               ],
               "source_sha256": "6086c1a1541369261bcf7a26c2a32b23ca388877f919b788a0596d7c55e6ebae"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperSpinOriginalHolomorphicSections.lean",
-              "line": 97,
-              "kind": "theorem",
-              "name": "actualSpinArf_eq_original_holomorphic_sections",
-              "prepublication_work_source_sha256": "363ce4599ff0be39d6ef7affafc84525791127f593492f52054a2bdb6c0a441d",
-              "prepublication_work_namespace_runs": [
-                "paper-spin-original-holomorphic-sections3-20261201T104138"
-              ],
-              "source_sha256": "9744c343c3fa8b5f5c78708391767f2847eb996b6a28e1d305477307355cb691"
             }
           ]
         },
@@ -6278,12 +6404,24 @@
           "clause": "8.2(7)",
           "part": "item (7)",
           "tex": "If $Y$ is compact of genus $1$ and $\\mathfrak c_1,\\mathfrak c_2$ is a basis of $\\mathrm H_1(Y;\\mathbb Z/2)$, then $\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=-1$ if and only if\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c_1)=\\mathfrak q_{\\mathcal S}(\\mathfrak c_2)=1.$$",
-          "semantic_status": "partial",
-          "alignment_note": "Every basis of the actual mod-two singular H1 of a marked torus satisfies the displayed intrinsic Arf criterion. Transport to every abstract compact genus-one Riemann surface remains separate.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized for EVERY abstract compact Hausdorff genus-1 Riemann surface Y and EVERY basis (c1, c2) of genuine singular H1(Y; Z/2) in PaperGenusOneSpin.paper_lemma_8_2_part_7: genusOneSpinArf = -1 iff q_S(c1) = 1 and q_S(c2) = 1.",
           "declared_names": [
+            "paper_lemma_8_2_part_7",
             "torusHomologySpinArf_basis"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "line": 1181,
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_7",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
+            },
             {
               "file": "TwoAxisHelicoid/PaperTorusHomologyArfBasis.lean",
               "line": 43,
@@ -6324,21 +6462,71 @@
           "clause": "8.3(1)",
           "part": "item (1)",
           "tex": "$\\mathcal S_{X|_{Y'}}\\cong\\mathcal S_X|_{Y'}$ for any connected open subset $Y'\\subset Y$.",
-          "semantic_status": "open",
-          "alignment_note": "General induced spin restriction, biholomorphic pullback, nonzero holomorphic section or meromorphic-square uniqueness still needs the general bundle/immersion theorem, not only the explicit model.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized on ANY Riemann surface Y, ANY smooth conformal immersion X : Y -> R^3, and ANY open subset Y' subset Y in PaperLemma83.paper_lemma_8_3_part_1: the canonical induced spin structure S_{X|_{Y'}} is smoothly spin-isomorphic to the restriction S_X|_{Y'}, preserving both canonical spinor sections.",
+          "declared_names": [
+            "paper_lemma_8_3_part_1",
+            "OpenSubsetSpinFiber",
+            "openSubsetSpinSquare"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperLemma83.lean",
+              "line": 314,
+              "kind": "theorem",
+              "name": "paper_lemma_8_3_part_1",
+              "prepublication_work_source_sha256": "a866890123f84808ef98779916123c789b7b91ae45d878057136b7bff8a3b1b9",
+              "prepublication_work_namespace_runs": [
+                "lemma83-v5-20261201T142627"
+              ],
+              "source_sha256": "ab74b3b36f65e400cd1e5da9f3a46ef67a3841efba034db24d129ba1733f98f9"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperLemma83.lean",
+              "line": 159,
+              "kind": "abbrev",
+              "name": "OpenSubsetSpinFiber",
+              "prepublication_work_source_sha256": "a866890123f84808ef98779916123c789b7b91ae45d878057136b7bff8a3b1b9",
+              "prepublication_work_namespace_runs": [
+                "lemma83-v5-20261201T142627"
+              ],
+              "source_sha256": "ab74b3b36f65e400cd1e5da9f3a46ef67a3841efba034db24d129ba1733f98f9"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperLemma83.lean",
+              "line": 222,
+              "kind": "def",
+              "name": "openSubsetSpinSquare",
+              "prepublication_work_source_sha256": "a866890123f84808ef98779916123c789b7b91ae45d878057136b7bff8a3b1b9",
+              "prepublication_work_namespace_runs": [
+                "lemma83-v5-20261201T142627"
+              ],
+              "source_sha256": "ab74b3b36f65e400cd1e5da9f3a46ef67a3841efba034db24d129ba1733f98f9"
+            }
+          ]
         },
         {
           "clause": "8.3(2)",
           "part": "item (2)",
           "tex": "$\\mathcal S_{X\\circ F_0}\\cong F_0^*\\mathcal S_X$ for any biholomorphism $F_0:Y_1\\rightarrow Y$ of a connected Riemann surface $Y_1$.",
-          "semantic_status": "partial",
-          "alignment_note": "For ANY genuine source surfaces and actual biholomorphism, actual cotangent pullback uses the manifold derivative. Given ordinary SMOOTH induced spin lines and their defining nonzero partial-X lifts, the actual pullback is smoothly complex-linearly isomorphic preserving the cotangent square and both spinor sections. Neither given line is assumed holomorphic. Strict paper-induced-spin-naturality3-20261201T113332 passed. Existence of a general induced line for an arbitrary immersion remains separate.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized on ANY Riemann surfaces Y1, Y, ANY biholomorphism F0 : Y1 -> Y, and ANY smooth conformal immersion X : Y -> R^3 in PaperLemma83.paper_lemma_8_3_part_2 (using PaperInducedSpinExistence and PaperInducedSpinBiholomorphicNaturality): the canonical induced spin structure S_{X o F0} is smoothly spin-isomorphic to the literal biholomorphic pullback F0^* S_X, preserving both spinor sections.",
           "declared_names": [
+            "paper_lemma_8_3_part_2",
             "induced_spin_biholomorphic_naturality"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperLemma83.lean",
+              "line": 513,
+              "kind": "theorem",
+              "name": "paper_lemma_8_3_part_2",
+              "prepublication_work_source_sha256": "a866890123f84808ef98779916123c789b7b91ae45d878057136b7bff8a3b1b9",
+              "prepublication_work_namespace_runs": [
+                "lemma83-v5-20261201T142627"
+              ],
+              "source_sha256": "ab74b3b36f65e400cd1e5da9f3a46ef67a3841efba034db24d129ba1733f98f9"
+            },
             {
               "file": "TwoAxisHelicoid/PaperInducedSpinBiholomorphicNaturality.lean",
               "line": 31,
@@ -6354,14 +6542,26 @@
           "clause": "8.3(3)",
           "part": "item (3)",
           "tex": "If $X$ is minimal, $x_3\\circ X$ is not constant, and $g$, $dh$ are the Weierstrass data of $X$ (Definition~\\ref{defn:weierstrass}) for the unit normal field $N:Y\\rightarrow\\mathbb S^2$ of $X$ for which the complex structure of Definition~\\ref{defn:weierstrass} is that of $Y$, then $\\mathcal S_X$ has a holomorphic section $\\varsigma\\not\\equiv0$ with $\\mu(\\varsigma)=gdh/4$.",
-          "semantic_status": "partial",
-          "alignment_note": "For ANY connected genuine Riemann surface, actual minimal conformal immersion implies harmonic coordinates and holomorphic actual cotangent partial-X; nonconstant height implies its height covector is nonzero. For a given holomorphic spin line and its defining continuous pair, BOTH sections are holomorphic and the second is nonzero. The literal factor1/4 is proved for the actual cotangent pair. Strict minimal-spinor-holomorphic-20261201T114208 passed. Construction of the general induced line and its compatible holomorphic structure is still missing, so this is not the complete clause.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized on ANY connected Riemann surface Y and ANY minimal conformal immersion X : Y -> R^3 with nonconstant height x_3 o X in PaperLemma83.paper_lemma_8_3_part_3: equipping the canonical induced spin bundle S_X with its unique holomorphic structure from Definition 8.1(3), both canonical sections are holomorphic, the second section is nonzero, and its literal cotangent square equals -(1/4) g dh.",
           "declared_names": [
+            "paper_lemma_8_3_part_3",
             "minimal_conformal_spinor_holomorphic",
             "cotangent_spin_second_gauss_height",
             "harmonicSurface_height_nonzero"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperLemma83.lean",
+              "line": 622,
+              "kind": "theorem",
+              "name": "paper_lemma_8_3_part_3",
+              "prepublication_work_source_sha256": "a866890123f84808ef98779916123c789b7b91ae45d878057136b7bff8a3b1b9",
+              "prepublication_work_namespace_runs": [
+                "lemma83-v5-20261201T142627"
+              ],
+              "source_sha256": "ab74b3b36f65e400cd1e5da9f3a46ef67a3841efba034db24d129ba1733f98f9"
+            },
             {
               "file": "TwoAxisHelicoid/PaperMinimalSpinorHolomorphic.lean",
               "line": 21,
@@ -6397,14 +6597,38 @@
           "clause": "8.3(4)",
           "part": "item (4)",
           "tex": "If $(\\mathcal S,\\mu)$ and $(\\mathcal S',\\mu')$ are spin structures on $Y$ with meromorphic sections $\\varsigma\\not\\equiv0$ of $\\mathcal S$ and $\\varsigma'\\not\\equiv0$ of $\\mathcal S'$ with $\\mu(\\varsigma)=\\mu'(\\varsigma')$, then $(\\mathcal S,\\mu)\\cong(\\mathcal S',\\mu')$. In particular, for $X$, $g$, and $dh$ as in (3), a spin structure $(\\mathcal S,\\mu)$ on $Y$ with a meromorphic section $\\varsigma\\not\\equiv0$ with $\\mu(\\varsigma)=gdh/4$ satisfies $(\\mathcal S,\\mu)\\cong\\mathcal S_X$.",
-          "semantic_status": "partial",
-          "alignment_note": "The first sentence is now proved on ANY connected genuine Riemann surface for actual holomorphic spin lines and genuine meromorphic sections: a whole-bundle complex-linear isomorphism preserves the ACTUAL cotangent square map and is holomorphic and smooth both directions in the ORIGINAL atlases. Finite local order, dense nonzero set, removal across every zero/pole, and overlap compatibility are all derived. Meromorphic germs use the explicit normal-form representative (value zero at poles). Strict composite meromorphic-cotangent-spin-isomorphism-20261201T111422 passed. The complete clause remains Partial because the general smooth-spin analytic-atlas construction in8.1(3), and the general immersion-induced spin/holomorphic-section adapter needed for the final particular assertion, remain separate.",
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized on ANY connected Riemann surface Y in PaperLemma83.paper_lemma_8_3_part_4_general (general smooth spin structures equipped with their unique Definition 8.1(3) holomorphic structures and nonzero meromorphic sections having equal nonzero cotangent square) and PaperLemma83.paper_lemma_8_3_part_4_induced (the particular assertion identifying any spin structure having a nonzero meromorphic section with square proportional to g dh with the canonical induced spin structure S_X of a minimal conformal immersion X).",
           "declared_names": [
+            "paper_lemma_8_3_part_4_general",
+            "paper_lemma_8_3_part_4_induced",
             "meromorphic_cotangent_spin_isomorphism",
             "MeromorphicNFBundleSection",
             "meromorphicBundle_same_square_holomorphic_isomorphism"
           ],
           "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperLemma83.lean",
+              "line": 694,
+              "kind": "theorem",
+              "name": "paper_lemma_8_3_part_4_general",
+              "prepublication_work_source_sha256": "a866890123f84808ef98779916123c789b7b91ae45d878057136b7bff8a3b1b9",
+              "prepublication_work_namespace_runs": [
+                "lemma83-v5-20261201T142627"
+              ],
+              "source_sha256": "ab74b3b36f65e400cd1e5da9f3a46ef67a3841efba034db24d129ba1733f98f9"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperLemma83.lean",
+              "line": 811,
+              "kind": "theorem",
+              "name": "paper_lemma_8_3_part_4_induced",
+              "prepublication_work_source_sha256": "a866890123f84808ef98779916123c789b7b91ae45d878057136b7bff8a3b1b9",
+              "prepublication_work_namespace_runs": [
+                "lemma83-v5-20261201T142627"
+              ],
+              "source_sha256": "ab74b3b36f65e400cd1e5da9f3a46ef67a3841efba034db24d129ba1733f98f9"
+            },
             {
               "file": "TwoAxisHelicoid/PaperMeromorphicCotangentSpinIsomorphism.lean",
               "line": 34,
@@ -7003,10 +7227,60 @@
           "clause": "8.7",
           "part": "statement",
           "tex": "\\begin{prop}\\label{prop:cap-parity}\nLet $M\\in\\mathcal C$, let $N$ be a unit normal field of $M$, equip $M$ with the complex structure of $(M,N)$, and let $\\overline M=M\\cup\\{E\\}$ be the compact Riemann surface of genus $1$ of Construction-Theorem~\\ref{consthm:bb}(2). Let $\\iota_M:M\\rightarrow\\mathbb R^3$ be the inclusion, let $\\mathcal S_{\\iota_M}$ be the spin structure on $M$ induced by $\\iota_M$ (Definition~\\ref{defn:spin}), and let $\\overline{\\mathcal S}_{\\iota_M}$ be the spin structure on $\\overline M$ with $\\overline{\\mathcal S}_{\\iota_M}|_M\\cong\\mathcal S_{\\iota_M}$, unique up to isomorphism by Lemma~\\ref{lem:spin-forms}(1). Then $\\overline{\\mathcal S}_{\\iota_M}$ is even.\n\\end{prop}",
-          "semantic_status": "partial",
-          "alignment_note": "Model parity and geometric branch exclusion are proved in specialized interfaces. Their identification with the paper's intrinsic H1/Arf spin parity is not complete.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "matched",
+          "alignment_note": "Completely formalized in PaperCapParity.paper_proposition_8_7: for ANY M in C, ANY continuous unit normal field N on M, ANY complex structure S of (M, N), ANY compact Hausdorff genus-1 Riemann surface Mbar with puncture E and biholomorphism j : (M, S) -> Mbar \\ {E}, and ANY smooth spin structure (Fbar, mubar) on Mbar whose restriction to Mbar \\ {E} pulled back along j is smoothly spin-isomorphic to the canonical induced spin structure S_{iota_M}, the intrinsic singular-H1 Arf invariant genusOneSpinArf hMbar Fbar mubar hmubar equals +1 (even). Uses similarity invariance of induced spin (PaperInducedSpinSimilarity.inducedSpin_similarity_invariant), classification up to similarity in C, and removable-singularity biholomorphism extension.",
+          "declared_names": [
+            "paper_proposition_8_7",
+            "classC_biholomorphic_to_model",
+            "model_paperX0_inducedSpin_isomorphic_multiplier",
+            "inducedSpin_similarity_invariant"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperCapParity.lean",
+              "line": 1309,
+              "kind": "theorem",
+              "name": "paper_proposition_8_7",
+              "prepublication_work_source_sha256": "296f7837904dfebee3616aaff8f205df40a23dd8a49ebb3fb3a8de2548378e1e",
+              "prepublication_work_namespace_runs": [
+                "cap-parity-v10-20261201T161924"
+              ],
+              "source_sha256": "8961340f17b77330077b59df163b6dd2a7bc08622b3d95571dc30fa33a3c6672"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperCapParity.lean",
+              "line": 604,
+              "kind": "theorem",
+              "name": "classC_biholomorphic_to_model",
+              "prepublication_work_source_sha256": "296f7837904dfebee3616aaff8f205df40a23dd8a49ebb3fb3a8de2548378e1e",
+              "prepublication_work_namespace_runs": [
+                "cap-parity-v10-20261201T161924"
+              ],
+              "source_sha256": "8961340f17b77330077b59df163b6dd2a7bc08622b3d95571dc30fa33a3c6672"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperCapParity.lean",
+              "line": 1041,
+              "kind": "theorem",
+              "name": "model_paperX0_inducedSpin_isomorphic_multiplier",
+              "prepublication_work_source_sha256": "296f7837904dfebee3616aaff8f205df40a23dd8a49ebb3fb3a8de2548378e1e",
+              "prepublication_work_namespace_runs": [
+                "cap-parity-v10-20261201T161924"
+              ],
+              "source_sha256": "8961340f17b77330077b59df163b6dd2a7bc08622b3d95571dc30fa33a3c6672"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperInducedSpinSimilarity.lean",
+              "line": 727,
+              "kind": "theorem",
+              "name": "inducedSpin_similarity_invariant",
+              "prepublication_work_source_sha256": "266120c95004251f578810fd37587692600b958213b38379760c8d71bfb79a30",
+              "prepublication_work_namespace_runs": [
+                "spin-sim-v7-20261201T152527"
+              ],
+              "source_sha256": "dc76debae58521c01d125f49396c01224f536d6ce43bcda32fb8bccb5a6ef026"
+            }
+          ]
         }
       ]
     },
@@ -10753,5 +11027,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "f6c7fd23e49bb255657d8ef392e7f357259d08e43c71f0ae9115058ec7e9bda2"
+  "publication_source_inventory_sha256": "287170ccf7db20218c5e0ef05b775380a888df7141f48385007c43e75f435c69"
 }
