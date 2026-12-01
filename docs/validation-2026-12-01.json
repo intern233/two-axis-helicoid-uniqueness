@@ -1,0 +1,105 @@
+{
+  "commit": "f2833df1ab791a46f92677f6523ecb62fa776879",
+  "build_exit_code": 0,
+  "verifier_exit_code": 1,
+  "checks": [
+    {
+      "name": "LeanVersion",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:25:04.224529+00:00",
+      "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+    },
+    {
+      "name": "ContentAddressedBuild",
+      "status": "passed",
+      "exit_code": 0,
+      "finished_utc": "2026-12-01T12:25:39.277022+00:00"
+    },
+    {
+      "name": "StatementCheck",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:25:47.712814+00:00",
+      "log_sha256": "c3cf7686a282f450a9742888a75ddb9ab929fc912020cfa99f86bcef420791f8"
+    },
+    {
+      "name": "Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:26:41.700111+00:00",
+      "log_sha256": "3f461d007ea97461bfdb9480ef0df69e46942070f17e8407cc62ad0c3e83221a"
+    },
+    {
+      "name": "CheckPaperTheorems",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:26:53.208800+00:00",
+      "log_sha256": "36dcdf4b016b59259b9cd274730a2581f9c7c9295360df2f439d845d45052cff"
+    },
+    {
+      "name": "PaperAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:28:24.522897+00:00",
+      "log_sha256": "7310c63bb68d17a9afe7e9601bd8bdf708ae3d6209106e353f0070b28d83e417"
+    },
+    {
+      "name": "CheckFinalAlignment",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:28:38.774386+00:00",
+      "log_sha256": "ef77564284b56a88e61f985648c43ba7b43ed4a55d32dffe417a9d45bbd404a6"
+    },
+    {
+      "name": "AlignmentAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:30:06.876929+00:00",
+      "log_sha256": "f6beae4a2677444676f30b2acaf29dcc01d712d8c193641f9d0c9f8430c7f0dc"
+    },
+    {
+      "name": "AlignmentSupplementAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:31:36.791718+00:00",
+      "log_sha256": "97403d2686b878eef7c255083524feac94da5f5dfc00b1be0b429c30bf73d1e0"
+    },
+    {
+      "name": "AlignmentSupplement2Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:32:56.259724+00:00",
+      "log_sha256": "d8b771603d877f1a6b1249050074c1eafd35ba5ec610be8f1c0654a9933d547e"
+    },
+    {
+      "name": "AlignmentSupplement3Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:34:23.462415+00:00",
+      "log_sha256": "36bd1239f5c7c3e555af9645d6a2d1bdb58bbc60ca7b274f4ad2d97ac772f978"
+    },
+    {
+      "name": "AlignmentSupplement4Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-01T12:34:56.208674+00:00",
+      "log_sha256": "4806ca66375e11553500ddd0e234a5d518e6d653e378ded89abbc6f47b5fd974"
+    },
+    {
+      "name": "FinalPaperAcceptance",
+      "exit_code": 1,
+      "status": "incomplete",
+      "finished_utc": "2026-12-01T12:35:08.047811+00:00",
+      "log_sha256": "e5c5c62c9c2eea54ed151baa48596e5cbdab4648b7552af1317fefc6c9fa9b12"
+    }
+  ],
+  "scope": "Historical exact GitHub commit validation; later commits require their own verification. A successful kernel build and ownership audit does not close the broader final-paper Theorem1.2.",
+  "server_only": true,
+  "source_modules": 11928,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

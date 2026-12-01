@@ -34,7 +34,9 @@ Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathema
 
 原始弱位置渐近读法的结论还以 `original_annals_theorem_one_one : OriginalPositionalTheoremOneOne` 和 `placed_original_annals_theorem_one_one : PlacedPositionalJointTheoremOneOne` 独立验收。曲面定义本身的题设是正常假设；把关于所有这类曲面的未证明定理作为额外参数，是另一回事，完整性验收会拒绝后者。
 
-本轮对齐补充了第 3–6 节的精确几何命题，包括带字面常数的尾部角度估计、一般单端图判据、实际轴反射、Weierstrass 端阶数、高度与 Gauss 除子，以及整数对数微分公式和整数唯一性。一般余切丛自旋结果、环面特例与仍缺失的任意曲面命题分别记录。请查看中英文[形式化状态](docs/FORMALIZATION_STATUS.zh-CN.md)及[完整逐条对应表](docs/paper-alignment.json)，其中覆盖全部 92 个编号环境、228 个子项及上下文。这些数量不表示完成百分比。
+本轮对齐补充了第 3–7 节的精确几何命题，包括带字面常数的尾部角度估计、一般单端图判据、实际轴反射、Weierstrass 端阶数、高度与 Gauss 除子，以及整数对数微分公式和整数唯一性。一般余切丛自旋结果、环面特例与仍缺失的任意曲面命题分别记录。请查看中英文[形式化状态](docs/FORMALIZATION_STATUS.zh-CN.md)及[完整逐条对应表](docs/paper-alignment.json)，其中覆盖全部 92 个编号环境、228 个子项及上下文。这些数量不表示完成百分比。
+
+本轮还补齐了 7.2 的实际高度微分同胚、端部螺距、相位增量及切平面判据。一般构造定理 2.9(1) 已在没有端部或轴线前提下证明；(2)–(4) 仍未闭合。
 
 ## 复现编译与审计
 
@@ -63,7 +65,7 @@ lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
 
 公理审计按声明所属模块检查，覆盖私有声明和第三方命名空间，并检查清单中的全部导入模块，包括不产生声明的模块。仅允许 `propext`、`Classical.choice`、`Quot.sound`。`Audit.lean` 另外检查 617 个历史原稿见证声明。源码清单、类型检查与公理审计需要配合使用。
 
-独立根模块为 `TwoAxisHelicoid`、`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper`，以及 `source_inventory.json` 中列出的五个 `TwoAxisHelicoidFinalAlignment*` 入口。验证脚本执行全部七个模块归属审计，包含每个对齐入口。分开大型导入闭包是为了避免超出 Linux 内存映射上限。`LEAN_NUM_THREADS` 控制 Lean 运行时线程，并不表示 Lake 同时编译的模块数。保留 `lake-manifest.json` 即可，无需 `lake update`。
+独立根模块为 `TwoAxisHelicoid`、`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper`，以及 `source_inventory.json` 中列出的六个 `TwoAxisHelicoidFinalAlignment*` 入口。验证脚本执行全部八个模块归属审计，包含每个对齐入口。分开大型导入闭包是为了避免超出 Linux 内存映射上限。`LEAN_NUM_THREADS` 控制 Lean 运行时线程，并不表示 Lake 同时编译的模块数。保留 `lake-manifest.json` 即可，无需 `lake update`。
 
 ## 源码与验证记录
 
@@ -71,7 +73,7 @@ lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
 
 证明源码约 4.16 GiB，依赖和编译产物需要额外空间。未使用的历史草稿、工作日志、凭证及机器配置不收录；编译产物和缓存已被 Git 忽略。保留了发布树已有修复，包括 `SpinGeneratorCoreRetraction.lean` 的严格化简与 ring 证明。
 
-2026 年 12 月 1 日的审计通过了原始猜想精确验收及除定理 1.2 外的主要结论；更新后的模块归属公理审计通过了原有整稿与终稿入口。从 GitHub 新拉取的独立目录已完成全部 11,386 个基线模块的严格构建和修复重放，原始失败回执与成功复验分别保留。包含本轮新增对齐源码的最终公开提交仍须完成独立服务器验证，不能用基线成功代替最终提交的结果。
+[服务器验证记录](docs/validation-2026-12-01.json)针对 GitHub 提交 `f2833df1ab791a46f92677f6523ecb62fa776879`：全部 11,928 个模块严格构建通过，精确陈述检查及该提交全部七个归属公理审计通过。唯一未完成门禁是闭合定理 1.2 缺失，因此总验证器退出码仍为 1。构建使用独立生成并按源码、依赖、工具链及产物哈希校验的结果；初次冷构建失败与成功修复重放分别保留。后续新增源码需针对其实际提交另行验证，旧回执不能认证已修改文件。
 
 ## 发布信息
 

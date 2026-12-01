@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T11:58:04.963030+00:00",
+  "generated_utc": "2026-12-01T12:56:31.260497+00:00",
   "scope": "All 92 numbered environments in the immutable final manuscript; every top-level numbered item, shared context, and trailing conclusion is retained. Not a completeness percentage.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -2253,10 +2253,32 @@
           "clause": "2.9(1)",
           "part": "item (1)",
           "tex": "$M$ is not contained in any plane, so for any rotation $R$ of $\\mathbb R^3$ the coordinate $x_3$ is not constant on $R(M)$ and the Weierstrass data of $R(M)$ with the unit normal field $RN\\circ R^{-1}$ are defined (Definition~\\ref{defn:weierstrass}).",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "The raw-surface nonplanarity/height nonconstancy argument is being developed separately. It must not acquire an asymptotic premise.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "matched",
+          "alignment_note": "From the raw properly embedded minimal punctured torus and its given actual geometric unit normal: nonplanarity, height nonconstancy after every proper rotation, a constructed induced analytic atlas, and analytic height/meromorphic Gauss and logarithmic forms in every maximal chart. No end or axes premise. Parts (2)--(4) remain separate open obligations.",
+          "declared_names": [
+            "paper_construction_2_9_part_1",
+            "geometric_unit_normal_has_induced_atlas"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperGeneralWeierstrassSetup.lean",
+              "line": 49,
+              "kind": "theorem",
+              "name": "paper_construction_2_9_part_1",
+              "prepublication_work_source_sha256": "344a6a58e80a76185363ff94c27334084be15039983d9ba4a3930ab5dff4f6c6",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "19cf58c23b8d40c71c0a0133f21ee8f8393f508a614ffbfbb5440b83237e93f1"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricInducedAtlas.lean",
+              "line": 51,
+              "kind": "theorem",
+              "name": "geometric_unit_normal_has_induced_atlas",
+              "prepublication_work_source_sha256": "1fb901cd0638dcb23b487d9d67d38558305965a583c2e37715b5ac65a90c515e",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "04673c1a4e7ea3c5e083d8e693c3c7a16e26e2b469a7b051ecb790f482da47d0"
+            }
+          ]
         },
         {
           "clause": "2.9(2)",
@@ -4340,28 +4362,128 @@
           "clause": "6.2(1)",
           "part": "item (1)",
           "tex": "A surface $M\\in\\mathcal C$ in standard position and a unit normal field $N$ of $M$ with Weierstrass data $g$, $dh$, and $\\Omega=dg/g$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Keep this as explicit local notation, with existence derived previously; no newly assumed normal form.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "definition-matched",
+          "alignment_note": "Definition matched: original standard-position surface, given geometric unit normal, and its induced atlas. The actual height-plus-Hodge covector, stereographic Gauss and logarithmic derivative define the forms; the induced atlas and local coefficient identities are proved, not extra geometric inputs.",
+          "declared_names": [
+            "geometric_unit_normal_has_induced_atlas",
+            "paperChartHeight",
+            "paperChartGauss",
+            "paperChartOmega",
+            "paper_chart_coefficients_actual"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricInducedAtlas.lean",
+              "name": "geometric_unit_normal_has_induced_atlas",
+              "line": 51,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "1fb901cd0638dcb23b487d9d67d38558305965a583c2e37715b5ac65a90c515e",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "04673c1a4e7ea3c5e083d8e693c3c7a16e26e2b469a7b051ecb790f482da47d0"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualWeierstrassCoefficients.lean",
+              "name": "paperChartHeight",
+              "line": 12,
+              "kind": "def",
+              "prepublication_work_source_sha256": "8efc1402259a016440f240694b3776cbda195ae13904dceca99a6301e7053d37",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a8ebc47fa99d04fc9b52456c2ba9539c6b95dd6a9bc16aca5de613ea7ae41749"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualWeierstrassCoefficients.lean",
+              "name": "paperChartGauss",
+              "line": 15,
+              "kind": "def",
+              "prepublication_work_source_sha256": "8efc1402259a016440f240694b3776cbda195ae13904dceca99a6301e7053d37",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a8ebc47fa99d04fc9b52456c2ba9539c6b95dd6a9bc16aca5de613ea7ae41749"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualWeierstrassCoefficients.lean",
+              "name": "paperChartOmega",
+              "line": 18,
+              "kind": "def",
+              "prepublication_work_source_sha256": "8efc1402259a016440f240694b3776cbda195ae13904dceca99a6301e7053d37",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a8ebc47fa99d04fc9b52456c2ba9539c6b95dd6a9bc16aca5de613ea7ae41749"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualWeierstrassCoefficients.lean",
+              "name": "paper_chart_coefficients_actual",
+              "line": 21,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "8efc1402259a016440f240694b3776cbda195ae13904dceca99a6301e7053d37",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a8ebc47fa99d04fc9b52456c2ba9539c6b95dd6a9bc16aca5de613ea7ae41749"
+            }
+          ]
         },
         {
           "clause": "6.2(2)",
           "part": "item (2)",
           "tex": "The number $t>0$ and a biholomorphism $J:\\overline M\\rightarrow\\mathbb T_t$ as in Definition-Proposition~\\ref{defprop:rhombic}, by which we identify $\\overline M$ with $\\mathbb T_t$, so that $E=0$, $O=1$, $\\widehat R_L(z)=\\overline z$, $\\widehat R_Z(z)=-\\overline z$, $\\rho(z)=-z$, $L=\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}$, and $Z=\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Keep this as explicit local notation, with existence derived previously; no newly assumed normal form.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "definition-matched",
+          "alignment_note": "Notation from6.1: for the SAME original normal and induced atlas, the genuine puncture compactification and biholomorphic rhombic marking are constructed. The actual reflection identities imply E=0, O=1, composition=-id and the two full real/imaginary axis images. No chosen marking is assumed to exist without proof.",
+          "declared_names": [
+            "paper_standard_rhombic_marking_exists",
+            "paper_actual_marked_axes"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperStandardInducedMarking.lean",
+              "name": "paper_standard_rhombic_marking_exists",
+              "line": 38,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "4a50c759acee8d5b34ebfff9118660b811583df400a4f344e70bab60898ad6ca",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "db569a31bda0af16df975e5f92bc0eae20176654d87dee0f803ce8fbd3c073c9"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualMarkedAxes.lean",
+              "name": "paper_actual_marked_axes",
+              "line": 12,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "8e14a100fa544dcc88a674107c6f4d69cb7f1271af452b425be83a7ddb334361",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4582b5a86a755f2d5d6276fe1b5d4dcfbd13efec5202e8732a9ad0b6d60767ce"
+            }
+          ]
         },
         {
           "clause": "6.2:conclusion",
           "part": "unnumbered conclusion",
           "tex": "Functions and forms on $\\overline M$ are written as $\\Lambda_t$-periodic functions and forms of the coordinate $z\\in\\mathbb C$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Keep this as explicit local notation, with existence derived previously; no newly assumed normal form.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "definition-matched",
+          "alignment_note": "Coordinate convention on the actual lattice quotient: paperMarkedCover is defined by J inverse composed with the period-torus projection; its lattice periodicity and actual harmonic immersion are proved. The following6.3--6.7 statements identify the actual pulled-back forms, rather than unrelated scalar functions.",
+          "declared_names": [
+            "paperMarkedCover",
+            "paper_given_rhombic_cover_immersion"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperGivenRhombicCoordinates.lean",
+              "name": "paperMarkedCover",
+              "line": 14,
+              "kind": "def",
+              "prepublication_work_source_sha256": "6b24ed5ef29e564345a6d8040a96e1eedf3171f7c3bbbde28485441213b6fd7c",
+              "prepublication_work_namespace_runs": [
+                "paper-given-rhombic-coordinates2-20261201T111211"
+              ],
+              "source_sha256": "2b81a234723e7586d9be753dde1cc90e3c13363d604ffffca76eb81015d0dcc4"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGivenRhombicCoordinates.lean",
+              "name": "paper_given_rhombic_cover_immersion",
+              "line": 54,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "6b24ed5ef29e564345a6d8040a96e1eedf3171f7c3bbbde28485441213b6fd7c",
+              "prepublication_work_namespace_runs": [
+                "paper-given-rhombic-coordinates2-20261201T111211"
+              ],
+              "source_sha256": "2b81a234723e7586d9be753dde1cc90e3c13363d604ffffca76eb81015d0dcc4"
+            }
+          ]
         }
       ]
     },
@@ -5085,28 +5207,138 @@
           "clause": "6.9(1)",
           "part": "item (1)",
           "tex": "A surface $M\\in\\mathcal C$ in standard position with pitch $p$, a unit normal field $N$ of $M$, numbers $t>0$, $a\\in(0,1)$, and $c\\in\\mathbb R\\backslash\\{0\\}$, an integer $m$, and a biholomorphism $X=(X_1,X_2,X_3):\\mathbb T_t\\backslash\\{0\\}\\rightarrow M$, for the complex structure of $(M,N)$, satisfying (1)--(5) of Definition-Theorem~\\ref{defthm:normal-form}.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Local notation only; each package field must have been produced by Definition-Theorem 6.8.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "definition-matched",
+          "alignment_note": "Local normal-form notation, not a new existence premise for the main theorem.6.8 constructs one SAME normal/atlas/biholomorphism/height coefficient from the original standard-position surface. Subsequent original-geometric theorems quantify over every normal-form tuple satisfying the stated identities. The alternative existence proof chooses certified parameters and m=1 in an acyclic order.",
+          "declared_names": [
+            "HasFaithfulCertifiedNormalForm",
+            "standard_surface_faithful_normal_form",
+            "paper_geometric_normal_form_rigidity"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperFaithfulNormalForm.lean",
+              "name": "HasFaithfulCertifiedNormalForm",
+              "line": 18,
+              "kind": "def",
+              "prepublication_work_source_sha256": "ca1f82cdcb6b5af264668117d89d0c25ef630746f02683a924156761dfc5280f",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "19775e6da449f6581f90e7279a02ba6b7ee650ec42365b7f44f49e63b76c68e3"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperFaithfulNormalForm.lean",
+              "name": "standard_surface_faithful_normal_form",
+              "line": 75,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "ca1f82cdcb6b5af264668117d89d0c25ef630746f02683a924156761dfc5280f",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "19775e6da449f6581f90e7279a02ba6b7ee650ec42365b7f44f49e63b76c68e3"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricNormalFormRigidity.lean",
+              "name": "paper_geometric_normal_form_rigidity",
+              "line": 19,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "84ef828bc95a956a902eb0eaf266ccf2e48f2d0e033455823984eb0d197a5969",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a086d25e05e6e152de640a5b24e5daa5b54bb568730b5916f2a1249d4ec873e2"
+            }
+          ]
         },
         {
           "clause": "6.9(2)",
           "part": "item (2)",
           "tex": "The Weierstrass data $g$ and $dh$ of $(M,N)$ pulled back by $X$ to $\\mathbb T_t\\backslash\\{0\\}$ and written in the coordinate $z\\in\\mathbb C$, and $\\Omega=dg/g$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Local notation only; each package field must have been produced by Definition-Theorem 6.8.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "definition-matched",
+          "alignment_note": "Definitions are the actual stereographic Gauss and ambient height-plus-Hodge differential pulled back by the SAME biholomorphism. Their equality to the coordinate immersion coefficients is derived. Omega is the literal logarithmic derivative.",
+          "declared_names": [
+            "actual_height_hodge_coefficient",
+            "actual_gauss_eq_immersionComplexCoefficient",
+            "paperChartOmega",
+            "paper_geometric_normal_form_rigidity"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperActualHeightCoefficient.lean",
+              "name": "actual_height_hodge_coefficient",
+              "line": 25,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "33c0a7769323f1d6f8a33292f4215a7c154cd7d5eeb64fa54d15f21a535ef337",
+              "prepublication_work_namespace_runs": [
+                "paper-actual-height-coefficient2-20261201T101510"
+              ],
+              "source_sha256": "267598b52eb7bab5864d380f5e0f72dbd37a3d1335a76389c501fc9d370adb03"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualGaussCoefficient.lean",
+              "name": "actual_gauss_eq_immersionComplexCoefficient",
+              "line": 59,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "b419e10acb13dd7b77f39d7f5c47e7b638a815ce8f463bd0452c8ad709ae31bd",
+              "prepublication_work_namespace_runs": [
+                "paperactualgausscoefficient-20261201T101443"
+              ],
+              "source_sha256": "8561f15bf589180a9124ab54648912941039e006f59457ff4129c5f701a3caef"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualWeierstrassCoefficients.lean",
+              "name": "paperChartOmega",
+              "line": 18,
+              "kind": "def",
+              "prepublication_work_source_sha256": "8efc1402259a016440f240694b3776cbda195ae13904dceca99a6301e7053d37",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a8ebc47fa99d04fc9b52456c2ba9539c6b95dd6a9bc16aca5de613ea7ae41749"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricNormalFormRigidity.lean",
+              "name": "paper_geometric_normal_form_rigidity",
+              "line": 19,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "84ef828bc95a956a902eb0eaf266ccf2e48f2d0e033455823984eb0d197a5969",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a086d25e05e6e152de640a5b24e5daa5b54bb568730b5916f2a1249d4ec873e2"
+            }
+          ]
         },
         {
           "clause": "6.9(3)",
           "part": "item (3)",
           "tex": "The real number $\\alpha$ of Definition-Proposition~\\ref{defprop:end}(3) for $(M,N)$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Local notation only; each package field must have been produced by Definition-Theorem 6.8.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "definition-matched",
+          "alignment_note": "Alpha is characterized by actual Omega-i alpha dh having a holomorphic puncture germ.5.5 proves existence, uniqueness and nonzero value for the SAME original normal and every genuine holomorphic end chart.7.2 derives alpha=1/p; this is not supplied as an additional geometric hypothesis.",
+          "declared_names": [
+            "PaperEndWeierstrassPoles",
+            "paper_definition_proposition_5_5",
+            "paper_definition_proposition_7_2_part_5"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperEndWeierstrassPoles.lean",
+              "name": "PaperEndWeierstrassPoles",
+              "line": 16,
+              "kind": "def",
+              "prepublication_work_source_sha256": "6ee57825ad67d9e037dc4bdc0675b107cf2f542f6e0fcbc81d8d4f5ef0e3791c",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "e03dc077c1142576a65734cc704b03a1f47441349b0036b2a7f5f166f79fc507"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperEndWeierstrassPoles.lean",
+              "name": "paper_definition_proposition_5_5",
+              "line": 25,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "6ee57825ad67d9e037dc4bdc0675b107cf2f542f6e0fcbc81d8d4f5ef0e3791c",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "e03dc077c1142576a65734cc704b03a1f47441349b0036b2a7f5f166f79fc507"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperAxisPitchCoefficient.lean",
+              "name": "paper_definition_proposition_7_2_part_5",
+              "line": 13,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f51610de8523727c9ce6b1943dda7330542feec505017ffdae62676bc2ec443b",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "59951f95e8f1a0ed1a4b041de6fea094ce87f857ad26938eb268e281d57bfb87"
+            }
+          ]
         }
       ]
     },
@@ -5255,30 +5487,20 @@
           "clause": "7.2(1)",
           "part": "item (1)",
           "tex": "For $0<y<2t$, $iy\\notin\\Lambda_t$ and $X(iy)=(0,0,X_3(iy))$. Moreover $X(it)=O$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Add actual axis diffeomorphism, endpoint phase extension, pitch α=1/p and actual tangent-plane equivalence (5),(6).",
+          "semantic_status": "matched",
+          "alignment_note": "For every original geometric normal-form tuple, actual imaginary-axis points avoid the lattice and lie on the spatial vertical axis; the same centered immersion satisfies X(it)=0.",
           "declared_names": [
-            "integerAxisPhase_total_increment",
-            "thetaGauss_axis_normSq"
+            "paper_definition_proposition_7_2_parts_1_2"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/AxisWindingRestriction.lean",
-              "line": 23,
+              "file": "TwoAxisHelicoid/PaperAxisHeightDiffeomorphism.lean",
+              "name": "paper_definition_proposition_7_2_parts_1_2",
+              "line": 15,
               "kind": "theorem",
-              "name": "integerAxisPhase_total_increment",
-              "prepublication_work_source_sha256": "f942c350e144417a5fa82fa819758054440b3159989a9311974b9d7e7f9cfd59",
+              "prepublication_work_source_sha256": "592a19211426abe3a3fb4b1f0c79de640130aa42ad66c49887a6137fcdd740bd",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "8e55823c67c397e1dbf5f33d8ae5fafde0eac7b73f12c3f263a1aa7fbe4dfcc1"
-            },
-            {
-              "file": "TwoAxisHelicoid/GeometricAxisWinding.lean",
-              "line": 9,
-              "kind": "theorem",
-              "name": "thetaGauss_axis_normSq",
-              "prepublication_work_source_sha256": "97395f91e0d14925ab869279f1e0e1c127f904d2fe5b15b881e12f430cc20ea7",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "6b1f2beab2df8697300da2b0a5e86f880d644ce72a691115444fee967fac4323"
+              "source_sha256": "3a414973072311785e6894cb399ef8ee70662a45f23508762d22f53d77b35e45"
             }
           ]
         },
@@ -5286,30 +5508,20 @@
           "clause": "7.2(2)",
           "part": "item (2)",
           "tex": "The map $y\\rightarrow X_3(iy)$ is a $C^\\infty$ diffeomorphism of $(0,2t)$ onto $\\mathbb R$ with\n$$\n\\frac{d}{dy}X_3(iy)=c\\big(\\nu(t)-\\wp_t(iy)\\big)\\neq0.\n$$",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Add actual axis diffeomorphism, endpoint phase extension, pitch α=1/p and actual tangent-plane equivalence (5),(6).",
+          "semantic_status": "matched",
+          "alignment_note": "The ACTUAL height on (0,2t) has the literal nonzero derivative c(nu-wp), is onto and injective, and has a constructed C-infinity inverse with both inverse identities. Analyticity and inverse regularity are conclusions. Uses the independently closed m=1 result in an acyclic alternative proof order.",
           "declared_names": [
-            "integerAxisPhase_total_increment",
-            "thetaGauss_axis_normSq"
+            "paper_definition_proposition_7_2_parts_1_2"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/AxisWindingRestriction.lean",
-              "line": 23,
+              "file": "TwoAxisHelicoid/PaperAxisHeightDiffeomorphism.lean",
+              "name": "paper_definition_proposition_7_2_parts_1_2",
+              "line": 15,
               "kind": "theorem",
-              "name": "integerAxisPhase_total_increment",
-              "prepublication_work_source_sha256": "f942c350e144417a5fa82fa819758054440b3159989a9311974b9d7e7f9cfd59",
+              "prepublication_work_source_sha256": "592a19211426abe3a3fb4b1f0c79de640130aa42ad66c49887a6137fcdd740bd",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "8e55823c67c397e1dbf5f33d8ae5fafde0eac7b73f12c3f263a1aa7fbe4dfcc1"
-            },
-            {
-              "file": "TwoAxisHelicoid/GeometricAxisWinding.lean",
-              "line": 9,
-              "kind": "theorem",
-              "name": "thetaGauss_axis_normSq",
-              "prepublication_work_source_sha256": "97395f91e0d14925ab869279f1e0e1c127f904d2fe5b15b881e12f430cc20ea7",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "6b1f2beab2df8697300da2b0a5e86f880d644ce72a691115444fee967fac4323"
+              "source_sha256": "3a414973072311785e6894cb399ef8ee70662a45f23508762d22f53d77b35e45"
             }
           ]
         },
@@ -5317,30 +5529,20 @@
           "clause": "7.2(3)",
           "part": "item (3)",
           "tex": "$|g(iy)|=1$ for $0<y<2t$. Let $\\varphi:(0,2t)\\rightarrow\\mathbb R$ be continuous with $g(iy)=e^{i\\varphi(y)}$ (such $\\varphi$ exist, and any two differ by a constant in $2\\pi\\mathbb Z$), and let $\\delta(y)=\\varphi(y)-\\alpha X_3(iy)$. Then $\\delta$ is $C^\\infty$ and extends continuously to $[0,2t]$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Add actual axis diffeomorphism, endpoint phase extension, pitch α=1/p and actual tangent-plane equivalence (5),(6).",
+          "semantic_status": "matched",
+          "alignment_note": "For the same actual surface, normal, normal-form tuple and genuine holomorphic end, the coefficient alpha is defined by holomorphy of Omega-i alpha dh. Actual unit Gauss modulus, existence and uniqueness modulo2pi of its continuous arguments, and a C-infinity extension of every resulting relative phase to the whole real line are proved. No model substitution or assumed phase extension.",
           "declared_names": [
-            "integerAxisPhase_total_increment",
-            "thetaGauss_axis_normSq"
+            "paper_definition_proposition_7_2_parts_3_6"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/AxisWindingRestriction.lean",
-              "line": 23,
+              "file": "TwoAxisHelicoid/PaperAxisRelativePhase.lean",
+              "name": "paper_definition_proposition_7_2_parts_3_6",
+              "line": 15,
               "kind": "theorem",
-              "name": "integerAxisPhase_total_increment",
-              "prepublication_work_source_sha256": "f942c350e144417a5fa82fa819758054440b3159989a9311974b9d7e7f9cfd59",
+              "prepublication_work_source_sha256": "37ccb67da59894eec2aba984bb39544253563c86fd893adf66a5750b138509d4",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "8e55823c67c397e1dbf5f33d8ae5fafde0eac7b73f12c3f263a1aa7fbe4dfcc1"
-            },
-            {
-              "file": "TwoAxisHelicoid/GeometricAxisWinding.lean",
-              "line": 9,
-              "kind": "theorem",
-              "name": "thetaGauss_axis_normSq",
-              "prepublication_work_source_sha256": "97395f91e0d14925ab869279f1e0e1c127f904d2fe5b15b881e12f430cc20ea7",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "6b1f2beab2df8697300da2b0a5e86f880d644ce72a691115444fee967fac4323"
+              "source_sha256": "0655a496d820fb70058d897e52132cae3fedef9caf3284692d3a5448e9c878d0"
             }
           ]
         },
@@ -5348,30 +5550,20 @@
           "clause": "7.2(4)",
           "part": "item (4)",
           "tex": "$\\delta(t)-\\delta(0)=\\delta(2t)-\\delta(t)=\\pi(2m-1)$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Add actual axis diffeomorphism, endpoint phase extension, pitch α=1/p and actual tangent-plane equivalence (5),(6).",
+          "semantic_status": "matched",
+          "alignment_note": "For every continuous argument of the ACTUAL Gauss map, the same relative phase defined using the genuine end coefficient satisfies both exact half-interval increments pi(2m-1).",
           "declared_names": [
-            "integerAxisPhase_total_increment",
-            "thetaGauss_axis_normSq"
+            "paper_definition_proposition_7_2_parts_3_6"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/AxisWindingRestriction.lean",
-              "line": 23,
+              "file": "TwoAxisHelicoid/PaperAxisRelativePhase.lean",
+              "name": "paper_definition_proposition_7_2_parts_3_6",
+              "line": 15,
               "kind": "theorem",
-              "name": "integerAxisPhase_total_increment",
-              "prepublication_work_source_sha256": "f942c350e144417a5fa82fa819758054440b3159989a9311974b9d7e7f9cfd59",
+              "prepublication_work_source_sha256": "37ccb67da59894eec2aba984bb39544253563c86fd893adf66a5750b138509d4",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "8e55823c67c397e1dbf5f33d8ae5fafde0eac7b73f12c3f263a1aa7fbe4dfcc1"
-            },
-            {
-              "file": "TwoAxisHelicoid/GeometricAxisWinding.lean",
-              "line": 9,
-              "kind": "theorem",
-              "name": "thetaGauss_axis_normSq",
-              "prepublication_work_source_sha256": "97395f91e0d14925ab869279f1e0e1c127f904d2fe5b15b881e12f430cc20ea7",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "6b1f2beab2df8697300da2b0a5e86f880d644ce72a691115444fee967fac4323"
+              "source_sha256": "0655a496d820fb70058d897e52132cae3fedef9caf3284692d3a5448e9c878d0"
             }
           ]
         },
@@ -5379,30 +5571,20 @@
           "clause": "7.2(5)",
           "part": "item (5)",
           "tex": "$\\alpha=1/p$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Add actual axis diffeomorphism, endpoint phase extension, pitch α=1/p and actual tangent-plane equivalence (5),(6).",
+          "semantic_status": "matched",
+          "alignment_note": "For every genuine holomorphic end chart of the SAME standard-position surface and given actual unit normal, the coefficient defined by holomorphic Omega-i alpha dh equals1/p. The integer coefficient2(a-m)/c is independently connected to the same physical pitch by the actual immersion image and its positional asymptote.",
           "declared_names": [
-            "integerAxisPhase_total_increment",
-            "thetaGauss_axis_normSq"
+            "paper_definition_proposition_7_2_part_5"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/AxisWindingRestriction.lean",
-              "line": 23,
+              "file": "TwoAxisHelicoid/PaperAxisPitchCoefficient.lean",
+              "name": "paper_definition_proposition_7_2_part_5",
+              "line": 13,
               "kind": "theorem",
-              "name": "integerAxisPhase_total_increment",
-              "prepublication_work_source_sha256": "f942c350e144417a5fa82fa819758054440b3159989a9311974b9d7e7f9cfd59",
+              "prepublication_work_source_sha256": "f51610de8523727c9ce6b1943dda7330542feec505017ffdae62676bc2ec443b",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "8e55823c67c397e1dbf5f33d8ae5fafde0eac7b73f12c3f263a1aa7fbe4dfcc1"
-            },
-            {
-              "file": "TwoAxisHelicoid/GeometricAxisWinding.lean",
-              "line": 9,
-              "kind": "theorem",
-              "name": "thetaGauss_axis_normSq",
-              "prepublication_work_source_sha256": "97395f91e0d14925ab869279f1e0e1c127f904d2fe5b15b881e12f430cc20ea7",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "6b1f2beab2df8697300da2b0a5e86f880d644ce72a691115444fee967fac4323"
+              "source_sha256": "59951f95e8f1a0ed1a4b041de6fea094ce87f857ad26938eb268e281d57bfb87"
             }
           ]
         },
@@ -5410,30 +5592,20 @@
           "clause": "7.2(6)",
           "part": "item (6)",
           "tex": "For $y\\in(0,2t)$, $T_{X(iy)}M=T_{X(iy)}H_p$ if and only if $\\delta(y)-\\delta(t)\\in\\pi\\mathbb Z$.",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Add actual axis diffeomorphism, endpoint phase extension, pitch α=1/p and actual tangent-plane equivalence (5),(6).",
+          "semantic_status": "matched",
+          "alignment_note": "For each actual axis point, equality of the ranges of the Frechet derivatives of the original biholomorphic immersion and the SAME paper helicoid H_p is equivalent to delta(y)-delta(t) in piZ. The actual Gauss map, original height and end coefficient are retained; the H_p derivative is explicitly computed. The immersion is a genuine local parametrization of M, so these ranges are its spatial tangent planes.",
           "declared_names": [
-            "integerAxisPhase_total_increment",
-            "thetaGauss_axis_normSq"
+            "paper_definition_proposition_7_2_parts_3_6"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/AxisWindingRestriction.lean",
-              "line": 23,
+              "file": "TwoAxisHelicoid/PaperAxisRelativePhase.lean",
+              "name": "paper_definition_proposition_7_2_parts_3_6",
+              "line": 15,
               "kind": "theorem",
-              "name": "integerAxisPhase_total_increment",
-              "prepublication_work_source_sha256": "f942c350e144417a5fa82fa819758054440b3159989a9311974b9d7e7f9cfd59",
+              "prepublication_work_source_sha256": "37ccb67da59894eec2aba984bb39544253563c86fd893adf66a5750b138509d4",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "8e55823c67c397e1dbf5f33d8ae5fafde0eac7b73f12c3f263a1aa7fbe4dfcc1"
-            },
-            {
-              "file": "TwoAxisHelicoid/GeometricAxisWinding.lean",
-              "line": 9,
-              "kind": "theorem",
-              "name": "thetaGauss_axis_normSq",
-              "prepublication_work_source_sha256": "97395f91e0d14925ab869279f1e0e1c127f904d2fe5b15b881e12f430cc20ea7",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "6b1f2beab2df8697300da2b0a5e86f880d644ce72a691115444fee967fac4323"
+              "source_sha256": "0655a496d820fb70058d897e52132cae3fedef9caf3284692d3a5448e9c878d0"
             }
           ]
         }
@@ -5457,30 +5629,20 @@
           "clause": "7.3",
           "part": "statement",
           "tex": "\\begin{lem}[{cf.~\\cite[Theorem~2.5]{HW09}}]\\label{lem:intersection}\nLet $M\\in\\mathcal C$ be in standard position with pitch $p$. Then\n$$M\\cap H_p=Z\\cup L.$$\n\\end{lem}",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Statement must be exact equality M∩H=Z∪L for actual images, not a contact predicate lacking reverse inclusion.",
+          "semantic_status": "matched",
+          "alignment_note": "Exact equality for the same original standard-position subset and same pitch: M intersection H_p equals Z union L. The original surface is converted to the positional class, its actual curvature and C1 end are derived, and both set inclusions are proved.",
           "declared_names": [
-            "marked_rhombic_helicoid_intersection",
-            "RhombicHelicoidIntersectionPrinciple"
+            "paper_lemma_7_3"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/MarkedHelicoidIntersectionTheorem.lean",
-              "line": 19,
+              "file": "TwoAxisHelicoid/PaperStandardHelicoidIntersection.lean",
+              "line": 14,
               "kind": "theorem",
-              "name": "marked_rhombic_helicoid_intersection",
-              "prepublication_work_source_sha256": "7387039322078c6e5770187c2864ba8e8011d5c064960943bffef502e89fde9d",
+              "name": "paper_lemma_7_3",
+              "prepublication_work_source_sha256": "47b897dcac32ef675dbe8ea6471488a1df6206494fbe94d7603a97486c703ca3",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "c6a465d1931fd0e1647f26c4e49341a4e6318a9ac8a111837964f1f95705b488"
-            },
-            {
-              "file": "TwoAxisHelicoid/HoffmanWhiteWindingReduction.lean",
-              "line": 16,
-              "kind": "def",
-              "name": "RhombicHelicoidIntersectionPrinciple",
-              "prepublication_work_source_sha256": "5131cc0e4f3c6339981f0b98868545674b64069663ffdce90289f65536828cb3",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "30203f5bb35c4b9fa1ea1d059334fd8a110d97144780c23a50d1a01baf0354d3"
+              "source_sha256": "0d3ec166e347130612aa08e220f36a9241b11c359efe0049f3205348934a1529"
             }
           ]
         }
@@ -5503,20 +5665,22 @@
           "clause": "7.4",
           "part": "statement",
           "tex": "\\begin{prop}\\label{prop:m01}\nNotation and conditions as in Set-up~\\ref{setup:normal}. Then $m\\in\\{0,1\\}$.\n\\end{prop}",
-          "semantic_status": "not-independently-audited",
-          "alignment_note": "Connect normal form of actual geometric M to the closed contact theorem yielding m∈{0,1}.",
+          "semantic_status": "matched",
+          "alignment_note": "For any given original geometric normal-form tuple (actual M, N, induced atlas, biholomorphism, height and Gauss data), m=0 or m=1. Uses the independently proved stronger m=1 theorem in an acyclic alternative proof order; does not assume the branch or a geometric contact theorem.",
           "declared_names": [
-            "harmonic_integer_axis_parameter_by_equal_angle_contact"
+            "paper_proposition_7_4"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/VerticalAxisContactTransversality.lean",
-              "line": 63,
+              "file": "TwoAxisHelicoid/PaperIntegerZeroOrOne.lean",
+              "line": 10,
               "kind": "theorem",
-              "name": "harmonic_integer_axis_parameter_by_equal_angle_contact",
-              "prepublication_work_source_sha256": "a0b066033f8d660dbf15177e143ecbd24e89beb1c2bf9f9e1e69d0a587e7c02a",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "59c340961a06e62c98e60de1d610e6dc7fd43d9b78681acbc9209f30bfdce9c1"
+              "name": "paper_proposition_7_4",
+              "prepublication_work_source_sha256": "f42b19ab299921b8c7b302df01d268fea870124dce2e3636758218daea936834",
+              "prepublication_work_namespace_runs": [
+                "paper-integer-zero-or-one-20261201T120140"
+              ],
+              "source_sha256": "49392255c3cc4e2b3cf23bc85ab4acc3b2556bf3b10554391fac24015e147971"
             }
           ]
         }
@@ -5584,56 +5748,50 @@
           "clause": "8.1(2)",
           "part": "item (2)",
           "tex": "Let $(\\mathcal S,\\mu)$ be a spin structure on $Y$. For a Riemann surface $Y_1$ and a biholomorphism $F_0:Y_1\\rightarrow Y$, we denote by $F_0^*\\mathcal S$ the spin structure on $Y_1$ consisting of the pull-back bundle $F_0^*\\mathcal S$ and the map $(dF_0)^*\\circ\\mu$, where $(dF_0)^*:F_0^*\\mathbf K_Y\\rightarrow\\mathbf K_{Y_1}$ is the pull-back of $(1,0)$-forms.",
-          "semantic_status": "partial",
-          "alignment_note": "The actual ordinary pullback line and cotangent map along ANY biholomorphism are constructed; fiber homogeneity and surjectivity are proved. Full regularity is proved when the given line/square are holomorphic; ordinary smooth pullback lines/sections are also proved. The total cotangent-square map for an arbitrary merely smooth input spin line still needs its smooth regularity adapter. No torus restriction is imposed in these new results.",
+          "semantic_status": "matched",
+          "alignment_note": "For ANY genuine Riemann surfaces and biholomorphism, the literal ordinary pullback bundle with actual manifold-cotangent pullback of its square is proved to satisfy ALL four original spin requirements. The given line and square are only smooth; no holomorphic-line assumption is added. Compatibility of its real and complex scalar actions is derived from the same original bundle atlas. The resulting total cotangent map is smooth, fiber-preserving, surjective and quadratic.",
           "declared_names": [
-            "BiholomorphicSpinPullbackFiber",
-            "biholomorphicSpinPullbackSquare",
-            "biholomorphicSpinPullbackSquare_holomorphic",
-            "biholomorphicSpinPullback_total_smooth"
+            "paper_definition_8_1_part_2",
+            "surfaceSpinPullbackTotal",
+            "biholomorphicSpinPullbackSquare_smooth",
+            "biholomorphicCotangentPullback_holomorphic"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperBiholomorphicSpinPullback.lean",
-              "line": 46,
-              "kind": "abbrev",
-              "name": "BiholomorphicSpinPullbackFiber",
-              "prepublication_work_source_sha256": "acb969f0a247289584662a3ea6e6faebc4bf1920b384ee9351b33dbb53a84bb1",
-              "prepublication_work_namespace_runs": [
-                "paper-biholomorphic-spin-pullback5-20261201T111029"
-              ],
-              "source_sha256": "40601f187080a1e86d7c999f9017926ab4d10a951d806c60b32369cb2a562b87"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperBiholomorphicSpinPullback.lean",
-              "line": 54,
-              "kind": "def",
-              "name": "biholomorphicSpinPullbackSquare",
-              "prepublication_work_source_sha256": "acb969f0a247289584662a3ea6e6faebc4bf1920b384ee9351b33dbb53a84bb1",
-              "prepublication_work_namespace_runs": [
-                "paper-biholomorphic-spin-pullback5-20261201T111029"
-              ],
-              "source_sha256": "40601f187080a1e86d7c999f9017926ab4d10a951d806c60b32369cb2a562b87"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperBiholomorphicSpinPullbackRegularity.lean",
-              "line": 52,
+              "file": "TwoAxisHelicoid/PaperSpinPullbackPreservesSquare.lean",
+              "name": "paper_definition_8_1_part_2",
+              "line": 27,
               "kind": "theorem",
-              "name": "biholomorphicSpinPullbackSquare_holomorphic",
-              "prepublication_work_source_sha256": "41addacb18b791d4c05d4d10ffd945f44e28462a91647dfc0e3ba8c51f7fe835",
+              "prepublication_work_source_sha256": "8d69eb219e8dc76312bd40e3a99fc8ec1b67eb9d960806ef997e75979292c0b0",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "bdb995305f0dad237fc8cb56eb5a1e5adf712f35f4fc2709d3239dbb413fdc9d"
+              "source_sha256": "b9f8ae43eef6ce3300ee62f52c20ff274a82071ab4a764227c417c37b23c2a51"
             },
             {
-              "file": "TwoAxisHelicoid/PaperSmoothBiholomorphicSpinPullback.lean",
-              "line": 34,
+              "file": "TwoAxisHelicoid/PaperSpinPullbackPreservesSquare.lean",
+              "name": "surfaceSpinPullbackTotal",
+              "line": 22,
+              "kind": "def",
+              "prepublication_work_source_sha256": "8d69eb219e8dc76312bd40e3a99fc8ec1b67eb9d960806ef997e75979292c0b0",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "b9f8ae43eef6ce3300ee62f52c20ff274a82071ab4a764227c417c37b23c2a51"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperSmoothSpinSquarePullback.lean",
+              "name": "biholomorphicSpinPullbackSquare_smooth",
+              "line": 23,
               "kind": "theorem",
-              "name": "biholomorphicSpinPullback_total_smooth",
-              "prepublication_work_source_sha256": "f56a4b04d880a999bc074a6f61cd3eba93ea084daecc2fd750a56b0a8ecbad1f",
-              "prepublication_work_namespace_runs": [
-                "paper-smooth-biholomorphic-spin-pullback-20261201T112740"
-              ],
-              "source_sha256": "e2865e381487b32fab58d1eefaadf11819b544f4dbfc970e1d5827d8094cdc52"
+              "prepublication_work_source_sha256": "39285e30fe4263ae912cd70a641be1fb2cdc6fb5afb22fe2ee9fd1e446c85652",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "87fee0732e9ca7f63c311db646a96e03ec53d6592ed52cd94eac9427629e4dbe"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperCotangentBiholomorphicPullback.lean",
+              "name": "biholomorphicCotangentPullback_holomorphic",
+              "line": 40,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "eb9ddefaddbc379fe95a0a66a793a5edf22143f378eddd3e40985eee86a09626",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "ff3e2dec7a570d698da1eba5bf4e6a4fccde5b282aaf313a387ac0333cf4a0e9"
             }
           ]
         },
@@ -10595,5 +10753,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "9beba822ae88b74bb2e447def0bd8fe5f81ddf2d15d35061e05344dcc8141d42"
+  "publication_source_inventory_sha256": "f6c7fd23e49bb255657d8ef392e7f357259d08e43c71f0ae9115058ec7e9bda2"
 }
