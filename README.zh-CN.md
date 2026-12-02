@@ -71,7 +71,7 @@ lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
 
 证明源码约 4.16 GiB，依赖和编译产物需要额外空间。未使用的历史草稿、工作日志、凭证及机器配置不收录；编译产物和缓存已被 Git 忽略。保留了发布树已有修复，包括 `SpinGeneratorCoreRetraction.lean` 的严格化简与 ring 证明。
 
-[服务器验证记录](docs/validation-2026-12-01.json)完整记录了直至 GitHub 代码提交 `47894e036246d0dff59ad7813139673a9fafe883` 的精确提交验证：全部 11,990 个模块严格构建通过（`build_exit_code = 0`），全部 10 个模块归属公理审计（`Audit`、`PaperAudit`、`AlignmentAudit`..`AlignmentSupplement7Audit`）及全部精确类型检查（`StatementCheck`、`CheckPaperTheorems`、`CheckFinalAlignment`、`CheckFaithfulAlignment`、`CheckSection8Alignment`、`CheckSection8IntegerSpin`）均以仅含 `[propext, Classical.choice, Quot.sound]` 通过。唯一未完成门禁是 `FinalPaperAcceptance`（闭合 `Paper.theorem_1_2 : Paper.Theorem12` 缺失），因此总验证器退出码仍为 1。构建采用按源码、依赖、工具链与产物哈希校验的内容寻址产物，并保留此前提交（`f2833df1`、`7cf6962b`、`4d1a1e91`）的历史记录。后续任何代码改动仍需针对其新提交另行验证。
+[服务器验证记录](docs/validation-2026-12-01.json)完整记录了直至 GitHub 代码提交 `108bb2d003da2597b8abd538d492d2192c092d97` 的精确提交验证：全部 12,000 个模块严格构建通过（`build_exit_code = 0`），全部 10 个模块归属公理审计（`Audit`、`PaperAudit`、`AlignmentAudit`..`AlignmentSupplement7Audit`）及全部 8 个精确类型检查（`StatementCheck`、`CheckPaperTheorems`、`CheckFinalAlignment`、`CheckFaithfulAlignment`、`CheckSection8Alignment`、`CheckSection8IntegerSpin`、`CheckSection8GeneralSurface`、`CheckConstruction29AndBlowdown`）均以仅含 `[propext, Classical.choice, Quot.sound]` 通过。唯一未完成门禁是 `FinalPaperAcceptance`（闭合 `Paper.theorem_1_2 : Paper.Theorem12` 缺失），因此总验证器退出码仍为 1。构建采用按源码、依赖、工具链与产物哈希校验的内容寻址产物，并保留此前提交（`f2833df1`、`7cf6962b`、`4d1a1e91`、`47894e03`）的历史记录。后续任何代码改动仍需针对其新提交另行验证。
 
 ## 发布信息
 
