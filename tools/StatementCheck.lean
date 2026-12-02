@@ -50,10 +50,12 @@ run_cmd do
       `TwoAxisHelicoid.PaperReview.physical_statement,
       `TwoAxisHelicoid.PaperReview.embedded_representative,
       `TwoAxisHelicoid.PaperReview.spherical_fibers_on_same_cap] do
-    let some (.thmInfo info) := env.find? decl
+    let some cinfo := env.find? decl
       | throwError "STATEMENT_CHECK_MISSING: {decl}"
-    if info.isUnsafe then
+    if cinfo.isUnsafe then
       throwError "STATEMENT_CHECK_UNSAFE: {decl}"
+    let .thmInfo _ := cinfo
+      | throwError "STATEMENT_CHECK_NOT_THEOREM: {decl}"
     for ax in ← collectAxioms decl do
       unless allowed.contains ax do
         throwError "STATEMENT_CHECK_UNAPPROVED_AXIOM: {ax} in {decl}"

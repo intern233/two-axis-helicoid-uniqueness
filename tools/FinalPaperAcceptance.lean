@@ -33,10 +33,12 @@ run_cmd do
       `TwoAxisHelicoid.Paper.theorem_1_2_of_two_lines_asymptotic,
       `TwoAxisHelicoid.Paper.theorem_1_2_given_asymptotic_helicoids,
       `TwoAxisHelicoid.Paper.theorem_1_2_of_two_axis_parts_2_3] do
-    let some (.thmInfo info) := env.find? proof
+    let some cinfo := env.find? proof
       | throwError "FINAL_PAPER_CONTROL_MISSING: {proof}"
-    if info.isUnsafe then
+    if cinfo.isUnsafe then
       throwError "FINAL_PAPER_UNSAFE: negative control {proof} is unsafe"
+    let .thmInfo info := cinfo
+      | throwError "FINAL_PAPER_CONTROL_MISSING: {proof}"
     let accepted ← liftTermElabM do Meta.isDefEq info.type mainGoal
     if accepted then
       throwError "FINAL_PAPER_CONTROL_FAILED: conditional or narrower {proof} passed as Theorem 1.2"
@@ -58,23 +60,28 @@ run_cmd do
   let mut failed := false
   for (proof, goal) in checks do
     match env.find? proof with
-    | some (.thmInfo info) =>
-      if info.isUnsafe then
+    | some cinfo =>
+      if cinfo.isUnsafe then
         failed := true
         logError m!"FINAL_PAPER_UNSAFE: {proof} is unsafe"
-      -- A theorem with explicit OR implicit binders cannot have this exact
-      -- closed expression as its type.
-      else if info.type.consumeMData != mkConst goal then
+      else match cinfo with
+      | .thmInfo info =>
+        -- A theorem with explicit OR implicit binders cannot have this exact
+        -- closed expression as its type.
+        if info.type.consumeMData != mkConst goal then
+          failed := true
+          logError m!"FINAL_PAPER_WRONG_TYPE: {proof} : {info.type}; expected exactly {goal}"
+        else
+          let axioms ← collectAxioms proof
+          for ax in axioms do
+            unless allowed.contains ax do
+              failed := true
+              logError m!"FINAL_PAPER_UNAPPROVED_AXIOM: {ax} in {proof}"
+          logInfo m!"FINAL_PAPER_CLOSED_TYPE_CHECKED: {proof} : {goal}; axioms = {axioms}"
+      | _ =>
         failed := true
-        logError m!"FINAL_PAPER_WRONG_TYPE: {proof} : {info.type}; expected exactly {goal}"
-      else
-        let axioms ← collectAxioms proof
-        for ax in axioms do
-          unless allowed.contains ax do
-            failed := true
-            logError m!"FINAL_PAPER_UNAPPROVED_AXIOM: {ax} in {proof}"
-        logInfo m!"FINAL_PAPER_CLOSED_TYPE_CHECKED: {proof} : {goal}; axioms = {axioms}"
-    | _ =>
+        logError m!"FINAL_PAPER_INCOMPLETE: no closed theorem {proof} : {goal}"
+    | none =>
       failed := true
       logError m!"FINAL_PAPER_INCOMPLETE: no closed theorem {proof} : {goal}"
   if failed then
@@ -111,10 +118,12 @@ run_cmd do
   for (proof, goal) in #[
       (`TwoAxisHelicoid.Paper.paper_model_holomorphic_differential, ``expectedModelDifferential),
       (`TwoAxisHelicoid.Paper.paper_model_integral_formula, ``expectedModelIntegral)] do
-    let some (.thmInfo info) := env.find? proof
+    let some cinfo := env.find? proof
       | throwError "MODEL_FORMULA_INCOMPLETE: {proof}"
-    if info.isUnsafe then
+    if cinfo.isUnsafe then
       throwError "MODEL_FORMULA_UNSAFE: {proof}"
+    let .thmInfo info := cinfo
+      | throwError "MODEL_FORMULA_INCOMPLETE: {proof}"
     unless ← liftTermElabM (Meta.isDefEq info.type (mkConst goal)) do
       throwError "MODEL_FORMULA_WRONG_TYPE: {proof}; expected the full explicit formula"
     for ax in ← collectAxioms proof do
