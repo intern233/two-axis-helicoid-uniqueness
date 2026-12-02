@@ -652,6 +652,171 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "commit": "1bbcf74daf772b56ba2d1ad1c905b4a822c9e57f",
+      "build_exit_code": 0,
+      "verifier_exit_code": 1,
+      "final_source_integrity": "passed",
+      "checks": [
+        {
+          "name": "LeanVersion",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:20:27.911081+00:00",
+          "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+        },
+        {
+          "name": "ContentAddressedBuild",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:21:09.891025+00:00"
+        },
+        {
+          "name": "StatementCheck",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:21:19.807234+00:00",
+          "log_sha256": "a84a639f1fc0dad8949b188cd811ac301a3e0b7561959e53d2766230a5393bee"
+        },
+        {
+          "name": "Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:22:32.907037+00:00",
+          "log_sha256": "3f461d007ea97461bfdb9480ef0df69e46942070f17e8407cc62ad0c3e83221a"
+        },
+        {
+          "name": "CheckPaperTheorems",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:22:44.684931+00:00",
+          "log_sha256": "36dcdf4b016b59259b9cd274730a2581f9c7c9295360df2f439d845d45052cff"
+        },
+        {
+          "name": "PaperAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:24:30.928895+00:00",
+          "log_sha256": "7310c63bb68d17a9afe7e9601bd8bdf708ae3d6209106e353f0070b28d83e417"
+        },
+        {
+          "name": "CheckFinalAlignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:24:48.302062+00:00",
+          "log_sha256": "ef77564284b56a88e61f985648c43ba7b43ed4a55d32dffe417a9d45bbd404a6"
+        },
+        {
+          "name": "CheckFaithfulAlignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:25:00.061299+00:00",
+          "log_sha256": "e06159c75620b0ff6daf2d1588ed3e609f9e9af5d45874c1dae0780c68ffd7e8"
+        },
+        {
+          "name": "CheckSection8Alignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:25:07.871199+00:00",
+          "log_sha256": "57d4f8635d542ca6da0cc2ce54cd20c28a40d14ddbc0a6345fd61292f3e67d70"
+        },
+        {
+          "name": "CheckSection8IntegerSpin",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:25:21.814808+00:00",
+          "log_sha256": "e8f19bf00f294b5037e7d456fded1e0eda5efce45ff2604d1936dbc8d1dcc4cd"
+        },
+        {
+          "name": "CheckSection8GeneralSurface",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:25:34.844646+00:00",
+          "log_sha256": "d76aa8efc2006c7561a421bc8506c616063fd6dfbd84c96cd6851d9a9b859ac6"
+        },
+        {
+          "name": "CheckConstruction29AndBlowdown",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:25:44.681243+00:00",
+          "log_sha256": "1a505ac300c8f1ad8de3b889eb71e0eace64027db37f167ca362c317838fd87e"
+        },
+        {
+          "name": "AlignmentAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:27:19.439601+00:00",
+          "log_sha256": "f6f3be9a33ef4372f8a23ae11dc031654b59063eb43dbe892f496d59695ee21d"
+        },
+        {
+          "name": "AlignmentSupplementAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:28:52.307631+00:00",
+          "log_sha256": "82a68d4001a8968e63a08c42c61b449eb47bb294c99d7c3ad4fa16086a89d6d0"
+        },
+        {
+          "name": "AlignmentSupplement2Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:30:35.637789+00:00",
+          "log_sha256": "d763a7f8463907d57138cba448da455d7e14c8cd6829e7de947e0d91418690b0"
+        },
+        {
+          "name": "AlignmentSupplement3Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:32:01.011060+00:00",
+          "log_sha256": "ef62c9aee6b25f1c837c5703bf6a3d5234a019296e1cb1c92e7263905b243d63"
+        },
+        {
+          "name": "AlignmentSupplement4Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:33:50.714725+00:00",
+          "log_sha256": "4c9db2bef4ecb660c253b3ab131f6018cda180df68a97e2199a8f7e1ed5e73f3"
+        },
+        {
+          "name": "AlignmentSupplement5Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:35:27.580865+00:00",
+          "log_sha256": "9317b87971cc028a9dfcc645f54e395d119d82e82410f3f83c87e6d7c1127848"
+        },
+        {
+          "name": "AlignmentSupplement6Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:37:03.961530+00:00",
+          "log_sha256": "3de4f2632a1b356fa8f346d0b20f4718f4c867d076708853b57b79fc030463bf"
+        },
+        {
+          "name": "AlignmentSupplement7Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-02T09:38:37.017431+00:00",
+          "log_sha256": "b91d17babbdb087b15faa53e244c862718d28480de443a4d3d0cc2c2aab71eb6"
+        },
+        {
+          "name": "FinalPaperAcceptance",
+          "exit_code": 1,
+          "status": "incomplete",
+          "finished_utc": "2026-12-02T09:38:48.962482+00:00",
+          "log_sha256": "f23e41f7c0f032d5939c7c4bb0195732c1e36d6855aad49ff4f97b7cd78b4e04"
+        }
+      ],
+      "scope": "Exact GitHub commit validation. All 20 positive build, hardened rigid-universe exact-type (97 exact statements across 6 alignment checkers, zero type-unchecked extra declarations), programmatic StatementCheck, and 10 module-ownership axiom-audit gates passed with only [propext, Classical.choice, Quot.sound] and final_source_integrity = passed; FinalPaperAcceptance passed all 4 negative controls, all 11 closed main theorems, and both model-formula checks, returning incomplete (exit 1) solely for missing closed Paper.theorem_1_2 : Paper.Theorem12.",
+      "server_only": true,
+      "source_modules": 12002,
+      "source_inventory_sha256": "210851ecb2a8bc69f8ac8c4f050d34c477037d474bd66be1ee037a335939deec",
+      "audit_inventory_sha256": "0555efb175d93e2d7d3c580bc91225438f7b6d860a56b3e71def2b36c1644f46",
+      "lakefile_toml_sha256": "be49ed4edf52a8a13dc22409df71d6865bae29c5ada4fb5c234765393036e4fb",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }
