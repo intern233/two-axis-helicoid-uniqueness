@@ -29,7 +29,8 @@ TOOLCHAIN = "leanprover/lean4:v4.35.0"
 MATHLIB_REV = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 CHECKS = ["StatementCheck", "Audit", "CheckPaperTheorems", "PaperAudit",
           "CheckFinalAlignment", "CheckFaithfulAlignment", "CheckSection8Alignment",
-          "CheckSection8IntegerSpin", "FinalPaperAcceptance"]
+          "CheckSection8IntegerSpin", "CheckSection8GeneralSurface",
+          "CheckConstruction29AndBlowdown", "FinalPaperAcceptance"]
 MARKERS = {
     "Audit": "OWNED_AXIOM_AUDIT_PASSED",
     "CheckPaperTheorems": "PAPER_PROGRESS_CHECK_PASSED",
@@ -38,6 +39,8 @@ MARKERS = {
     "CheckFaithfulAlignment": "FAITHFUL_ALIGNMENT_TYPES_CHECKED",
     "CheckSection8Alignment": "SECTION8_ALIGNMENT_TYPES_CHECKED",
     "CheckSection8IntegerSpin": "SECTION8_INT_SPIN_TYPES_CHECKED",
+    "CheckSection8GeneralSurface": "SECTION8_GENERAL_SURFACE_TYPES_CHECKED",
+    "CheckConstruction29AndBlowdown": "CONSTRUCTION29_BLOWDOWN_TYPES_CHECKED",
     "FinalPaperAcceptance": "FINAL_PAPER_ACCEPTANCE_PASSED",
 }
 

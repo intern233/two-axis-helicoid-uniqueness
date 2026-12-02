@@ -2,8 +2,8 @@
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
-  "module_count": 11990,
-  "total_source_bytes": 4466606802,
+  "module_count": 12000,
+  "total_source_bytes": 4467111084,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -111462,8 +111462,8 @@
     },
     "TwoAxisHelicoidFinalAlignmentSupplement7.lean": {
       "module": "TwoAxisHelicoidFinalAlignmentSupplement7",
-      "bytes": 6361,
-      "sha256": "6cc01d3863fe9541c081b684e58d3ec19ca69cb544cf42d7addf50d1537feea6",
+      "bytes": 6826,
+      "sha256": "5873eebe04c8c9a9a4e8da29f72d33c5af63b61ee2ebc4daa3ee6d3bfd3322e9",
       "project_imports": [
         "TwoAxisHelicoid.PaperHeightEndComponents",
         "TwoAxisHelicoid.PaperLargeEndMultiGraphs",
@@ -111582,7 +111582,123 @@
         "TwoAxisHelicoid.PaperGenusOneSpin",
         "TwoAxisHelicoid.PaperInducedSpinSimilarity",
         "TwoAxisHelicoid.PaperGenusOneCurveLocality",
-        "TwoAxisHelicoid.PaperSection8SpinWeierstrass"
+        "TwoAxisHelicoid.PaperSection8SpinWeierstrass",
+        "TwoAxisHelicoid.PaperGeneralSurfaceSpinWinding",
+        "TwoAxisHelicoid.PaperOpenPlaneSpin",
+        "TwoAxisHelicoid.PaperGeneralSurfaceSpinTorsor",
+        "TwoAxisHelicoid.PaperSection8GeneralSurfaceSpin",
+        "TwoAxisHelicoid.PaperConstruction29Part4Bridge",
+        "TwoAxisHelicoid.PaperTwoAxisBlowdownStructure",
+        "TwoAxisHelicoid.PaperBlowdownLaminationLeaves",
+        "TwoAxisHelicoid.PaperOneSidedSlabBarrier",
+        "TwoAxisHelicoid.PaperTwoAxisFoliationRigidity"
+      ]
+    },
+    "TwoAxisHelicoid/CompactDoublePoleModel.lean": {
+      "module": "TwoAxisHelicoid.CompactDoublePoleModel",
+      "bytes": 2364,
+      "sha256": "36417a7de7c6edc2ce22f2b27bf830146d1f14855e44faa8708fa717be55a703",
+      "project_imports": [
+        "TwoAxisHelicoid.RawPublishedConformalPoleReduction",
+        "TwoAxisHelicoid.PlacedHelicoidFrame"
+      ]
+    },
+    "TwoAxisHelicoid/PaperBlowdownLaminationLeaves.lean": {
+      "module": "TwoAxisHelicoid.PaperBlowdownLaminationLeaves",
+      "bytes": 47044,
+      "sha256": "9751dd513d73568db1ecec6d94161dfe43f759722095a0e3c118bd067152385f",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperBlowdownCompatibleSheets",
+        "TwoAxisHelicoid.PaperConstruction29Part4Bridge",
+        "TwoAxisHelicoid.ContinuousMinimalNormalCurvature",
+        "TwoAxisHelicoid.PhysicalSheetGerms"
+      ]
+    },
+    "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean": {
+      "module": "TwoAxisHelicoid.PaperConstruction29Part4Bridge",
+      "bytes": 45356,
+      "sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEndTopology",
+        "TwoAxisHelicoid.PaperBlowdownSingularSet",
+        "TwoAxisHelicoid.PuncturedMinimalUnitNormal",
+        "TwoAxisHelicoid.FlatMinimalSurfacePlane",
+        "TwoAxisHelicoid.CompactDoublePoleModel",
+        "TwoAxisHelicoid.BernsteinBreinerConformalFilling",
+        "TwoAxisHelicoid.GeometricEndFromCapDifferentials",
+        "TwoAxisHelicoid.PuncturedCurveNoncompact",
+        "TwoAxisHelicoid.GeometricExteriorSimilarity",
+        "TwoAxisHelicoid.PhysicalEndPeripheralResidue",
+        "TwoAxisHelicoid.ZeroFluxHelicoidTube",
+        "TwoAxisHelicoid.PaperTubeEuclideanCoordinates",
+        "TwoAxisHelicoid.ExteriorHeightEscape"
+      ]
+    },
+    "TwoAxisHelicoid/PaperGeneralSurfaceSpinTorsor.lean": {
+      "module": "TwoAxisHelicoid.PaperGeneralSurfaceSpinTorsor",
+      "bytes": 55433,
+      "sha256": "6b3dbd4846791836f12c14fb47b2eb45f0dd4c36fb19b9bdf748a16c78de3166",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperGeneralSurfaceSpinWinding"
+      ]
+    },
+    "TwoAxisHelicoid/PaperGeneralSurfaceSpinWinding.lean": {
+      "module": "TwoAxisHelicoid.PaperGeneralSurfaceSpinWinding",
+      "bytes": 98792,
+      "sha256": "8b722b4dbb3b197d7466a766b25ac5f478ff1cd38f5a7e5787e4e15d9d2b3f08",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperGenusOneCurveLocality",
+        "TwoAxisHelicoid.PaperQuadraticLineRootCover",
+        "TwoAxisHelicoid.PaperTorusCurveQuadratic"
+      ]
+    },
+    "TwoAxisHelicoid/PaperOneSidedSlabBarrier.lean": {
+      "module": "TwoAxisHelicoid.PaperOneSidedSlabBarrier",
+      "bytes": 37512,
+      "sha256": "7b7881253061e50356d90488f855705767ad8caa56509add1858641d426f8ff0",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEndMultiGraphs",
+        "TwoAxisHelicoid.PaperCurvatureEscape"
+      ]
+    },
+    "TwoAxisHelicoid/PaperOpenPlaneSpin.lean": {
+      "module": "TwoAxisHelicoid.PaperOpenPlaneSpin",
+      "bytes": 21209,
+      "sha256": "dac2d2d86cdea51bce85eebaa7c12f81279f7427a25a413f025a43b38aba4fe2",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperGeneralSurfaceSpinWinding"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean": {
+      "module": "TwoAxisHelicoid.PaperSection8GeneralSurfaceSpin",
+      "bytes": 83848,
+      "sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperGeneralSurfaceSpinTorsor"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTwoAxisBlowdownStructure.lean": {
+      "module": "TwoAxisHelicoid.PaperTwoAxisBlowdownStructure",
+      "bytes": 58816,
+      "sha256": "8711e37ffd44f6a2120f6a9edf4a66b470f80846abdc446758230b716f5c2750",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAxisCompactification",
+        "TwoAxisHelicoid.PaperAxisComplementExactlyTwoDisks",
+        "TwoAxisHelicoid.PaperBlowdownCompatibleSheets",
+        "TwoAxisHelicoid.PaperEndTopology",
+        "TwoAxisHelicoid.PaperTwoLinesGeometry",
+        "TwoAxisHelicoid.HarmonicLocalMaximum",
+        "TwoAxisHelicoid.MinimalSurfaceCurvatureScale",
+        "TwoAxisHelicoid.CurvatureScaleDilation"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTwoAxisFoliationRigidity.lean": {
+      "module": "TwoAxisHelicoid.PaperTwoAxisFoliationRigidity",
+      "bytes": 53443,
+      "sha256": "c849c17ebe76ba35aebe8ebafe9c1f4b2db55e1fc02571b2c46a031e87198b47",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTwoAxisBlowdownStructure",
+        "TwoAxisHelicoid.PaperBlowdownLaminationLeaves"
       ]
     }
   },
@@ -111599,7 +111715,7 @@
     "TwoAxisHelicoidFinalAlignmentSupplement6",
     "TwoAxisHelicoidFinalAlignmentSupplement7"
   ],
-  "updated_utc": "2026-12-01T18:30:05.136268+00:00",
+  "updated_utc": "2026-12-02T05:13:39.939153+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",

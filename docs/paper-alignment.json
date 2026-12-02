@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T18:24:29.423318+00:00",
+  "generated_utc": "2026-12-02T05:12:44.090152+00:00",
   "scope": "All 92 numbered environments in the immutable final manuscript; every top-level numbered item, shared context, and trailing conclusion is retained. Not a completeness percentage.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -16,9 +16,9 @@
   },
   "verification_policy": "Semantic statuses are reviewed claims about the listed scope; successful compilation does not establish statement fidelity. source_sha256 identifies the PUBLIC file. prepublication_work_source_sha256 and prepublication_work_namespace_runs describe earlier, differently named sources and are not public-namespace compilation receipts. Final committed-release build and audit results are recorded separately. An empty isolated receipt list is neither a compilation failure nor a fresh validation claim.",
   "primary_open_obligations": [
-    "Theorem 1.2: from raw properly embedded minimal once-punctured-torus geometry with orthogonal lines to existence of a helicoidal asymptote.",
-    "Construction-Theorem 2.9(2)-(4): general conformal compactification, meromorphic end data, and Bernstein-Breiner helicoidal asymptote existence from raw properly embedded once-punctured-torus input.",
-    "Section 8 (higher-genus g >= 2 and general open-subset scope): Definition 8.1(1)-(3), 8.1(6), Lemma 8.2(1), 8.2(7), Lemma 8.3(1)-(4), Definition-Proposition 8.5(1)-(4), and Proposition 8.7 are completely matched on arbitrary Riemann surfaces / arbitrary compact genus-1 surfaces; Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) are proved on every abstract compact and punctured genus-1 Riemann surface (including universal winding-formula independence of lift and lifting field, Arf in {1,-1}, intrinsic removable-singularity biholomorphic naturality, curve locality on open subsets U subset Y of compact genus-1 surfaces, and arbitrary-dimension finite quadratic Gauss-sum algebra); the arbitrary-genus g >= 2 scope of Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) and arbitrary connected open subsets Y' subset Y beyond punctured genus-1 surfaces in Lemma 8.2(3)-(4) remain partial."
+    "Theorem 1.2: from raw properly embedded minimal once-punctured-torus geometry with orthogonal lines to existence of a helicoidal asymptote. PaperConstruction29Part4Bridge.theorem_1_2_of_two_axis_parts_2_3 reduces Theorem12 to Construction29Parts23Model via the unconditional 2.9(2)+(3) => 2.9(4) bridge, and PaperTwoAxisBlowdownStructure, PaperBlowdownLaminationLeaves, PaperOneSidedSlabBarrier, and PaperTwoAxisFoliationRigidity establish unconditional blowdown half-turn symmetry, automatic helicoid-axis identification (Z = x1Axis or Z = x3Axis), raw regular lamination atlas with local C2 minimal graph charts, Colding-Minicozzi IV one-sided half-space multigraph tilt/slab barriers, and complete punctured-plane foliation rigidity (S = x3Axis or S = x1Axis automatically); deriving the global foliation and conformal compactification/meromorphic end data (Construction-Theorem 2.9(2)-(3)) from raw PaperSurface remains open.",
+    "Construction-Theorem 2.9(2)-(3) (open) and 2.9(4) (partial): PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 unconditionally proves the implication 2.9(2)+(3) => 2.9(4) (existence of a C0-asymptotic helicoid, with zero peripheral flux proved internally) for EVERY raw PaperSurface without straight-line, symmetry, or flux assumptions; deriving conformal compactification (2.9(2)) and meromorphic end data (2.9(3)) from raw properly embedded once-punctured-torus input remains open.",
+    "Section 8 (higher-genus g >= 2 homology-level theory): Definition 8.1(1)-(3), 8.1(6), Lemma 8.2(1), 8.2(7), Lemma 8.3(1)-(4), Definition-Proposition 8.5(1)-(4), and Proposition 8.7 are completely matched on arbitrary Riemann surfaces / arbitrary compact genus-1 surfaces. On ARBITRARY Riemann surfaces Y of ANY genus, PaperGeneralSurfaceSpinWinding proves the universal curve-level winding formula (8.1(4)), restriction (8.2(3)), isomorphism invariance (8.2(4)), and biholomorphic naturality (8.2(5)), while PaperGeneralSurfaceSpinTorsor proves the canonical H1(Y, Z/2) spin-torsor formula q_{E2}(u) = q_{E1}(u) + delta(E1, E2)([u]). Homology-level intrinsic spin quadratic forms and 8.1(4)-(5), 8.2(2)-(6) are proved on EVERY abstract compact genus-1 surface Y, EVERY open subset U subset Y of a compact genus-1 surface (PaperSection8GeneralSurfaceSpin), and EVERY open planar domain U subset C (PaperOpenPlaneSpin). Only the homology-level mod-2 quadratic refinement / intersection-form / Arf / Atiyah spin-parity theory for higher-genus (g >= 2) Riemann surfaces (and non-curve homology-level biholomorphisms between arbitrary open subsets of genus-1 surfaces) remains partial."
   ],
   "statements": [
     {
@@ -112,12 +112,17 @@
           "part": "statement",
           "tex": "\\begin{thm}\\label{thm:two-lines}\nLet $M_1,M_2\\subset\\mathbb R^3$ be connected, properly embedded minimal surfaces of genus $1$ with one end, that is, each $M_j$ is homeomorphic to a torus with one point removed. Assume that each $M_j$ contains two straight lines with orthogonal directions. Then $M_1$ and $M_2$ are similar: there exist a real number $\\lambda>0$ and a Euclidean isometry $U$ of $\\mathbb R^3$, orientation preserving or reversing, with\n$$M_2=\\lambda U(M_1).$$\n\\end{thm}",
           "semantic_status": "open",
-          "alignment_note": "The target definition has the correct broad geometric premises. Both named proofs still take an unproved asymptotic/BB argument. No closed proof of Theorem12 has been supplied by this audit.",
+          "alignment_note": "The target definition has the correct broad geometric premises. PaperConstruction29Part4Bridge.theorem_1_2_of_two_axis_parts_2_3 reduces Theorem12 to Construction29Parts23Model via the unconditional 2.9(2)+(3) => 2.9(4) bridge, and PaperTwoAxisBlowdownStructure, PaperBlowdownLaminationLeaves, PaperOneSidedSlabBarrier, and PaperTwoAxisFoliationRigidity establish unconditional blowdown half-turn symmetry, automatic helicoid-axis identification (Z = x1Axis or x3Axis), raw regular lamination atlas, CM IV one-sided multigraph tilt/slab barriers, and complete punctured-plane foliation rigidity (S = x3Axis or x1Axis). No closed proof of Theorem12 from raw geometry has been supplied by this audit.",
           "declared_names": [
             "Theorem12",
             "TwoLinesAsymptoticHelicoid",
             "theorem_1_2_of_two_lines_asymptotic",
-            "theorem_1_2_of_bernstein_breiner"
+            "theorem_1_2_of_bernstein_breiner",
+            "theorem_1_2_of_two_axis_parts_2_3",
+            "paper_two_axis_blowdown_symmetry",
+            "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3",
+            "paper_one_sided_end_multigraph_alignment",
+            "two_axis_horizontal_foliation_complete_rigidity"
           ],
           "source_references": [
             {
@@ -155,6 +160,51 @@
               "prepublication_work_source_sha256": "8b2df54fd0340ebd89f91e5529488f487ccef9b22abba33fa355fc3854b9e722",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "e6f448c7232b73424ce92342a9cc592538abb23ec20216be797214238f8d4be6"
+            },
+            {
+              "name": "theorem_1_2_of_two_axis_parts_2_3",
+              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
+              "line": 764,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
+            },
+            {
+              "name": "paper_two_axis_blowdown_symmetry",
+              "file": "TwoAxisHelicoid/PaperTwoAxisBlowdownStructure.lean",
+              "line": 376,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "9deece03145d9f923722dc5ad3e70a63d50a00d857c3becc0bd15679b7aac5fd",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "8711e37ffd44f6a2120f6a9edf4a66b470f80846abdc446758230b716f5c2750"
+            },
+            {
+              "name": "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3",
+              "file": "TwoAxisHelicoid/PaperTwoAxisBlowdownStructure.lean",
+              "line": 616,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "9deece03145d9f923722dc5ad3e70a63d50a00d857c3becc0bd15679b7aac5fd",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "8711e37ffd44f6a2120f6a9edf4a66b470f80846abdc446758230b716f5c2750"
+            },
+            {
+              "name": "paper_one_sided_end_multigraph_alignment",
+              "file": "TwoAxisHelicoid/PaperOneSidedSlabBarrier.lean",
+              "line": 574,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "a86b8c0d5188f04d1740a4c384f1f42af8136e18d52efe2b740379c6f5149999",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7b7881253061e50356d90488f855705767ad8caa56509add1858641d426f8ff0"
+            },
+            {
+              "name": "two_axis_horizontal_foliation_complete_rigidity",
+              "file": "TwoAxisHelicoid/PaperTwoAxisFoliationRigidity.lean",
+              "line": 764,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f98db599ed73fb4819c2518be5553e60347126b7bafb7b5da76fd6674226f645",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "c849c17ebe76ba35aebe8ebafe9c1f4b2db55e1fc02571b2c46a031e87198b47"
             }
           ]
         }
@@ -2263,10 +2313,14 @@
           "part": "item (2)",
           "tex": "With the complex structure of $(M,N)$, the surface $M$ is biholomorphic to $\\overline M\\backslash\\{E\\}$ for a compact Riemann surface $\\overline M$ of genus $1$ and a point $E\\in\\overline M$, and we identify $M$ with $\\overline M\\backslash\\{E\\}$.",
           "semantic_status": "open",
-          "alignment_note": "General properly embedded once-punctured-torus input has not been independently formalized into conformal compactification, the meromorphic end data, or helicoid existence. Existing C1/asymptotic subclasses do not close this clause.",
+          "alignment_note": "General conformal compactification from raw properly embedded once-punctured-torus input remains open. Unconditional raw-surface foundations proved in this audit include BlowdownRegularAtlas with local C2 minimal graph charts and path-connected leaves (PaperBlowdownLaminationLeaves.paper_raw_blowdown_regular_atlas), CM IV one-sided half-space multigraph tilt and slab barriers (PaperOneSidedSlabBarrier.paper_one_sided_end_multigraph_alignment), and the strict coordinate harmonic maximum principle (PaperTwoAxisBlowdownStructure.paper_coordinate_no_local_max), together with the formal Construction29Parts23Model interface.",
           "declared_names": [
             "BernsteinBreinerAsymptoticHelicoid",
-            "TwoLinesAsymptoticHelicoid"
+            "TwoLinesAsymptoticHelicoid",
+            "Construction29Parts23Model",
+            "paper_raw_blowdown_regular_atlas",
+            "paper_one_sided_end_multigraph_alignment",
+            "paper_coordinate_no_local_max"
           ],
           "source_references": [
             {
@@ -2286,6 +2340,42 @@
               "prepublication_work_source_sha256": "954395252f375d762f7245f6a3b735520962d80b9762ce77e47fd0c0aeb8da66",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "0541ff92e4ac51b1ffd0683929d8529a6c7f3d2edfa9e96ebb5556e00ad66a1e"
+            },
+            {
+              "name": "Construction29Parts23Model",
+              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
+              "line": 387,
+              "kind": "structure",
+              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
+            },
+            {
+              "name": "paper_raw_blowdown_regular_atlas",
+              "file": "TwoAxisHelicoid/PaperBlowdownLaminationLeaves.lean",
+              "line": 67,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "4da08d4aaab2cc694b5b59de9d5d29b39fa9e8b86e1c5b751a082ad76ec2ee08",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9751dd513d73568db1ecec6d94161dfe43f759722095a0e3c118bd067152385f"
+            },
+            {
+              "name": "paper_one_sided_end_multigraph_alignment",
+              "file": "TwoAxisHelicoid/PaperOneSidedSlabBarrier.lean",
+              "line": 574,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "a86b8c0d5188f04d1740a4c384f1f42af8136e18d52efe2b740379c6f5149999",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7b7881253061e50356d90488f855705767ad8caa56509add1858641d426f8ff0"
+            },
+            {
+              "name": "paper_coordinate_no_local_max",
+              "file": "TwoAxisHelicoid/PaperTwoAxisBlowdownStructure.lean",
+              "line": 907,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "9deece03145d9f923722dc5ad3e70a63d50a00d857c3becc0bd15679b7aac5fd",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "8711e37ffd44f6a2120f6a9edf4a66b470f80846abdc446758230b716f5c2750"
             }
           ]
         },
@@ -2294,10 +2384,14 @@
           "part": "item (3)",
           "tex": "There exist a rotation $U$ of $\\mathbb R^3$ and a real number $\\alpha'$ such that the $1$-forms $U^*dh'$ and $U^*\\Omega'$ on $M$ extend to meromorphic $1$-forms on $\\overline M$, each with a pole of order exactly $2$ at $E$, and $U^*\\Omega'-i\\alpha'U^*dh'$ is holomorphic at $E$, where $g'$, $dh'$ are the Weierstrass data of $M'=U(M)$ with the unit normal field $N'=UN\\circ U^{-1}$, and $\\Omega'=dg'/g'$.",
           "semantic_status": "open",
-          "alignment_note": "General properly embedded once-punctured-torus input has not been independently formalized into conformal compactification, the meromorphic end data, or helicoid existence. Existing C1/asymptotic subclasses do not close this clause.",
+          "alignment_note": "Derivation of the meromorphic Weierstrass end data (double pole of dh and logarithmic remainder of Omega) from raw properly embedded once-punctured-torus input remains open. Unconditional two-axis blowdown structure proved in this audit includes half-turn leaf/tangent equivariance, discrete constant-normal classification (two_axis_blowdown_constant_normal_discrete), and complete punctured-plane foliation rigidity (two_axis_horizontal_foliation_complete_rigidity / two_axis_x1_foliation_complete_rigidity).",
           "declared_names": [
             "BernsteinBreinerAsymptoticHelicoid",
-            "TwoLinesAsymptoticHelicoid"
+            "TwoLinesAsymptoticHelicoid",
+            "Construction29Parts23Model",
+            "paper_raw_blowdown_regular_atlas",
+            "two_axis_blowdown_constant_normal_discrete",
+            "two_axis_horizontal_foliation_complete_rigidity"
           ],
           "source_references": [
             {
@@ -2317,6 +2411,42 @@
               "prepublication_work_source_sha256": "954395252f375d762f7245f6a3b735520962d80b9762ce77e47fd0c0aeb8da66",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "0541ff92e4ac51b1ffd0683929d8529a6c7f3d2edfa9e96ebb5556e00ad66a1e"
+            },
+            {
+              "name": "Construction29Parts23Model",
+              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
+              "line": 387,
+              "kind": "structure",
+              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
+            },
+            {
+              "name": "paper_raw_blowdown_regular_atlas",
+              "file": "TwoAxisHelicoid/PaperBlowdownLaminationLeaves.lean",
+              "line": 67,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "4da08d4aaab2cc694b5b59de9d5d29b39fa9e8b86e1c5b751a082ad76ec2ee08",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9751dd513d73568db1ecec6d94161dfe43f759722095a0e3c118bd067152385f"
+            },
+            {
+              "name": "two_axis_blowdown_constant_normal_discrete",
+              "file": "TwoAxisHelicoid/PaperTwoAxisFoliationRigidity.lean",
+              "line": 218,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f98db599ed73fb4819c2518be5553e60347126b7bafb7b5da76fd6674226f645",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "c849c17ebe76ba35aebe8ebafe9c1f4b2db55e1fc02571b2c46a031e87198b47"
+            },
+            {
+              "name": "two_axis_horizontal_foliation_complete_rigidity",
+              "file": "TwoAxisHelicoid/PaperTwoAxisFoliationRigidity.lean",
+              "line": 764,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f98db599ed73fb4819c2518be5553e60347126b7bafb7b5da76fd6674226f645",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "c849c17ebe76ba35aebe8ebafe9c1f4b2db55e1fc02571b2c46a031e87198b47"
             }
           ]
         },
@@ -2324,11 +2454,16 @@
           "clause": "2.9(4)",
           "part": "item (4)",
           "tex": "There exists a helicoid $\\widehat H$ with $\\operatorname{dist}(x,\\widehat H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$.",
-          "semantic_status": "open",
-          "alignment_note": "General properly embedded once-punctured-torus input has not been independently formalized into conformal compactification, the meromorphic end data, or helicoid existence. Existing C1/asymptotic subclasses do not close this clause.",
+          "semantic_status": "partial",
+          "alignment_note": "Implication 2.9(2)+(3) => 2.9(4) is now UNCONDITIONALLY proved for EVERY raw PaperSurface (PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 and bernstein_breiner_asymptotic_helicoid_of_parts_2_3): given Construction29Parts23Model (conformal compactification with double-pole height differential and holomorphic logarithmic remainder of Omega), there exists a helicoid H with DistTendsToZero s.image H (zero peripheral flux is proved internally without straight lines or symmetry; and for two-axis surfaces, two_axis_asymptotic_helicoid_axis_eq_x1_or_x3 forces the axis Z to be x1Axis or x3Axis). Deriving parts (2)-(3) from raw properly embedded once-punctured-torus input remains open.",
           "declared_names": [
             "BernsteinBreinerAsymptoticHelicoid",
-            "TwoLinesAsymptoticHelicoid"
+            "TwoLinesAsymptoticHelicoid",
+            "paper_construction_2_9_part_4_of_parts_2_3",
+            "bernstein_breiner_asymptotic_helicoid_of_parts_2_3",
+            "paper_has_positive_curvature",
+            "paper_blowdown_singular_origin",
+            "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3"
           ],
           "source_references": [
             {
@@ -2348,6 +2483,51 @@
               "prepublication_work_source_sha256": "954395252f375d762f7245f6a3b735520962d80b9762ce77e47fd0c0aeb8da66",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "0541ff92e4ac51b1ffd0683929d8529a6c7f3d2edfa9e96ebb5556e00ad66a1e"
+            },
+            {
+              "name": "paper_construction_2_9_part_4_of_parts_2_3",
+              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
+              "line": 466,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
+            },
+            {
+              "name": "bernstein_breiner_asymptotic_helicoid_of_parts_2_3",
+              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
+              "line": 754,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
+            },
+            {
+              "name": "paper_has_positive_curvature",
+              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
+              "line": 155,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
+            },
+            {
+              "name": "paper_blowdown_singular_origin",
+              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
+              "line": 199,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
+            },
+            {
+              "name": "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3",
+              "file": "TwoAxisHelicoid/PaperTwoAxisBlowdownStructure.lean",
+              "line": 616,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "9deece03145d9f923722dc5ad3e70a63d50a00d857c3becc0bd15679b7aac5fd",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "8711e37ffd44f6a2120f6a9edf4a66b470f80846abdc446758230b716f5c2750"
             }
           ]
         }
@@ -5921,13 +6101,17 @@
           "part": "item (4)",
           "tex": "Let $\\gamma$ be a smooth embedded closed curve in $Y$. A nowhere-zero smooth vector field $v$ along $\\gamma$ \\emph{lifts to $\\mathcal S$ along $\\gamma$} if there exists a smooth section $\\varsigma$ of $\\mathcal S$ along $\\gamma$ with $\\mu(\\varsigma)(v)\\in\\mathbb R_{>0}$ at each point of $\\gamma$. The quadratic form of \\cite[Section~2]{KS96} is\n$$\\mathfrak q_{\\mathcal S}:\\mathrm H_1(Y;\\mathbb Z/2)\\rightarrow\\mathbb Z/2,\\qquad\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\operatorname{wind}(\\gamma,v)+1,$$\nwhere $\\gamma$ is a smooth embedded closed curve representing $\\mathfrak c$, $v$ is a nowhere-zero smooth vector field along $\\gamma$ that lifts to $\\mathcal S$ along $\\gamma$, and $\\operatorname{wind}(\\gamma,v)\\in\\mathbb Z/2$ is the total turning number mod $2$ of $\\gamma'$ against $v$. The right side does not depend on the choices of $\\gamma$ and $v$ \\cite[Section~2, Theorem~1]{KS96}.",
           "semantic_status": "partial",
-          "alignment_note": "Proved for EVERY abstract compact and punctured genus-1 Riemann surface Y (PaperSection8SpinWeierstrass.paper_definition_8_1_part_4_genus_one_universal and paper_definition_8_1_part_4_punctured_genus_one): for any smooth spin structure and any actual regular C1 embedded closed curve u, both existence of a C1 lift gamma and closed spin lifting vector field w AND universal independence of the choice of lift gamma and lifting field w (for all gamma, w: q_S([u]) = wind(gamma, w) + 1) are proved. Arbitrary higher-genus (g >= 2) Riemann surfaces remain separate.",
+          "alignment_note": "Curve-level Definition 8.1(4) (existence of closed spin lift and lifting vector field, plus universal independence of lift/field choice for wind(u', v) + 1 mod 2) is now proved on ARBITRARY Riemann surfaces Y of ANY genus (PaperGeneralSurfaceSpinWinding.paper_definition_8_1_part_4_general_surface_curve), together with the canonical H1(Y, Z/2) spin-torsor difference formula (PaperGeneralSurfaceSpinTorsor.surfaceCurveSpinValue_add_difference). Homology-level factorization through H1(.; Z/2) matching the winding formula on all regular C1 embedded closed curves is proved for EVERY abstract compact genus-1 surface Y, EVERY open subset U subset Y of a compact genus-1 surface (PaperSection8GeneralSurfaceSpin.paper_definition_8_1_part_4_open_genus_one), and EVERY open planar domain U subset C (PaperOpenPlaneSpin.paper_definition_8_1_part_4_open_plane). Homology-level factorization on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate.",
           "declared_names": [
             "paper_definition_8_1_part_4_genus_one",
             "actualSpinQuadratic_original_curve_winding",
             "genusOneSpinQuadratic",
             "paper_definition_8_1_part_4_genus_one_universal",
-            "paper_definition_8_1_part_4_punctured_genus_one"
+            "paper_definition_8_1_part_4_punctured_genus_one",
+            "paper_definition_8_1_part_4_general_surface_curve",
+            "surfaceCurveSpinValue_add_difference",
+            "paper_definition_8_1_part_4_open_plane",
+            "paper_definition_8_1_part_4_open_genus_one"
           ],
           "source_references": [
             {
@@ -5982,6 +6166,42 @@
                 "sec8-weierstrass-v4-light-20261201T182058"
               ],
               "source_sha256": "f438dfd28cb13957f3ae560f2de267883feb21340c3d4a33a395819154562b51"
+            },
+            {
+              "name": "paper_definition_8_1_part_4_general_surface_curve",
+              "file": "TwoAxisHelicoid/PaperGeneralSurfaceSpinWinding.lean",
+              "line": 1153,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "e74d02b06565c7ad8bd25a3599fc61952b46e389b79798ab20c85b932949dab2",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "8b722b4dbb3b197d7466a766b25ac5f478ff1cd38f5a7e5787e4e15d9d2b3f08"
+            },
+            {
+              "name": "surfaceCurveSpinValue_add_difference",
+              "file": "TwoAxisHelicoid/PaperGeneralSurfaceSpinTorsor.lean",
+              "line": 541,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "689f5b2c7c14b2fa2aec8cf9b0b297a3ffc6fad7e856acfae85a7c2709eb2fc4",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6b3dbd4846791836f12c14fb47b2eb45f0dd4c36fb19b9bdf748a16c78de3166"
+            },
+            {
+              "name": "paper_definition_8_1_part_4_open_plane",
+              "file": "TwoAxisHelicoid/PaperOpenPlaneSpin.lean",
+              "line": 141,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "db660bdd3861e8a182782812dab7924f2fc3e8a7d662234f6006fbd291ff89af",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "dac2d2d86cdea51bce85eebaa7c12f81279f7427a25a413f025a43b38aba4fe2"
+            },
+            {
+              "name": "paper_definition_8_1_part_4_open_genus_one",
+              "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
+              "line": 613,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
             }
           ]
         },
@@ -6236,13 +6456,16 @@
           "part": "item (2)",
           "tex": "For $\\mathfrak c_1,\\mathfrak c_2\\in \\mathrm H_1(Y;\\mathbb Z/2)$, with $\\cdot$ the intersection number mod $2$,\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c_1+\\mathfrak c_2)=\\mathfrak q_{\\mathcal S}(\\mathfrak c_1)+\\mathfrak q_{\\mathcal S}(\\mathfrak c_2)+\\mathfrak c_1\\cdot\\mathfrak c_2.$$",
           "semantic_status": "partial",
-          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_2_genus_one) and EVERY punctured compact genus-1 Riemann surface Y \\ {y0} (PaperSection8SpinWeierstrass.paper_lemma_8_2_part_2_punctured_genus_one) against the marking-independent, alternating, nondegenerate, homeomorphism-natural singular-H1 intersection pairing (which vanishes on disjoint continuous circles). Arbitrary higher-genus (g >= 2) surfaces and arbitrary transverse geometric intersection counting remain separate.",
+          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_2_genus_one), EVERY open subset U subset Y of a compact genus-1 Riemann surface (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_2_open_genus_one, generalizing Y \\ {y0}), and EVERY open planar domain U subset C (PaperOpenPlaneSpin.paper_lemma_8_2_part_2_open_plane, where the intersection form vanishes identically), plus the universal H1(Y, Z/2) spin-torsor difference formula on arbitrary Riemann surfaces (PaperGeneralSurfaceSpinTorsor.surfaceCurveSpinValue_add_difference). Arbitrary higher-genus (g >= 2) homology-level quadratic refinement against the mod-2 intersection pairing remains separate.",
           "declared_names": [
             "paper_lemma_8_2_part_2_genus_one",
             "genusOneIntersection",
             "torusHomologySpinQuadratic_polar",
             "paper_lemma_8_2_part_2_punctured_genus_one",
-            "puncturedGenusOneIntersection"
+            "puncturedGenusOneIntersection",
+            "paper_lemma_8_2_part_2_open_plane",
+            "paper_lemma_8_2_part_2_open_genus_one",
+            "surfaceCurveSpinValue_add_difference"
           ],
           "source_references": [
             {
@@ -6297,6 +6520,33 @@
                 "sec8-weierstrass-v4-light-20261201T182058"
               ],
               "source_sha256": "f438dfd28cb13957f3ae560f2de267883feb21340c3d4a33a395819154562b51"
+            },
+            {
+              "name": "paper_lemma_8_2_part_2_open_plane",
+              "file": "TwoAxisHelicoid/PaperOpenPlaneSpin.lean",
+              "line": 128,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "db660bdd3861e8a182782812dab7924f2fc3e8a7d662234f6006fbd291ff89af",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "dac2d2d86cdea51bce85eebaa7c12f81279f7427a25a413f025a43b38aba4fe2"
+            },
+            {
+              "name": "paper_lemma_8_2_part_2_open_genus_one",
+              "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
+              "line": 390,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
+            },
+            {
+              "name": "surfaceCurveSpinValue_add_difference",
+              "file": "TwoAxisHelicoid/PaperGeneralSurfaceSpinTorsor.lean",
+              "line": 541,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "689f5b2c7c14b2fa2aec8cf9b0b297a3ffc6fad7e856acfae85a7c2709eb2fc4",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6b3dbd4846791836f12c14fb47b2eb45f0dd4c36fb19b9bdf748a16c78de3166"
             }
           ]
         },
@@ -6305,12 +6555,15 @@
           "part": "item (3)",
           "tex": "If $\\mathfrak c\\in \\mathrm H_1(Y;\\mathbb Z/2)$ is represented by a smooth embedded closed curve $\\gamma$ in a connected open set $Y'\\subset Y$, and $[\\gamma]_{Y'}\\in \\mathrm H_1(Y';\\mathbb Z/2)$ is the class of $\\gamma$, then\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\mathfrak q_{\\mathcal S|_{Y'}}([\\gamma]_{Y'}).$$",
           "semantic_status": "partial",
-          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y: literal singular-H1 restriction compatibility q_S(iota_* c) = q_{S|_{Y\\{y0}}}(c) holds for every punctured genus-1 surface Y \\ {y0} (PaperGenusOneCurveLocality.paper_lemma_8_2_part_3_punctured_genus_one), and open-subset curve locality holds for any open subset U subset Y on regular C1 embedded curves in U (PaperGenusOneCurveLocality.paper_lemma_8_2_part_3_4_open_subset_genus_one). General intrinsic q_{S|_{Y'}} on arbitrary connected open subsets Y' subset Y beyond Y \\ {y0} and arbitrary higher-genus (g >= 2) Riemann surfaces remain separate.",
+          "alignment_note": "Proved on EVERY open subset U subset Y of EVERY abstract compact genus-1 Riemann surface Y at the full singular-H1 level, both for U subset Y (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_3_open_genus_one) and for arbitrary nested open subsets V subset U subset Y (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_3_nested_open_genus_one), matching puncturedGenusOneSpinQuadratic on Y \\ {y0}. Curve-level restriction compatibility holds on EVERY open subset U subset Y of an ARBITRARY Riemann surface Y of any genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_3_general_surface_curve). Homology-level restriction on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate.",
           "declared_names": [
             "paper_lemma_8_2_part_3_punctured_genus_one",
             "paper_lemma_8_2_part_3_4_open_subset_genus_one",
             "puncturedGenusOneSpinQuadratic",
-            "actualSpinQuadratic_original_curve_locality"
+            "actualSpinQuadratic_original_curve_locality",
+            "paper_lemma_8_2_part_3_general_surface_curve",
+            "paper_lemma_8_2_part_3_open_genus_one",
+            "paper_lemma_8_2_part_3_nested_open_genus_one"
           ],
           "source_references": [
             {
@@ -6354,6 +6607,33 @@
               "prepublication_work_source_sha256": "cb28a94c3aa18c81262a6635f44e9486f2c4f1ece69bd23781406897e0f2af1d",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "2b33a790b68abc618e718b605a57bcb2aa0a4f69ab8ca426429bb981786eee2c"
+            },
+            {
+              "name": "paper_lemma_8_2_part_3_general_surface_curve",
+              "file": "TwoAxisHelicoid/PaperGeneralSurfaceSpinWinding.lean",
+              "line": 1348,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "e74d02b06565c7ad8bd25a3599fc61952b46e389b79798ab20c85b932949dab2",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "8b722b4dbb3b197d7466a766b25ac5f478ff1cd38f5a7e5787e4e15d9d2b3f08"
+            },
+            {
+              "name": "paper_lemma_8_2_part_3_open_genus_one",
+              "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
+              "line": 961,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
+            },
+            {
+              "name": "paper_lemma_8_2_part_3_nested_open_genus_one",
+              "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
+              "line": 426,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
             }
           ]
         },
@@ -6362,11 +6642,13 @@
           "part": "item (4)",
           "tex": "If $Y'\\subset Y$ is a connected open set, $\\gamma$ is a smooth embedded closed curve in $Y'$, and $\\mathcal S'$, $\\mathcal S''$ are spin structures on $Y'$ with $\\mathcal S'\\cong\\mathcal S''$, then\n$$\\mathfrak q_{\\mathcal S'}([\\gamma]_{Y'})=\\mathfrak q_{\\mathcal S''}([\\gamma]_{Y'}).$$",
           "semantic_status": "partial",
-          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_4_genus_one), EVERY punctured genus-1 surface Y \\ {y0} (PaperGenusOneCurveLocality.paper_lemma_8_2_part_4_punctured_genus_one), and for compact spin structures agreeing up to isomorphism on ANY open subset U subset Y on regular C1 embedded curves in U (PaperGenusOneCurveLocality.paper_lemma_8_2_part_3_4_open_subset_genus_one). Arbitrary connected open subsets Y' subset Y beyond Y \\ {y0} and arbitrary higher-genus (g >= 2) Riemann surfaces remain separate.",
+          "alignment_note": "Proved at the full singular-H1 level for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_4_genus_one) and EVERY open subset U subset Y of a compact genus-1 Riemann surface (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_4_open_genus_one), and at the regular-C1 curve level on ARBITRARY Riemann surfaces Y of ANY genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_4_general_surface_curve). Homology-level isomorphism invariance on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate.",
           "declared_names": [
             "paper_lemma_8_2_part_4_genus_one",
             "paper_lemma_8_2_part_4_punctured_genus_one",
-            "paper_lemma_8_2_part_3_4_open_subset_genus_one"
+            "paper_lemma_8_2_part_3_4_open_subset_genus_one",
+            "paper_lemma_8_2_part_4_general_surface_curve",
+            "paper_lemma_8_2_part_4_open_genus_one"
           ],
           "source_references": [
             {
@@ -6401,6 +6683,24 @@
                 "genus-one-curve-locality-v6-20261201T164908"
               ],
               "source_sha256": "36c0addef5bdb927176cd02fd1de1955577c3c8bd808f5e67d20f044527cd5ee"
+            },
+            {
+              "name": "paper_lemma_8_2_part_4_general_surface_curve",
+              "file": "TwoAxisHelicoid/PaperGeneralSurfaceSpinWinding.lean",
+              "line": 1407,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "e74d02b06565c7ad8bd25a3599fc61952b46e389b79798ab20c85b932949dab2",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "8b722b4dbb3b197d7466a766b25ac5f478ff1cd38f5a7e5787e4e15d9d2b3f08"
+            },
+            {
+              "name": "paper_lemma_8_2_part_4_open_genus_one",
+              "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
+              "line": 548,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
             }
           ]
         },
@@ -6409,13 +6709,15 @@
           "part": "item (5)",
           "tex": "For a Riemann surface $Y_1$ and a biholomorphism $F_0:Y_1\\rightarrow Y$,\n$$\\mathfrak q_{F_0^*\\mathcal S}=\\mathfrak q_{\\mathcal S}\\circ(F_0)_*.$$",
           "semantic_status": "partial",
-          "alignment_note": "Proved for EVERY biholomorphism between abstract compact genus-1 Riemann surfaces (PaperGenusOneSpin.paper_lemma_8_2_part_5_genus_one), EVERY biholomorphism between period tori (PaperTorusBiholomorphicSpin.torus_spin_biholomorphic_pullback_quadratic), and EVERY biholomorphism F0 : (Y1 \\ {y1}) -> (Y \\ {y0}) between punctured compact genus-1 Riemann surfaces with NO pre-assumed compact extension (PaperSection8SpinWeierstrass.paper_lemma_8_2_part_5_punctured_genus_one_intrinsic, via removable-singularity extension punctured_genus_one_biholomorphism_extends). Arbitrary higher-genus (g >= 2) Riemann surfaces remain separate.",
+          "alignment_note": "Proved at the full singular-H1 level for EVERY biholomorphism between abstract compact genus-1 surfaces (PaperGenusOneSpin.paper_lemma_8_2_part_5_genus_one), period tori (PaperTorusBiholomorphicSpin.torus_spin_biholomorphic_pullback_quadratic), and punctured compact genus-1 surfaces with NO pre-assumed compact extension (PaperSection8SpinWeierstrass.paper_lemma_8_2_part_5_punctured_genus_one_intrinsic); proved on all regular C1 embedded closed curves for biholomorphisms between ARBITRARY open subsets U1 subset Y1 and U2 subset Y of compact genus-1 surfaces (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_5_open_genus_one_curves) and on all regular C1 closed curves for biholomorphisms between ARBITRARY Riemann surfaces Y1, Y of ANY genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_5_general_surface_curve). Full homology-level biholomorphic naturality on higher-genus (g >= 2) surfaces (and non-curve classes of arbitrary non-punctured open subsets) remains separate.",
           "declared_names": [
             "paper_lemma_8_2_part_5_genus_one",
             "paper_lemma_8_2_part_5_punctured_genus_one",
             "torus_spin_biholomorphic_pullback_quadratic",
             "punctured_genus_one_biholomorphism_extends",
-            "paper_lemma_8_2_part_5_punctured_genus_one_intrinsic"
+            "paper_lemma_8_2_part_5_punctured_genus_one_intrinsic",
+            "paper_lemma_8_2_part_5_general_surface_curve",
+            "paper_lemma_8_2_part_5_open_genus_one_curves"
           ],
           "source_references": [
             {
@@ -6472,6 +6774,24 @@
                 "sec8-weierstrass-v4-light-20261201T182058"
               ],
               "source_sha256": "f438dfd28cb13957f3ae560f2de267883feb21340c3d4a33a395819154562b51"
+            },
+            {
+              "name": "paper_lemma_8_2_part_5_general_surface_curve",
+              "file": "TwoAxisHelicoid/PaperGeneralSurfaceSpinWinding.lean",
+              "line": 1450,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "e74d02b06565c7ad8bd25a3599fc61952b46e389b79798ab20c85b932949dab2",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "8b722b4dbb3b197d7466a766b25ac5f478ff1cd38f5a7e5787e4e15d9d2b3f08"
+            },
+            {
+              "name": "paper_lemma_8_2_part_5_open_genus_one_curves",
+              "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
+              "line": 1209,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
             }
           ]
         },
@@ -11317,5 +11637,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "509135affeadb3d6b95746fe4650eb735bc550b7a4d09e9ac9a6ad72c24002e9"
+  "publication_source_inventory_sha256": "6aacb6b2f89cfb2950fe44fafd88976d11ad103ea43a322e430e5c4580fe8c0d"
 }

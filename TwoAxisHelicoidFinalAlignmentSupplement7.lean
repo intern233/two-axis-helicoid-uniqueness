@@ -116,6 +116,15 @@ import TwoAxisHelicoid.PaperGenusOneSpin
 import TwoAxisHelicoid.PaperInducedSpinSimilarity
 import TwoAxisHelicoid.PaperGenusOneCurveLocality
 import TwoAxisHelicoid.PaperSection8SpinWeierstrass
+import TwoAxisHelicoid.PaperGeneralSurfaceSpinWinding
+import TwoAxisHelicoid.PaperOpenPlaneSpin
+import TwoAxisHelicoid.PaperGeneralSurfaceSpinTorsor
+import TwoAxisHelicoid.PaperSection8GeneralSurfaceSpin
+import TwoAxisHelicoid.PaperConstruction29Part4Bridge
+import TwoAxisHelicoid.PaperTwoAxisBlowdownStructure
+import TwoAxisHelicoid.PaperBlowdownLaminationLeaves
+import TwoAxisHelicoid.PaperOneSidedSlabBarrier
+import TwoAxisHelicoid.PaperTwoAxisFoliationRigidity
 
 /-! One peer of the complete final-paper alignment source union.
 All peer roots are compiled and audited independently to respect the per-process
