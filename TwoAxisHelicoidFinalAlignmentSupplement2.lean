@@ -1,13 +1,24 @@
+import TwoAxisHelicoid.PaperHelicoidRulings
 import TwoAxisHelicoid.PaperHelicoidGradient
 import TwoAxisHelicoid.PaperHelicoidEmbedding
-import TwoAxisHelicoid.PaperKernelZeroOrder
+import TwoAxisHelicoid.PaperDivisorCoefficients
+import TwoAxisHelicoid.PaperKernelPeriods
+import TwoAxisHelicoid.PaperContinuousKernelPeriods
+import TwoAxisHelicoid.PaperContinuousPeriodCriterion
 import TwoAxisHelicoid.PaperHelicoidDifferential
-import TwoAxisHelicoid.PaperGaussIntegerFamily
+import TwoAxisHelicoid.PaperHelicoidSymmetries
+import TwoAxisHelicoid.PaperModelIntegralFormula
+import TwoAxisHelicoid.PaperGaussSphereTransformations
 import TwoAxisHelicoid.PaperExplicitComplexMarking
+import TwoAxisHelicoid.PaperSmallParameterNotation
+import TwoAxisHelicoid.PaperCompactifiedSchwarz
 import TwoAxisHelicoid.PaperEndWeierstrassPoles
-import TwoAxisHelicoid.PaperGivenRhombicOrders
+import TwoAxisHelicoid.PaperRotationLemma
 import TwoAxisHelicoid.PaperMeromorphicDirectionClaim
-import TwoAxisHelicoid.PaperAxisRelativePhase
+import TwoAxisHelicoid.PaperHalfTurnWeierstrass
+import TwoAxisHelicoid.PaperStandardPositionClauses
+import TwoAxisHelicoid.PaperSections9to12Alignment
+import TwoAxisHelicoid.PaperModelAndRotationRefinements
 
 /-! One peer of the complete final-paper alignment source union.
 All peer roots are compiled and audited independently to respect the per-process

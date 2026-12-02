@@ -2,8 +2,8 @@
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
-  "module_count": 12000,
-  "total_source_bytes": 4467111084,
+  "module_count": 12002,
+  "total_source_bytes": 4467183283,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -110767,68 +110767,64 @@
     },
     "TwoAxisHelicoidFinalAlignmentSupplement2.lean": {
       "module": "TwoAxisHelicoidFinalAlignmentSupplement2",
-      "bytes": 792,
-      "sha256": "7c2ef43541f3577086d2d25fd843f665cfdd66a0f3e2b0c83f3456d8c172fada",
+      "bytes": 1347,
+      "sha256": "3369ad43f4e057a2733ce432f146dcdafa46327f5d3854914a96093e41c7d344",
       "project_imports": [
+        "TwoAxisHelicoid.PaperHelicoidRulings",
         "TwoAxisHelicoid.PaperHelicoidGradient",
         "TwoAxisHelicoid.PaperHelicoidEmbedding",
-        "TwoAxisHelicoid.PaperKernelZeroOrder",
+        "TwoAxisHelicoid.PaperDivisorCoefficients",
+        "TwoAxisHelicoid.PaperKernelPeriods",
+        "TwoAxisHelicoid.PaperContinuousKernelPeriods",
+        "TwoAxisHelicoid.PaperContinuousPeriodCriterion",
         "TwoAxisHelicoid.PaperHelicoidDifferential",
-        "TwoAxisHelicoid.PaperGaussIntegerFamily",
+        "TwoAxisHelicoid.PaperHelicoidSymmetries",
+        "TwoAxisHelicoid.PaperModelIntegralFormula",
+        "TwoAxisHelicoid.PaperGaussSphereTransformations",
         "TwoAxisHelicoid.PaperExplicitComplexMarking",
+        "TwoAxisHelicoid.PaperSmallParameterNotation",
+        "TwoAxisHelicoid.PaperCompactifiedSchwarz",
         "TwoAxisHelicoid.PaperEndWeierstrassPoles",
-        "TwoAxisHelicoid.PaperGivenRhombicOrders",
+        "TwoAxisHelicoid.PaperRotationLemma",
         "TwoAxisHelicoid.PaperMeromorphicDirectionClaim",
-        "TwoAxisHelicoid.PaperAxisRelativePhase"
+        "TwoAxisHelicoid.PaperHalfTurnWeierstrass",
+        "TwoAxisHelicoid.PaperStandardPositionClauses",
+        "TwoAxisHelicoid.PaperSections9to12Alignment",
+        "TwoAxisHelicoid.PaperModelAndRotationRefinements"
       ]
     },
     "TwoAxisHelicoidFinalAlignmentSupplement3.lean": {
       "module": "TwoAxisHelicoidFinalAlignmentSupplement3",
-      "bytes": 982,
-      "sha256": "aaeada44c00fd6c152bf539c8c2d9f04b1eaffbb905d300ac644c67ff44e6a75",
+      "bytes": 603,
+      "sha256": "73a2bf6f46f3345e1d3546f37dbe083cd35bfb481fd66b1c58f9fbe500ae41fe",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperKernelZeroOrder",
+        "TwoAxisHelicoid.PaperGaussIntegerFamily",
+        "TwoAxisHelicoid.PaperNormalModelRigidity",
+        "TwoAxisHelicoid.PaperGeometricNormalFormRigidity",
+        "TwoAxisHelicoid.PaperGivenRhombicOrders",
+        "TwoAxisHelicoid.PaperAxisRelativePhase"
+      ]
+    },
+    "TwoAxisHelicoidFinalAlignmentSupplement4.lean": {
+      "module": "TwoAxisHelicoidFinalAlignmentSupplement4",
+      "bytes": 971,
+      "sha256": "2418f0d2b71fe81c002c52ff6b802bc1de87ca7bf47249bb70b8f4c5fbb97e6b",
       "project_imports": [
         "TwoAxisHelicoid.PaperZetaQuasiperiods",
         "TwoAxisHelicoid.PaperMultiplierSquareRootCover",
         "TwoAxisHelicoid.PaperMultiplierPositiveLift",
-        "TwoAxisHelicoid.PaperKernelPeriods",
         "TwoAxisHelicoid.PaperMultiplierQuotient",
-        "TwoAxisHelicoid.PaperContinuousKernelPeriods",
         "TwoAxisHelicoid.PaperContinuousWeierstrassPeriods",
         "TwoAxisHelicoid.PaperMultiplierTurningLift",
         "TwoAxisHelicoid.PaperMultiplierSpinCharacter",
         "TwoAxisHelicoid.PaperSphereTheorem15",
         "TwoAxisHelicoid.PaperIntegralPaperPeriods",
-        "TwoAxisHelicoid.PaperHeightZeros",
-        "TwoAxisHelicoid.PaperRotationLemma",
-        "TwoAxisHelicoid.PaperProposition46"
-      ]
-    },
-    "TwoAxisHelicoidFinalAlignmentSupplement4.lean": {
-      "module": "TwoAxisHelicoidFinalAlignmentSupplement4",
-      "bytes": 1413,
-      "sha256": "4d36cde7137a9ec6fc84a39d31da3a7775b4fea41aa33d80b1eec6b702b346bd",
-      "project_imports": [
-        "TwoAxisHelicoid.PaperHelicoidRulings",
-        "TwoAxisHelicoid.PaperSpinorBundleSection",
-        "TwoAxisHelicoid.PaperTorusDoubleCoverClassification",
-        "TwoAxisHelicoid.PaperLocalQuadraticRoot",
-        "TwoAxisHelicoid.PaperQuadraticLineRootCover",
-        "TwoAxisHelicoid.PaperTorusSpinRootClassification",
-        "TwoAxisHelicoid.PaperComplexLineRootExtension",
-        "TwoAxisHelicoid.PaperModelIntegralFormula",
-        "TwoAxisHelicoid.PaperNormalModelRigidity",
-        "TwoAxisHelicoid.PaperQuadraticLineHolomorphicEquiv",
         "TwoAxisHelicoid.PaperFaithfulNormalForm",
-        "TwoAxisHelicoid.PaperPuncturedSpinModelUniqueness",
-        "TwoAxisHelicoid.PaperPuncturedDoubleCoverCoreEquiv",
-        "TwoAxisHelicoid.PaperGeometricNormalFormRigidity",
-        "TwoAxisHelicoid.PaperPuncturedSmoothSpinExtension",
-        "TwoAxisHelicoid.PaperPuncturedHolomorphicSpinExtension",
-        "TwoAxisHelicoid.PaperGeometricIntegerSpin",
-        "TwoAxisHelicoid.PaperIntegerBranchTheorem",
-        "TwoAxisHelicoid.PaperIntegerZeroOrOne",
-        "TwoAxisHelicoid.PaperGeneralWeierstrassSetup",
-        "TwoAxisHelicoid.PaperAxisHeightDiffeomorphism"
+        "TwoAxisHelicoid.PaperHeightZeros",
+        "TwoAxisHelicoid.PaperGaussDivisor",
+        "TwoAxisHelicoid.PaperGaussLogarithm",
+        "TwoAxisHelicoid.PaperClaim33"
       ]
     },
     "TwoAxisHelicoid/AnalyticOpenInverse.lean": {
@@ -111099,27 +111095,26 @@
     },
     "TwoAxisHelicoidFinalAlignmentSupplement5.lean": {
       "module": "TwoAxisHelicoidFinalAlignmentSupplement5",
-      "bytes": 1206,
-      "sha256": "6a81020e1024350fb107fd487d353561f604d656b5e90a247ea37794800359e2",
+      "bytes": 1261,
+      "sha256": "99254e0dd1ddd3a6974382e7303121e3adeb4fd56982dcf7e53907b9592ec925",
       "project_imports": [
-        "TwoAxisHelicoid.PaperHelicoidNormal",
-        "TwoAxisHelicoid.PaperHelicoidSymmetries",
-        "TwoAxisHelicoid.PaperGaussSphereTransformations",
-        "TwoAxisHelicoid.PaperTubeHessianOperator",
-        "TwoAxisHelicoid.PaperTubeProjection",
-        "TwoAxisHelicoid.PaperHelicoidTubeTheorem",
+        "TwoAxisHelicoid.PaperSpinorBundleSection",
+        "TwoAxisHelicoid.PaperTorusDoubleCoverClassification",
+        "TwoAxisHelicoid.PaperLocalQuadraticRoot",
+        "TwoAxisHelicoid.PaperQuadraticLineRootCover",
+        "TwoAxisHelicoid.PaperTorusSpinRootClassification",
+        "TwoAxisHelicoid.PaperComplexLineRootExtension",
+        "TwoAxisHelicoid.PaperQuadraticLineHolomorphicEquiv",
+        "TwoAxisHelicoid.PaperPuncturedSpinModelUniqueness",
+        "TwoAxisHelicoid.PaperPuncturedDoubleCoverCoreEquiv",
         "TwoAxisHelicoid.PaperTwoLinesExact",
-        "TwoAxisHelicoid.PaperGraphParameterCompactness",
-        "TwoAxisHelicoid.PaperGraphRoundRestrictions",
-        "TwoAxisHelicoid.PaperGraphEuclideanExterior",
-        "TwoAxisHelicoid.PaperOriginalGraphEndClauses",
-        "TwoAxisHelicoid.PaperAxisNormal",
-        "TwoAxisHelicoid.PaperAxisNormalGeometric",
-        "TwoAxisHelicoid.PaperGaussDivisor",
-        "TwoAxisHelicoid.PaperGaussLogarithm",
-        "TwoAxisHelicoid.PaperHalfTurnWeierstrass",
-        "TwoAxisHelicoid.PaperStandardPositionClauses",
-        "TwoAxisHelicoid.PaperClaim33",
+        "TwoAxisHelicoid.PaperPuncturedSmoothSpinExtension",
+        "TwoAxisHelicoid.PaperPuncturedHolomorphicSpinExtension",
+        "TwoAxisHelicoid.PaperGeometricIntegerSpin",
+        "TwoAxisHelicoid.PaperIntegerBranchTheorem",
+        "TwoAxisHelicoid.PaperIntegerZeroOrOne",
+        "TwoAxisHelicoid.PaperGeneralWeierstrassSetup",
+        "TwoAxisHelicoid.PaperAxisHeightDiffeomorphism",
         "TwoAxisHelicoid.PaperSections1to4Alignment"
       ]
     },
@@ -111375,29 +111370,31 @@
     },
     "TwoAxisHelicoidFinalAlignmentSupplement6.lean": {
       "module": "TwoAxisHelicoidFinalAlignmentSupplement6",
-      "bytes": 1273,
-      "sha256": "349c84e365c3329d2e576dfc1f6e2021d533b403214edcdd701891ff13cf443b",
+      "bytes": 1350,
+      "sha256": "cf881a24f41270247c41d706e65daf7c3b5e516b1e8f3dda3402d0fd9f540876",
       "project_imports": [
         "TwoAxisHelicoid.PaperProposition44",
-        "TwoAxisHelicoid.PaperOneEndBallExterior",
-        "TwoAxisHelicoid.PaperTwoAxesHeight",
-        "TwoAxisHelicoid.PaperDivisorCoefficients",
-        "TwoAxisHelicoid.PaperStandardAxesFrame",
-        "TwoAxisHelicoid.PaperContinuousPeriodCriterion",
+        "TwoAxisHelicoid.PaperHelicoidNormal",
+        "TwoAxisHelicoid.PaperTubeHessianOperator",
+        "TwoAxisHelicoid.PaperTubeProjection",
+        "TwoAxisHelicoid.PaperHelicoidTubeTheorem",
         "TwoAxisHelicoid.PaperClassCompactCap",
         "TwoAxisHelicoid.PaperFullNormalForm",
-        "TwoAxisHelicoid.PaperAnalyticNormalFormRigidity",
-        "TwoAxisHelicoid.PaperSmallParameterNotation",
         "TwoAxisHelicoid.PaperAsymptoticLineRuling",
         "TwoAxisHelicoid.TorusBetweenAffine",
+        "TwoAxisHelicoid.PaperGraphParameterCompactness",
+        "TwoAxisHelicoid.PaperGraphRoundRestrictions",
+        "TwoAxisHelicoid.PaperGraphEuclideanExterior",
+        "TwoAxisHelicoid.PaperOriginalGraphEndClauses",
         "TwoAxisHelicoid.PaperOriginalGraphDistance",
         "TwoAxisHelicoid.PaperProposition45",
-        "TwoAxisHelicoid.PaperCompactifiedSchwarz",
         "TwoAxisHelicoid.PaperActualRhombicExistence",
         "TwoAxisHelicoid.PaperStandardInducedMarking",
+        "TwoAxisHelicoid.PaperAxisNormal",
+        "TwoAxisHelicoid.PaperAxisNormalGeometric",
         "TwoAxisHelicoid.PaperTailAngleTheorem",
         "TwoAxisHelicoid.PaperStandardHelicoidIntersection",
-        "TwoAxisHelicoid.PaperSections9to12Alignment"
+        "TwoAxisHelicoid.PaperProposition46"
       ]
     },
     "TwoAxisHelicoid/PaperSection8IntegerSpinBridge.lean": {
@@ -111441,8 +111438,8 @@
     },
     "TwoAxisHelicoid/PaperSections9to12Alignment.lean": {
       "module": "TwoAxisHelicoid.PaperSections9to12Alignment",
-      "bytes": 13800,
-      "sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d",
+      "bytes": 13872,
+      "sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3",
       "project_imports": [
         "TwoAxisHelicoid.PaperDivisorCoefficients",
         "TwoAxisHelicoid.DualHorizontalPeriod",
@@ -111451,7 +111448,6 @@
         "TwoAxisHelicoid.JacobiProductErrorBounds",
         "TwoAxisHelicoid.PaperSmallParameterNotation",
         "TwoAxisHelicoid.PaperModelIntegralFormula",
-        "TwoAxisHelicoid.PaperContinuousPeriodCriterion",
         "TwoAxisHelicoid.PaperTheorem15",
         "TwoAxisHelicoid.ManuscriptExactRootBox",
         "TwoAxisHelicoid.GlobalPeriodUniqueness",
@@ -111462,8 +111458,8 @@
     },
     "TwoAxisHelicoidFinalAlignmentSupplement7.lean": {
       "module": "TwoAxisHelicoidFinalAlignmentSupplement7",
-      "bytes": 6826,
-      "sha256": "5873eebe04c8c9a9a4e8da29f72d33c5af63b61ee2ebc4daa3ee6d3bfd3322e9",
+      "bytes": 7069,
+      "sha256": "8dddbb0fdcfedd49af9eb6a995bcd97d90b83840cf82cd5605b76377aba6bf81",
       "project_imports": [
         "TwoAxisHelicoid.PaperHeightEndComponents",
         "TwoAxisHelicoid.PaperLargeEndMultiGraphs",
@@ -111472,8 +111468,10 @@
         "TwoAxisHelicoid.PaperSigmaLatticeQuasiperiod",
         "TwoAxisHelicoid.PaperWeierstrassZeroOrders",
         "TwoAxisHelicoid.PaperMultiplierHolomorphicSquare",
+        "TwoAxisHelicoid.PaperOneEndBallExterior",
         "TwoAxisHelicoid.PaperRegularEndDisks",
         "TwoAxisHelicoid.PaperHeightEndLoops",
+        "TwoAxisHelicoid.PaperTwoAxesHeight",
         "TwoAxisHelicoid.PaperAxisHalfPeriods",
         "TwoAxisHelicoid.PaperHalfRootSeries",
         "TwoAxisHelicoid.PaperRootBalance",
@@ -111481,6 +111479,7 @@
         "TwoAxisHelicoid.PaperMultiplierSpinStructure",
         "TwoAxisHelicoid.PaperSpinorSimpleZeros",
         "TwoAxisHelicoid.PaperAxisEssential",
+        "TwoAxisHelicoid.PaperStandardAxesFrame",
         "TwoAxisHelicoid.PaperClassicalSigmaProduct",
         "TwoAxisHelicoid.PaperWeierstrassAxisRanges",
         "TwoAxisHelicoid.PaperIndependentPeriodAnalytic",
@@ -111516,6 +111515,7 @@
         "TwoAxisHelicoid.PaperTorusEmbeddedRepresentatives",
         "TwoAxisHelicoid.PaperSpinQuadraticTransport",
         "TwoAxisHelicoid.PaperIntrinsicTorusSpin",
+        "TwoAxisHelicoid.PaperAnalyticNormalFormRigidity",
         "TwoAxisHelicoid.PaperAxisComplementExactlyTwoDisks",
         "TwoAxisHelicoid.PaperTorusSpinMeromorphicParity",
         "TwoAxisHelicoid.PaperIntegerSpinMeromorphic",
@@ -111591,7 +111591,8 @@
         "TwoAxisHelicoid.PaperTwoAxisBlowdownStructure",
         "TwoAxisHelicoid.PaperBlowdownLaminationLeaves",
         "TwoAxisHelicoid.PaperOneSidedSlabBarrier",
-        "TwoAxisHelicoid.PaperTwoAxisFoliationRigidity"
+        "TwoAxisHelicoid.PaperTwoAxisFoliationRigidity",
+        "TwoAxisHelicoid.PaperGeometricSpinRefinements"
       ]
     },
     "TwoAxisHelicoid/CompactDoublePoleModel.lean": {
@@ -111605,8 +111606,8 @@
     },
     "TwoAxisHelicoid/PaperBlowdownLaminationLeaves.lean": {
       "module": "TwoAxisHelicoid.PaperBlowdownLaminationLeaves",
-      "bytes": 47044,
-      "sha256": "9751dd513d73568db1ecec6d94161dfe43f759722095a0e3c118bd067152385f",
+      "bytes": 47076,
+      "sha256": "bdb6093df8c54718efdaace02bc53ee9a6fd8cdcf82eb7776b538312f2c9b751",
       "project_imports": [
         "TwoAxisHelicoid.PaperBlowdownCompatibleSheets",
         "TwoAxisHelicoid.PaperConstruction29Part4Bridge",
@@ -111671,8 +111672,8 @@
     },
     "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean": {
       "module": "TwoAxisHelicoid.PaperSection8GeneralSurfaceSpin",
-      "bytes": 83848,
-      "sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06",
+      "bytes": 83989,
+      "sha256": "fa0ed91fe3d249fde9d0fe7354ac2c86b29faae22416cb2d26765633a6facc67",
       "project_imports": [
         "TwoAxisHelicoid.PaperGeneralSurfaceSpinTorsor"
       ]
@@ -111700,6 +111701,39 @@
         "TwoAxisHelicoid.PaperTwoAxisBlowdownStructure",
         "TwoAxisHelicoid.PaperBlowdownLaminationLeaves"
       ]
+    },
+    "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean": {
+      "module": "TwoAxisHelicoid.PaperGeometricSpinRefinements",
+      "bytes": 58083,
+      "sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperStatements",
+        "TwoAxisHelicoid.PaperOpenPlaneSpin",
+        "TwoAxisHelicoid.PaperTorusSpinMeromorphicParity",
+        "TwoAxisHelicoid.PaperGenusOneSpin",
+        "TwoAxisHelicoid.PaperMeromorphicLocalFrames",
+        "TwoAxisHelicoid.PaperSurfaceSpinHolomorphicStructure",
+        "TwoAxisHelicoid.PaperMultiplierHolomorphicSquare",
+        "TwoAxisHelicoid.JacobiSmallRootBounds",
+        "TwoAxisHelicoid.SmallVerticalBounds"
+      ]
+    },
+    "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean": {
+      "module": "TwoAxisHelicoid.PaperModelAndRotationRefinements",
+      "bytes": 13762,
+      "sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRotationLemma",
+        "TwoAxisHelicoid.PaperRotationOmega",
+        "TwoAxisHelicoid.PaperHalfTurnWeierstrass",
+        "TwoAxisHelicoid.PaperCompactifiedSchwarz",
+        "TwoAxisHelicoid.PaperRemark",
+        "TwoAxisHelicoid.PaperTheorem15",
+        "TwoAxisHelicoid.PaperStandardPositionClauses",
+        "TwoAxisHelicoid.PaperSections9to12Alignment",
+        "TwoAxisHelicoid.GlobalPeriodUniqueness",
+        "TwoAxisHelicoid.PaperContinuousPeriodCriterion"
+      ]
     }
   },
   "scope": "Dependency closures of the manuscript, final-paper statement, and final-alignment roots. The original asymptotic Annals conjecture has closed proofs. The broader final-paper Theorem 1.2 still has only conditional proofs requiring asymptotic-helicoid existence. The FinalAlignment root adds verified geometric, analytic and literal bundle correspondences; it does not assert all numbered final-paper statements or a general homology/Arf theorem. Existing publication source repairs are retained. Module counts do not measure completeness.",
@@ -111715,7 +111749,7 @@
     "TwoAxisHelicoidFinalAlignmentSupplement6",
     "TwoAxisHelicoidFinalAlignmentSupplement7"
   ],
-  "updated_utc": "2026-12-02T05:13:39.939153+00:00",
+  "updated_utc": "2026-12-02T08:29:43.989503+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",

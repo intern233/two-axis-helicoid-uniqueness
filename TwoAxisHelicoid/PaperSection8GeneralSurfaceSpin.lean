@@ -22,8 +22,9 @@ Riemann surface), this module constructs the full singular-`H₁` spin quadratic
    * exact compatibility with `puncturedGenusOneSpinQuadratic` and `genusOneSpinQuadratic`
      (`openGenusOneSpinQuadratic_eq_punctured`, `surfaceCurveSpinValue_eq_genusOneSpinQuadratic`).
 2. **EVERY open subset `U : Opens ℂ` of `ℂ`** (`openPlaneSpinQuadratic`) — arbitrary planar
-   domains (disks, annuli, multiply punctured planes) — proving Definition `8.1(4)` and Lemma
-   `8.2(2)–(4)` with zero intersection pairing.
+   domains (disks, annuli, multiply punctured planes) — whose Definition `8.1(4)` and Lemma `8.2(2)`
+   theorems are proved in `TwoAxisHelicoid.PaperOpenPlaneSpin` and whose homology-level Lemma `8.2(3)–(4)`
+   theorems are proved in `TwoAxisHelicoid.PaperGeometricSpinRefinements`.
 -/
 
 set_option autoImplicit false

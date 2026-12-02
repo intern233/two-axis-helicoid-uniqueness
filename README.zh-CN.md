@@ -4,7 +4,7 @@
 
 本仓库包含论文 *Proof of the Weber–Hoffman–Wolf conjecture* 及配套 Lean 4 代码。
 
-**形式化状态：**包含渐近螺旋端题设的原始 Annals 猜想已有闭合 Lean 证明。终稿定理 1.2 针对更宽的曲面类，**尚未闭合**：现有证明仍把“存在渐近螺旋面”（或构造定理 2.9(2)–(3) 的紧化与端数据模型）作为额外参数。终稿全部编号命题的逐项形式化也尚未全部完成（主要剩余定理 1.2、从原始几何推出构造定理 2.9(2)–(3)，以及定义 8.1(4)–(5) 与引理 8.2(2)–(6) 的高亏格 `g ≥ 2` 同调层范围）。编译通过或公理审计通过，不会自动消除这些额外参数。
+**形式化状态：**包含渐近螺旋端题设的原始 Annals 猜想已有闭合 Lean 证明。终稿定理 1.2 针对更宽的曲面类，**尚未闭合**：现有证明仍把“存在渐近螺旋面”（或构造定理 2.9(2)–(3) 的紧化与端数据模型）作为额外参数。终稿全部编号命题的逐项形式化也尚未全部完成（主要剩余定理 1.2、从原始几何推出构造定理 2.9(2)–(3)、不依赖 2.9(4) 的无条件命题 4.5，以及定义 8.1(4)–(5) 与引理 8.2(2)–(6) 的高亏格 `g ≥ 2` 同调层范围）。编译通过或公理审计通过，不会自动消除这些额外参数。
 
 ## 问题背景与论文
 
@@ -34,7 +34,7 @@ Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathema
 
 原始弱位置渐近读法的结论还以 `original_annals_theorem_one_one : OriginalPositionalTheoremOneOne` 和 `placed_original_annals_theorem_one_one : PlacedPositionalJointTheoremOneOne` 独立验收。曲面定义本身的题设是正常假设；把关于所有这类曲面的未证明定理作为额外参数，是另一回事，完整性验收会拒绝后者。
 
-本轮对齐补充了第 2–12 节的精确几何、解析与自旋命题，包括引理 3.2(1)–(2)、Claim 3.3(1)–(2)、引理 3.5、命题 3.10(5)、带字面常数的尾部角度估计、一般单端图判据、命题 4.6、实际轴反射、Weierstrass 端阶数、高度与 Gauss 除子、整数对数微分公式和整数唯一性、7.2 的六项实际几何与相位结论，以及 9.1(3)、10.5(2)、10.8、10.11、11.3、11.9、11.10 与 12.1(1) 的字面陈述补全。一般构造定理 2.9(1) 已在没有端部或轴线前提下证明；推论关系 2.9(2)+(3) ⇒ 2.9(4) 现已对任意原始 `PaperSurface` 无条件闭合（不依赖直线、对称或端通量前提，并将定理 1.2 归约为 `Construction29Parts23Model`），同时无条件证明了双轴爆破对称性、自动螺旋轴识别（`Z = x1Axis ∨ Z = x3Axis`）、原始曲面爆破正则叠层图册与局部 `C²` 极小图卡及道路连通叶、CM IV 单侧半空间多图倾角与带状障壁、以及完整穿孔平面叶状刚性（`S = x3Axis` 或 `S = x1Axis`），而从原始几何推出 2.9(2)–(3) 仍未闭合。第 8 节中，定义 8.1(1)–(3) 与 8.1(6)、引理 8.2(1) 与 8.2(7)、引理 8.3(1)–(4)（含真实几何 Weierstrass 数据 `g dh / 4`）、定义-命题 8.5(1)–(4)（含任意 `m : ℤ` 的字面诱导自旋同构 `𝓢_{ι_M ∘ X} ≅ 𝓢_m|_{𝕋_t \ {0}}`）以及命题 8.7（任意 `M ∈ 𝒞` 的紧致帽奇偶性 `Arf = +1`）均已闭合；在**任意**亏格的黎曼面 `Y` 上完成了曲线级定义 8.1(4) 与引理 8.2(3)–(5) 以及规范 `H¹(Y; ℤ/2)` 自旋扭子公式 `q_{E₂}(u) = q_{E₁}(u) + δ(E₁, E₂)([u])`；同调级定义 8.1(4)–(5) 与引理 8.2(2)–(6) 已在任意抽象紧致亏格 1 黎曼面 `Y`、任意紧致亏格 1 黎曼面的**任意开子集** `U ⊂ Y`（推广了 `Y \ {y₀}`）以及任意平面开域 `U ⊂ ℂ` 上闭合，仅余高亏格 `g ≥ 2` 同调层理论（以及一般非穿孔亏格 1 开子集上非曲线类的同调级双全纯自然性）标注为部分完成。请查看中英文[形式化状态](docs/FORMALIZATION_STATUS.zh-CN.md)及[完整逐条对应表](docs/paper-alignment.json)，其中覆盖全部 92 个编号环境、228 个子项及上下文。这些数量不表示完成百分比。
+本轮对齐补充了第 1–12 节的精确几何、解析与自旋命题，包括注记 1.4 的轴读法非唯一性与精确相似距离缩放恒等式（`infDist_similarity_eq`）、定理 1.5(1) 的显式真映射性（`paperX0_isProperMap`）、引理 3.2(1)–(2)、Claim 3.3(1)–(2)、引理 3.5、命题 3.10(5)、带字面常数的尾部角度估计、一般单端图判据、命题 4.6（含直接由 `coordinateMeanCurvature = 0` 证明的 `no_compact_boundaryless_minimal_surface` 与具备 `C¹` 图端的 HW08 见证 `hw08_class_nonempty_c1_graph`；并显式说明 `IsEmbeddedHe1` 通过 `IsEmbeddedMinimalPuncturedTorus` 将“单端亏格 1 适当嵌入极小曲面”编码为穿孔环面同胚，内含连通性、可定向性与 `[Ric63]`）、引理 5.3 的逐点与端穿孔芽等式 `U^* Ω' = ε Ω`、引理 5.6 含 `OnePoint M` 紧化反射的完整打包、实际轴反射、Weierstrass 端阶数、高度与 Gauss 除子、整数对数微分公式和整数唯一性、7.2 的六项实际几何与相位结论，以及 9.1(3)、10.5(2)、10.8、10.11、11.3、11.9、11.10 与含连续闭路周期消失的 12.1(1) 完整字面打包。一般构造定理 2.9(1) 已在没有端部或轴线前提下证明；推论关系 2.9(2)+(3) ⇒ 2.9(4) 已对任意原始 `PaperSurface` 无条件闭合（不依赖直线、对称或端通量前提，并将定理 1.2 归约为 `Construction29Parts23Model`），推论关系 2.9(4) ⇒ 4.5（`paper_proposition_4_5`）已在不依赖外部 `[MP19]` 曲率前提下闭合（命题 4.5 如实标注为 `partial`，等待 2.9(4)），同时无条件证明了双轴爆破对称性、自动螺旋轴识别（`Z = x1Axis ∨ Z = x3Axis`）、原始曲面爆破正则叠层图册与局部 `C²` 极小图卡及道路连通叶、CM IV 单侧半空间多图倾角与带状障壁、以及完整穿孔平面叶状刚性（`S = x3Axis` 或 `S = x1Axis`），而从原始几何推出 2.9(2)–(3) 仍未闭合。第 8 节中，定义 8.1(1)–(3) 与 8.1(6)、引理 8.2(1) 与 8.2(7)、引理 8.3(1)–(4)（含真实几何 Weierstrass 数据 `g dh / 4`）、引理 8.4（经由抽象定义 8.1(3) 的 `SpinHolomorphicAtlas` 接口直接导出 `genusOneSpinArf`）、定义-命题 8.5(1)–(4)（含任意 `m : ℤ` 的字面诱导自旋同构 `𝓢_{ι_M ∘ X} ≅ 𝓢_m|_{𝕋_t \ {0}}`）以及命题 8.7（任意 `M ∈ 𝒞` 的紧致帽奇偶性 `Arf = +1`）均已闭合；在**任意**亏格的黎曼面 `Y` 上完成了曲线级定义 8.1(4) 与引理 8.2(3)–(5) 以及规范 `H¹(Y; ℤ/2)` 自旋扭子公式 `q_{E₂}(u) = q_{E₁}(u) + δ(E₁, E₂)([u])`；同调级定义 8.1(4)–(5) 与引理 8.2(2)–(6) 已在任意抽象紧致亏格 1 黎曼面 `Y`、任意紧致亏格 1 黎曼面的**任意开子集** `U ⊂ Y`（推广了 `Y \ {y₀}`）以及任意平面开域 `U ⊂ ℂ`（含 `H₁(U; ℤ/2)` 上的嵌套限制 8.2(3) 与自旋同构不变性 8.2(4)）上闭合，仅余高亏格 `g ≥ 2` 同调层理论（以及一般非穿孔亏格 1 开子集上非曲线类的同调级双全纯自然性）标注为部分完成。请查看中英文[形式化状态](docs/FORMALIZATION_STATUS.zh-CN.md)及[完整逐条对应表](docs/paper-alignment.json)，其中覆盖全部 92 个编号环境、228 个子项及上下文。这些数量不表示完成百分比。
 
 ## 复现编译与审计
 
@@ -59,11 +59,11 @@ lake env lean -DwarningAsError=true tools/PaperAudit.lean
 lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
 ```
 
-`CheckPaperTheorems.lean` 是允许显式条件性命题的**进度检查**，成功标记为 `PAPER_PROGRESS_CHECK_PASSED`。`FinalPaperAcceptance.lean` 独立要求主定理具有精确闭合类型，并拒绝三个条件性或较窄的定理 1.2 替代品。两者都不能单独认证论文每一个中间命题。
+`CheckPaperTheorems.lean` 是允许显式条件性命题的**进度检查**，成功标记为 `PAPER_PROGRESS_CHECK_PASSED`。`FinalPaperAcceptance.lean` 独立要求主定理具有精确闭合类型（并检查 `!isUnsafe`），并拒绝全部四个条件性或较窄的定理 1.2 替代品（`_of_bernstein_breiner`、`_of_two_lines_asymptotic`、`_given_asymptotic_helicoids`、`_of_two_axis_parts_2_3`）。两者都不能单独认证论文每一个中间命题。
 
 公理审计按声明所属模块检查，覆盖私有声明和第三方命名空间，并检查清单中的全部导入模块，包括不产生声明的模块。仅允许 `propext`、`Classical.choice`、`Quot.sound`。`Audit.lean` 另外检查 617 个历史原稿见证声明。源码清单、类型检查与公理审计需要配合使用。
 
-独立根模块为 `TwoAxisHelicoid`、`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper`，以及 `source_inventory.json` 中列出的八个 `TwoAxisHelicoidFinalAlignment*` 入口。验证脚本执行全部十个模块归属审计（包含每个对齐入口），以及六个独立的精确类型检查器（`CheckFinalAlignment.lean`、`CheckFaithfulAlignment.lean`、`CheckSection8Alignment.lean`、`CheckSection8IntegerSpin.lean`、`CheckSection8GeneralSurface.lean`、`CheckConstruction29AndBlowdown.lean`）。分开大型导入闭包是为了避免超出 Linux 内存映射上限。`LEAN_NUM_THREADS` 控制 Lean 运行时线程，并不表示 Lake 同时编译的模块数。保留 `lake-manifest.json` 即可，无需 `lake update`。
+`lakefile.toml` 声明了 11 个库根模块（`TwoAxisHelicoid`、`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper` 以及八个 `TwoAxisHelicoidFinalAlignment*` 入口），而 `source_inventory.json` 列出 10 个受审计入口（`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper` 与八个 `TwoAxisHelicoidFinalAlignment*` 入口），其递归依赖并集覆盖全部 12,002 个公开模块（包含 `TwoAxisHelicoid`）。验证脚本对 `lakefile.toml` 与 `lake-manifest.json` 计算哈希锁，依次运行全部十个模块归属审计、`StatementCheck.lean`（含程序化 `!isUnsafe` 与公理检查）、`CheckPaperTheorems.lean`、全部六个独立精确类型检查器（`CheckFinalAlignment.lean`、`CheckFaithfulAlignment.lean`、`CheckSection8Alignment.lean`、`CheckSection8IntegerSpin.lean`、`CheckSection8GeneralSurface.lean`、`CheckConstruction29AndBlowdown.lean`——全部启用刚性宇宙参数双射匹配与 `!isUnsafe`，零未检类型的 `extra` 声明）以及 `FinalPaperAcceptance.lean`。分开大型导入闭包是为了避免超出 Linux 内存映射上限。`LEAN_NUM_THREADS` 控制 Lean 运行时线程，并不表示 Lake 同时编译的模块数。保留 `lake-manifest.json` 即可，无需 `lake update`。
 
 ## 源码与验证记录
 

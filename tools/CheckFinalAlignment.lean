@@ -19,8 +19,9 @@ import Lean.Util.CollectAxioms
 import Lean.Meta.Basic
 
 /-! Independent exact-type checks for the newly aligned geometric and
-singular-homology statements. These checks do not assert that Theorem 1.2
-or the general-Riemann-surface spin statements have been completed. -/
+singular-homology statements (with rigid universe-parameter bijection and
+`!isUnsafe` checks). These checks do not assert that Theorem 1.2 or the
+general-Riemann-surface spin statements have been completed. -/
 set_option autoImplicit false
 noncomputable section
 open TwoAxisHelicoid TwoAxisHelicoid.Paper Topology Set Metric InnerProductSpace
@@ -353,6 +354,11 @@ private def expectedActualRhombicExistence : Prop :=
       (∀ x,J (f.onePointCongr x)=rhombicHorizontalReflection ht (J x)) ∧
       (∀ x,J (g.onePointCongr x)=rhombicVerticalReflection ht (J x))
 
+private partial def listPerms {α : Type} : List α → List (List α)
+  | [] => [[]]
+  | x :: xs => (listPerms xs).flatMap fun p =>
+      (List.range (p.length + 1)).map fun i => p.take i ++ [x] ++ p.drop i
+
 open Lean Elab Command Meta in
 run_cmd do
   let env ← getEnv
@@ -380,10 +386,17 @@ run_cmd do
       (`TwoAxisHelicoid.Paper.paper_actual_marked_axes, ``expectedActualMarkedAxes),
       (`TwoAxisHelicoid.Paper.paper_actual_rhombic_marking_exists, ``expectedActualRhombicExistence)] do
     let some info := env.find? proof | throwError "ALIGNMENT_STATEMENT_MISSING: {proof}"
+    if info.isUnsafe then throwError "ALIGNMENT_STATEMENT_UNSAFE: {proof}"
     let some expectedInfo := env.find? goal | throwError "ALIGNMENT_EXPECTED_TYPE_MISSING: {goal}"
-    let correct ← liftTermElabM do
-      let levels ← expectedInfo.levelParams.mapM (fun _ => mkFreshLevelMVar)
-      Meta.isDefEq info.type (mkConst goal levels)
+    if info.levelParams.length != expectedInfo.levelParams.length then
+      throwError "ALIGNMENT_STATEMENT_LEVEL_ARITY_MISMATCH: {proof}"
+    if info.levelParams.length > 4 then
+      throwError "ALIGNMENT_STATEMENT_TOO_MANY_LEVELS: {proof}"
+    let mut correct := false
+    for lvls in listPerms (info.levelParams.map Level.param) do
+      if ← liftTermElabM (Meta.isDefEq info.type (mkConst goal lvls)) then
+        correct := true
+        break
     unless correct do
       throwError "ALIGNMENT_STATEMENT_WRONG_TYPE: {proof}; expected the complete explicit type"
     for ax in ← collectAxioms proof do

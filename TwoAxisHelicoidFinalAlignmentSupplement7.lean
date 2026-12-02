@@ -5,8 +5,10 @@ import TwoAxisHelicoid.PaperWeierstrassImaginaryAxis
 import TwoAxisHelicoid.PaperSigmaLatticeQuasiperiod
 import TwoAxisHelicoid.PaperWeierstrassZeroOrders
 import TwoAxisHelicoid.PaperMultiplierHolomorphicSquare
+import TwoAxisHelicoid.PaperOneEndBallExterior
 import TwoAxisHelicoid.PaperRegularEndDisks
 import TwoAxisHelicoid.PaperHeightEndLoops
+import TwoAxisHelicoid.PaperTwoAxesHeight
 import TwoAxisHelicoid.PaperAxisHalfPeriods
 import TwoAxisHelicoid.PaperHalfRootSeries
 import TwoAxisHelicoid.PaperRootBalance
@@ -14,6 +16,7 @@ import TwoAxisHelicoid.PaperComparisonChord
 import TwoAxisHelicoid.PaperMultiplierSpinStructure
 import TwoAxisHelicoid.PaperSpinorSimpleZeros
 import TwoAxisHelicoid.PaperAxisEssential
+import TwoAxisHelicoid.PaperStandardAxesFrame
 import TwoAxisHelicoid.PaperClassicalSigmaProduct
 import TwoAxisHelicoid.PaperWeierstrassAxisRanges
 import TwoAxisHelicoid.PaperIndependentPeriodAnalytic
@@ -49,6 +52,7 @@ import TwoAxisHelicoid.PaperTorusGeometricGenerators
 import TwoAxisHelicoid.PaperTorusEmbeddedRepresentatives
 import TwoAxisHelicoid.PaperSpinQuadraticTransport
 import TwoAxisHelicoid.PaperIntrinsicTorusSpin
+import TwoAxisHelicoid.PaperAnalyticNormalFormRigidity
 import TwoAxisHelicoid.PaperAxisComplementExactlyTwoDisks
 import TwoAxisHelicoid.PaperTorusSpinMeromorphicParity
 import TwoAxisHelicoid.PaperIntegerSpinMeromorphic
@@ -125,6 +129,7 @@ import TwoAxisHelicoid.PaperTwoAxisBlowdownStructure
 import TwoAxisHelicoid.PaperBlowdownLaminationLeaves
 import TwoAxisHelicoid.PaperOneSidedSlabBarrier
 import TwoAxisHelicoid.PaperTwoAxisFoliationRigidity
+import TwoAxisHelicoid.PaperGeometricSpinRefinements
 
 /-! One peer of the complete final-paper alignment source union.
 All peer roots are compiled and audited independently to respect the per-process

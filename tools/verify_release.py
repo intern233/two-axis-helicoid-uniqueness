@@ -32,6 +32,7 @@ CHECKS = ["StatementCheck", "Audit", "CheckPaperTheorems", "PaperAudit",
           "CheckSection8IntegerSpin", "CheckSection8GeneralSurface",
           "CheckConstruction29AndBlowdown", "FinalPaperAcceptance"]
 MARKERS = {
+    "StatementCheck": "STATEMENT_CHECK_PASSED",
     "Audit": "OWNED_AXIOM_AUDIT_PASSED",
     "CheckPaperTheorems": "PAPER_PROGRESS_CHECK_PASSED",
     "PaperAudit": "OWNED_AXIOM_AUDIT_PASSED",
@@ -43,6 +44,17 @@ MARKERS = {
     "CheckConstruction29AndBlowdown": "CONSTRUCTION29_BLOWDOWN_TYPES_CHECKED",
     "FinalPaperAcceptance": "FINAL_PAPER_ACCEPTANCE_PASSED",
 }
+HARD_FINAL_ACCEPTANCE_ERRORS = (
+    "FINAL_PAPER_WRONG_TYPE",
+    "FINAL_PAPER_UNAPPROVED_AXIOM",
+    "FINAL_PAPER_UNSAFE",
+    "FINAL_PAPER_CONTROL_FAILED",
+    "FINAL_PAPER_CONTROL_MISSING",
+    "MODEL_FORMULA_INCOMPLETE",
+    "MODEL_FORMULA_WRONG_TYPE",
+    "MODEL_FORMULA_UNAPPROVED_AXIOM",
+    "MODEL_FORMULA_UNSAFE",
+)
 
 
 def utc() -> str:
@@ -163,6 +175,7 @@ def source_preflight(root: Path = ROOT) -> dict:
     return {"module_count": len(graph), "source_bytes": total_bytes,
             "inventory_sha256": sha(inventory_path),
             "audit_inventory_sha256": sha(root / "tools/audit-module-inventory.json"),
+            "lakefile_toml_sha256": sha(root / "lakefile.toml"),
             "lake_manifest_sha256": sha(root / "lake-manifest.json"),
             "toolchain": TOOLCHAIN, "mathlib_revision": MATHLIB_REV}
 
@@ -233,7 +246,9 @@ def main() -> int:
         text = log_path.read_text(errors="replace")
         marker_ok = expected is None or expected in text
         status = "passed" if code == 0 and marker_ok else "failed"
-        if label == "FinalPaperAcceptance" and "FINAL_PAPER_INCOMPLETE" in text:
+        if (label == "FinalPaperAcceptance"
+                and "FINAL_PAPER_INCOMPLETE" in text
+                and not any(err in text for err in HARD_FINAL_ACCEPTANCE_ERRORS)):
             status = "incomplete"
         record.update(exit_code=code, status=status, success_marker_present=marker_ok,
                       seconds=time.monotonic() - start, finished_utc=utc(),

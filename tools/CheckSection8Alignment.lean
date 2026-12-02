@@ -160,6 +160,11 @@ private def expectedDefProp85Part4GenusOne : Prop :=
       (multiplierSpinCotangentMap_isSurfaceSpinSquare L χ) =
       if Even m then -1 else 1
 
+private partial def listPerms {α : Type} : List α → List (List α)
+  | [] => [[]]
+  | x :: xs => (listPerms xs).flatMap fun p =>
+      (List.range (p.length + 1)).map fun i => p.take i ++ [x] ++ p.drop i
+
 open Lean Elab Command Meta in
 run_cmd do
   let env ← getEnv
@@ -173,10 +178,17 @@ run_cmd do
       (`TwoAxisHelicoid.Paper.paper_defprop_8_5_part_2_scalar, ``expectedDefProp85Part2Scalar),
       (`TwoAxisHelicoid.Paper.paper_defprop_8_5_part_4_genus_one, ``expectedDefProp85Part4GenusOne)] do
     let some info := env.find? proof | throwError "SEC8_STATEMENT_MISSING: {proof}"
+    if info.isUnsafe then throwError "SEC8_STATEMENT_UNSAFE: {proof}"
     let some expectedInfo := env.find? goal | throwError "SEC8_EXPECTED_TYPE_MISSING: {goal}"
-    let correct ← liftTermElabM do
-      let levels ← expectedInfo.levelParams.mapM (fun _ => mkFreshLevelMVar)
-      Meta.isDefEq info.type (mkConst goal levels)
+    if info.levelParams.length != expectedInfo.levelParams.length then
+      throwError "SEC8_STATEMENT_LEVEL_ARITY_MISMATCH: {proof}"
+    if info.levelParams.length > 4 then
+      throwError "SEC8_STATEMENT_TOO_MANY_LEVELS: {proof}"
+    let mut correct := false
+    for lvls in listPerms (info.levelParams.map Level.param) do
+      if ← liftTermElabM (Meta.isDefEq info.type (mkConst goal lvls)) then
+        correct := true
+        break
     unless correct do
       throwError "SEC8_STATEMENT_WRONG_TYPE: {proof}"
     for ax in ← collectAxioms proof do

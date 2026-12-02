@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T05:12:44.090152+00:00",
+  "generated_utc": "2026-12-02T08:26:03.679319+00:00",
   "scope": "All 92 numbered environments in the immutable final manuscript; every top-level numbered item, shared context, and trailing conclusion is retained. Not a completeness percentage.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -16,9 +16,9 @@
   },
   "verification_policy": "Semantic statuses are reviewed claims about the listed scope; successful compilation does not establish statement fidelity. source_sha256 identifies the PUBLIC file. prepublication_work_source_sha256 and prepublication_work_namespace_runs describe earlier, differently named sources and are not public-namespace compilation receipts. Final committed-release build and audit results are recorded separately. An empty isolated receipt list is neither a compilation failure nor a fresh validation claim.",
   "primary_open_obligations": [
-    "Theorem 1.2: from raw properly embedded minimal once-punctured-torus geometry with orthogonal lines to existence of a helicoidal asymptote. PaperConstruction29Part4Bridge.theorem_1_2_of_two_axis_parts_2_3 reduces Theorem12 to Construction29Parts23Model via the unconditional 2.9(2)+(3) => 2.9(4) bridge, and PaperTwoAxisBlowdownStructure, PaperBlowdownLaminationLeaves, PaperOneSidedSlabBarrier, and PaperTwoAxisFoliationRigidity establish unconditional blowdown half-turn symmetry, automatic helicoid-axis identification (Z = x1Axis or Z = x3Axis), raw regular lamination atlas with local C2 minimal graph charts, Colding-Minicozzi IV one-sided half-space multigraph tilt/slab barriers, and complete punctured-plane foliation rigidity (S = x3Axis or S = x1Axis automatically); deriving the global foliation and conformal compactification/meromorphic end data (Construction-Theorem 2.9(2)-(3)) from raw PaperSurface remains open.",
+    "Theorem 1.2 (open) and Proposition 4.5 (partial): from raw properly embedded minimal once-punctured-torus geometry with two orthogonal lines to existence of an asymptotic helicoid. PaperConstruction29Part4Bridge.theorem_1_2_of_two_axis_parts_2_3 reduces Theorem12 to Construction29Parts23Model via the unconditional 2.9(2)+(3) => 2.9(4) bridge, and PaperProposition45.paper_proposition_4_5 completely proves the implication 2.9(4) => 4.5 (C1 graph end, axis/ruling identification, and class-C membership without any external [MP19] curvature premise). PaperTwoAxisBlowdownStructure, PaperBlowdownLaminationLeaves, PaperOneSidedSlabBarrier, and PaperTwoAxisFoliationRigidity further establish unconditional blowdown half-turn symmetry, automatic helicoid-axis identification (Z = x1Axis or Z = x3Axis), raw regular lamination atlas with local C2 minimal graph charts, Colding-Minicozzi IV one-sided half-space multigraph tilt/slab barriers, and complete punctured-plane foliation rigidity (S = x3Axis or S = x1Axis automatically); deriving the global foliation and conformal compactification/meromorphic end data (Construction-Theorem 2.9(2)-(3)) from raw PaperSurface remains open.",
     "Construction-Theorem 2.9(2)-(3) (open) and 2.9(4) (partial): PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 unconditionally proves the implication 2.9(2)+(3) => 2.9(4) (existence of a C0-asymptotic helicoid, with zero peripheral flux proved internally) for EVERY raw PaperSurface without straight-line, symmetry, or flux assumptions; deriving conformal compactification (2.9(2)) and meromorphic end data (2.9(3)) from raw properly embedded once-punctured-torus input remains open.",
-    "Section 8 (higher-genus g >= 2 homology-level theory): Definition 8.1(1)-(3), 8.1(6), Lemma 8.2(1), 8.2(7), Lemma 8.3(1)-(4), Definition-Proposition 8.5(1)-(4), and Proposition 8.7 are completely matched on arbitrary Riemann surfaces / arbitrary compact genus-1 surfaces. On ARBITRARY Riemann surfaces Y of ANY genus, PaperGeneralSurfaceSpinWinding proves the universal curve-level winding formula (8.1(4)), restriction (8.2(3)), isomorphism invariance (8.2(4)), and biholomorphic naturality (8.2(5)), while PaperGeneralSurfaceSpinTorsor proves the canonical H1(Y, Z/2) spin-torsor formula q_{E2}(u) = q_{E1}(u) + delta(E1, E2)([u]). Homology-level intrinsic spin quadratic forms and 8.1(4)-(5), 8.2(2)-(6) are proved on EVERY abstract compact genus-1 surface Y, EVERY open subset U subset Y of a compact genus-1 surface (PaperSection8GeneralSurfaceSpin), and EVERY open planar domain U subset C (PaperOpenPlaneSpin). Only the homology-level mod-2 quadratic refinement / intersection-form / Arf / Atiyah spin-parity theory for higher-genus (g >= 2) Riemann surfaces (and non-curve homology-level biholomorphisms between arbitrary open subsets of genus-1 surfaces) remains partial."
+    "Section 8 (higher-genus g >= 2 homology-level theory): Definition 8.1(1)-(3), 8.1(6), Lemma 8.2(1), 8.2(7), Lemma 8.3(1)-(4), Lemma 8.4 (abstract IsSurfaceSpinSquare + canonical 8.1(3) holomorphic atlas interface), Definition-Proposition 8.5(1)-(4), and Proposition 8.7 are completely matched on arbitrary Riemann surfaces / arbitrary compact genus-1 surfaces. On ARBITRARY Riemann surfaces Y of ANY genus, PaperGeneralSurfaceSpinWinding proves the universal curve-level winding formula (8.1(4)), restriction (8.2(3)), isomorphism invariance (8.2(4)), and biholomorphic naturality (8.2(5)), while PaperGeneralSurfaceSpinTorsor proves the canonical H1(Y, Z/2) spin-torsor formula q_{E2}(u) = q_{E1}(u) + delta(E1, E2)([u]). Homology-level intrinsic spin quadratic forms and 8.1(4)-(5), 8.2(2)-(6) are proved on EVERY abstract compact genus-1 surface Y, EVERY open subset U subset Y of a compact genus-1 surface (PaperSection8GeneralSurfaceSpin), and EVERY open planar domain U subset C (PaperOpenPlaneSpin and PaperGeometricSpinRefinements.paper_lemma_8_2_part_3_open_plane / paper_lemma_8_2_part_4_open_plane). Only the homology-level mod-2 quadratic refinement / intersection-form / Arf / Atiyah spin-parity theory for higher-genus (g >= 2) Riemann surfaces (and non-curve homology-level biholomorphisms between arbitrary open subsets of genus-1 surfaces) remains partial."
   ],
   "statements": [
     {
@@ -228,7 +228,7 @@
           "part": "statement",
           "tex": "\\begin{cor}\\label{cor:whw}\nThere exists an embedded $\\mathcal He_1$ \\cite[Theorem~1]{WHW09}, and any two embedded $\\mathcal He_1$ are similar. In particular, Conjecture~\\ref{conj:whw} holds up to similarity. Moreover, the surface constructed in \\cite[Theorem~1]{WHW09} and the surface constructed in \\cite[Theorem~1.1]{HW08} are similar.\n\\end{cor}",
           "semantic_status": "matched",
-          "alignment_note": "Closed existence and uniqueness up to similarity for the asymptotic He1 class, and comparison to the properties of the HW08 class. This is not a proof of 1.2. Identification with the historical constructions is by their published class membership, not a reconstruction of their original formulas.",
+          "alignment_note": "Closed existence and uniqueness up to similarity for the asymptotic He1 class (both readings) and comparison with the HW08 class (including a C1-graph-end witness over H_1 in PaperModelAndRotationRefinements.hw08_class_nonempty_c1_graph). This is not a proof of Theorem 1.2. Disclosure: IsEmbeddedHe1 encodes 'properly embedded minimal surface of genus 1 with one end' via IsEmbeddedMinimalPuncturedTorus (carrying a homeomorphism to a punctured torus, which encapsulates connectedness, orientability, and Richards' [Ric63] classification); identification with historical constructions is by their published class membership.",
           "declared_names": [
             "Corollary13",
             "Corollary13AxisReading",
@@ -236,7 +236,8 @@
             "corollary_1_3",
             "corollary_1_3_axis_reading",
             "corollary_1_3_whw_hw_statement",
-            "corollary_1_3_hw08"
+            "corollary_1_3_hw08",
+            "hw08_class_nonempty_c1_graph"
           ],
           "source_references": [
             {
@@ -301,6 +302,15 @@
               "prepublication_work_source_sha256": "6db95e0f1c525081350cc7dbc0e5e0db2092af27e162858f72704c3c679f073f",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "5cea537bb6174cde1e1a921d43baafb64c673803fd0ce181a190be1cf3aabc3c"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "hw08_class_nonempty_c1_graph",
+              "line": 149,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
             }
           ]
         }
@@ -319,13 +329,15 @@
           "part": "statement",
           "tex": "\\begin{rem}\\label{rem:whw-scope}\nRead the words ``asymptotic to the helicoid'' in Conjecture~\\ref{conj:whw} as: $\\operatorname{dist}(x,H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$, for some helicoid $H$ (Definition~\\ref{defn:helicoid}). Let $M$ be an embedded $\\mathcal He_1$, and let $\\Theta(x)=\\lambda U(x)$ be a similarity with $U(x)=Ax+b$, where $A$ is an orthogonal matrix with $Ae_3=\\pm e_3$ and $b\\in\\mathbb R^3$. Then $\\Theta(M)$ is an embedded $\\mathcal He_1$, also when the words ``(the axis)'' are read as the requirement that the vertical line be the axis of $H$.\n\nLet $H$ be a helicoid with $\\operatorname{dist}(x,H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$. Write $H=V(H_p)$ with $p\\neq0$ and $V(w)=A'w+b'$, $A'$ orthogonal (Definition~\\ref{defn:helicoid}). Then $\\Theta(V(w))=AA'(\\lambda w)+\\lambda(Ab'+b)$, so $\\Theta(H)=V'(H_{\\lambda p})$ with $V'(w)=AA'w+\\lambda(Ab'+b)$ (Definition-Lemma~\\ref{deflem:helicoid}(3)), and $\\Theta(H)$ is a helicoid. Since $|\\Theta(x)-\\Theta(y)|=\\lambda|x-y|$ for any $x,y\\in\\mathbb R^3$,\n$$\\operatorname{dist}\\big(\\Theta(x),\\Theta(H)\\big)=\\lambda\\operatorname{dist}(x,H)\\qquad(x\\in\\mathbb R^3).$$\nSince $A$ is orthogonal and $Ae_3=\\pm e_3$, the map $\\Theta$ maps vertical lines onto vertical lines and horizontal lines onto horizontal lines, and $\\Theta$ maps the axis of $H$ onto the axis of $\\Theta(H)$ (Definition-Lemma~\\ref{deflem:axis}). Since $M$ is not a cone with vertex $0$, $cM\\neq M$ for some $c>0$, so the set of embedded $\\mathcal He_1$ has more than $1$ element, and the word ``unique'' in Conjecture~\\ref{conj:whw} is read as unique up to similarity, which is the form of Corollary~\\ref{cor:whw}.\n\\end{rem}",
           "semantic_status": "matched",
-          "alignment_note": "Includes both axis readings, similarities preserving the vertical direction, and a nontrivial dilation; distinct images are not asserted to be equal as subsets.",
+          "alignment_note": "Includes both axis readings, similarities preserving the vertical direction (with exact scaling identity PaperGeometricSpinRefinements.infDist_similarity_eq), a nontrivial dilation (he1_not_cone), and non-uniqueness of embedded He1 under both the standard reading (he1_not_single) and the axis reading (PaperModelAndRotationRefinements.remark_whw_scope_axis_reading_nonunique).",
           "declared_names": [
             "RemarkWHWScope",
             "remark_whw_scope",
             "he1_similarity",
             "he1_not_cone",
-            "he1_not_single"
+            "he1_not_single",
+            "remark_whw_scope_axis_reading_nonunique",
+            "infDist_similarity_eq"
           ],
           "source_references": [
             {
@@ -372,6 +384,24 @@
               "prepublication_work_source_sha256": "f0e8b6180eea694dd3f5486305effc4bed7ddfb11d901fb1f7ad54039b6cf518",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "3c1725ceec9f05bca2291d4eda5c6ece1ae23089d5608d7c90fe36567408aac8"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "remark_whw_scope_axis_reading_nonunique",
+              "line": 138,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean",
+              "name": "infDist_similarity_eq",
+              "line": 420,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
             }
           ]
         }
@@ -410,7 +440,8 @@
             "Theorem15Part1",
             "theorem_1_5_part_1",
             "paperX0",
-            "paperM0"
+            "paperM0",
+            "paperX0_isProperMap"
           ],
           "source_references": [
             {
@@ -448,6 +479,15 @@
               "prepublication_work_source_sha256": "92bed7d9e4af09b6593850b6d0382f30ad4bd8913f14ce39a855a05e1cbbbf0b",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "fb9e1253a2e1d3ce44b99a20d79a850d3426be93d176c4af6af0abc029b83386"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "paperX0_isProperMap",
+              "line": 169,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
             }
           ]
         },
@@ -735,7 +775,10 @@
             "helicoidMap_fderiv_inner",
             "helicoidMap_fderiv_injective",
             "helicoidGradientVector_actual_differential",
-            "helicoidNormal_is_smooth_unit_normal"
+            "helicoidNormal_is_smooth_unit_normal",
+            "helicoidNormal",
+            "helicoidGradientVector",
+            "helicoidInducedMetric"
           ],
           "source_references": [
             {
@@ -792,6 +835,37 @@
                 "paper-helicoid-normal-20261201T070431"
               ],
               "source_sha256": "e71bb3c5f5a2b8761e880f27e932b2ec076d8d2d06234346f4ec916394186fc0"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperClassStatements.lean",
+              "name": "helicoidNormal",
+              "line": 21,
+              "kind": "def",
+              "prepublication_work_source_sha256": "cac54774dfde4ab514cce4261470f4308a4e79ac4268ab930e83920484de6160",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "1249f8e7ed510247f14d2a65d89690b20a76c230fb2c63f19a8d453cffbd9a59"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperHelicoidGradient.lean",
+              "name": "helicoidGradientVector",
+              "line": 15,
+              "kind": "def",
+              "prepublication_work_source_sha256": "20ea90bf4386b4d8c024f0ff05d2e2c79de098ee3d34e69554ba40e68e08d39d",
+              "prepublication_work_namespace_runs": [
+                "paper-helicoid-gradient-20261201T065440"
+              ],
+              "source_sha256": "e15bfbfc40e08f96976240d419f500032cb9142fafc8941e216a4dc822040c00"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperClaim33.lean",
+              "name": "helicoidInducedMetric",
+              "line": 24,
+              "kind": "def",
+              "prepublication_work_source_sha256": "9c7621a33b6b57c8b62c0da82ded9b085ddd8bc018f2fc7bb9cefe62d0bd420c",
+              "prepublication_work_namespace_runs": [
+                "claim33-v3-20261201T135424"
+              ],
+              "source_sha256": "ddf85eb419f9fbef484e25d143a6904800494207284a7930026c28c3042a73e2"
             }
           ]
         },
@@ -1601,7 +1675,9 @@
             "thetaZeta_conj",
             "thetaSigma_conj",
             "thetaZeta_neg",
-            "thetaSigma_neg"
+            "thetaSigma_neg",
+            "rhombic_conj_mem",
+            "rhombic_weierstrassP_real"
           ],
           "source_references": [
             {
@@ -1648,6 +1724,24 @@
               "prepublication_work_source_sha256": "898f800a54b3d560c9cd72edfaf2dc3e5fb4f674caf0ea9449613337fd2329c9",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "68ad62840ea91df362156fb1444b180c006900b66bababc8e33311df2283d33e"
+            },
+            {
+              "file": "TwoAxisHelicoid/RhombicLattice.lean",
+              "name": "rhombic_conj_mem",
+              "line": 22,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5a0bd9ebdc99159d70242409321fd9551bb22336c2a189dbd1552345c759a26c",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5bc3e8741d65e8fd2b8994a0ebddca4fba9f18026506ccad1c199c4bcfa8a8b7"
+            },
+            {
+              "file": "TwoAxisHelicoid/RhombicLattice.lean",
+              "name": "rhombic_weierstrassP_real",
+              "line": 51,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5a0bd9ebdc99159d70242409321fd9551bb22336c2a189dbd1552345c759a26c",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "5bc3e8741d65e8fd2b8994a0ebddca4fba9f18026506ccad1c199c4bcfa8a8b7"
             }
           ]
         },
@@ -1997,7 +2091,11 @@
           "alignment_note": "Genuine multivariable power series on the open moving-lattice domain, holomorphy in z, and real analyticity of eta/e/nu/F and independent G(t,a).",
           "declared_names": [
             "paper_lemma_2_7_joint_analytic",
-            "paper_lemma_2_7_holomorphic"
+            "paper_lemma_2_7_holomorphic",
+            "thetaG_joint_analyticAt",
+            "paper_e_analyticAt",
+            "paper_nu_analyticAt",
+            "paper_F_analyticAt"
           ],
           "source_references": [
             {
@@ -2016,6 +2114,50 @@
               "line": 164,
               "kind": "theorem",
               "name": "paper_lemma_2_7_holomorphic",
+              "prepublication_work_source_sha256": "c0e7eb4a39c31fe16bd811ca70984d2f837576db69ecd266d481f9d51f4eaf75",
+              "prepublication_work_namespace_runs": [
+                "paperellipticjointanalytic-20261201T065503"
+              ],
+              "source_sha256": "85a4385a6eb1cc37741b4f5ddea4038158e3742f8e56db15a84e1f4fa40d61c2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperEllipticJointAnalytic.lean",
+              "name": "thetaG_joint_analyticAt",
+              "line": 127,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "c0e7eb4a39c31fe16bd811ca70984d2f837576db69ecd266d481f9d51f4eaf75",
+              "prepublication_work_namespace_runs": [
+                "paperellipticjointanalytic-20261201T065503"
+              ],
+              "source_sha256": "85a4385a6eb1cc37741b4f5ddea4038158e3742f8e56db15a84e1f4fa40d61c2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperEllipticJointAnalytic.lean",
+              "name": "paper_e_analyticAt",
+              "line": 144,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "c0e7eb4a39c31fe16bd811ca70984d2f837576db69ecd266d481f9d51f4eaf75",
+              "prepublication_work_namespace_runs": [
+                "paperellipticjointanalytic-20261201T065503"
+              ],
+              "source_sha256": "85a4385a6eb1cc37741b4f5ddea4038158e3742f8e56db15a84e1f4fa40d61c2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperEllipticJointAnalytic.lean",
+              "name": "paper_nu_analyticAt",
+              "line": 152,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "c0e7eb4a39c31fe16bd811ca70984d2f837576db69ecd266d481f9d51f4eaf75",
+              "prepublication_work_namespace_runs": [
+                "paperellipticjointanalytic-20261201T065503"
+              ],
+              "source_sha256": "85a4385a6eb1cc37741b4f5ddea4038158e3742f8e56db15a84e1f4fa40d61c2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperEllipticJointAnalytic.lean",
+              "name": "paper_F_analyticAt",
+              "line": 158,
+              "kind": "theorem",
               "prepublication_work_source_sha256": "c0e7eb4a39c31fe16bd811ca70984d2f837576db69ecd266d481f9d51f4eaf75",
               "prepublication_work_namespace_runs": [
                 "paperellipticjointanalytic-20261201T065503"
@@ -2084,7 +2226,8 @@
           "alignment_note": "Closed right endpoint of (0,1], full target [e,infinity), strict monotonicity and reflected real values; derivative and positive pole limit use the actual Weierstrass monotonicity lemmas.",
           "declared_names": [
             "paper_wp_real_axis_bijOn",
-            "paper_wp_real_reflection"
+            "paper_wp_real_reflection",
+            "rhombic_weierstrassP_strictAnti_to_one"
           ],
           "source_references": [
             {
@@ -2108,6 +2251,15 @@
                 "paperweierstrassaxisranges-20261201T070720"
               ],
               "source_sha256": "93f58fa2161d6046c6d6ce0476f6e4f55c86a29431ab963ab7b381a6f348a7a0"
+            },
+            {
+              "file": "TwoAxisHelicoid/WeierstrassVerticalDomain.lean",
+              "name": "rhombic_weierstrassP_strictAnti_to_one",
+              "line": 10,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d3090fb7465240a5e728a9e24a4232307e153c74261d1689d6722ef5e6a0792e",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "a80db0d7a8d0634f88ac40a9da621f0770921f5cf7eb9a5735d8580a630eba35"
             }
           ]
         },
@@ -2355,9 +2507,9 @@
               "file": "TwoAxisHelicoid/PaperBlowdownLaminationLeaves.lean",
               "line": 67,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "4da08d4aaab2cc694b5b59de9d5d29b39fa9e8b86e1c5b751a082ad76ec2ee08",
+              "prepublication_work_source_sha256": "5772bd6cc7b8484389ff6de53519ad8a6c6869577ac6e21f987316062f63aed7",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "9751dd513d73568db1ecec6d94161dfe43f759722095a0e3c118bd067152385f"
+              "source_sha256": "bdb6093df8c54718efdaace02bc53ee9a6fd8cdcf82eb7776b538312f2c9b751"
             },
             {
               "name": "paper_one_sided_end_multigraph_alignment",
@@ -2426,9 +2578,9 @@
               "file": "TwoAxisHelicoid/PaperBlowdownLaminationLeaves.lean",
               "line": 67,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "4da08d4aaab2cc694b5b59de9d5d29b39fa9e8b86e1c5b751a082ad76ec2ee08",
+              "prepublication_work_source_sha256": "5772bd6cc7b8484389ff6de53519ad8a6c6869577ac6e21f987316062f63aed7",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "9751dd513d73568db1ecec6d94161dfe43f759722095a0e3c118bd067152385f"
+              "source_sha256": "bdb6093df8c54718efdaace02bc53ee9a6fd8cdcf82eb7776b538312f2c9b751"
             },
             {
               "name": "two_axis_blowdown_constant_normal_discrete",
@@ -2552,11 +2704,11 @@
           "part": "statement",
           "tex": "\\begin{defn}\\label{defn:graph-end}\nLet $M\\subset\\mathbb R^3$, with the subspace topology, and let $p\\in\\mathbb R\\backslash\\{0\\}$. We say that $M$ has a \\emph{$C^1$ graph end} over $H_p$ if there exist a compact set $K\\subset M$, an open set $W\\subset\\mathbb R^2$ with compact complement $\\mathbb R^2\\backslash W$, and a function $u\\in C^1(W)$ such that the map\n$$\\Xi:W\\rightarrow\\mathbb R^3,\\qquad \\Xi(b)=H_p(b)+u(b)N_p(b),$$\nis a homeomorphism of $W$ onto $M\\backslash K$ and\n$$|u(b)|+|\\nabla u(b)|\\rightarrow0\\qquad\\text{as }|b|\\rightarrow+\\infty,\\ b\\in W,$$\nwith $|\\nabla u|$ as in Definition-Lemma~\\ref{deflem:helicoid}(2). For a helicoid $H$, we say that $M$ has a \\emph{$C^1$ graph end} over $H$ if there exist a Euclidean isometry $U$ and $p\\neq0$ with $H=U(H_p)$ such that $U^{-1}(M)$ has a $C^1$ graph end over $H_p$. For $R>0$ let $W_R=\\{b\\in\\mathbb R^2:|b|>R\\}$.\n\\end{defn}",
           "semantic_status": "definition-matched",
-          "alignment_note": "Actual compact image remainder, open co-compact parameter domain, homeomorphism onto the entire exterior and intrinsic gradient decay. The totalized function is only constrained on its open domain.",
+          "alignment_note": "Actual compact image remainder, open co-compact parameter domain, homeomorphism onto the entire exterior, and arbitrary-pitch intrinsic gradient norm helicoidGradNorm decay (PaperClassStatements). The totalized function is only constrained on its open domain.",
           "declared_names": [
             "HasC1GraphEndOverStandard",
             "HasC1GraphEnd",
-            "helicoidGraphGradientNorm"
+            "helicoidGradNorm"
           ],
           "source_references": [
             {
@@ -2578,13 +2730,13 @@
               "source_sha256": "1249f8e7ed510247f14d2a65d89690b20a76c230fb2c63f19a8d453cffbd9a59"
             },
             {
-              "file": "TwoAxisHelicoid/HelicoidGraphDerivative.lean",
-              "line": 55,
+              "file": "TwoAxisHelicoid/PaperClassStatements.lean",
+              "name": "helicoidGradNorm",
+              "line": 25,
               "kind": "def",
-              "name": "helicoidGraphGradientNorm",
-              "prepublication_work_source_sha256": "e1bfd6322e345f52895cf4f01642e89fc6bdcdb7d5fe8ea1a95d2160516b9619",
+              "prepublication_work_source_sha256": "cac54774dfde4ab514cce4261470f4308a4e79ac4268ab930e83920484de6160",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "b7fb9b1ffaa57c995fc666b81da155f474539a16a76f07a7b1a3439cee647ba5"
+              "source_sha256": "1249f8e7ed510247f14d2a65d89690b20a76c230fb2c63f19a8d453cffbd9a59"
             }
           ]
         }
@@ -3159,7 +3311,7 @@
           "part": "item (2)",
           "tex": "There exists $R_0>0$ such that for any $R\\geq R_0$ we have $W_R\\subset W$, the set $K_R=M\\backslash\\Xi(W_R)$ is compact, and $K_R$, $W_R$, $u|_{W_R}$ are as in Definition~\\ref{defn:graph-end} for $M$ and $H_p$. Moreover $\\sup_{W_R}|u|\\rightarrow0$ as $R\\rightarrow+\\infty$.",
           "semantic_status": "matched",
-          "alignment_note": "Literal Euclidean round exteriors W_R (paperParameterNorm²=r²+θ²), all sufficiently large R, original u, compact actual K_R=M\\Ξ(W_R), and actual restriction homeomorphism. Strict composite PASS compositeoriginalgraphendclauses4-20261201T102332; canonical paper-original-graph-exact-20261201T102400 pending.",
+          "alignment_note": "Literal Euclidean round exteriors W_R (paperParameterNorm²=r²+θ²), all sufficiently large R, original u, compact actual K_R=M\\Ξ(W_R), and actual restriction homeomorphism.",
           "declared_names": [
             "original_graph_round_witnesses"
           ],
@@ -3201,7 +3353,7 @@
           "part": "item (4)",
           "tex": "$\\operatorname{dist}(x,H_p)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$, and $\\operatorname{dist}(H_p(b),M)\\rightarrow0$ as $|b|\\rightarrow+\\infty$, $b\\in\\mathbb R^2$.",
           "semantic_status": "matched",
-          "alignment_note": "Both literal ambient M-to-helicoid distance decay and helicoid-parameter-to-M distance decay. Arbitrary M homeomorphic to punctured torus and original graph witnesses; no extra global geometry. Strict composite PASS compositeoriginalgraphendclauses4-20261201T102332.",
+          "alignment_note": "Both literal ambient M-to-helicoid distance decay and helicoid-parameter-to-M distance decay. Arbitrary M homeomorphic to punctured torus and original graph witnesses; no extra global geometry.",
           "declared_names": [
             "paper_graph_end_distance_part_4"
           ],
@@ -3249,7 +3401,7 @@
           "part": "item (1)",
           "tex": "$R_{\\ell_1}(M)=M$ and $R_{\\ell_2}(M)=M$.",
           "semantic_status": "matched",
-          "alignment_note": "Actual half-turns about BOTH supplied arbitrary-direction original orthogonal lines preserve the raw surface. No end condition. Strict isolated PASS paper-two-lines-exact-20261201T102203.",
+          "alignment_note": "Actual half-turns about BOTH supplied arbitrary-direction original orthogonal lines preserve the raw surface. No end condition.",
           "declared_names": [
             "PaperSurface.orthogonal_lines_half_turns"
           ],
@@ -3272,7 +3424,7 @@
           "part": "item (2)",
           "tex": "$\\#(\\ell_1\\cap\\ell_2)=1$.",
           "semantic_status": "matched",
-          "alignment_note": "Intersection of the two actual supplied orthogonal lines is exactly a singleton, for raw PaperSurface and line inclusion. Strict isolated PASS paper-two-lines-exact-20261201T102203.",
+          "alignment_note": "Intersection of the two actual supplied orthogonal lines is exactly a singleton, for raw PaperSurface and line inclusion.",
           "declared_names": [
             "PaperSurface.orthogonal_lines_intersection_singleton"
           ],
@@ -3312,17 +3464,29 @@
           "clause": "3.8:setup",
           "part": "shared hypotheses / definitions",
           "tex": "\\begin{lem}\\label{lem:line}\nLet $p\\neq0$, and let $\\ell\\subset\\mathbb R^3$ be a straight line with $\\operatorname{dist}(x,H_p)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in\\ell$, in both directions along $\\ell$. Then either $\\ell$ is the $x_3$-axis, or $\\ell\\subset\\{x_3=z_0\\}$ for some $z_0\\in\\mathbb R$ and $\\ell$ is parallel to the vector $(\\cos(z_0/p),\\sin(z_0/p),0)$. Hence:\n",
-          "semantic_status": "shared-context",
-          "alignment_note": "Shared hypotheses and definitions are retained verbatim in the JSON; see each numbered item for proof status.",
-          "declared_names": [],
-          "source_references": []
+          "semantic_status": "matched",
+          "alignment_note": "The asymptotic-line classification trichotomy (vertical, horizontal ruling at fixed height, or non-asymptotic) for an arbitrary affine line asymptotic to H_p is proved in PaperAsymptoticLineCoordinates.paper_asymptotic_line_classification.",
+          "declared_names": [
+            "paper_asymptotic_line_classification"
+          ],
+          "source_references": [
+            {
+              "file": "TwoAxisHelicoid/PaperAsymptoticLineCoordinates.lean",
+              "name": "paper_asymptotic_line_classification",
+              "line": 55,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "1613acc698349e718f012c0ff1319498d81b7a2afa87c86e06130fcf20fb4eea",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "6e174fa27188ecc56bfa6feeb65eff9b2c849b9dad4a35bb18792666448da8d1"
+            }
+          ]
         },
         {
           "clause": "3.8(1)",
           "part": "item (1)",
           "tex": "If $\\ell$ is not the $x_3$-axis and $\\ell$ intersects the $x_3$-axis, then $\\ell=\\{H_p(r,z_0/p):r\\in\\mathbb R\\}$ for some $z_0\\in\\mathbb R$, that is, $\\ell$ is a ruling of $H_p$. In particular $\\ell\\subset H_p$.",
           "semantic_status": "matched",
-          "alignment_note": "Any actual affine line asymptotic to H_p, distinct from the axis and meeting it, equals the literal helicoid ruling at its height. No minimal-surface premise. Strict composite PASS paper-asymptotic-line-ruling4-20261201T102323.",
+          "alignment_note": "Any actual affine line asymptotic to H_p, distinct from the axis and meeting it, equals the literal helicoid ruling at its height. No minimal-surface premise.",
           "declared_names": [
             "paper_lemma_3_8_part1"
           ],
@@ -3343,7 +3507,7 @@
           "part": "item (2)",
           "tex": "If $\\ell_1$ and $\\ell_2$ are straight lines with the property of $\\ell$ above, $\\ell_1\\cap\\ell_2\\neq\\emptyset$, and the directions of $\\ell_1$ and $\\ell_2$ are orthogonal, then one of $\\ell_1$, $\\ell_2$ is the $x_3$-axis and the other is a ruling of $H_p$.",
           "semantic_status": "matched",
-          "alignment_note": "Any two actual meeting orthogonal affine lines individually asymptotic to H_p are the axis and a ruling, in either order. No minimal-surface premise. Strict composite PASS paper-asymptotic-line-ruling4-20261201T102323.",
+          "alignment_note": "Any two actual meeting orthogonal affine lines individually asymptotic to H_p are the axis and a ruling, in either order. No minimal-surface premise.",
           "declared_names": [
             "paper_lemma_3_8_part2"
           ],
@@ -3442,7 +3606,7 @@
           "part": "item (1)",
           "tex": "$\\ell\\cap Z_H$ consists of exactly one point $x_0$.",
           "semantic_status": "matched",
-          "alignment_note": "The SAME originally specified axis and orthogonal line have exactly one actual spatial intersection. Strict paper-standard-position-clauses2-20261201T113357 passed; work-namespace canonical compilation passed in final-alignment-batch12-20261201T114421; publication-name verification is recorded separately.",
+          "alignment_note": "The SAME originally specified axis and orthogonal line have exactly one actual spatial intersection.",
           "declared_names": [
             "paper_proposition_3_10_part1"
           ],
@@ -3463,7 +3627,7 @@
           "part": "item (2)",
           "tex": "$\\ell$ is a ruling of $H$. In particular $\\ell\\subset H$.",
           "semantic_status": "matched",
-          "alignment_note": "The SAME originally specified line is a ruling of the SAME helicoid, in EVERY allowed Euclidean presentation, with unique height parameter; hence it is contained in that helicoid. Strict paper-standard-position-clauses2-20261201T113357 passed.",
+          "alignment_note": "The SAME originally specified line is a ruling of the SAME helicoid, in EVERY allowed Euclidean presentation, with unique height parameter; hence it is contained in that helicoid.",
           "declared_names": [
             "paper_proposition_3_10_part2"
           ],
@@ -3515,7 +3679,7 @@
           "part": "item (4)",
           "tex": "Let $U$ be a Euclidean isometry with $U(Z_H)=Z$ and $U(\\ell)=L$, and let $p\\neq0$ be as in (3) with $U(H)=H_p$. Then the similarity $\\Theta$ defined by $\\Theta(x)=|p|^{-1}U(x)$ if $p>0$, and by $\\Theta(x)=|p|^{-1}(y_1,-y_2,y_3)$ with $y=U(x)$ if $p<0$, maps $M$ onto a surface of $\\mathcal C$ in standard position with pitch $1$.",
           "semantic_status": "matched",
-          "alignment_note": "The literal piecewise similarity uses inverse absolute pitch and exactly the second-coordinate reflection for negative pitch, and sends the original surface to standard positive unit pitch. Strict paper-standard-position-clauses2-20261201T113357 passed.",
+          "alignment_note": "The literal piecewise similarity uses inverse absolute pitch and exactly the second-coordinate reflection for negative pitch, and sends the original surface to standard positive unit pitch.",
           "declared_names": [
             "paper_proposition_3_10_part4"
           ],
@@ -3754,7 +3918,7 @@
           "part": "statement",
           "tex": "\\begin{deflem}\\label{deflem:angle}\nLet $M\\subset\\mathbb R^3$ be a properly embedded minimal surface with Gauss curvature $\\mathcal K$, and let $k_M:=\\sup_M(-\\mathcal K)^{1/2}$. Assume that $k_M<+\\infty$.\nLet $\\delta:(0,+\\infty)\\rightarrow[0,+\\infty]$ be the function\n$$\\delta(R)=\\sup\\{\\operatorname{dist}(x,H_1):x\\in M,\\ |x|\\geq R\\},$$\nwith $\\sup\\emptyset=0$. Let $N_1$, $\\operatorname{pr}$, and $\\operatorname{sd}$ be as in Definition-Lemma~\\ref{deflem:tube}, and let $R_0>0$ with $\\delta(R_0)\\leq1/4$. Then $\\delta(R')\\leq\\delta(R)$ for $0<R\\leq R'$. Any $x\\in M$ with $|x|\\geq R_0$ satisfies $\\operatorname{dist}(x,H_1)<1$ and\n$$|\\operatorname{sd}(x)|=\\operatorname{dist}(x,H_1)\\leq\\delta(|x|),$$\nand for any $x\\in M$ with $|x|\\geq R_0+1$ and any $V\\in T_xM$,\n$$|\\langle N_1(\\operatorname{pr}(x)),V\\rangle|\\leq\\Big(3+\\frac{k_M}2\\Big)\\delta(|x|-1)^{1/2}|V|.$$\n\\end{deflem}",
           "semantic_status": "matched",
-          "alignment_note": "The literal extended supremum of the actual image-tail distance (empty supremum zero), monotonicity, signed distance and the exact constant (3+k_M/2) for EVERY actual tangent vector are proved for arbitrary properly embedded minimal surfaces with bounded Gauss curvature. No genus, axes, end, supplied curve, or external geometry theorem is an extra hypothesis. The curvature supremum is identified with the literal nonempty-range supremum. Strict server composite paper-tail-angle-theorem2-20261201T115559 passed at 11:56:19 UTC; Canonical individual-module build of all five peer roots passed at 12:03:16 UTC; published-commit validation is separate.",
+          "alignment_note": "The literal extended supremum of the actual image-tail distance (empty supremum zero), monotonicity, signed distance and the exact constant (3+k_M/2) for EVERY actual tangent vector are proved for arbitrary properly embedded minimal surfaces with bounded Gauss curvature. No genus, axes, end, supplied curve, or external geometry theorem is an extra hypothesis. The curvature supremum is identified with the literal nonempty-range supremum.",
           "declared_names": [
             "paper_definition_lemma_4_2",
             "paper_tangent_tail_angle",
@@ -3953,8 +4117,8 @@
           "clause": "4.5",
           "part": "statement",
           "tex": "\\begin{prop}\\label{prop:membership}\nLet $M\\subset\\mathbb R^3$ be a connected, properly embedded minimal surface homeomorphic to a torus with one point removed, and let $\\ell_1,\\ell_2\\subset M$ be straight lines with orthogonal directions. Let $\\widehat H$ be a helicoid as in Construction-Theorem~\\ref{consthm:bb}(4). Then $M$ has a $C^1$ graph end over $\\widehat H$, one of $\\ell_1$, $\\ell_2$ is the axis of $\\widehat H$, and the other is a ruling of $\\widehat H$. In particular $M\\in\\mathcal C$.\n\\end{prop}",
-          "semantic_status": "matched",
-          "alignment_note": "Given a connected properly embedded minimal once-punctured torus containing two orthogonal lines together with a C0-asymptotic helicoid H (the output of open Construction-Theorem 2.9(4)), proves that the SAME supplied helicoid H gives a C1 graph end, the two ORIGINAL orthogonal lines are its axis and a ruling (in either order), and M belongs to class C (PaperProposition45.paper_proposition_4_5). The curvature bound is proved internally; obtaining H from raw topology alone is the separate open 2.9(4)/1.2 obligation.",
+          "semantic_status": "partial",
+          "alignment_note": "Conditional implication 2.9(4) => 4.5 is completely proved (PaperProposition45.paper_proposition_4_5): given an embedded minimal once-punctured torus M containing two orthogonal lines together with a C0-asymptotic helicoid H (the output of open Construction-Theorem 2.9(4)), the theorem derives the curvature bound internally (without any external [MP19] premise) and proves that the SAME supplied helicoid H gives a C1 graph end, the two ORIGINAL orthogonal lines are its axis and a ruling (in either order), and M belongs to class C. Marked partial because unconditional membership (obtaining H from raw topology and two orthogonal lines alone) awaits open Construction-Theorem 2.9(4) / Theorem 1.2.",
           "declared_names": [
             "paper_proposition_4_5"
           ],
@@ -3992,13 +4156,14 @@
           "part": "statement",
           "tex": "\\begin{prop}\\label{prop:examples}\nLet $M_{\\text{WHW}}$ be an embedded $\\mathcal He_1$ in the sense of Conjecture~\\ref{conj:whw} (one exists by \\cite[Theorem~1]{WHW09}), and let $M_{\\text{HW}}$ be an embedded, symmetric, nonperiodic genus $1$ helicoid in the sense of \\cite[pp.~767--768]{HW08} (one exists by \\cite[Theorem~1.1]{HW08}). Then $M_{\\text{WHW}}\\in\\mathcal C$ and $M_{\\text{HW}}\\in\\mathcal C$. In particular $\\mathcal C\\neq\\emptyset$.\n\\end{prop}",
           "semantic_status": "matched",
-          "alignment_note": "Completely formalized in PaperProposition46.paper_proposition_4_6 (he1_mem_classC, hw08_mem_classC): every embedded He1 in the sense of Conjecture 1.1 belongs to C, every embedded symmetric nonperiodic genus-1 helicoid in the sense of [HW08] belongs to C, both classes are proved nonempty (corollary_1_3, hw08_class_nonempty), and in particular C != empty. As in Corollary 1.3, published examples enter through their defining properties rather than reconstructing the original [WHW09]/[HW08] PDE proofs.",
+          "alignment_note": "Completely formalized in PaperProposition46.paper_proposition_4_6 (he1_mem_classC, hw08_mem_classC): every embedded He1 is in class C, every symmetric nonperiodic HW08 surface is in class C, and class C is nonempty (with centered witness theorem_1_5_part_1 and C1-graph-end HW08 witness PaperModelAndRotationRefinements.hw08_class_nonempty_c1_graph). The proof step that no nonempty compact boundaryless smooth 2-manifold admits a C2 minimal immersion into R3 is proved directly from coordinateMeanCurvature = 0 in PaperGeometricSpinRefinements.no_compact_boundaryless_minimal_surface. Disclosure: IsEmbeddedHe1 encodes 'properly embedded minimal surface of genus 1 with one end' via IsEmbeddedMinimalPuncturedTorus (punctured-torus homeomorphism encapsulating orientability and [Ric63]).",
           "declared_names": [
             "he1_mem_classC",
             "hw08_mem_classC",
             "paper_proposition_4_6",
-            "model_in_classC",
-            "hw08_class_nonempty"
+            "hw08_class_nonempty",
+            "no_compact_boundaryless_minimal_surface",
+            "hw08_class_nonempty_c1_graph"
           ],
           "source_references": [
             {
@@ -4035,15 +4200,6 @@
               "source_sha256": "4cd2a93ac36b1ac1b3b94b65d353e8f1f3788587ac9cc6ee01a7b7af32a75ad7"
             },
             {
-              "file": "TwoAxisHelicoid/PaperTheorem15.lean",
-              "line": 558,
-              "kind": "theorem",
-              "name": "model_in_classC",
-              "prepublication_work_source_sha256": "fe5d5ef317ae5afd4af00989e993e5943cffd5df94cf46a97271c7de727ad211",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "0fd483fd8e5a31aa1f5cce2b7c2849863adec99cc72b54b8c22e9a6c1641497e"
-            },
-            {
               "file": "TwoAxisHelicoid/PaperRemark.lean",
               "line": 397,
               "kind": "theorem",
@@ -4051,6 +4207,24 @@
               "prepublication_work_source_sha256": "f0e8b6180eea694dd3f5486305effc4bed7ddfb11d901fb1f7ad54039b6cf518",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "3c1725ceec9f05bca2291d4eda5c6ece1ae23089d5608d7c90fe36567408aac8"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean",
+              "name": "no_compact_boundaryless_minimal_surface",
+              "line": 209,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "hw08_class_nonempty_c1_graph",
+              "line": 149,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
             }
           ]
         }
@@ -4191,9 +4365,10 @@
           "part": "statement",
           "tex": "\\begin{lem}\\label{lem:axis-normal}\nLet $M\\in\\mathcal C$ be in standard position with pitch $p$, and let $N$ be a unit normal field of $M$. Then there exists $\\epsilon_0\\in\\{1,-1\\}$ with\n$$N(0,0,s)-\\epsilon_0\\operatorname{sgn}(p)\\big(\\sin(s/p),-\\cos(s/p),0\\big)\\rightarrow0\\qquad(|s|\\rightarrow+\\infty).$$\n\\end{lem}",
           "semantic_status": "matched",
-          "alignment_note": "The actual specified normal of the SAME standard surface has one sign epsilon valid at BOTH axis ends, with precisely the manuscript sine/cosine and pitch-sign expression, as a cobounded-real limit. The actual induced atlas is the auxiliary setup of Definition 2.4; no normal asymptotic premise is supplied. The original C1 graph vanishes on the far axis and its radial derivative decay are derived. Strict server paper-axis-normal-20261201T111141 passed. The bare geometric-normal wrapper now constructs its induced atlas internally; no given S is required (paper-axis-normal-geometric-20261201T112147 PASS).",
+          "alignment_note": "The actual specified normal of the SAME standard surface has one sign epsilon valid at BOTH axis ends, with precisely the manuscript sine/cosine and pitch-sign expression, as a cobounded-real limit. The actual induced atlas is the auxiliary setup of Definition 2.4; no normal asymptotic premise is supplied. The original C1 graph vanishes on the far axis and its radial derivative decay are derived.",
           "declared_names": [
-            "paper_lemma_5_2"
+            "paper_lemma_5_2",
+            "paper_lemma_5_2_geometric"
           ],
           "source_references": [
             {
@@ -4234,9 +4409,11 @@
           "part": "statement",
           "tex": "\\begin{lem}\\label{lem:rotation}\nLet $M\\in\\mathcal C$ be in standard position with pitch $p$, let $N$ be a unit normal field of $M$, and let $g$, $dh$, $\\Omega=dg/g$ be the Weierstrass data of $(M,N)$. Let $\\overline M$, $E$, the rotation $U$, $\\alpha'\\in\\mathbb R$, and $g'$, $dh'$, $\\Omega'$ be as in Construction-Theorem~\\ref{consthm:bb}(2) and (3) for $(M,N)$. Then there exists $\\epsilon\\in\\{1,-1\\}$ with $Ue_3=\\epsilon e_3$, $U^*dh'=\\epsilon dh$, and $U^*\\Omega'=\\epsilon\\Omega$.\n\\end{lem}",
           "semantic_status": "matched",
-          "alignment_note": "For the SAME actual original standard surface and given normal, ANY proper rotation whose actual rotated height has the meromorphy stated in the end construction must preserve the vertical axis with one sign. The actual height-plus-Hodge form transforms by that sign; the actual Gauss logarithmic derivative has the same sign as a meromorphic germ in EVERY genuine chart, including Gauss zeros/poles. Only the stated conclusion of the end construction is used, not an assumed axis alignment. Strict paper-rotation-lemma-20261201T112052 passed.",
+          "alignment_note": "For the SAME actual original standard surface and given normal, ANY proper rotation whose actual rotated height has the meromorphy stated in the end construction must preserve the vertical axis with one sign epsilon in {+1, -1}. The height-plus-Hodge form transforms by epsilon, and PaperModelAndRotationRefinements.paper_aligned_rotation_omega_total / paper_lemma_5_3_puncture_omega prove U^* Omega' = epsilon Omega pointwise in EVERY chart (including punctured germs at the end puncture 0 in E.coord, as well as finite Gauss zeros/poles). Only the stated end-construction meromorphy is used.",
           "declared_names": [
-            "paper_lemma_5_3"
+            "paper_lemma_5_3",
+            "paper_aligned_rotation_omega_total",
+            "paper_lemma_5_3_puncture_omega"
           ],
           "source_references": [
             {
@@ -4247,6 +4424,24 @@
               "prepublication_work_source_sha256": "3a2b8733df1d0d58e6462554450a3c517f677f07edfa524d3857236f09935fd3",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "d00e38f5e8e15a78bed00ea866e348561da768ad8c856e35023ede055f8db59b"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "paper_aligned_rotation_omega_total",
+              "line": 52,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "paper_lemma_5_3_puncture_omega",
+              "line": 81,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
             }
           ]
         }
@@ -4265,7 +4460,7 @@
           "part": "statement",
           "tex": "\\begin{claim}\\label{claim:direction}\nLet $\\mathbf e'\\in\\mathbb R^3$ be a unit vector. Assume that $dh_{\\mathbf e'}$ extends to a meromorphic $1$-form on a neighborhood of $E$ in $\\overline M$. Then $\\mathbf e'\\in\\{\\mathbf e,-\\mathbf e\\}$.\n\\end{claim}",
           "semantic_status": "matched",
-          "alignment_note": "The literal prealignment direction e=U^{-1}e3 is retained: ANY unit e-prime whose actual directional height extends meromorphically must be ±e. U and its meromorphic rotated height are exactly those supplied by the end construction. The proof uses actual physical-coordinate poles and an acyclic rotation-alignment argument. Strict paper-meromorphic-direction-claim-20261201T112625 passed.",
+          "alignment_note": "The literal prealignment direction e=U^{-1}e3 is retained: ANY unit e-prime whose actual directional height extends meromorphically must be ±e. U and its meromorphic rotated height are exactly those supplied by the end construction. The proof uses actual physical-coordinate poles and an acyclic rotation-alignment argument.",
           "declared_names": [
             "paper_claim_5_4"
           ],
@@ -4312,7 +4507,7 @@
           "part": "item (1)",
           "tex": "$dh$ extends to a meromorphic $1$-form on $\\overline M$ whose only pole is $E$, a pole of order $2$ with residue $0$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original surface and ANY given normal-induced complex atlas, the actual ambient height-plus-Hodge form, actual stereographic Gauss map and its logarithmic derivative have regular/meromorphic coefficients in EVERY finite maximal chart. A genuine holomorphic end chart is constructed internally; in EVERY such end chart the actual height and logarithmic Gauss coefficients have order -2, zero residue, and a unique nonzero real alpha makes their difference holomorphic. No supplied end principal part, curvature theorem, or model identification is an additional hypothesis. Strict immutable server composite paper-end-weierstrass-poles4-20261201T110831 passed.",
+          "alignment_note": "On the SAME original surface and ANY given normal-induced complex atlas, the actual ambient height-plus-Hodge form, actual stereographic Gauss map and its logarithmic derivative have regular/meromorphic coefficients in EVERY finite maximal chart. A genuine holomorphic end chart is constructed internally; in EVERY such end chart the actual height and logarithmic Gauss coefficients have order -2, zero residue, and a unique nonzero real alpha makes their difference holomorphic. No supplied end principal part, curvature theorem, or model identification is an additional hypothesis.",
           "declared_names": [
             "paper_definition_proposition_5_5",
             "paper_chart_coefficients_actual",
@@ -4353,7 +4548,7 @@
           "part": "item (2)",
           "tex": "$\\Omega$ extends to a meromorphic $1$-form on $\\overline M$ with a pole of order $2$ at $E$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original surface and ANY given normal-induced complex atlas, the actual ambient height-plus-Hodge form, actual stereographic Gauss map and its logarithmic derivative have regular/meromorphic coefficients in EVERY finite maximal chart. A genuine holomorphic end chart is constructed internally; in EVERY such end chart the actual height and logarithmic Gauss coefficients have order -2, zero residue, and a unique nonzero real alpha makes their difference holomorphic. No supplied end principal part, curvature theorem, or model identification is an additional hypothesis. Strict immutable server composite paper-end-weierstrass-poles4-20261201T110831 passed.",
+          "alignment_note": "On the SAME original surface and ANY given normal-induced complex atlas, the actual ambient height-plus-Hodge form, actual stereographic Gauss map and its logarithmic derivative have regular/meromorphic coefficients in EVERY finite maximal chart. A genuine holomorphic end chart is constructed internally; in EVERY such end chart the actual height and logarithmic Gauss coefficients have order -2, zero residue, and a unique nonzero real alpha makes their difference holomorphic. No supplied end principal part, curvature theorem, or model identification is an additional hypothesis.",
           "declared_names": [
             "paper_definition_proposition_5_5",
             "paper_chart_coefficients_actual",
@@ -4394,7 +4589,7 @@
           "part": "item (3)",
           "tex": "There exists a unique $\\alpha\\in\\mathbb R$ such that $\\Omega-i\\alpha dh$ is holomorphic at $E$. Moreover $\\alpha\\neq0$ and $\\operatorname{Res}_E\\Omega=0$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original surface and ANY given normal-induced complex atlas, the actual ambient height-plus-Hodge form, actual stereographic Gauss map and its logarithmic derivative have regular/meromorphic coefficients in EVERY finite maximal chart. A genuine holomorphic end chart is constructed internally; in EVERY such end chart the actual height and logarithmic Gauss coefficients have order -2, zero residue, and a unique nonzero real alpha makes their difference holomorphic. No supplied end principal part, curvature theorem, or model identification is an additional hypothesis. Strict immutable server composite paper-end-weierstrass-poles4-20261201T110831 passed.",
+          "alignment_note": "On the SAME original surface and ANY given normal-induced complex atlas, the actual ambient height-plus-Hodge form, actual stereographic Gauss map and its logarithmic derivative have regular/meromorphic coefficients in EVERY finite maximal chart. A genuine holomorphic end chart is constructed internally; in EVERY such end chart the actual height and logarithmic Gauss coefficients have order -2, zero residue, and a unique nonzero real alpha makes their difference holomorphic. No supplied end principal part, curvature theorem, or model identification is an additional hypothesis.",
           "declared_names": [
             "paper_definition_proposition_5_5",
             "paper_chart_coefficients_actual",
@@ -4452,10 +4647,11 @@
           "part": "statement",
           "tex": "\\begin{lem}\\label{lem:half-turn-data}\nLet $M\\in\\mathcal C$ be in standard position, let $N$ be a unit normal field of $M$ with Weierstrass data $g$, $dh$, $\\Omega=dg/g$, and let $\\widehat R_Z$, $\\widehat R_L$, $\\rho$ be as in Definition-Lemma~\\ref{deflem:half-turns}. Regard $g$ as a meromorphic function on $M$ and $dh$, $\\Omega$ as meromorphic $1$-forms on $\\overline M$ (Definition-Proposition~\\ref{defprop:end}). Then\n\\begin{alignat*}{3}\n\\widehat R_Z^*dh&=\\overline{dh},&\\qquad g\\circ\\widehat R_Z&=1/\\overline g,&&\\\\\n\\widehat R_L^*dh&=-\\overline{dh},& g\\circ\\widehat R_L&=-\\overline g,&&\\\\\n\\rho^*dh&=-dh,& g\\circ\\rho&=-1/g,&\\qquad\\rho^*\\Omega&=-\\Omega.\n\\end{alignat*}\n\\end{lem}",
           "semantic_status": "matched",
-          "alignment_note": "For the SAME original normal/induced complex structure, all three actual half-turn height pullbacks, sphere-valued Gauss transformations (including zero and infinity), and product logarithmic-differential identity are proved. An interface accepts the actual5.1 maps; a second constructs them from the original surface. No normal/reflection laws are presumed. Strict paper-half-turn-weierstrass3-20261201T113249 passed; work-namespace canonical compilation passed in final-alignment-batch12-20261201T114421; publication-name verification is recorded separately.",
+          "alignment_note": "All seven Weierstrass pullback laws (PaperHalfTurnWeierstrass.paper_lemma_5_6 / paper_half_turn_weierstrass_laws) together with the compactified Schwarz involutions F = f.onePointCongr, G = g.onePointCongr, and rho = F o G on (OnePoint M, compactifiedEndAtlas E) bundled in PaperModelAndRotationRefinements.paper_lemma_5_6_compactified.",
           "declared_names": [
             "paper_lemma_5_6",
-            "paper_half_turn_weierstrass_laws"
+            "paper_half_turn_weierstrass_laws",
+            "paper_lemma_5_6_compactified"
           ],
           "source_references": [
             {
@@ -4475,6 +4671,15 @@
               "prepublication_work_source_sha256": "46ccce71042858f0346f2d0d1d8af48c155613924bcb4277ebeb4690a3789346",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "0995e16851a248b8a6aef8f7136fb21de3c4f9dc9f066d6efa5b500e4a4a6982"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "paper_lemma_5_6_compactified",
+              "line": 107,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
             }
           ]
         }
@@ -4753,7 +4958,7 @@
           "part": "statement",
           "tex": "\\begin{deflem}\\label{deflem:height-differential}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}. Then there exists a unique $c\\in\\mathbb R\\backslash\\{0\\}$ with\n$$dh=ic\\big(\\wp_t(z)-\\nu(t)\\big)dz.$$\nFor a closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$ of homology class $2$, $\\tau$, or $2it$, the integral $\\int_\\gamma dh$ equals $-2\\pi ic/t$, $-\\pi ic/t$, or $0$, respectively. Replacing $J$ with $-J$ replaces $c$ with $-c$.\n\\end{deflem}",
           "semantic_status": "matched",
-          "alignment_note": "For the SAME original standard surface, ANY given normal-induced atlas, genuine holomorphic end and ANY admissible rhombic marking J, the ACTUAL height-plus-Hodge covector equals ic(wp−nu)dz with a unique nonzero real c. Negative marking replaces c by −c without changing N. The three numerical periods are proved; the actual integral singular-H1 class of EVERY closed punctured-torus curve controls every corresponding piecewise-C1 lifted integral, not merely the chosen straight generators. Strict composite paper-height-differential2-20261201T112141 passed.",
+          "alignment_note": "For the SAME original standard surface, ANY given normal-induced atlas, genuine holomorphic end and ANY admissible rhombic marking J, the ACTUAL height-plus-Hodge covector equals ic(wp−nu)dz with a unique nonzero real c. Negative marking replaces c by −c without changing N. The three numerical periods are proved; the actual integral singular-H1 class of EVERY closed punctured-torus curve controls every corresponding piecewise-C1 lifted integral, not merely the chosen straight generators.",
           "declared_names": [
             "paper_definition_lemma_6_3"
           ],
@@ -4798,7 +5003,7 @@
           "part": "item (1)",
           "tex": "$|g|=1$ on $Z$, that is, at the points $iy$ with $y\\in\\mathbb R\\backslash2t\\mathbb Z$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away. Strict paper-height-zeros2-20261201T112624 passed.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -4819,7 +5024,7 @@
           "part": "item (2)",
           "tex": "$\\nu(t)>e(t)$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away. Strict paper-height-zeros2-20261201T112624 passed.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -4840,7 +5045,7 @@
           "part": "item (3)",
           "tex": "$dh$ has exactly two zeros in $\\mathbb T_t$, both simple, namely the classes of $a$ and $-a$, where $a$ is the unique solution in $(0,1)$ of $\\wp_t(a)=\\nu(t)$, that is, of $G(t,a)=0$. In particular $dh=ic\\big(\\wp_t(z)-\\wp_t(a)\\big)dz$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away. Strict paper-height-zeros2-20261201T112624 passed.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -4877,7 +5082,7 @@
           "part": "statement",
           "tex": "\\begin{lem}\\label{lem:gauss-divisor}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}, and let $a\\in(0,1)$ be as in Definition-Lemma~\\ref{deflem:height-zeros}. Then $g$ is holomorphic and without zeros on $\\mathbb T_t\\backslash\\{0,a,-a\\}$, and $g$ has a simple zero at one of the points $a$, $-a$ and a simple pole at the other. For exactly one $J'\\in\\{J,-J\\}$, in the identification of $\\overline M$ with $\\mathbb T_t$ by $J'$, the function $g$ has the simple zero at $a$ and the simple pole at $-a$.\n\\end{lem}",
           "semantic_status": "matched",
-          "alignment_note": "Exactly one actual marking J or -J, for the SAME original M, normal N and induced complex structure, places the simple Gauss zero at +a. Actual off-divisor holomorphy/nonvanishing and both simple orders are proved. Height and root inputs are precisely the already proved6.3/6.4 setup. Strict paper-gauss-divisor2-20261201T113205 passed; work-namespace canonical compilation passed in final-alignment-batch12-20261201T114421; publication-name verification is recorded separately.",
+          "alignment_note": "Exactly one actual marking J or -J, for the SAME original M, normal N and induced complex structure, places the simple Gauss zero at +a. Actual off-divisor holomorphy/nonvanishing and both simple orders are proved. Height and root inputs are precisely the already proved6.3/6.4 setup.",
           "declared_names": [
             "paper_lemma_6_5",
             "paper_marked_gauss_unique_choice"
@@ -4939,7 +5144,8 @@
             "thetaGauss_conj",
             "thetaGauss_neg_product",
             "paper_thetaGauss_vertical_reflection",
-            "paper_thetaGauss_one"
+            "paper_thetaGauss_one",
+            "thetaGauss"
           ],
           "source_references": [
             {
@@ -5034,6 +5240,15 @@
                 "papergaussintegerfamily-20261201T081738"
               ],
               "source_sha256": "2a4397ce9c0af1dab07c081cc663b567d262589802d2b97500d602cfd62eca31"
+            },
+            {
+              "file": "TwoAxisHelicoid/GaussKernelIdentity.lean",
+              "name": "thetaGauss",
+              "line": 8,
+              "kind": "def",
+              "prepublication_work_source_sha256": "3d2bd8bd27f00db8f27660cb3a01497c777db6974653f9263462245da7f61e31",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "1dc816a884041bae6e3c9b4447eb4283d689652f43a488d95dc0eb46cfa75ab3"
             }
           ]
         }
@@ -5059,7 +5274,7 @@
           "part": "statement",
           "tex": "\\begin{deflem}\\label{deflem:gauss-log}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}, with $J$ replaced with $-J$ if necessary so that $g$ has the simple zero at $a$ and the simple pole at $-a$ (Lemma~\\ref{lem:gauss-divisor}), where $a\\in(0,1)$ is as in Definition-Lemma~\\ref{deflem:height-zeros}. Let $D_a$ be the meromorphic function on $\\mathbb C$ given by\n$$D_a(z)=\\zeta_t(z-a)-\\zeta_t(z+a).$$\nThen there exist a unique integer $m$ and a number $C\\in\\mathbb C\\backslash\\{0\\}$ with $g=-iCg_m$, where $g_m$ is the function of Definition-Proposition~\\ref{defprop:gm} for $(t,a,m)$, and\n$$\\Omega=\\frac{dg}g=\\Big(2(m-a)\\wp_t(z)+2m\\eta(t)+D_a(z)\\Big)dz.$$\n\\end{deflem}",
           "semantic_status": "matched",
-          "alignment_note": "For the same original M/N/end/normalized marking, derive the actual logarithmic double pole internally and prove a UNIQUE integer m, a nonzero C, and the literal theta/zeta/wp logarithmic formula. The divisor normalization is exactly6.5, not an extra unproved geometric input. Equalities hold off the divisor and as meromorphic germs at EVERY point. Strict paper-gauss-logarithm-20261201T114127 passed; work-namespace canonical compilation passed in final-alignment-batch12-20261201T114421; publication-name verification is recorded separately.",
+          "alignment_note": "For the same original M/N/end/normalized marking, derive the actual logarithmic double pole internally and prove a UNIQUE integer m, a nonzero C, and the literal theta/zeta/wp logarithmic formula. The divisor normalization is exactly6.5, not an extra unproved geometric input. Equalities hold off the divisor and as meromorphic germs at EVERY point.",
           "declared_names": [
             "paper_definition_lemma_6_7",
             "GaussIntegerLogFormula.germs",
@@ -5123,7 +5338,7 @@
           "part": "shared hypotheses / definitions",
           "tex": "\\begin{defthm}\\label{defthm:normal-form}\nLet $M\\in\\mathcal C$ be in standard position. Then there exist a unit normal field $N$ of $M$, numbers $t>0$, $a\\in(0,1)$, and $c\\in\\mathbb R\\backslash\\{0\\}$, an integer $m$, and a biholomorphism $X=(X_1,X_2,X_3):\\mathbb T_t\\backslash\\{0\\}\\rightarrow M$, for the complex structure of $(M,N)$, with the following properties, where $g$ and $dh$ are the Weierstrass data of $(M,N)$ pulled back by $X$, and $X$, $g$, $dh$ are also regarded as $\\Lambda_t$-periodic objects on $\\mathbb C\\backslash\\Lambda_t$:\n",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Composite strict server check paper-full-normal-form-20261201T094949 passed; canonical and unified audits recorded separately. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8"
@@ -5154,7 +5369,7 @@
           "part": "item (1)",
           "tex": "$X$ is the restriction to $\\mathbb T_t\\backslash\\{0\\}$ of the inverse of a biholomorphism $\\overline M\\rightarrow\\mathbb T_t$ that maps $E$ to $0$, where $\\overline M=M\\cup\\{E\\}$ is as in Construction-Theorem~\\ref{consthm:bb}(2) for $(M,N)$, and $X(1)=O$. For $z\\in\\mathbb C\\backslash\\Lambda_t$,\n$$X(\\overline z)=R_L(X(z)),\\qquad X(-\\overline z)=R_Z(X(z)),\\qquad\\text{and}\\qquad X(-z)=\\big(-X_1(z),X_2(z),-X_3(z)\\big).$$\nThe map $X$ maps\n$$\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\ \\text{onto}\\ L\\qquad\\text{and}\\qquad\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\ \\text{onto}\\ Z.$$",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Composite strict server check paper-full-normal-form-20261201T094949 passed; canonical and unified audits recorded separately. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5205,7 +5420,7 @@
           "part": "item (2)",
           "tex": "$dh=ic(\\wp_t(z)-\\nu(t))dz$.",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Composite strict server check paper-full-normal-form-20261201T094949 passed; canonical and unified audits recorded separately. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5260,7 +5475,7 @@
           "part": "item (3)",
           "tex": "$\\wp_t(a)=\\nu(t)$, that is, $G(t,a)=0$.",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Composite strict server check paper-full-normal-form-20261201T094949 passed; canonical and unified audits recorded separately. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5315,7 +5530,7 @@
           "part": "item (4)",
           "tex": "$g=g_m$ (Definition-Proposition~\\ref{defprop:gm}).",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Composite strict server check paper-full-normal-form-20261201T094949 passed; canonical and unified audits recorded separately. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5356,7 +5571,7 @@
           "part": "item (5)",
           "tex": "$X(z)=\\operatorname{Re}\\int_1^z\\Phi$ for $z\\in\\mathbb C\\backslash\\Lambda_t$, where $\\Phi$ is the form of Definition~\\ref{defn:weierstrass} for $(M,N)$ pulled back by $X$, and the integral is taken along any path in $\\mathbb C\\backslash\\Lambda_t$ from $1$ to $z$. In particular $\\operatorname{Re}\\int_\\gamma\\Phi=0$ for any closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$.",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Composite strict server check paper-full-normal-form-20261201T094949 passed; canonical and unified audits recorded separately. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5456,11 +5671,13 @@
           "part": "item (1)",
           "tex": "A surface $M\\in\\mathcal C$ in standard position with pitch $p$, a unit normal field $N$ of $M$, numbers $t>0$, $a\\in(0,1)$, and $c\\in\\mathbb R\\backslash\\{0\\}$, an integer $m$, and a biholomorphism $X=(X_1,X_2,X_3):\\mathbb T_t\\backslash\\{0\\}\\rightarrow M$, for the complex structure of $(M,N)$, satisfying (1)--(5) of Definition-Theorem~\\ref{defthm:normal-form}.",
           "semantic_status": "definition-matched",
-          "alignment_note": "Local normal-form notation, not a new existence premise for the main theorem.6.8 constructs one SAME normal/atlas/biholomorphism/height coefficient from the original standard-position surface. Subsequent original-geometric theorems quantify over every normal-form tuple satisfying the stated identities. The alternative existence proof chooses certified parameters and m=1 in an acyclic order.",
+          "alignment_note": "Full certified geometric normal-form predicate HasFullCertifiedNormalForm and theorem paper_definition_theorem_6_8 (PaperFullNormalForm) together with geometric normal-form rigidity paper_geometric_normal_form_rigidity (PaperGeometricNormalFormRigidity).",
           "declared_names": [
             "HasFaithfulCertifiedNormalForm",
             "standard_surface_faithful_normal_form",
-            "paper_geometric_normal_form_rigidity"
+            "paper_geometric_normal_form_rigidity",
+            "HasFullCertifiedNormalForm",
+            "paper_definition_theorem_6_8"
           ],
           "source_references": [
             {
@@ -5489,6 +5706,24 @@
               "prepublication_work_source_sha256": "84ef828bc95a956a902eb0eaf266ccf2e48f2d0e033455823984eb0d197a5969",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "a086d25e05e6e152de640a5b24e5daa5b54bb568730b5916f2a1249d4ec873e2"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperFullNormalForm.lean",
+              "name": "HasFullCertifiedNormalForm",
+              "line": 18,
+              "kind": "def",
+              "prepublication_work_source_sha256": "53b26f5c8af96f0e9bfec8b9f385c7fd0c4b2f03119b194d84ecfae726c18214",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "bfd080892da4af8123ac2b63aeab46f31b6e361e48881be6a176938ed6004e5f"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperFullNormalForm.lean",
+              "name": "paper_definition_theorem_6_8",
+              "line": 84,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "53b26f5c8af96f0e9bfec8b9f385c7fd0c4b2f03119b194d84ecfae726c18214",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "bfd080892da4af8123ac2b63aeab46f31b6e361e48881be6a176938ed6004e5f"
             }
           ]
         },
@@ -6197,11 +6432,11 @@
             {
               "name": "paper_definition_8_1_part_4_open_genus_one",
               "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
-              "line": 613,
+              "line": 614,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_source_sha256": "7718aca52cfecde81c6a23e5e68ce21f8b0eb9d6521cacd9fa178eb5890cd9fe",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
+              "source_sha256": "fa0ed91fe3d249fde9d0fe7354ac2c86b29faae22416cb2d26765633a6facc67"
             }
           ]
         },
@@ -6533,11 +6768,11 @@
             {
               "name": "paper_lemma_8_2_part_2_open_genus_one",
               "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
-              "line": 390,
+              "line": 391,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_source_sha256": "7718aca52cfecde81c6a23e5e68ce21f8b0eb9d6521cacd9fa178eb5890cd9fe",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
+              "source_sha256": "fa0ed91fe3d249fde9d0fe7354ac2c86b29faae22416cb2d26765633a6facc67"
             },
             {
               "name": "surfaceCurveSpinValue_add_difference",
@@ -6555,7 +6790,7 @@
           "part": "item (3)",
           "tex": "If $\\mathfrak c\\in \\mathrm H_1(Y;\\mathbb Z/2)$ is represented by a smooth embedded closed curve $\\gamma$ in a connected open set $Y'\\subset Y$, and $[\\gamma]_{Y'}\\in \\mathrm H_1(Y';\\mathbb Z/2)$ is the class of $\\gamma$, then\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\mathfrak q_{\\mathcal S|_{Y'}}([\\gamma]_{Y'}).$$",
           "semantic_status": "partial",
-          "alignment_note": "Proved on EVERY open subset U subset Y of EVERY abstract compact genus-1 Riemann surface Y at the full singular-H1 level, both for U subset Y (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_3_open_genus_one) and for arbitrary nested open subsets V subset U subset Y (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_3_nested_open_genus_one), matching puncturedGenusOneSpinQuadratic on Y \\ {y0}. Curve-level restriction compatibility holds on EVERY open subset U subset Y of an ARBITRARY Riemann surface Y of any genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_3_general_surface_curve). Homology-level restriction on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate.",
+          "alignment_note": "Proved on EVERY open subset U subset Y of EVERY abstract compact genus-1 Riemann surface Y at the full singular-H1 level, both for U subset Y (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_3_open_genus_one) and for arbitrary nested open subsets V subset U subset Y (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_3_nested_open_genus_one), matching puncturedGenusOneSpinQuadratic on Y \\ {y0}. Curve-level restriction compatibility holds on EVERY open subset U subset Y of an ARBITRARY Riemann surface Y of any genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_3_general_surface_curve). Homology-level restriction on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate. Homology-level nested restriction V <= U on arbitrary open planar domains U : Opens C is also proved in PaperGeometricSpinRefinements.paper_lemma_8_2_part_3_open_plane.",
           "declared_names": [
             "paper_lemma_8_2_part_3_punctured_genus_one",
             "paper_lemma_8_2_part_3_4_open_subset_genus_one",
@@ -6563,7 +6798,8 @@
             "actualSpinQuadratic_original_curve_locality",
             "paper_lemma_8_2_part_3_general_surface_curve",
             "paper_lemma_8_2_part_3_open_genus_one",
-            "paper_lemma_8_2_part_3_nested_open_genus_one"
+            "paper_lemma_8_2_part_3_nested_open_genus_one",
+            "paper_lemma_8_2_part_3_open_plane"
           ],
           "source_references": [
             {
@@ -6620,20 +6856,29 @@
             {
               "name": "paper_lemma_8_2_part_3_open_genus_one",
               "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
-              "line": 961,
+              "line": 962,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_source_sha256": "7718aca52cfecde81c6a23e5e68ce21f8b0eb9d6521cacd9fa178eb5890cd9fe",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
+              "source_sha256": "fa0ed91fe3d249fde9d0fe7354ac2c86b29faae22416cb2d26765633a6facc67"
             },
             {
               "name": "paper_lemma_8_2_part_3_nested_open_genus_one",
               "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
-              "line": 426,
+              "line": 427,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_source_sha256": "7718aca52cfecde81c6a23e5e68ce21f8b0eb9d6521cacd9fa178eb5890cd9fe",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
+              "source_sha256": "fa0ed91fe3d249fde9d0fe7354ac2c86b29faae22416cb2d26765633a6facc67"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean",
+              "name": "paper_lemma_8_2_part_3_open_plane",
+              "line": 532,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
             }
           ]
         },
@@ -6642,13 +6887,14 @@
           "part": "item (4)",
           "tex": "If $Y'\\subset Y$ is a connected open set, $\\gamma$ is a smooth embedded closed curve in $Y'$, and $\\mathcal S'$, $\\mathcal S''$ are spin structures on $Y'$ with $\\mathcal S'\\cong\\mathcal S''$, then\n$$\\mathfrak q_{\\mathcal S'}([\\gamma]_{Y'})=\\mathfrak q_{\\mathcal S''}([\\gamma]_{Y'}).$$",
           "semantic_status": "partial",
-          "alignment_note": "Proved at the full singular-H1 level for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_4_genus_one) and EVERY open subset U subset Y of a compact genus-1 Riemann surface (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_4_open_genus_one), and at the regular-C1 curve level on ARBITRARY Riemann surfaces Y of ANY genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_4_general_surface_curve). Homology-level isomorphism invariance on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate.",
+          "alignment_note": "Proved at the full singular-H1 level for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_4_genus_one) and EVERY open subset U subset Y of a compact genus-1 Riemann surface (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_4_open_genus_one), and at the regular-C1 curve level on ARBITRARY Riemann surfaces Y of ANY genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_4_general_surface_curve). Homology-level isomorphism invariance on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate. Homology-level spin-isomorphism invariance on arbitrary open planar domains U : Opens C is also proved in PaperGeometricSpinRefinements.paper_lemma_8_2_part_4_open_plane.",
           "declared_names": [
             "paper_lemma_8_2_part_4_genus_one",
             "paper_lemma_8_2_part_4_punctured_genus_one",
             "paper_lemma_8_2_part_3_4_open_subset_genus_one",
             "paper_lemma_8_2_part_4_general_surface_curve",
-            "paper_lemma_8_2_part_4_open_genus_one"
+            "paper_lemma_8_2_part_4_open_genus_one",
+            "paper_lemma_8_2_part_4_open_plane"
           ],
           "source_references": [
             {
@@ -6696,11 +6942,20 @@
             {
               "name": "paper_lemma_8_2_part_4_open_genus_one",
               "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
-              "line": 548,
+              "line": 549,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_source_sha256": "7718aca52cfecde81c6a23e5e68ce21f8b0eb9d6521cacd9fa178eb5890cd9fe",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
+              "source_sha256": "fa0ed91fe3d249fde9d0fe7354ac2c86b29faae22416cb2d26765633a6facc67"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean",
+              "name": "paper_lemma_8_2_part_4_open_plane",
+              "line": 634,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
             }
           ]
         },
@@ -6787,11 +7042,11 @@
             {
               "name": "paper_lemma_8_2_part_5_open_genus_one_curves",
               "file": "TwoAxisHelicoid/PaperSection8GeneralSurfaceSpin.lean",
-              "line": 1209,
+              "line": 1210,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "b86b14cbb35fe0036b341b1d7ba99483d221bb33a9cf945285815e01e3e9cd75",
+              "prepublication_work_source_sha256": "7718aca52cfecde81c6a23e5e68ce21f8b0eb9d6521cacd9fa178eb5890cd9fe",
               "prepublication_work_namespace_runs": [],
-              "source_sha256": "6589dfa620af95cd2090fe6122fec45d2b6284a5236f2dcd6d27563243919e06"
+              "source_sha256": "fa0ed91fe3d249fde9d0fe7354ac2c86b29faae22416cb2d26765633a6facc67"
             }
           ]
         },
@@ -7147,14 +7402,17 @@
           "part": "statement",
           "tex": "\\begin{lem}[{cf.~\\cite[Section~7, Table~1]{KS96} and \\cite[Theorem~3 and the example after it]{Ati71}}]\\label{lem:torus-spin}\nLet $t>0$ and let $(\\mathcal S,\\mu)$ be a spin structure on $\\mathbb T_t$. If $\\mathcal S$ has a meromorphic section $\\varsigma\\not\\equiv0$ with $\\mu(\\varsigma)=dz$, then $\\mathcal S$ is odd. If $\\mathcal S$ has a meromorphic section $\\varsigma\\not\\equiv0$ with $\\mu(\\varsigma)=(\\wp_t(z)-e(t))dz$, then $\\mathcal S$ is even.\n\\end{lem}",
           "semantic_status": "matched",
-          "alignment_note": "For every actual complex spin line on any marked torus, meromorphicity is stated in genuine nonvanishing holomorphic local frames and actual quotient complex coordinates. Literal cotangent squares dz and (wp-c)dz imply respectively intrinsic singular-H1 Arf=-1 and +1, with c arbitrary (hence c=e(t)). No character or parity conclusion is supplied as an input. Isolated-value normalization and its automorphy are proved. The alternate proof uses the proved impossibility of a single simple elliptic pole, not an assumed Abel theorem. Server composite passed; canonical receipt is tracked separately.",
+          "alignment_note": "For every smooth spin structure (E, mu, hmu) on any period torus PeriodTorus L (in particular rhombicPeriodPair t ht) equipped with its canonical Definition 8.1(3) holomorphic bundle atlas (SpinHolomorphicAtlas, existence from paper_definition_8_1_part_3 via spinHolomorphicAtlas_exists), PaperGeometricSpinRefinements.paper_lemma_8_4_genus_one proves directly for any meromorphic section S (MeromorphicNFBundleSection) that S^2 = dz implies genusOneSpinArf = -1 (odd) and S^2 = (wp_L - c) dz (in particular c = e(t)) implies genusOneSpinArf = 1 (even), backed by PaperTorusSpinMeromorphicParity.actualSpin_meromorphic_dz_odd / actualSpin_meromorphic_wp_even.",
           "declared_names": [
             "ActualSpinMeromorphicSection",
             "spinLocalUnitFrame_holomorphic",
             "spinLocalUnitFrame_nonzero",
             "spinMeromorphicSection_iff_plane",
             "actualSpin_meromorphic_dz_odd",
-            "actualSpin_meromorphic_wp_even"
+            "actualSpin_meromorphic_wp_even",
+            "SpinHolomorphicAtlas",
+            "spinHolomorphicAtlas_exists",
+            "paper_lemma_8_4_genus_one"
           ],
           "source_references": [
             {
@@ -7210,6 +7468,33 @@
               "prepublication_work_source_sha256": "077897189309598b2a705e350131d9812f02b89638afdae8377ff6317941c78a",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "8ffdbfa2d694bd58a7236613ffcab676f53ebcd38fc9332240bcdcf7e27dd94b"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean",
+              "name": "SpinHolomorphicAtlas",
+              "line": 821,
+              "kind": "structure",
+              "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean",
+              "name": "spinHolomorphicAtlas_exists",
+              "line": 845,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean",
+              "name": "paper_lemma_8_4_genus_one",
+              "line": 863,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
             }
           ]
         }
@@ -7284,7 +7569,11 @@
           "declared_names": [
             "thetaSpinor_all_zeros_simple",
             "paper_spinor_zero_divisor",
-            "thetaSpinorSectionMap_analyticAt"
+            "thetaSpinorSectionMap_analyticAt",
+            "thetaSpinor_analyticAt",
+            "thetaSpinor_period_two",
+            "thetaSpinor_multiplier_half",
+            "thetaSpinor_multiplier_lattice"
           ],
           "source_references": [
             {
@@ -7315,6 +7604,42 @@
                 "spinor-holomorphic-bundle-section-20261201T063439"
               ],
               "source_sha256": "92a0912c9545267bca07fca3d3b6c76781765d957c08ff386734609e880d8c1a"
+            },
+            {
+              "file": "TwoAxisHelicoid/SpinorMultipliers.lean",
+              "name": "thetaSpinor_analyticAt",
+              "line": 66,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "39603d841bdb0ce69a30042e4b3ccb0b737462a50bb599a751f3af0090c53722",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "55b5fa36498073f97240d574dfd58a00915bb86230e7b0e07bd24fc1f306ca99"
+            },
+            {
+              "file": "TwoAxisHelicoid/SpinorMultipliers.lean",
+              "name": "thetaSpinor_period_two",
+              "line": 39,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "39603d841bdb0ce69a30042e4b3ccb0b737462a50bb599a751f3af0090c53722",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "55b5fa36498073f97240d574dfd58a00915bb86230e7b0e07bd24fc1f306ca99"
+            },
+            {
+              "file": "TwoAxisHelicoid/SpinorMultipliers.lean",
+              "name": "thetaSpinor_multiplier_half",
+              "line": 46,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "39603d841bdb0ce69a30042e4b3ccb0b737462a50bb599a751f3af0090c53722",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "55b5fa36498073f97240d574dfd58a00915bb86230e7b0e07bd24fc1f306ca99"
+            },
+            {
+              "file": "TwoAxisHelicoid/SpinorLatticeCharacter.lean",
+              "name": "thetaSpinor_multiplier_lattice",
+              "line": 88,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "4f17f9cd3a91e683ae1ddbf6e8c913a82afd203d7bbab553cc0cfb4b2c522970",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "f63382c5d217a190abc46d5634038df3db3977c433e70bd26b39fc5304333d07"
             }
           ]
         },
@@ -7383,7 +7708,9 @@
             "oddIntegerMeromorphicSection_square",
             "paper_geometric_integer_spin_exists",
             "paper_geometric_integer_spin_smooth_unique",
-            "paper_defprop_8_5_part_3_induced_iso"
+            "paper_defprop_8_5_part_3_induced_iso",
+            "multiplier_line_spin_structure",
+            "multiplierSpinCotangentMap_isSurfaceSpinSquare"
           ],
           "source_references": [
             {
@@ -7513,6 +7840,28 @@
                 "sec8-intspin-v4-20261201T182231"
               ],
               "source_sha256": "28ed3969910ceed30a3c0fe45020c8cd647691bc1dfef1d291c70af99e2c116d"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperMultiplierSpinStructure.lean",
+              "name": "multiplier_line_spin_structure",
+              "line": 24,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "0eaa36749ccc12b75dfc8ff2ebba7187abbf0ec17aba2e51b622ba5daf6179a2",
+              "prepublication_work_namespace_runs": [
+                "multiplier-smooth-spin-structure-20261201T063536"
+              ],
+              "source_sha256": "58a9adc6e8d2b8d2e2988ddb1a5946e6b78ebf6ac64c85c4d26c595eeff3de0a"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGenusOneSpin.lean",
+              "name": "multiplierSpinCotangentMap_isSurfaceSpinSquare",
+              "line": 89,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "834d9b493eefe03f7462f9348e710151288810aacc2f4a058b272c94f0998096",
+              "prepublication_work_namespace_runs": [
+                "genus-one-spin-v5-20261201T150818"
+              ],
+              "source_sha256": "1947655795753f0da8ba34b91a6341bc091166c88022c1c39b07a68112ac8f61"
             }
           ]
         },
@@ -7571,7 +7920,7 @@
           "part": "shared hypotheses / definitions",
           "tex": "\\begin{lem}\\label{lem:cap}\nLet $M\\in\\mathcal C$ and let $Q\\subset M$ be compact. Then there exist an open ball $\\mathbb B$ in $\\mathbb R^3$, a smooth compact embedded surface $\\Sigma$ in $\\mathbb R^3$ without boundary, and a homeomorphism $\\varphi:M\\cup\\{\\infty\\}\\rightarrow\\Sigma$ of the one-point compactification such that:\n",
           "semantic_status": "matched",
-          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus. Canonical strict server validation passed as paper-class-compact-cap-20261201T091844; dependency hashes are recorded in that receipt.",
+          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus.",
           "declared_names": [
             "classC_smooth_compact_cap",
             "classC_has_smooth_compact_cap_parametrization"
@@ -7602,7 +7951,7 @@
           "part": "item (1)",
           "tex": "$Q\\subset\\mathbb B$.",
           "semantic_status": "matched",
-          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus. Canonical strict server validation passed as paper-class-compact-cap-20261201T091844; dependency hashes are recorded in that receipt.",
+          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus.",
           "declared_names": [
             "classC_smooth_compact_cap",
             "classC_has_smooth_compact_cap_parametrization"
@@ -7633,7 +7982,7 @@
           "part": "item (2)",
           "tex": "$\\Sigma\\cap\\mathbb B=M\\cap\\mathbb B$.",
           "semantic_status": "matched",
-          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus. Canonical strict server validation passed as paper-class-compact-cap-20261201T091844; dependency hashes are recorded in that receipt.",
+          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus.",
           "declared_names": [
             "classC_smooth_compact_cap",
             "classC_has_smooth_compact_cap_parametrization"
@@ -7664,7 +8013,7 @@
           "part": "item (3)",
           "tex": "$\\varphi(x)=x$ for $x\\in M\\cap\\mathbb B$.",
           "semantic_status": "matched",
-          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus. Canonical strict server validation passed as paper-class-compact-cap-20261201T091844; dependency hashes are recorded in that receipt.",
+          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus.",
           "declared_names": [
             "classC_smooth_compact_cap",
             "classC_has_smooth_compact_cap_parametrization"
@@ -7695,7 +8044,7 @@
           "part": "unnumbered conclusion",
           "tex": "In particular $\\Sigma$ is homeomorphic to a torus.",
           "semantic_status": "matched",
-          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus. Canonical strict server validation passed as paper-class-compact-cap-20261201T091844; dependency hashes are recorded in that receipt.",
+          "alignment_note": "For every actual M in class C and compact Q (even any compact ambient set), an actual positive-radius open ball, smooth compact embedded torus image with injective derivative, equality of the two subsets inside that ball, and a homeomorphism from the actual one-point compactification fixing every original point in the ball are proved. The R2 manifold model has no boundary. This alternate acyclic proof transports the explicit cap by the closed class-C classification; it verifies the statement, not the manuscript order of proof. The conclusion includes an actual homeomorphism with a compact torus.",
           "declared_names": [
             "classC_smooth_compact_cap",
             "classC_has_smooth_compact_cap_parametrization"
@@ -7816,7 +8165,7 @@
           "part": "statement",
           "tex": "\\begin{thm}\\label{thm:m1}\nNotation and conditions as in Set-up~\\ref{setup:normal}. Then $m=1$.\n\\end{thm}",
           "semantic_status": "matched",
-          "alignment_note": "The exact theorem statement holds for ANY original geometric normal-form tuple: same actual surface M, arbitrary given normal N and induced atlas S, actual biholomorphism X, actual height-plus-Hodge and stereographic Gauss formulas, both reflections and center. These are the normal-form setup conclusions; m=1 is derived, not assumed. The proof uses the independently proved actual branch exclusion and does not depend on the unfinished general-spin exposition clauses. Strict paper-integer-branch-theorem-20261201T112817 passed, standard three axioms.",
+          "alignment_note": "The exact theorem statement holds for ANY original geometric normal-form tuple: same actual surface M, arbitrary given normal N and induced atlas S, actual biholomorphism X, actual height-plus-Hodge and stereographic Gauss formulas, both reflections and center. These are the normal-form setup conclusions; m=1 is derived, not assumed. The proof uses the independently proved actual branch exclusion and does not depend on the unfinished general-spin exposition clauses.",
           "declared_names": [
             "paper_theorem_8_8",
             "paper_geometric_normal_form_rigidity"
@@ -8028,11 +8377,9 @@
               "line": 49,
               "kind": "theorem",
               "name": "paper_deflem_9_1_part_3",
-              "prepublication_work_source_sha256": "99caaabfe7af9a339b9766361d5d6d8f44adb014542432159186db3914ebdca5",
-              "prepublication_work_namespace_runs": [
-                "sec9to12-align-v3-20261201T175629"
-              ],
-              "source_sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d"
+              "prepublication_work_source_sha256": "3cd46df4c4041c0dae7b5b89f8281f99887ba6e2804adb7900e21a46ea9babe1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3"
             }
           ]
         }
@@ -9378,12 +9725,13 @@
           "part": "item (2)",
           "tex": "$f_Q(q/2)<0$, that is, $G\\big(t,\\tfrac12+\\tfrac t\\pi\\log2\\big)<0$, where $\\tfrac12+\\tfrac t\\pi\\log2\\in(\\tfrac12,1)$.",
           "semantic_status": "matched",
-          "alignment_note": "Exact membership 1/2 + (t/pi) log 2 in (1/2, 1) (PaperSections9to12Alignment.paper_lemma_10_5_part_2) together with both strict negative evaluations.",
+          "alignment_note": "Complete literal bundle PaperGeometricSpinRefinements.paper_lemma_10_5_part_2_full: for 0 < t <= 1/4, 1/2 + (t/pi) log 2 in (1/2, 1), f_Q(q/2) < -q < 0, and Re G(t, 1/2 + (t/pi) log 2) < 0.",
           "declared_names": [
             "thetaG_re_smallVerticalUpper_neg",
             "jacobiRealE_half_q_lt_neg_q",
             "smallVerticalUpper_mem_unit",
-            "paper_lemma_10_5_part_2"
+            "paper_lemma_10_5_part_2",
+            "paper_lemma_10_5_part_2_full"
           ],
           "source_references": [
             {
@@ -9418,11 +9766,18 @@
               "line": 71,
               "kind": "theorem",
               "name": "paper_lemma_10_5_part_2",
-              "prepublication_work_source_sha256": "99caaabfe7af9a339b9766361d5d6d8f44adb014542432159186db3914ebdca5",
-              "prepublication_work_namespace_runs": [
-                "sec9to12-align-v3-20261201T175629"
-              ],
-              "source_sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d"
+              "prepublication_work_source_sha256": "3cd46df4c4041c0dae7b5b89f8281f99887ba6e2804adb7900e21a46ea9babe1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeometricSpinRefinements.lean",
+              "name": "paper_lemma_10_5_part_2_full",
+              "line": 911,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
             }
           ]
         },
@@ -9571,7 +9926,8 @@
             "leftKappa_gt",
             "leftKappa_mul_nome_lt",
             "leftBeta_bounds",
-            "leftRootR_bounds"
+            "leftRootR_bounds",
+            "exp_neg_leftKappa"
           ],
           "source_references": [
             {
@@ -9636,6 +9992,15 @@
               "prepublication_work_source_sha256": "839ae8200f81aedfb2de0eaae2237006b1aa4992a3a3dc485ab962bb65542bd7",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "fdca210d96a9039540ca27b8de479f7e2df3e55a71f8339646fb227ec9e49d84"
+            },
+            {
+              "file": "TwoAxisHelicoid/LeftNumericalConstants.lean",
+              "name": "exp_neg_leftKappa",
+              "line": 60,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "07ddf8678dfa279142468c0b4eac1fc10c19a0e2cc17bd403c285734c7a228d1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "42d5e1f172437407aa38fe462ee4c84da29480c9ee6a85e7dd61742cd5f1fed9"
             }
           ]
         }
@@ -9690,11 +10055,9 @@
               "line": 83,
               "kind": "theorem",
               "name": "paper_deflem_10_8",
-              "prepublication_work_source_sha256": "99caaabfe7af9a339b9766361d5d6d8f44adb014542432159186db3914ebdca5",
-              "prepublication_work_namespace_runs": [
-                "sec9to12-align-v3-20261201T175629"
-              ],
-              "source_sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d"
+              "prepublication_work_source_sha256": "3cd46df4c4041c0dae7b5b89f8281f99887ba6e2804adb7900e21a46ea9babe1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3"
             }
           ]
         }
@@ -10261,11 +10624,9 @@
               "line": 122,
               "kind": "theorem",
               "name": "paper_lemma_10_11",
-              "prepublication_work_source_sha256": "99caaabfe7af9a339b9766361d5d6d8f44adb014542432159186db3914ebdca5",
-              "prepublication_work_namespace_runs": [
-                "sec9to12-align-v3-20261201T175629"
-              ],
-              "source_sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d"
+              "prepublication_work_source_sha256": "3cd46df4c4041c0dae7b5b89f8281f99887ba6e2804adb7900e21a46ea9babe1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3"
             }
           ]
         }
@@ -10917,11 +11278,9 @@
               "line": 150,
               "kind": "theorem",
               "name": "paper_lemma_11_3_literal",
-              "prepublication_work_source_sha256": "99caaabfe7af9a339b9766361d5d6d8f44adb014542432159186db3914ebdca5",
-              "prepublication_work_namespace_runs": [
-                "sec9to12-align-v3-20261201T175629"
-              ],
-              "source_sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d"
+              "prepublication_work_source_sha256": "3cd46df4c4041c0dae7b5b89f8281f99887ba6e2804adb7900e21a46ea9babe1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3"
             }
           ]
         }
@@ -11261,13 +11620,14 @@
           "part": "statement",
           "tex": "\\begin{deflem}\\label{deflem:zero-t}\nLet $t_-=866227694384/10^{12}$ and $t_+=866227694385/10^{12}$. Then $17/20<t_-<t_+<9/10$ and $\\mathcal H(t_-)>0>\\mathcal H(t_+)$. Hence $t_-<t_0<t_+$.\n\\end{deflem}",
           "semantic_status": "matched",
-          "alignment_note": "Literal ordering 17/20 < t_- < t_+ < 9/10 and strict endpoint signs H(t_-) > 0 > H(t_+) (PaperSections9to12Alignment.paper_lemma_11_9_literal) plus unique-root inclusion.",
+          "alignment_note": "Complete literal bundle PaperModelAndRotationRefinements.paper_lemma_11_9_full: 17/20 < t_- < t_+ < 9/10, H(t_-) > 0 > H(t_+), and t_- < t_0 < t_+.",
           "declared_names": [
             "manuscript_root_endpoint_period_enclosures",
             "rootTLower",
             "rootTUpper",
             "actualPeriodAlong_zero_global_location",
-            "paper_lemma_11_9_literal"
+            "paper_lemma_11_9_literal",
+            "paper_lemma_11_9_full"
           ],
           "source_references": [
             {
@@ -11311,11 +11671,18 @@
               "line": 157,
               "kind": "theorem",
               "name": "paper_lemma_11_9_literal",
-              "prepublication_work_source_sha256": "99caaabfe7af9a339b9766361d5d6d8f44adb014542432159186db3914ebdca5",
-              "prepublication_work_namespace_runs": [
-                "sec9to12-align-v3-20261201T175629"
-              ],
-              "source_sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d"
+              "prepublication_work_source_sha256": "3cd46df4c4041c0dae7b5b89f8281f99887ba6e2804adb7900e21a46ea9babe1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "paper_lemma_11_9_full",
+              "line": 176,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
             }
           ]
         }
@@ -11339,11 +11706,12 @@
           "part": "statement",
           "tex": "\\begin{lem}\\label{lem:zero-a}\nLet $t_\\pm$ be as in Definition-Lemma~\\ref{deflem:zero-t}, and let\n\\begin{align*}\na_-&=\\frac{4409686737850678150959633307219}{7427640235712281649394745344000},\\\\\na_+&=\\frac{4409686737857433550400689051219}{7427640235712281649394745344000}.\n\\end{align*}\nThen $[t_-,t_+]\\subset(0,T_*)$, and $a_-\\leq a(t)\\leq a_+$ for any $t\\in[t_-,t_+]$. Moreover\n$$\\frac{5936860965140}{10^{13}}<a_-<a_+<\\frac{5936860965150}{10^{13}}.$$\nHence\n$$\\frac{5936860965140}{10^{13}}<a_0<\\frac{5936860965150}{10^{13}}.$$\n\\end{lem}",
           "semantic_status": "matched",
-          "alignment_note": "Literal ordering [t_-, t_+] subset (0, T_*), decimal outer bounds on a_- < a_+, and a(t) in [a_-, a_+] on [t_-, t_+] (PaperSections9to12Alignment.paper_lemma_11_10_literal).",
+          "alignment_note": "Complete literal bundle PaperModelAndRotationRefinements.paper_lemma_11_10_full: [t_-, t_+] subset (0, T_*), 5936860965140/10^13 < a_- < a_+ < 5936860965150/10^13, a(t) in [a_-, a_+] on [t_-, t_+], and 5936860965140/10^13 < a_0 < 5936860965150/10^13.",
           "declared_names": [
             "manuscript_exact_root_abscissa",
             "theorem_1_5_part_3",
-            "paper_lemma_11_10_literal"
+            "paper_lemma_11_10_literal",
+            "paper_lemma_11_10_full"
           ],
           "source_references": [
             {
@@ -11369,11 +11737,18 @@
               "line": 168,
               "kind": "theorem",
               "name": "paper_lemma_11_10_literal",
-              "prepublication_work_source_sha256": "99caaabfe7af9a339b9766361d5d6d8f44adb014542432159186db3914ebdca5",
-              "prepublication_work_namespace_runs": [
-                "sec9to12-align-v3-20261201T175629"
-              ],
-              "source_sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d"
+              "prepublication_work_source_sha256": "3cd46df4c4041c0dae7b5b89f8281f99887ba6e2804adb7900e21a46ea9babe1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "paper_lemma_11_10_full",
+              "line": 187,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
             }
           ]
         }
@@ -11410,7 +11785,7 @@
           "part": "item (1)",
           "tex": "$\\Phi_0$ is a holomorphic $\\Lambda_{t_0}$-periodic $\\mathbb C^3$-valued $1$-form on $\\mathbb C\\backslash\\Lambda_{t_0}$, $X_0(z)$ does not depend on the path, and $X_0(z+\\omega)=X_0(z)$ for $\\omega\\in\\Lambda_{t_0}$. Thus $X_0$ is a well-defined map $\\mathbb T_{t_0}\\backslash\\{0\\}\\rightarrow\\mathbb R^3$ with $X_0(1)=O$. Let $M_0=X_0(\\mathbb T_{t_0}\\backslash\\{0\\})$.",
           "semantic_status": "matched",
-          "alignment_note": "Complete literal bundle (PaperSections9to12Alignment.paper_defthm_12_1_part_1): holomorphy and Lambda_{t0}-periodicity of paperPhi0 (removable extension at both Gauss divisors), path-integral representation and path independence over all finite piecewise-C1 paths, Lambda_{t0}-periodicity of X0global, X0global 1 = 0, paperX0 [1] = 0, descent to T_{t0} \\ {0}, and paperM0 = range paperX0.",
+          "alignment_note": "Complete literal bundle PaperModelAndRotationRefinements.paper_defthm_12_1_part_1_continuous (extending PaperSections9to12Alignment.paper_defthm_12_1_part_1): holomorphy and Lambda_{t0}-periodicity of paperPhi0 (removable extension at both Gauss divisors), piecewise-C1 path-integral representation and path independence, arbitrary continuous-loop period vanishing (AllContinuousCoordinatePeriodsVanish), Lambda_{t0}-periodicity of X0global, X0global 1 = 0, paperX0 [1] = 0, descent to T_{t0} \\ {0}, and paperM0 = range paperX0.",
           "declared_names": [
             "paperPhi0",
             "paperPhi0_analytic",
@@ -11424,7 +11799,8 @@
             "X0global_eq_real_path_integral",
             "lattice_complement_piecewise_path_exists",
             "paper_model_integral_formula",
-            "paper_defthm_12_1_part_1"
+            "paper_defthm_12_1_part_1",
+            "paper_defthm_12_1_part_1_continuous"
           ],
           "source_references": [
             {
@@ -11559,14 +11935,21 @@
             },
             {
               "file": "TwoAxisHelicoid/PaperSections9to12Alignment.lean",
-              "line": 193,
+              "line": 194,
               "kind": "theorem",
               "name": "paper_defthm_12_1_part_1",
-              "prepublication_work_source_sha256": "99caaabfe7af9a339b9766361d5d6d8f44adb014542432159186db3914ebdca5",
-              "prepublication_work_namespace_runs": [
-                "sec9to12-align-v3-20261201T175629"
-              ],
-              "source_sha256": "2cde3fe5c05882c379a29af3935d5ad0a54d8d414ea1af50177e5b6254d1567d"
+              "prepublication_work_source_sha256": "3cd46df4c4041c0dae7b5b89f8281f99887ba6e2804adb7900e21a46ea9babe1",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "4a0613b342a29863adcd22672d0e9c75a88d45e63f3a7844ccded7616fe2c3d3"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperModelAndRotationRefinements.lean",
+              "name": "paper_defthm_12_1_part_1_continuous",
+              "line": 208,
+              "kind": "theorem",
+              "prepublication_work_source_sha256": "d6e34d61493111927ec94c5293a490619731bac018919040e6fdf5ac969a301a",
+              "prepublication_work_namespace_runs": [],
+              "source_sha256": "7a3b46de648dec0324093bfc38c90df31e71708c3c2eb542bd1dcd9b0461dc2d"
             }
           ]
         },
@@ -11575,7 +11958,7 @@
           "part": "item (2)",
           "tex": "Notation and conditions as in Set-up~\\ref{setup:normal}. Then $m=1$, $t=t_0$, $a=a_0$, $X(z)=cX_0(z)$ for $z\\in\\mathbb T_{t_0}\\backslash\\{0\\}$, and $M=cM_0=\\{cx:x\\in M_0\\}$.",
           "semantic_status": "matched",
-          "alignment_note": "Matched for every genuine geometric normal-form tuple, retaining its actual given unit normal N, induced complex atlas S, biholomorphism X, and the same real height coefficient c. Harmonicity, conformality, regularity, periodicity, quotient injectivity, and the measured height/Gauss coefficient identities are derived from the actual geometry. The conclusion is m=1, t=t0, a=a0, pointwise X=cX0 and actual image M=cM0. No extra analytic-normal-form or end premise remains; the weaker hypotheses used by the theorem follow from the manuscript tuple. Strict composite paper-geometric-normal-form-rigidity2-20261201T101754 passed 10:18:25, only the three allowed axioms; canonical compilation is tracked separately.",
+          "alignment_note": "Matched for every genuine geometric normal-form tuple, retaining its actual given unit normal N, induced complex atlas S, biholomorphism X, and the same real height coefficient c. Harmonicity, conformality, regularity, periodicity, quotient injectivity, and the measured height/Gauss coefficient identities are derived from the actual geometry. The conclusion is m=1, t=t0, a=a0, pointwise X=cX0 and actual image M=cM0. No extra analytic-normal-form or end premise remains; the weaker hypotheses used by the theorem follow from the manuscript tuple.",
           "declared_names": [
             "standard_eq_scaled_model",
             "spin_cap_parameters_and_gauss_divisor",
@@ -11637,5 +12020,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "6aacb6b2f89cfb2950fe44fafd88976d11ad103ea43a322e430e5c4580fe8c0d"
+  "publication_source_inventory_sha256": "210851ecb2a8bc69f8ac8c4f050d34c477037d474bd66be1ee037a335939deec"
 }

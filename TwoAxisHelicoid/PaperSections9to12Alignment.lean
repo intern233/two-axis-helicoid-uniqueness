@@ -5,7 +5,6 @@ import TwoAxisHelicoid.ProductAnnulusBounds
 import TwoAxisHelicoid.JacobiProductErrorBounds
 import TwoAxisHelicoid.PaperSmallParameterNotation
 import TwoAxisHelicoid.PaperModelIntegralFormula
-import TwoAxisHelicoid.PaperContinuousPeriodCriterion
 import TwoAxisHelicoid.PaperTheorem15
 import TwoAxisHelicoid.ManuscriptExactRootBox
 import TwoAxisHelicoid.GlobalPeriodUniqueness
@@ -32,9 +31,10 @@ audit of Sections 9–12 of `reference/main_sysv2.tex`:
 * **Lemmas 11.3, 11.9, 11.10** (`paper_lemma_11_3_literal`, `paper_lemma_11_9_literal`,
   `paper_lemma_11_10_literal`): literal interval/ordering wrappers matching the displayed bounds.
 * **Definition-Theorem 12.1(1) (`defthm:model(1)`)** (`paper_defthm_12_1_part_1`): bundles
-  holomorphy and `Λ_{t₀}`-periodicity of `paperPhi0`, path independence for both piecewise `C¹`
-  paths and arbitrary continuous paths via `paperCoordinatePrimitive`, `Λ_{t₀}`-periodicity of
-  `X0global`, `X0global 1 = 0`, `paperX0 onePt = 0`, and descent to `𝕋_{t₀} \ {0}`.
+  holomorphy and `Λ_{t₀}`-periodicity of `paperPhi0`, piecewise-`C¹` path-integral representation
+  and path independence, `Λ_{t₀}`-periodicity of `X0global`, `X0global 1 = 0`, `paperX0 onePt = 0`,
+  and descent to `𝕋_{t₀} \ {0}` (continuous-loop period vanishing is additionally bundled in
+  `TwoAxisHelicoid.PaperModelAndRotationRefinements.paper_defthm_12_1_part_1_continuous`).
 -/
 
 set_option autoImplicit false
@@ -185,11 +185,12 @@ theorem paper_lemma_11_10_literal :
   · have : (rootTUpper : ℝ) < 7 / 5 := by norm_num [rootTUpper]
     linarith [ht.2]
 
-/-- **Definition-Theorem 12.1(1) (`defthm:model(1)`)**: complete literal bundle including
+/-- **Definition-Theorem 12.1(1) (`defthm:model(1)`)**: literal bundle including
 holomorphy and `Λ_{t₀}`-periodicity of `paperPhi0`, piecewise-`C¹` path-integral representation
-and path independence, continuous-path independence via the holomorphic primitive
-`paperCoordinatePrimitive`, `Λ_{t₀}`-periodicity of `X0global`, `X0global 1 = 0`, `paperX0 [1] = 0`,
-descent to `𝕋_{t₀} \ {0}`, and `paperM0 = range paperX0`. -/
+and path independence, `Λ_{t₀}`-periodicity of `X0global`, `X0global 1 = 0`, `paperX0 [1] = 0`,
+descent to `𝕋_{t₀} \ {0}`, and `paperM0 = range paperX0` (see
+`paper_defthm_12_1_part_1_continuous` for the companion bundle adding
+`AllContinuousCoordinatePeriodsVanish`). -/
 theorem paper_defthm_12_1_part_1 :
     AnalyticOnNhd ℂ paperPhi0 certifiedPeriodPair.latticeᶜ ∧
     (∀ z ω : ℂ, ω ∈ certifiedPeriodPair.lattice → paperPhi0 (z + ω) = paperPhi0 z) ∧

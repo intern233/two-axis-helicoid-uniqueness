@@ -24,9 +24,9 @@ asymptotic helicoid assumed):
    `normalProjection_idempotent`, `normalProjection_ker_eq_tangent`,
    `normalProjection_contDiffAt_along_patch`): real-analytic (`ContDiffAt ℝ ∞`) along every
    regular limit patch.
-4. **Local embedded real-analytic minimal graph charts**
+4. **Local embedded `C²` minimal graph charts**
    (`BlowdownRegularAtlas.local_minimal_graph_chart`): at every `x ∈ L \ S`, the limit surface
-   is locally a real-analytic minimal graph over a coordinate 2-plane.
+   is locally an embedded `C²` minimal graph (`ContDiffOn ℝ 2 g W`) over a coordinate 2-plane.
 5. **Global connected immersed minimal leaves partitioning `L \ S`**
    (`BlowdownRegularAtlas.leaf`, `leaf_subset_regular`, `mem_leaf_self`, `leaf_eq_or_disjoint`,
    `leaf_isPathConnected`, `leaf_isConnected`, `leaf_contains_patch_nbhd`,
@@ -286,11 +286,11 @@ theorem BlowdownRegularAtlas.normalProjection_contDiffAt_along_patch {s : PaperS
 
 /-! ### Part 3: Local Embedded Smooth Minimal Graph Charts -/
 
-/-- **Local embedded smooth minimal graph chart at every regular blowdown point `x ∈ L \ S`**:
+/-- **Local embedded `C²` minimal graph chart at every regular blowdown point `x ∈ L \ S`**:
 there exist a coordinate 2-plane projection `π = spatialGraphProjection (σ 0) (σ 1)`, open
-neighborhoods `U ⊆ ball 0 (1/4096)` of `0` and `W ⊆ ℂ` of `π (P.position 0)`, and a smooth
-(`C^∞`) graph map `g : ℂ → Fin 3 → ℝ` on `W` whose image matches `P.position '' U`, lies in
-`L \ S`, is injective, satisfies `π (g w) = w`, and has zero coordinate mean curvature. -/
+neighborhoods `U ⊆ ball 0 (1/4096)` of `0` and `W ⊆ ℂ` of `π (P.position 0)`, and a `C²`
+(`ContDiffOn ℝ 2 g W`) graph map `g : ℂ → Fin 3 → ℝ` on `W` whose image matches `P.position '' U`,
+lies in `L \ S`, is injective, satisfies `π (g w) = w`, and has zero coordinate mean curvature. -/
 theorem BlowdownRegularAtlas.local_minimal_graph_chart {s : PaperSurface} {a : ℕ → ℝ}
     {l : Ultrafilter ℕ} {S L : Set E3} (A : BlowdownRegularAtlas s a l S L)
     {x : E3} (hx : x ∈ L \ S) :

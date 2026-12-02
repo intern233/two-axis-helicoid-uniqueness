@@ -1,23 +1,25 @@
 import TwoAxisHelicoid.PaperProposition44
-import TwoAxisHelicoid.PaperOneEndBallExterior
-import TwoAxisHelicoid.PaperTwoAxesHeight
-import TwoAxisHelicoid.PaperDivisorCoefficients
-import TwoAxisHelicoid.PaperStandardAxesFrame
-import TwoAxisHelicoid.PaperContinuousPeriodCriterion
+import TwoAxisHelicoid.PaperHelicoidNormal
+import TwoAxisHelicoid.PaperTubeHessianOperator
+import TwoAxisHelicoid.PaperTubeProjection
+import TwoAxisHelicoid.PaperHelicoidTubeTheorem
 import TwoAxisHelicoid.PaperClassCompactCap
 import TwoAxisHelicoid.PaperFullNormalForm
-import TwoAxisHelicoid.PaperAnalyticNormalFormRigidity
-import TwoAxisHelicoid.PaperSmallParameterNotation
 import TwoAxisHelicoid.PaperAsymptoticLineRuling
 import TwoAxisHelicoid.TorusBetweenAffine
+import TwoAxisHelicoid.PaperGraphParameterCompactness
+import TwoAxisHelicoid.PaperGraphRoundRestrictions
+import TwoAxisHelicoid.PaperGraphEuclideanExterior
+import TwoAxisHelicoid.PaperOriginalGraphEndClauses
 import TwoAxisHelicoid.PaperOriginalGraphDistance
 import TwoAxisHelicoid.PaperProposition45
-import TwoAxisHelicoid.PaperCompactifiedSchwarz
 import TwoAxisHelicoid.PaperActualRhombicExistence
 import TwoAxisHelicoid.PaperStandardInducedMarking
+import TwoAxisHelicoid.PaperAxisNormal
+import TwoAxisHelicoid.PaperAxisNormalGeometric
 import TwoAxisHelicoid.PaperTailAngleTheorem
 import TwoAxisHelicoid.PaperStandardHelicoidIntersection
-import TwoAxisHelicoid.PaperSections9to12Alignment
+import TwoAxisHelicoid.PaperProposition46
 
 /-! One peer of the complete final-paper alignment source union.
 All peer roots are compiled and audited independently to respect the per-process

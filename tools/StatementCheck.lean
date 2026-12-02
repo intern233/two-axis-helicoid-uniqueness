@@ -1,4 +1,5 @@
 import TwoAxisHelicoidManuscript
+import Lean.Util.CollectAxioms
 
 set_option autoImplicit false
 
@@ -7,6 +8,8 @@ open Topology
 /-!
 Small reproducible statement check for the accompanying paper.
 These declarations add no geometric premises to the imported closed theorems.
+Programmatic `!isUnsafe` and axiom checks verify all five declarations rely
+solely on the standard Lean axioms `[propext, Classical.choice, Quot.sound]`.
 This is a check of the recorded entrypoint, not a replacement for the full audit.
 -/
 
@@ -36,3 +39,22 @@ end TwoAxisHelicoid.PaperReview
 #print axioms TwoAxisHelicoid.PaperReview.physical_statement
 #print axioms TwoAxisHelicoid.PaperReview.embedded_representative
 #print axioms TwoAxisHelicoid.PaperReview.spherical_fibers_on_same_cap
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let allowed := #[`propext, `Classical.choice, `Quot.sound]
+  for decl in #[
+      `TwoAxisHelicoid.PaperReview.geometric_statement,
+      `TwoAxisHelicoid.PaperReview.normalized_statement,
+      `TwoAxisHelicoid.PaperReview.physical_statement,
+      `TwoAxisHelicoid.PaperReview.embedded_representative,
+      `TwoAxisHelicoid.PaperReview.spherical_fibers_on_same_cap] do
+    let some (.thmInfo info) := env.find? decl
+      | throwError "STATEMENT_CHECK_MISSING: {decl}"
+    if info.isUnsafe then
+      throwError "STATEMENT_CHECK_UNSAFE: {decl}"
+    for ax in ← collectAxioms decl do
+      unless allowed.contains ax do
+        throwError "STATEMENT_CHECK_UNAPPROVED_AXIOM: {ax} in {decl}"
+  logInfo "STATEMENT_CHECK_PASSED"

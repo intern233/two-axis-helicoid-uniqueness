@@ -1,17 +1,9 @@
-import TwoAxisHelicoid.PaperZetaQuasiperiods
-import TwoAxisHelicoid.PaperMultiplierSquareRootCover
-import TwoAxisHelicoid.PaperMultiplierPositiveLift
-import TwoAxisHelicoid.PaperKernelPeriods
-import TwoAxisHelicoid.PaperMultiplierQuotient
-import TwoAxisHelicoid.PaperContinuousKernelPeriods
-import TwoAxisHelicoid.PaperContinuousWeierstrassPeriods
-import TwoAxisHelicoid.PaperMultiplierTurningLift
-import TwoAxisHelicoid.PaperMultiplierSpinCharacter
-import TwoAxisHelicoid.PaperSphereTheorem15
-import TwoAxisHelicoid.PaperIntegralPaperPeriods
-import TwoAxisHelicoid.PaperHeightZeros
-import TwoAxisHelicoid.PaperRotationLemma
-import TwoAxisHelicoid.PaperProposition46
+import TwoAxisHelicoid.PaperKernelZeroOrder
+import TwoAxisHelicoid.PaperGaussIntegerFamily
+import TwoAxisHelicoid.PaperNormalModelRigidity
+import TwoAxisHelicoid.PaperGeometricNormalFormRigidity
+import TwoAxisHelicoid.PaperGivenRhombicOrders
+import TwoAxisHelicoid.PaperAxisRelativePhase
 
 /-! One peer of the complete final-paper alignment source union.
 All peer roots are compiled and audited independently to respect the per-process

@@ -1,6 +1,7 @@
 import TwoAxisHelicoidPaper
 import TwoAxisHelicoid.PaperSphereTheorem15
 import TwoAxisHelicoid.PaperModelIntegralFormula
+import TwoAxisHelicoid.PaperConstruction29Part4Bridge
 import Lean.Util.CollectAxioms
 import Lean.Meta.Basic
 
@@ -30,9 +31,12 @@ run_cmd do
   for proof in #[
       `TwoAxisHelicoid.Paper.theorem_1_2_of_bernstein_breiner,
       `TwoAxisHelicoid.Paper.theorem_1_2_of_two_lines_asymptotic,
-      `TwoAxisHelicoid.Paper.theorem_1_2_given_asymptotic_helicoids] do
+      `TwoAxisHelicoid.Paper.theorem_1_2_given_asymptotic_helicoids,
+      `TwoAxisHelicoid.Paper.theorem_1_2_of_two_axis_parts_2_3] do
     let some (.thmInfo info) := env.find? proof
       | throwError "FINAL_PAPER_CONTROL_MISSING: {proof}"
+    if info.isUnsafe then
+      throwError "FINAL_PAPER_UNSAFE: negative control {proof} is unsafe"
     let accepted ← liftTermElabM do Meta.isDefEq info.type mainGoal
     if accepted then
       throwError "FINAL_PAPER_CONTROL_FAILED: conditional or narrower {proof} passed as Theorem 1.2"
@@ -55,9 +59,12 @@ run_cmd do
   for (proof, goal) in checks do
     match env.find? proof with
     | some (.thmInfo info) =>
+      if info.isUnsafe then
+        failed := true
+        logError m!"FINAL_PAPER_UNSAFE: {proof} is unsafe"
       -- A theorem with explicit OR implicit binders cannot have this exact
       -- closed expression as its type.
-      if info.type.consumeMData != mkConst goal then
+      else if info.type.consumeMData != mkConst goal then
         failed := true
         logError m!"FINAL_PAPER_WRONG_TYPE: {proof} : {info.type}; expected exactly {goal}"
       else
@@ -106,6 +113,8 @@ run_cmd do
       (`TwoAxisHelicoid.Paper.paper_model_integral_formula, ``expectedModelIntegral)] do
     let some (.thmInfo info) := env.find? proof
       | throwError "MODEL_FORMULA_INCOMPLETE: {proof}"
+    if info.isUnsafe then
+      throwError "MODEL_FORMULA_UNSAFE: {proof}"
     unless ← liftTermElabM (Meta.isDefEq info.type (mkConst goal)) do
       throwError "MODEL_FORMULA_WRONG_TYPE: {proof}; expected the full explicit formula"
     for ax in ← collectAxioms proof do
