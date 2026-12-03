@@ -1,3 +1,4 @@
+import TwoAxisHelicoid.IntrinsicGaussianContinuity
 import TwoAxisHelicoid.PaperHalfspaceParameterGeometry
 import TwoAxisHelicoid.PaperFCSIntrinsicJacobiTests
 import TwoAxisHelicoid.PaperHalfspaceWeightedIntrinsicEnergy

@@ -1,4 +1,4 @@
-import TwoAxisHelicoid.PaperGeometricUnitNormal
+import TwoAxisHelicoid.PaperGeometricUnitNormalCore
 import TwoAxisHelicoid.PaperMeasuredLogGraphDistortion
 import TwoAxisHelicoid.PaperInducedAtlasHarmonic
 

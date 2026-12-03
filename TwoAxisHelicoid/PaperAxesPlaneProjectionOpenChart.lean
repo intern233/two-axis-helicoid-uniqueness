@@ -1,7 +1,6 @@
 import TwoAxisHelicoid.PaperFiniteProjectionTurns
 import TwoAxisHelicoid.PaperGeometricInducedAtlas
 import TwoAxisHelicoid.RegularGraphCoordinates
-import TwoAxisHelicoid.PaperActualWeierstrassCoefficients
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 
 noncomputable section

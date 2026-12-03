@@ -1,5 +1,5 @@
 import TwoAxisHelicoid.PaperPhysicalTwistingLogCover
-import TwoAxisHelicoid.PaperGeometricUnitNormal
+import TwoAxisHelicoid.PaperGeometricUnitNormalCore
 
 noncomputable section
 namespace TwoAxisHelicoid.Paper

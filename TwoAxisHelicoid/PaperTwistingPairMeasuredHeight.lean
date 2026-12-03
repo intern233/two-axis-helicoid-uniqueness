@@ -1,7 +1,7 @@
 import TwoAxisHelicoid.PaperHalfplaneTwistingLevelSide
 import TwoAxisHelicoid.PaperPhysicalTwistingLogCover
 import TwoAxisHelicoid.PaperRecoveredStrictGraphHeightProper
-import TwoAxisHelicoid.PaperGeometricUnitNormal
+import TwoAxisHelicoid.PaperGeometricUnitNormalCore
 import TwoAxisHelicoid.PaperActualWeierstrassCoefficients
 import TwoAxisHelicoid.PhysicalHeightConjugate
 

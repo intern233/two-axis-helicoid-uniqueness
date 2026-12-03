@@ -37,6 +37,10 @@ CHECKS = ["StatementCheck", "Audit", "CheckPaperTheorems", "PaperAudit",
           "CheckTrackA2AffineFlatBarrier", "CheckTrackA2HarmonicAndIsolated",
           "CheckTrackA2IsolatedOriginNonflat", "CheckTrackBTwistingConeAndB1",
           "CheckTrackBTwoGraphReduction", "CheckTrackBVerticalProfileDichotomy",
+          "CheckUniversalCoverAndPerronUniformization",
+          "CheckUnconditionalDoubleLeafPlanarity",
+          "CheckBranch2HalfspaceRigidity",
+          "CheckSection8AllGenusMulticurveSpin",
           "FinalPaperAcceptance"]
 MARKERS = {
     "StatementCheck": "STATEMENT_CHECK_PASSED",
@@ -61,6 +65,10 @@ MARKERS = {
     "CheckTrackBTwistingConeAndB1": "TRACK_B_TWISTING_B1_TYPES_CHECKED",
     "CheckTrackBTwoGraphReduction": "TRACK_B_TWO_GRAPH_TYPES_CHECKED",
     "CheckTrackBVerticalProfileDichotomy": "TRACK_B_VERTICAL_PROFILE_TYPES_CHECKED",
+    "CheckUniversalCoverAndPerronUniformization": "UNIVERSAL_COVER_PERRON_TYPES_CHECKED",
+    "CheckUnconditionalDoubleLeafPlanarity": "UNCONDITIONAL_DOUBLE_LEAF_PLANARITY_TYPES_CHECKED",
+    "CheckBranch2HalfspaceRigidity": "BRANCH2_HALFSPACE_RIGIDITY_TYPES_CHECKED",
+    "CheckSection8AllGenusMulticurveSpin": "SECTION8_ALL_GENUS_MULTICURVE_SPIN_TYPES_CHECKED",
     "FinalPaperAcceptance": "FINAL_PAPER_ACCEPTANCE_PASSED",
 }
 HARD_FINAL_ACCEPTANCE_ERRORS = (

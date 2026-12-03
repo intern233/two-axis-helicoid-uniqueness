@@ -1,4 +1,4 @@
-import TwoAxisHelicoid.PaperGeometricUnitNormal
+import TwoAxisHelicoid.PaperGeometricUnitNormalCore
 
 /-! A genuine regular tangent plane and an actual unit normal determine
 a nonzero scalar cross-product factor. No orientation is presumed. -/

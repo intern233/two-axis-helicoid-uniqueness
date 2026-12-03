@@ -1,6 +1,6 @@
 import TwoAxisHelicoid.PaperCenteredLimitPatchAlong
 import TwoAxisHelicoid.PaperBlowdownLaminationLeaves
-import TwoAxisHelicoid.PaperGeometricUnitNormal
+import TwoAxisHelicoid.PaperGeometricUnitNormalCore
 import TwoAxisHelicoid.PaperStereographicGauss
 
 noncomputable section
