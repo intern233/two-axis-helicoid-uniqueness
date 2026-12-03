@@ -2776,7 +2776,6 @@ private def alignmentSupplement20AuditOwnerChunk13 : Array Lean.Name := #[
   `TwoAxisHelicoid.TwoAxisBlowdownThirdAxisMiss,
   `TwoAxisHelicoid.TwoAxisBranch2HalfspaceRigidity,
   `TwoAxisHelicoid.TwoAxisDoubleLeafSingularClosure,
-  `TwoAxisHelicoid.TwoAxisHalfTurnNormalCore,
   `TwoAxisHelicoid.TwoAxisHalfTurnNormalRigidity,
   `TwoAxisHelicoid.TwoAxisHalfspaceLamination,
   `TwoAxisHelicoid.TwoAxisHalfspaceSingleSheetExclusion,
@@ -2837,10 +2836,10 @@ private def alignmentSupplement20AuditOwnerChunk13 : Array Lean.Name := #[
   `TwoAxisHelicoid.UnorientedIsothermalChartHarmonic,
   `TwoAxisHelicoid.UnrestrictedGauss,
   `TwoAxisHelicoid.UpperBallEmpty,
-  `TwoAxisHelicoid.UpperBallPacking]
+  `TwoAxisHelicoid.UpperBallPacking,
+  `TwoAxisHelicoid.VanishingCircleDoublePole]
 
 private def alignmentSupplement20AuditOwnerChunk14 : Array Lean.Name := #[
-  `TwoAxisHelicoid.VanishingCircleDoublePole,
   `TwoAxisHelicoid.VectorBivariateDerivative,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Asymptotics.AffineContraction,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Asymptotics.GeometricDecay,
@@ -3039,10 +3038,10 @@ private def alignmentSupplement20AuditOwnerChunk14 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.Regularity.Differentiation,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.Regularity.Harmonic,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.Regularity.HigherOrder,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.Regularity.SecondOrder]
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.Regularity.SecondOrder,
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.Regularity.SmoothRepresentative]
 
 private def alignmentSupplement20AuditOwnerChunk15 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.Regularity.SmoothRepresentative,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.Restriction,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.ScalarOperator.Basic,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.Euclidean.ScalarOperator.Bernstein,
@@ -3241,10 +3240,10 @@ private def alignmentSupplement20AuditOwnerChunk15 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.HigherRegularity.Variational.SuccessorExistence,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.HigherRegularity.Variational.ZerothOrderExistence,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.IntegralCurveTransport,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.LinearODE.Continuity]
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.LinearODE.Continuity,
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.LinearODE.GlobalExistence]
 
 private def alignmentSupplement20AuditOwnerChunk16 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.LinearODE.GlobalExistence,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.LinearODE.Inhomogeneous,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.LinearODE.Parametric,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.ODE.Flow.LinearODE.Solution,
@@ -3443,10 +3442,10 @@ private def alignmentSupplement20AuditOwnerChunk16 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WeakDerivative.ProbeLowerSemicontinuity,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WeakDerivative.Retraction,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WeakDerivative.WeakLimit,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WeakDerivative.ZeroExtension]
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WeakDerivative.ZeroExtension,
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WeakDerivative.ZeroTraceExtension]
 
 private def alignmentSupplement20AuditOwnerChunk17 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WeakDerivative.ZeroTraceExtension,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WeakDerivative.ZeroTraceRange,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.WitnessCongruence,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.ZeroBoundaryGraph,
@@ -3645,10 +3644,10 @@ private def alignmentSupplement20AuditOwnerChunk17 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.MoserIteration.CutoffPrep.RegularizedWitnesses,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.MoserIteration.CutoffPrep.WitnessConstruction,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.MoserIteration.Iteration,
-  `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.MoserIteration.Linfty]
+  `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.MoserIteration.Linfty,
+  `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.MoserIteration.Sequences]
 
 private def alignmentSupplement20AuditOwnerChunk18 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.MoserIteration.Sequences,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Oscillation,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Oscillation.BMO,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Oscillation.Campanato,
@@ -3847,10 +3846,10 @@ private def alignmentSupplement20AuditOwnerChunk18 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.LocalFrameRegularity,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Chart.GramChristoffel,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Chart.Transition,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Commutation.ParallelNaturality]
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Commutation.ParallelNaturality,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Defs]
 
 private def alignmentSupplement20AuditOwnerChunk19 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Defs,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Tensor.CovariantCompatibility,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Tensor.Lowering,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.MetricCompatibility.Tensor.Metric,
@@ -4049,10 +4048,10 @@ private def alignmentSupplement20AuditOwnerChunk19 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.Riemann.SectionalCurvature,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.Riemann.Tensor,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.RoughLaplacian.Commutator.Abstract,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.RoughLaplacian.Commutator.CurvatureDefect]
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.RoughLaplacian.Commutator.CurvatureDefect,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.RoughLaplacian.Commutator.FreeDirection]
 
 private def alignmentSupplement20AuditOwnerChunk20 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.RoughLaplacian.Commutator.FreeDirection,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.RoughLaplacian.Commutator.GradientField,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.RoughLaplacian.Commutator.Identity,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.RoughLaplacian.Commutator.Naturality,
@@ -4251,10 +4250,10 @@ private def alignmentSupplement20AuditOwnerChunk20 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Coordinates.ChartGram,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Coordinates.FiberExpansion,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Coordinates.InnerExpansion,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Coordinates.QuadraticBounds]
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Coordinates.QuadraticBounds,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CurveEnergy.Chart]
 
 private def alignmentSupplement20AuditOwnerChunk21 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CurveEnergy.Chart,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CurveEnergy.Compactness,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CurveEnergy.Composition,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CurveEnergy.Lipschitz,
@@ -4453,10 +4452,10 @@ private def alignmentSupplement20AuditOwnerChunk21 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.MorreyDisk,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.MorreyDiskCriterion,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.MorreyDiskExtension,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.OpenTargetDifferential]
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.OpenTargetDifferential,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Regularity.BoundedProbeEnergy]
 
 private def alignmentSupplement20AuditOwnerChunk22 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Regularity.BoundedProbeEnergy,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Regularity.ChartEnergy,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Regularity.ContinuousRepresentative,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Regularity.GradientHolder,
@@ -4655,10 +4654,10 @@ private def alignmentSupplement20AuditOwnerChunk22 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.ClosedDiskExtension,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.CompactSectionExtension,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.ConnectedComponent,
-  `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.ContMDiff.OpenSubtype]
+  `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.ContMDiff.OpenSubtype,
+  `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.Curve]
 
 private def alignmentSupplement20AuditOwnerChunk23 : Array Lean.Name := #[
-  `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.Curve,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.CurveExtension,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.Embedding.CompactNeighborhood,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.Embedding.CompactRetraction,
@@ -4857,10 +4856,10 @@ private def alignmentSupplement20AuditOwnerChunk23 : Array Lean.Name := #[
   `TwoAxisHelicoid.WeierstrassRotation,
   `TwoAxisHelicoid.WeierstrassScaling,
   `TwoAxisHelicoid.WeierstrassSecondForm,
-  `TwoAxisHelicoid.WeierstrassSecondOrder]
+  `TwoAxisHelicoid.WeierstrassSecondOrder,
+  `TwoAxisHelicoid.WeierstrassSimilarity]
 
 private def alignmentSupplement20AuditOwnerChunk24 : Array Lean.Name := #[
-  `TwoAxisHelicoid.WeierstrassSimilarity,
   `TwoAxisHelicoid.WeierstrassSpinCover,
   `TwoAxisHelicoid.WeierstrassSpinors,
   `TwoAxisHelicoid.WeierstrassSurjectivity,

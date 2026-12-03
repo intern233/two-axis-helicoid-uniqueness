@@ -3,6 +3,7 @@ import TwoAxisHelicoid.PaperPeriodicCurveHomologyCuts
 
 /-! Resolving one transverse self-crossing: closed smooth curves and the four-arc
 surgery identity in singular homology. -/
+set_option linter.unusedSectionVars false
 noncomputable section
 namespace TwoAxisHelicoid.Paper
 open Complex Set Filter Topology Metric Bundle CategoryTheory
@@ -31,7 +32,7 @@ theorem selfCrossingComponent_closes {f g k : ℝ → Y} (δ L : ℝ) (pos : 0<�
   let A := selfCrossingExteriorDuration δ L
   let T := selfCrossingCurveDuration δ L
   let w := selfCrossingComponentTimeline g k δ L
-  have len : δ*(A+4)=L := by unfold A selfCrossingExteriorDuration; field_simp [pos.ne'] <;> ring
+  have len : δ*(A+4)=L := by unfold A selfCrossingExteriorDuration; field_simp [pos.ne']; ring
   have apos : 4<A := by
     by_contra! h
     nlinarith [mul_nonneg pos.le (sub_nonneg.mpr h)]
@@ -91,17 +92,17 @@ theorem selfCrossingComponent_closes {f g k : ℝ → Y} (δ L : ℝ) (pos : 0<�
   exact ⟨v,sv,eq⟩
 
 theorem selfCrossingComponentTimeline_pieces {f g k : ℝ → Y} {δ L : ℝ}
-    (pos : 0<δ) (small : 8*δ<L) (shift : ∀ t,g (t+L)=f t)
+    (pos : 0<δ) (_small : 8*δ<L) (shift : ∀ t,g (t+L)=f t)
     (left : ∀ t∈Icc (-1:ℝ) 0,k t=f (δ*(t-1))) :
     let A := selfCrossingExteriorDuration δ L
     let T := selfCrossingCurveDuration δ L
     (∀ t∈Icc (0:ℝ) A,selfCrossingComponentTimeline g k δ L t=g (δ*(t+2))) ∧
     (∀ t∈Icc A T,selfCrossingComponentTimeline g k δ L t=k (t-A-1)) := by
   intro A T
-  have len : δ*(A+4)=L := by unfold A selfCrossingExteriorDuration;field_simp [pos.ne'] <;> ring
+  have len : δ*(A+4)=L := by unfold A selfCrossingExteriorDuration;field_simp [pos.ne']; ring
   constructor
   · intro t ht
-    exact if_pos ht.2
+    exact ite_eq_left ht.2
   · intro t ht
     unfold selfCrossingComponentTimeline
     change (if t≤A then _ else if t≤A+3 then _ else _)=_

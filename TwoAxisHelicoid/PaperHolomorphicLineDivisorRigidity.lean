@@ -60,7 +60,7 @@ theorem holomorphicLineSection_scalar_of_dominated_divisor [CompactSpace Y]
     intro x
     apply (hH x).self_of_nhds.1.congr_of_eventuallyEq
     filter_upwards [(hH x).eventually_nhds] with y hy
-    haveI : (𝓝[U] y).NeBot := mem_closure_iff_nhdsWithin_neBot.mp (den y)
+    have : (𝓝[U] y).NeBot := mem_closure_iff_nhdsWithin_neBot.mp (den y)
     apply tendsto_nhds_unique_of_eventuallyEq (l:=𝓝[U] y)
       (hH y).self_of_nhds.1.continuousAt.continuousWithinAt
       hy.self_of_nhds.1.continuousAt.continuousWithinAt

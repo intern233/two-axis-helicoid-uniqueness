@@ -1,6 +1,7 @@
 import TwoAxisHelicoid.PaperJoinedCircleHomology
 
 /-! Compact exteriors of embedded loops and injectivity of the global joined parametrization. -/
+set_option linter.unusedSectionVars false
 noncomputable section
 namespace TwoAxisHelicoid.Paper
 open Complex Set Metric Filter Topology Bundle CategoryTheory

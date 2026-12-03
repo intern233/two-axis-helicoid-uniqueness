@@ -47,7 +47,7 @@ theorem compactHolomorphicLineSection_finite [CompactSpace Y] [PreconnectedSpace
   let H := ContMDiffSection 𝓘(ℂ) ℂ ω E
   by_cases nonzero : ∃ S : H,S≠0
   swap
-  · push_neg at nonzero
+  · push Not at nonzero
     exact Module.Finite.of_injective (0 : H →ₗ[ℂ] ℂ) (fun x y _=>(nonzero x).trans (nonzero y).symm)
   obtain ⟨S,hs⟩ := nonzero
   obtain ⟨a,ha⟩ : ∃ a : Y,S a≠0 := by
@@ -55,7 +55,7 @@ theorem compactHolomorphicLineSection_finite [CompactSpace Y] [PreconnectedSpace
     exact hs (ContMDiffSection.ext (fun p=>all p))
   let Z := {p : Y | S p=0}
   have FZ : Z.Finite := holomorphicLineSection_finite_zeros E S hs
-  letI := FZ.fintype
+  let _ := FZ.fintype
   let m := fun p : Y=>analyticOrderNatAt (bundleSectionLocalCoefficient E S p p) (chartAt ℂ p p)
   let record : H →ₗ[ℂ] ℂ × ((p : Z) → Fin (m p.1) → ℂ) :=
     (holomorphicLineSectionJet E a 0).prod (LinearMap.pi (fun p : Z=>LinearMap.pi (fun i : Fin (m p.1)=>

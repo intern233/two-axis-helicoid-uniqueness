@@ -45,7 +45,7 @@ theorem selfCrossingComponent_tangent_arcs {f g k : ℝ → Y} (u w : RegularSpi
     have h : (8:ℝ)<L/δ := (lt_div_iff₀ pos).mpr small
     change 0<L/δ-4; linarith
   have teq : T=A+3 := rfl
-  have len : δ*(A+4)=L := by unfold A selfCrossingExteriorDuration;field_simp [pos.ne'] <;> ring
+  have len : δ*(A+4)=L := by unfold A selfCrossingExteriorDuration;field_simp [pos.ne']; ring
   have kt : K*T=1 := one_div_mul_cancel tp.ne'
   have kdt : K*(δ*T)=δ := by rw [show K*(δ*T)=δ*(K*T) by ring,kt,mul_one]
   have frac : A/T < 1 := (div_lt_one tp).mpr (by rw [teq];linarith)
@@ -68,7 +68,7 @@ theorem selfCrossingComponent_tangent_arcs {f g k : ℝ → Y} (u w : RegularSpi
     have d : HasDerivAt (fun t : ℝ=>δ*(T*t+2)+b) (δ*T) z := by
       simpa using ((((hasDerivAt_id z).const_mul T).add_const 2).const_mul δ).add_const b
     have same := scaled_germ_tangent_of_affine_agreement cut hz _ (δ*T) K δ kdt kp.ne' pos.ne' d (rw' z) (ru _) outside
-    have tz : T*z=t.1*A := by dsimp [z,splitBlend];field_simp [tp.ne'] <;> ring
+    have tz : T*z=t.1*A := by dsimp [z,splitBlend];field_simp [tp.ne']; ring
     have value : δ*(T*z+2)+b=splitBlend (2*δ+b) (L-2*δ+b) t := by
       rw [tz]; dsimp [splitBlend]; linear_combination t.1*len
     rw [affineCurveSegment_apply,affineCurveSegment_apply]

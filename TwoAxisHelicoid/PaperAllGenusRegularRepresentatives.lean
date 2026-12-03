@@ -12,6 +12,7 @@ import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import Mathlib.Topology.Subpath
 
 /-! Every singular H₁ class on a connected Riemann surface has a genuine regular smooth closed representative, via compactly supported regularization in the coordinate plane and splicing with smooth prescribed endpoint germs. -/
+set_option linter.unusedSectionVars false
 noncomputable section
 namespace TwoAxisHelicoid.Paper
 open Complex Set Filter Topology Metric
@@ -289,21 +290,21 @@ theorem surfaceStandardRegularPath_join {x y z : Y} {p : Path x y} {q : Path y z
   let r := fun t : ℝ=>2*t-1
   have ls : ContDiff ℝ ∞ l := by dsimp [l];fun_prop
   have rs : ContDiff ℝ ∞ r := by dsimp [r];fun_prop
-  have ld (t : ℝ) : deriv l t=2 := by simpa [l] using ((hasDerivAt_id t).const_mul 2).deriv
-  have rd (t : ℝ) : deriv r t=2 := by simpa [r] using (((hasDerivAt_id t).const_mul 2).sub_const 1).deriv
+  have ld (t : ℝ) : deriv l t=2 := by simp [l]
+  have rd (t : ℝ) : deriv r t=2 := by simp [r]
   have neL (t : ℝ) (ht : t<1/2) : raw=ᶠ[𝓝 t] a ∘ l := by
     filter_upwards [eventually_lt_nhds ht] with s h
-    simp only [raw,if_pos h.le,l,Function.comp_apply]
+    simp only [raw,ite_eq_left h.le,l,Function.comp_apply]
   have neR (t : ℝ) (ht : 1/2<t) : raw=ᶠ[𝓝 t] c ∘ r := by
     filter_upwards [eventually_gt_nhds ht] with s h
-    simp only [raw,if_neg (not_le.mpr h),r,Function.comp_apply]
-  have midLeft : Tendsto l (𝓝 (1/2:ℝ)) (𝓝 1) := by convert (ls.continuous.continuousAt (x:=(1/2:ℝ))).tendsto using 1 <;> norm_num [l]
-  have midRight : Tendsto r (𝓝 (1/2:ℝ)) (𝓝 0) := by convert (rs.continuous.continuousAt (x:=(1/2:ℝ))).tendsto using 1 <;> norm_num [r]
+    simp only [raw,ite_eq_right (not_le.mpr h),r,Function.comp_apply]
+  have midLeft : Tendsto l (𝓝 (1/2:ℝ)) (𝓝 1) := by convert (ls.continuous.continuousAt (x:=(1/2:ℝ))).tendsto using 1; norm_num [l]
+  have midRight : Tendsto r (𝓝 (1/2:ℝ)) (𝓝 0) := by convert (rs.continuous.continuousAt (x:=(1/2:ℝ))).tendsto using 1; norm_num [r]
   have seam : raw=ᶠ[𝓝 (1/2:ℝ)] surfaceStandardGerm y ∘ r := by
     filter_upwards [midLeft.eventually ae,midRight.eventually cs] with t ht hs
     by_cases p : t≤1/2
-    · exact (if_pos p : raw t=a (l t)).trans ht
-    · exact (if_neg p : raw t=c (r t)).trans hs
+    · exact (ite_eq_left p : raw t=a (l t)).trans ht
+    · exact (ite_eq_right p : raw t=c (r t)).trans hs
   have sr (t : ℝ) (ht : t∈Icc (0:ℝ) 1) : SmoothRegularSurfaceGerm raw t := by
     rcases lt_trichotomy t (1/2) with lt|eq|gt
     · exact ((sa (l t) ⟨by dsimp [l];linarith [ht.1],by dsimp [l];linarith⟩).reparam
@@ -316,7 +317,7 @@ theorem surfaceStandardRegularPath_join {x y z : Y} {p : Path x y} {q : Path y z
         rs.contDiffAt (by rw [rd];norm_num)).congr (neR t gt)
   let φ := surfaceSpliceTime
   have zφ : φ 0=0 := by simpa [φ] using surfaceSpliceTime_start.self_of_nhds
-  have oφ : φ 1=1 := by convert surfaceSpliceTime_end.self_of_nhds using 1 <;> norm_num [φ]
+  have oφ : φ 1=1 := by convert surfaceSpliceTime_end.self_of_nhds using 1; norm_num [φ]
   let h := fun t : unitInterval=>(⟨φ t,surfaceSpliceTime_unit t.2⟩ : unitInterval)
   have hcont : Continuous h := (surfaceSpliceTime_smooth.continuous.comp continuous_subtype_val).subtype_mk _
   have hz : h 0=0 := Subtype.ext zφ
@@ -339,7 +340,7 @@ theorem surfaceStandardRegularPath_join {x y z : Y} {p : Path x y} {q : Path y z
   · have h1 : Tendsto φ (𝓝 1) (𝓝 1) := by
       have hh : Tendsto φ (𝓝 1) (𝓝 (φ 1)) := surfaceSpliceTime_smooth.continuous.continuousAt.tendsto
       rwa [oφ] at hh
-    have h2 : Tendsto r (𝓝 1) (𝓝 1) := by convert (rs.continuous.continuousAt (x:=(1:ℝ))).tendsto using 1 <;> norm_num [r]
+    have h2 : Tendsto r (𝓝 1) (𝓝 1) := by convert (rs.continuous.continuousAt (x:=(1:ℝ))).tendsto using 1; norm_num [r]
     filter_upwards [h1.eventually (neR 1 (by norm_num)),(h2.comp h1).eventually ce,surfaceSpliceTime_end] with t ht ha hφ
     change raw (φ t)=surfaceStandardGerm z (t-1)
     refine (ht.trans ha).trans ?_
@@ -351,8 +352,8 @@ theorem surfaceStandardRegularPath_join {x y z : Y} {p : Path x y} {q : Path y z
     change raw (φ t)=(p.trans q) (h t)
     rw [Path.trans_apply]
     split_ifs with ht
-    · exact (if_pos ht : raw (φ t)=_).trans (av ⟨2*(h t).1,(unitInterval.mul_pos_mem_iff zero_lt_two).2 ⟨(h t).2.1,ht⟩⟩)
-    · exact (if_neg ht : raw (φ t)=_).trans (cv ⟨2*(h t).1-1,unitInterval.two_mul_sub_one_mem_iff.2 ⟨(not_le.mp ht).le,(h t).2.2⟩⟩)
+    · exact (ite_eq_left ht : raw (φ t)=_).trans (av ⟨2*(h t).1,(unitInterval.mul_pos_mem_iff zero_lt_two).2 ⟨(h t).2.1,ht⟩⟩)
+    · exact (ite_eq_right ht : raw (φ t)=_).trans (cv ⟨2*(h t).1-1,unitInterval.two_mul_sub_one_mem_iff.2 ⟨(not_le.mp ht).le,(h t).2.2⟩⟩)
 
 end TwoAxisHelicoid.Paper
 end
@@ -409,7 +410,7 @@ theorem surfaceChartBall_paths_homotopic (p : Y) {r : ℝ}
     target' := Subtype.ext (congrArg c q.target) }
   let inv : C(D,Y) := ⟨fun d=>c.symm d.1,continuous_iff_continuousAt.mpr
     (fun t=>(c.symm.continuousAt (hb t.2)).comp continuous_subtype_val.continuousAt)⟩
-  letI : ContractibleSpace D := (convex_ball (c p) r).contractibleSpace ⟨c x,xs.2⟩
+  let _ : ContractibleSpace D := (convex_ball (c p) r).contractibleSpace ⟨c x,xs.2⟩
   obtain ⟨H⟩ := SimplyConnectedSpace.paths_homotopic (project a ha) (project b hb')
   refine ⟨(H.compContinuousMap inv).cast ?_ ?_⟩
   · ext t; exact c.left_inv (ha t).1

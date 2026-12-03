@@ -2,6 +2,7 @@ import TwoAxisHelicoid.PaperPeriodicCurveHomologyCuts
 import TwoAxisHelicoid.PaperEmbeddedDiskSpinRepresentative
 
 /-! The global smooth join of an actual transverse crossing represents the sum of both classes. -/
+set_option linter.unusedSectionVars false
 noncomputable section
 namespace TwoAxisHelicoid.Paper
 open Complex Set Metric Filter Topology Bundle CategoryTheory

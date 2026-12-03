@@ -4,6 +4,7 @@ import TwoAxisHelicoid.PaperGeometricSpinRefinements
 /-! The analytic side of Lemma 8.2(6) for every compact Riemann surface and its original
 smooth spin square. H⁰ is a subspace of sections of that very line, characterized without
 choosing holomorphic frames. -/
+set_option linter.style.haveILetI false
 noncomputable section
 namespace TwoAxisHelicoid.Paper
 open Complex Set Filter Topology Bundle

@@ -1,6 +1,7 @@
 import TwoAxisHelicoid.PaperPeriodicCurveHomologyCuts
 
 /-! True tangent paths of real-parameterized closed smooth curves and their affine restrictions. -/
+set_option linter.unusedSectionVars false
 noncomputable section
 namespace TwoAxisHelicoid.Paper
 open Complex Set Metric Filter Topology Bundle CategoryTheory

@@ -1,6 +1,7 @@
 import TwoAxisHelicoid.PaperGeometricCrossingSpinCorrection
 
 /-! Smooth regular surface curves, affine changes of time, and closing an actual smooth collar. -/
+set_option linter.unusedSectionVars false
 noncomputable section
 namespace TwoAxisHelicoid.Paper
 open Complex Set Metric Filter Topology

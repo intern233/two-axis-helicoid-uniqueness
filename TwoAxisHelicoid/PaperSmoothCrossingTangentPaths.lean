@@ -51,11 +51,11 @@ private theorem crossingFrame_left {g u : ℝ → ℂ} {δ : ℝ}
   have eq : g =ᶠ[𝓝 (-1:ℝ)] (fun t => u (δ*(t-1))) :=
     (gt_mem_nhds (show (-1:ℝ)<0 by norm_num)).mono (fun t ht => heq t ht.le)
   have inner := ((hasDerivAt_id (-1:ℝ)).sub_const 1).const_mul δ
-  have hdu : HasDerivAt u (deriv u (-2*δ)) (δ*((-1)-1)) := by convert hu.hasDerivAt using 1 <;> ring
+  have hdu : HasDerivAt u (deriv u (-2*δ)) (δ*((-1)-1)) := by convert hu.hasDerivAt using 1; ring
   have d := hdu.scomp (-1:ℝ) inner
   apply Prod.ext
   · change g (-1)=u (-2*δ)
-    rw [heq _ (by norm_num)]; congr 1 <;> ring
+    rw [heq _ (by norm_num)]; congr 1; ring
   · change (1:ℂ)*deriv g (-1)=(δ:ℂ)*deriv u (-2*δ)
     rw [one_mul,eq.deriv_eq]
     simpa only [Function.comp_def,id_eq,mul_one,Complex.real_smul] using d.deriv
@@ -66,11 +66,11 @@ private theorem crossingFrame_right {g v : ℝ → ℂ} {δ : ℝ}
   have eq : g =ᶠ[𝓝 (2:ℝ)] (fun t => v (δ*t)) :=
     (lt_mem_nhds (show (1:ℝ)<2 by norm_num)).mono (fun t ht => heq t ht.le)
   have inner := (hasDerivAt_id (2:ℝ)).const_mul δ
-  have hdv : HasDerivAt v (deriv v (2*δ)) (δ*2) := by convert hv.hasDerivAt using 1 <;> ring
+  have hdv : HasDerivAt v (deriv v (2*δ)) (δ*2) := by convert hv.hasDerivAt using 1; ring
   have d := hdv.scomp (2:ℝ) inner
   apply Prod.ext
   · change g 2=v (2*δ)
-    rw [heq _ (by norm_num)]; congr 1 <;> ring
+    rw [heq _ (by norm_num)]; congr 1; ring
   · change (1:ℂ)*deriv g 2=(δ:ℂ)*deriv v (2*δ)
     rw [one_mul,eq.deriv_eq]
     simpa only [Function.comp_def,id_eq,mul_one,Complex.real_smul] using d.deriv

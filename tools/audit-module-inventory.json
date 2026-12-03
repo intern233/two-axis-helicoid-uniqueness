@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T10:08:17.644612+00:00",
-  "source_inventory_sha256": "b79ac62547e5f85baf1463e0e0609fae87fccb1ceee28b6f55d5f19c7372b500",
-  "covered_module_count": 12661,
+  "generated_utc": "2026-12-03T10:35:53.329856+00:00",
+  "source_inventory_sha256": "ddc49e2cc980567d31e625e580bdafd8ed1f9791f14dc6930ea9f3b045ba71ea",
+  "covered_module_count": 12660,
   "all_source_modules_covered": true,
   "audits": {
     "Audit.lean": {
@@ -164848,7 +164848,7 @@
     },
     "AlignmentSupplement20Audit.lean": {
       "root": "TwoAxisHelicoidFinalAlignmentSupplement20",
-      "module_count": 4822,
+      "module_count": 4821,
       "modules": [
         "TwoAxisHelicoid.AbelianIntegralDevelopment",
         "TwoAxisHelicoid.AbstractPuncturedConformalFilling",
@@ -167588,7 +167588,6 @@
         "TwoAxisHelicoid.TwoAxisBlowdownThirdAxisMiss",
         "TwoAxisHelicoid.TwoAxisBranch2HalfspaceRigidity",
         "TwoAxisHelicoid.TwoAxisDoubleLeafSingularClosure",
-        "TwoAxisHelicoid.TwoAxisHalfTurnNormalCore",
         "TwoAxisHelicoid.TwoAxisHalfTurnNormalRigidity",
         "TwoAxisHelicoid.TwoAxisHalfspaceLamination",
         "TwoAxisHelicoid.TwoAxisHalfspaceSingleSheetExclusion",
@@ -169673,7 +169672,7 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidFinalAlignmentSupplement20"
       ],
-      "audit_sha256": "1f73c1d460e96fa1a2dd66742d14ca257eade961331c5caa692ac43cc079a11a"
+      "audit_sha256": "6e6aa75aabd35fd4ed4fc2199afb268030af20c70bef5b2c413a249f2c64b016"
     },
     "AlignmentSupplement21Audit.lean": {
       "root": "TwoAxisHelicoidFinalAlignmentSupplement21",
