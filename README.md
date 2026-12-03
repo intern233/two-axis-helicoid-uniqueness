@@ -43,7 +43,7 @@ python3 tools/verify_release.py --jobs 2
 
 ## Validation Record
 
-Exact-commit server verification receipts for this branch will be recorded in [`docs/annals-validation-2026-12-03.json`](docs/annals-validation-2026-12-03.json).
+Exact-commit server verification passed cleanly at commit `70417ceaa21132aa9ec9e5f10d4ec598e2c70d23` (`build_exit_code = 0`, `11,395/11,395` modules, `reused = 11,394`, `built = 1`, `failed = 0`, `blocked = 0`; `verify_release.py` `verifier_exit_code = 0`, all `6/6` gates passed — including `AnnalsCompleteAudit` covering `10,141` modules / `407,881` declarations, `Audit` covering `8,419` modules + `617` witnesses, `StatementCheck`, and `CheckAnnalsComplete` verifying all 18 unconditional main statements with zero extra hypotheses and strictly `[propext, Classical.choice, Quot.sound]`, `final_source_integrity = passed`). See the sanitized receipt in [`docs/annals-validation-2026-12-03.json`](docs/annals-validation-2026-12-03.json).
 
 ## Publication Metadata
 

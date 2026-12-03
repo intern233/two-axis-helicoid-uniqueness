@@ -43,7 +43,7 @@ python3 tools/verify_release.py --jobs 2
 
 ## 验证记录
 
-本分支精确提交的远端服务器验证回执将记录于 [`docs/annals-validation-2026-12-03.json`](docs/annals-validation-2026-12-03.json)。
+本分支精确提交 `70417ceaa21132aa9ec9e5f10d4ec598e2c70d23` 已在远端服务器完整跑通（`build_exit_code = 0`，`11,395/11,395` 模块，复用 `11,394`、新增编译 `1`，0 失败、0 阻塞；`verify_release.py` 返回 `verifier_exit_code = 0`，全部 `6/6` 门禁通过——包括覆盖 `10,141` 模块 / `407,881` 条声明的 `AnnalsCompleteAudit`、覆盖 `8,419` 模块及 `617` 条见证声明的 `Audit`、`StatementCheck`，以及检验全部 18 条无条件主定理、零额外前提、仅使用 `[propext, Classical.choice, Quot.sound]` 的 `CheckAnnalsComplete`，`final_source_integrity = passed`）。详见脱敏验证回执 [`docs/annals-validation-2026-12-03.json`](docs/annals-validation-2026-12-03.json)。
 
 ## 发布信息
 

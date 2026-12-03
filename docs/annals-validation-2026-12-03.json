@@ -1,0 +1,78 @@
+{
+  "scope": "Exact-commit server verification receipt for standalone branch `annals-conjecture-complete_2026.12.03` (original Annals of Mathematics 2009 Weber\u2013Hoffman\u2013Wolf Conjecture 1 under both weak positional readings and strong C1 graph-end reading). All 11,395/11,395 modules built strictly and all 6/6 verification gates (including 100% module-ownership axiom audits and 23 closed zero-premise main theorems) passed with exit_code = 0, zero sorry, zero unsafe, zero preset literature hypotheses, and strictly [propext, Classical.choice, Quot.sound].",
+  "branch": "annals-conjecture-complete_2026.12.03",
+  "commit": "70417ceaa21132aa9ec9e5f10d4ec598e2c70d23",
+  "source_tree": "36f06685428f2ae80ebe56120fca77330b3fa8c0",
+  "server_only": true,
+  "build_exit_code": 0,
+  "verifier_exit_code": 0,
+  "annals_complete_passed": true,
+  "final_source_integrity": "passed",
+  "build_summary": {
+    "module_count": 11395,
+    "completed": 11395,
+    "reused": 11394,
+    "built": 1,
+    "failed": 0,
+    "blocked": 0
+  },
+  "source_modules": 11395,
+  "source_inventory_sha256": "1f4900d0a1363e3d7baba4bd1d597d331d81810faae5e089bcf40801d08ee0fb",
+  "audit_inventory_sha256": "0574acb1fef25cda0bf1b5294992f96401bfd8207f36a9e5c7e59dd3efdf1080",
+  "lakefile_toml_sha256": "226b6e9c0fa61b2b84338ff6f91f69f5849c5c09c62a1abb96726a144b69fd99",
+  "checker_sha256": "6ccee5c69d680b0957f5f300725714eb8b01a0cd9673167d6ea05b37c6ad885c",
+  "verifier_sha256": "f48030466bd3c888192c85e7de5de81d14353fade0d6e90495ce56a4a8f20c6c",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audit_summaries": {
+    "Audit": "OWNED_AXIOM_AUDIT_PASSED root=TwoAxisHelicoidManuscript modules=8419; witnesses=617; allowed=[propext, Classical.choice, Quot.sound]",
+    "AnnalsCompleteAudit": "OWNED_AXIOM_AUDIT_PASSED root=TwoAxisHelicoidAnnalsComplete modules=10141 declarations=407881; allowed=[propext, Classical.choice, Quot.sound]",
+    "CheckAnnalsComplete": "ANNALS_CONJECTURE_COMPLETE_PASSED: all 18 unconditional main statements verified with zero extra hypotheses and only [propext, Classical.choice, Quot.sound]"
+  },
+  "checks": [
+    {
+      "name": "LeanVersion",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T13:31:12.897996+00:00",
+      "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+    },
+    {
+      "name": "ContentAddressedBuild",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T13:31:47.602311+00:00"
+    },
+    {
+      "name": "StatementCheck",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T13:31:57.460296+00:00",
+      "log_sha256": "a84a639f1fc0dad8949b188cd811ac301a3e0b7561959e53d2766230a5393bee"
+    },
+    {
+      "name": "Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T13:32:52.108933+00:00",
+      "log_sha256": "3f461d007ea97461bfdb9480ef0df69e46942070f17e8407cc62ad0c3e83221a"
+    },
+    {
+      "name": "CheckAnnalsComplete",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T13:33:04.847684+00:00",
+      "log_sha256": "55df95a9a0d0f07979e852449f241332b5b1365a805a65d9aa4c0c9225de9196"
+    },
+    {
+      "name": "AnnalsCompleteAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T13:34:38.074969+00:00",
+      "log_sha256": "a858968bafbfa5168cd899522833f6fed5ceeeaf1ed11dd099842ad03c34a857"
+    }
+  ]
+}
