@@ -4,6 +4,8 @@
 
 本仓库包含论文 *Proof of the Weber–Hoffman–Wolf conjecture* 及配套 Lean 4 代码。
 
+> **arXiv 投稿引用分支（`arxiv-submission_2026.12.03`）：** 详见 [arXiv 形式化范围说明](docs/ARXIV_SCOPE.zh-CN.md)（[English](docs/ARXIV_SCOPE.md)），其中逐条记录已完成忠实形式化并经内核验证的全部内容（`88/92` 个编号环境、`216/228` 个子项、论文原稿 `e5d5b1de` 引用的全部 `205/205` 个声明、第 11 节全部 `cited as the proof` 引理），以及论文原稿已明确声明暂未形式化的 4 组内容（定理 `1.2`、构造定理 `2.9(2)–(3)`、无条件命题 `4.5` 及高亏格 `g ≥ 2` 同调层自旋）。运行 `python3 tools/verify_arxiv_scope.py --jobs 2` 可完整跑通全部 arXiv 范围验证（退出码 `0`）；原有要求无条件定理 1.2 闭合的 `tools/FinalPaperAcceptance.lean`（由 `python3 tools/verify_release.py` 调用）保持原样、未作任何削弱，仍如实返回 `incomplete`（退出码 `1`）。
+
 **形式化状态：**包含渐近螺旋端题设的原始 Annals 猜想已有闭合 Lean 证明。终稿定理 1.2 针对更宽的曲面类，**尚未闭合**：现有证明仍把“存在渐近螺旋面”（或构造定理 2.9(2)–(3) 的紧化与端数据模型）作为额外参数。终稿全部编号命题的逐项形式化也尚未全部完成（主要剩余定理 1.2、从原始几何推出构造定理 2.9(2)–(3)、不依赖 2.9(4) 的无条件命题 4.5，以及定义 8.1(4)–(5) 与引理 8.2(2)–(6) 的高亏格 `g ≥ 2` 同调层范围）。编译通过或公理审计通过，不会自动消除这些额外参数。
 
 ## 问题背景与论文
@@ -41,11 +43,12 @@ Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathema
 固定环境为 Lean `4.35.0`（编译器提交 `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`）及 mathlib 提交 `56a005855ea17e0b0958f73ec801ae140b0a1679`。间接依赖由 `lake-manifest.json` 固定。
 
 ```bash
-git clone https://github.com/intern233/two-axis-helicoid-uniqueness.git
+git clone -b arxiv-submission_2026.12.03 https://github.com/intern233/two-axis-helicoid-uniqueness.git
 cd two-axis-helicoid-uniqueness
 elan toolchain install leanprover/lean4:v4.35.0
 lake exe cache get
-python3 tools/verify_release.py
+python3 tools/verify_arxiv_scope.py --jobs 2   # 完整 arXiv 范围验证（退出码 0）
+python3 tools/verify_release.py --jobs 2       # 严格无条件定理 1.2 总门禁（退出码 1）
 ```
 
 验证脚本检查源码哈希、导入覆盖、将警告视为错误进行构建，并运行命题及公理审计，保留日志和真实退出码。**由于闭合定理 1.2 缺失，目前最终完整性验收会失败。**这个失败是未完成的证据，不应隐藏或改成成功。构建后可单独检查：

@@ -4,6 +4,8 @@
 
 This repository contains the paper *Proof of the Weber–Hoffman–Wolf conjecture* and its Lean 4 development.
 
+> **arXiv submission branch (`arxiv-submission_2026.12.03`):** See [arXiv Formalization Scope](docs/ARXIV_SCOPE.md) ([中文](docs/ARXIV_SCOPE.zh-CN.md)) for the exact accounting of what is formalized and kernel-verified (`88/92` environments, `216/228` clauses, `205/205` historical `e5d5b1de` manuscript-cited declarations, all Section 11 `cited as the proof` lemmas) vs. the 4 groups explicitly disclosed as not yet formalized in the manuscript (`Theorem 1.2`, `Construction-Theorem 2.9(2)–(3)`, unconditional `Proposition 4.5`, and higher-genus `g ≥ 2` homology-level spin). To verify the entire arXiv submission scope end-to-end with exit code `0`, run `python3 tools/verify_arxiv_scope.py --jobs 2`. The stricter unconditional-Theorem-1.2 gate `tools/FinalPaperAcceptance.lean` (via `python3 tools/verify_release.py`) remains untouched and honestly returns `incomplete` (exit code `1`).
+
 **Formalization status:** the original Annals conjecture, with its asymptotic-helicoid hypothesis, has closed Lean proofs. The broader Theorem 1.2 of the final paper is **not yet closed**: the existing proof takes asymptotic-helicoid existence (or the Construction-Theorem 2.9(2)–(3) compactification/end-data model) as an additional argument. Formalizing every numbered statement of the final paper also remains incomplete (specifically Theorem 1.2, Construction-Theorem 2.9(2)–(3) from raw geometry, unconditional Proposition 4.5 without assuming 2.9(4), and the higher-genus `g ≥ 2` homology-level scope of Definition 8.1(4)–(5) and Lemma 8.2(2)–(6)). A successful build or axiom audit does not discharge those arguments.
 
 ## Background and paper
@@ -41,11 +43,12 @@ The current alignment adds exact geometric, analytic, and spin-theoretic stateme
 The environment is pinned to Lean `4.35.0` (compiler commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`) and mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. Transitive dependencies are pinned in `lake-manifest.json`.
 
 ```bash
-git clone https://github.com/intern233/two-axis-helicoid-uniqueness.git
+git clone -b arxiv-submission_2026.12.03 https://github.com/intern233/two-axis-helicoid-uniqueness.git
 cd two-axis-helicoid-uniqueness
 elan toolchain install leanprover/lean4:v4.35.0
 lake exe cache get
-python3 tools/verify_release.py
+python3 tools/verify_arxiv_scope.py --jobs 2   # full arXiv scope (exits 0)
+python3 tools/verify_release.py --jobs 2       # strict unconditional-Theorem-1.2 gate (exits 1)
 ```
 
 The verification script checks source hashes and import coverage, builds with warnings treated as errors, and runs the statement and axiom audits. It retains logs and the actual exit codes. **Its final completion gate currently fails because the closed Theorem 1.2 is missing.** This failure is intentional evidence of incompleteness; it must not be hidden or changed into a success. To inspect individual checks after building:
