@@ -1,2 +1,0 @@
-import TwoAxisHelicoid.TwoAxisSlabExteriorRegularity
-import TwoAxisHelicoid.TwoAxisSlabExteriorAndFlatClosure

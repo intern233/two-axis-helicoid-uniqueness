@@ -1,3 +1,0 @@
-import TwoAxisHelicoid.TwoAxisRegularClosureAndSlab
-import TwoAxisHelicoid.TwoAxisSingularConicalWedge
-import TwoAxisHelicoid.TwoAxisQuadraticDecayDichotomy

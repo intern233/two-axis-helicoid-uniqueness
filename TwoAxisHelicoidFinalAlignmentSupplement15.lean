@@ -1,2 +1,0 @@
-import TwoAxisHelicoid.PaperIsolatedDoubleLeafPlaneBarrier
-import TwoAxisHelicoid.PaperNegativeHarmonicDiskForcesSingleSheet

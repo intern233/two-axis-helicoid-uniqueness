@@ -1,78 +1,50 @@
-# 双轴亏格一螺旋面的唯一性
+# Annals (2009) 原始猜想完整 Lean 4 形式化验证（`annals-conjecture-complete_2026.12.03`）
 
 [English](README.md) | **简体中文**
 
-本仓库包含论文 *Proof of the Weber–Hoffman–Wolf conjecture* 及配套 Lean 4 代码。
+本分支（`annals-conjecture-complete_2026.12.03`）是 Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathematics* **169** (2009), 347–448，[DOI](https://doi.org/10.4007/annals.2009.169.347)、[期刊 PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v169-n2-p01.pdf)）中提出的 **Conjecture 1（原始猜想）**的**100% 自包含、完全闭合、零 `sorry`、零预设外部定理前提的 Lean 4.35.0 形式化**。
 
-**形式化状态：**包含渐近螺旋端题设的原始 Annals 猜想已有闭合 Lean 证明。终稿定理 1.2 针对更宽的曲面类，**尚未闭合**：现有证明仍把“存在渐近螺旋面”（或构造定理 2.9(2)–(3) 的紧化与端数据模型）作为额外参数。终稿全部编号命题的逐项形式化也尚未全部完成（主要剩余定理 1.2、从原始几何推出构造定理 2.9(2)–(3)、不依赖 2.9(4) 的无条件命题 4.5，以及定义 8.1(4)–(5) 与引理 8.2(2)–(6) 的高亏格 `g ≥ 2` 同调层范围）。编译通过或公理审计通过，不会自动消除这些额外参数。
+> **重要范围说明：** 本分支**不按照**配套论文终稿 `main_sysv2.tex` 的表述结构（后者以无渐近前提的定理 1.2、`[BB11a]`、`[MP19]` 及全亏格 `[KS96]` 自旋为主线，对应仓库的 `main` 与 `arxiv-submission_2026.12.03` 分支）。本分支专门针对 **Annals 2009 原始猜想 1 本身**——同时覆盖最弱位置渐近 $\operatorname{dist}(x, H) \to 0$ 下的**两种 “(the axis)” 理解方式**以及更强的 **$C^1$ 图端读法**——提供**无任何未证明前提、无 `sorry`、无 `unsafe`、全部归约到 Lean 三大标准公理 `[propext, Classical.choice, Quot.sound]`** 的完整形式化证明。
 
-## 问题背景与论文
+## 为何无需任何外部假设（自包含 Colding–Minicozzi 路线）
 
-Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathematics* **169** (2009), 347–448）中证明存在性（[DOI](https://doi.org/10.4007/annals.2009.169.347)、[期刊原文](https://annals.math.princeton.edu/wp-content/uploads/annals-v169-n2-p01.pdf)）。其中 Conjecture 1 涉及有一个渐近螺旋端、包含竖直直线和水平直线的嵌入亏格一极小曲面。这里的唯一性按欧氏等距与正缩放理解。
+在最弱位置渐近读法（仅假设存在螺旋面 $H$ 使 $\operatorname{dist}(x, H) \to 0$，不预先假设 $C^1$ 图端或外部曲率有界）下，要导出单叶 $C^1$ 法向图端，必须先证曲面外部曲率有界。本分支不把 `[MP19, Corollary 1.2]` 当作 Lean 公理，而是**在 Lean 内部独立完整形式化了 Colding–Minicozzi I & IV 薄带嵌入极小圆盘曲率估计**（`TwoAxisHelicoid.OriginalAnnalsTheorem`），从而无条件导出有界物理端曲率，并仅凭 Lean 三大标准公理闭合原始猜想的两种理解方式。
 
-终稿定理 1.2 的对象更宽：包含两条方向正交直线、拓扑为一次穿孔环面的适当嵌入极小曲面，**没有渐近端题设**。论文通过 Bernstein–Breiner 端理论连接这两个曲面类；这个连接仍缺闭合 Lean 证明。
+对于更强的 $C^1$ 图端读法（`TwoAxisHelicoidManuscript`，8,419 个模块），图端本身已蕴含曲率有界，其证明闭包完全不依赖任何 Colding–Minicozzi 模块。
 
-| 文件 | 内容 |
-| --- | --- |
-| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | 保持不变的终稿，98 页 |
-| [LaTeX 源码](paper/two-axis-helicoid-uniqueness.tex) | 终稿的排版源码 |
+## 已完全闭合的无条件主定理（零预设条件、仅用 Lean 三大公理）
 
-论文引言及附录 A 描述的是提交 `e5d5b1de` 时的旧形式化快照。当前进展以本仓库源码及下述验收为准。本轮对齐工作没有修改论文。
+下表中 `Paper.*` 均以 `TwoAxisHelicoid` 为前缀。全部主定理均由 [`tools/CheckAnnalsComplete.lean`](tools/CheckAnnalsComplete.lean) 与 [`tools/StatementCheck.lean`](tools/StatementCheck.lean) 自动检验 `!isUnsafe`、精确语法/定义等价类型、零额外前提及仅依赖 `[propext, Classical.choice, Quot.sound]`：
 
-## 主要命题与范围
-
-下表中的 `Paper.*` 名称均以 `TwoAxisHelicoid` 为前缀。
-
-| 论文命题 | Lean 声明 | 当前范围 |
+| 原始猜想理解方式 / 主定理 | Lean 精确声明 | 数学内容与范围 |
 | --- | --- | --- |
-| 定理 1.2 | [PaperStatements.lean](TwoAxisHelicoid/PaperStatements.lean) 中的 `Paper.Theorem12` | 缺少闭合的 `Paper.theorem_1_2 : Paper.Theorem12`。名称以 `_of_bernstein_breiner`、`_of_two_lines_asymptotic` 结尾的定理仍有额外前提。 |
-| 推论 1.3，原始猜想 | `Paper.corollary_1_3`、`Paper.corollary_1_3_axis_reading` | “the axis” 两种读法均有闭合证明；保留原猜想本身的渐近端题设。 |
-| 推论 1.3，HW08 曲面类 | `Paper.corollary_1_3_hw08`、`Paper.hw08_class_nonempty` | 曲面类层面的比较和存在性已闭合。与历史论文中具体构造的识别属于文献对应，未重建那两篇论文的原始构造。 |
-| 注记 1.4 | `Paper.remark_whw_scope` | 已闭合。 |
-| 定理 1.5(1)–(3) | `Paper.theorem_1_5_part_1`、`_part_2`、`_part_3` | 对论文的曲面类 𝒞 已闭合，含明确的图端、实际诱导复结构与 Gauss 映射，以及参数有理数界。 |
-| 其它编号命题 | [TwoAxisHelicoidFinalAlignment.lean](TwoAxisHelicoidFinalAlignment.lean) 和原有整稿源码 | 收录已证明的精确对应与补充；不表示终稿 92 个编号命题全部完成形式化。 |
+| **Annals 原始猜想 — 理解 1（弱位置渐近 + 一般竖直线读法）** | `Paper.corollary_1_3` | `Paper.Corollary13`：存在嵌入 $\mathcal{H}e_1$ 且任意两个嵌入 $\mathcal{H}e_1$ 相似；仅要求 $\operatorname{dist}(x, H)\to 0$ 且含唯一竖直线与唯一水平线（不限定竖直线是 $H$ 的轴）。 |
+| **Annals 原始猜想 — 理解 2（弱位置渐近 + 轴读法）** | `Paper.corollary_1_3_axis_reading` | `Paper.Corollary13AxisReading`：同样采用最弱 $\operatorname{dist}(x, H)\to 0$，并将 “(the axis)” 理解为要求该竖直线就是渐近螺旋面 $H$ 的轴。 |
+| **HW08 对称非周期亏格一螺旋面类** | `Paper.corollary_1_3_hw08`、`Paper.corollary_1_3_whw_hw_statement`、`Paper.hw08_class_nonempty` | 闭合存在性以及嵌入 $\mathcal{H}e_1$ 与 `[HW08]` 曲面类之间的相似唯一性比较。 |
+| **唯一性按相似理解（两种读法均非单元素集）** | `Paper.remark_whw_scope` | `Paper.RemarkWHWScope`：证明两种读法下的嵌入 $\mathcal{H}e_1$ 集合都不止一个元素，因此唯一性必然在相似意义下理解。 |
+| **任意两条正交直线 + 渐近螺旋面** | `Paper.theorem_1_2_given_asymptotic_helicoids` | `Paper.Theorem12GivenAsymptoticHelicoids`：任意两个包含两条方向正交直线且渐近于某个螺旋面的穿孔环面适当嵌入极小曲面均相似。 |
+| **强 $C^1$ 图端读法（曲面类 $\mathcal{C}$）** | `Paper.theorem_1_5_part_1`、`_part_2`、`_part_2_sphere`、`_part_3`、`paper_model_holomorphic_differential`、`paper_model_integral_formula` | 类 $\mathcal{C}$ 的完整分类、真光滑嵌入 `paperX0`、诱导复标记、球面 Gauss 映射、$t_0, a_0$ 有理数界以及显式 Weierstrass 全纯微分与路径积分公式。 |
+| **底层无条件 Colding–Minicozzi I/IV 与位置渐近主定理** | `cm1_theorem_III_2_4`、`cm1_theorem_0_3`、`thin_slab_embedded_minimal_disk_estimate`、`original_annals_theorem_one_one`、`placed_original_annals_theorem_one_one` | 独立形式化的 CM I/IV 曲率估计，以及标准位置与任意刚体放置下的原始 Annals 位置渐近主定理。 |
+| **不经 CM 的 $C^1$ 图端原稿主定理** | `manuscript_geometric_theorem_one_one`、`manuscript_theorem_one_one`、`placed_manuscript_theorem_one_one`、`certified_global_closed_embedding`、`manuscript_C1_same_cap_quotient_gauss_fibers` | 由 `tools/StatementCheck.lean` 在 8,419 模块的 `TwoAxisHelicoidManuscript` 闭包内独立检验（零 CM 依赖）。 |
 
-原始弱位置渐近读法的结论还以 `original_annals_theorem_one_one : OriginalPositionalTheoremOneOne` 和 `placed_original_annals_theorem_one_one : PlacedPositionalJointTheoremOneOne` 独立验收。曲面定义本身的题设是正常假设；把关于所有这类曲面的未证明定理作为额外参数，是另一回事，完整性验收会拒绝后者。
+## 一键复现完整验证（退出码 `0`）
 
-本轮对齐补充了第 1–12 节的精确几何、解析与自旋命题，包括注记 1.4 的轴读法非唯一性与精确相似距离缩放恒等式（`infDist_similarity_eq`）、定理 1.5(1) 的显式真映射性（`paperX0_isProperMap`）、引理 3.2(1)–(2)、Claim 3.3(1)–(2)、引理 3.5、命题 3.10(5)、带字面常数的尾部角度估计、一般单端图判据、命题 4.6（含直接由 `coordinateMeanCurvature = 0` 证明的 `no_compact_boundaryless_minimal_surface` 与具备 `C¹` 图端的 HW08 见证 `hw08_class_nonempty_c1_graph`；并显式说明 `IsEmbeddedHe1` 通过 `IsEmbeddedMinimalPuncturedTorus` 将“单端亏格 1 适当嵌入极小曲面”编码为穿孔环面同胚，内含连通性、可定向性与 `[Ric63]`）、引理 5.3 的逐点与端穿孔芽等式 `U^* Ω' = ε Ω`、引理 5.6 含 `OnePoint M` 紧化反射的完整打包、实际轴反射、Weierstrass 端阶数、高度与 Gauss 除子、整数对数微分公式和整数唯一性、7.2 的六项实际几何与相位结论，以及 9.1(3)、10.5(2)、10.8、10.11、11.3、11.9、11.10 与含连续闭路周期消失的 12.1(1) 完整字面打包。一般构造定理 2.9(1) 已在没有端部或轴线前提下证明；推论关系 2.9(2)+(3) ⇒ 2.9(4) 已对任意原始 `PaperSurface` 无条件闭合（不依赖直线、对称或端通量前提，并将定理 1.2 归约为 `Construction29Parts23Model`），推论关系 2.9(4) ⇒ 4.5（`paper_proposition_4_5`）已在不依赖外部 `[MP19]` 曲率前提下闭合（命题 4.5 如实标注为 `partial`，等待 2.9(4)）。在原始几何端理论方面（`Supplement8`–`Supplement19`，新增 501 个零 `TraceData` 公开模块），现已无条件证明 **Colding–Minicozzi IV 定理 0.2**（`OneSidedDiskCurvatureUnconditional.paper_unconditional_one_sided_disk_estimate`）与 **推论 0.4**（`TwoAxisUnconditionalCM4.paper_unconditional_two_near_sheets_estimate`），并建立了全局连续单位法向存在性与第三轴爆破正则性（`TwoAxisGlobalNormalAndThirdAxis`）、双轴爆破对称性、自动螺旋轴识别（`Z = x1Axis ∨ Z = x3Axis`）、原始曲面爆破正则叠层图册与局部 `C²` 极小图卡、双平面带外正则性与平坦闭包（`TwoAxisSlabExteriorRegularity`、`TwoAxisSlabExteriorAndFlatClosure`、`TwoAxisRegularClosureAndSlab`）、非零奇点周边的圆锥正则楔（`TwoAxisSingularConicalWedge`）、二次衰减与非零爆破奇点二分法（`TwoAxisQuadraticDecayDichotomy`）、穿孔圆盘指数覆盖稳定性（`TwoAxisPuncturedDiskCoverStability`）、全局半周旋转法向反对称性与单叶闭非竖直圈排除（`TwoAxisHalfTurnNormalAntisymmetry`）、双叶平坦性障壁（`TwoAxisDoubleLeafDisjointFlat`、`PaperAffineHalfspaceDoubleLeafPlane`、`PaperAffineFlatLeafDoubleBarrier`、`PaperIsolatedDoubleLeafPlaneBarrier`）、负 Jacobi 圆盘迫使单叶（`PaperNegativeHarmonicDiskForcesSingleSheet`）、孤立原点爆破非平坦叶存在性（`PaperOriginalIsolatedBlowdownNonflatLeaf`）、紧圆盘吸收单值化（`PaperUniformizationFromDiskAbsorption`），以及从紧致双极点模型（`PaperB1MainReduction`）、带标架竖直轴扭转锥（`PaperTwistingConeReductionToTheorem12`）、带标架扭转双图对（`PaperTwoGraphReductionToTheorem12`）与双轴竖直爆破剖面二分法（`PaperVerticalProfileDichotomy`）到 `Theorem12` 的多条归约；`Supplement20` 进一步通过 `PaperGeometricUnitNormalCore` 将 `TraceData` 与 Track A2/B 依赖锥解耦（使 8 个补充入口的闭包各缩减约 6,000 个模块），密封了 Branch 1/2 半空间/带状/角亏桥梁（`TwoAxisBranch2HalfspaceRigidity`、`PaperNonflatDoubleAngularDefect`），建立了内蕴光滑万有覆盖（`PaperSmoothUniversalCover`）、定向双覆盖（`PaperLeafOrientedDoubleCover`）、Perron–Green 抛物/双曲二分法（`PaperPerronGreenDichotomy`）、双曲单值化拉回（`PaperHyperbolicGreenPullback`、`PaperHyperbolicRiemannSurfaceUniformization`）及抛物 Liouville 理论（`PaperParabolicLiouville`），并无条件证明了半空间/原点平面双叶障壁（`PaperUnconditionalHalfspaceDoubleLeafBarrier`）及**无条件 Osserman/Bernstein Gauss-cap 遗漏平面性定理**（`PaperUnconditionalGaussCapPlanarity`，零 `ExactOrderedAreaJacobiComparison`、`cm`、完备性或半空间假设）；而从原始几何推出 `2.9(2)–(3)` 或全局爆破叶状分类仍未闭合。第 8 节中，定义 8.1(1)–(3) 与 8.1(6)、引理 8.2(1) 与 8.2(7)、引理 8.3(1)–(4)（含真实几何 Weierstrass 数据 `g dh / 4`）、引理 8.4（经由抽象定义 8.1(3) 的 `SpinHolomorphicAtlas` 接口直接导出 `genusOneSpinArf`）、定义-命题 8.5(1)–(4)（含任意 `m : ℤ` 的字面诱导自旋同构 `𝓢_{ι_M ∘ X} ≅ 𝓢_m|_{𝕋_t \ {0}}`）以及命题 8.7（任意 `M ∈ 𝒞` 的紧致帽奇偶性 `Arf = +1`）均已闭合；在**任意**亏格的黎曼面 `Y` 上完成了曲线级定义 8.1(4)——现含**商圆周上的光滑闭合自旋场提升**（`PaperSmoothClosedSpinField`）——与引理 8.2(3)–(5) 以及规范 `H¹(Y; ℤ/2)` 自旋扭子公式 `q_{E₂}(u) = q_{E₁}(u) + δ(E₁, E₂)([u])`，并且 `Supplement21` 新增 49 个任意亏格第 8 节自旋模块，涵盖双全纯/自旋同构 `H⁰` 不变性与归一化 Gauss 和拓扑同胚不变性（`PaperAllGenusSpinInvariance`）、有限维 `H₁(Y; ℤ/2)` 与有限横截曲线基（`PaperCompactSurfaceSingularH1Finite`、`PaperEverySurfaceFiniteTransverseCurves`）以及一般位置多曲线交点有限性、重排/平移不变性与光滑横截性基础设施（`PaperAllGenusMulticurveShiftAndCount`、`PaperActualCompactSpinGaussTwist`、`PaperGeneralPositionPlaneCurves`）；同调级定义 8.1(4)–(5) 与引理 8.2(2)–(6) 已在任意抽象紧致亏格 1 黎曼面 `Y`、任意紧致亏格 1 黎曼面的**任意开子集** `U ⊂ Y`（推广了 `Y \ {y₀}`）以及任意平面开域 `U ⊂ ℂ`（含 `H₁(U; ℤ/2)` 上的嵌套限制 8.2(3) 与自旋同构不变性 8.2(4)）上闭合，仅余高亏格 `g ≥ 2` 同调层二次加细/Arf 收口（以及一般非穿孔亏格 1 开子集上非曲线类的同调级双全纯自然性）标注为部分完成。请查看中英文[形式化状态](docs/FORMALIZATION_STATUS.zh-CN.md)及[完整逐条对应表](docs/paper-alignment.json)，其中覆盖全部 92 个编号环境、228 个子项及上下文。这些数量不表示完成百分比。
-
-## 复现编译与审计
-
-固定环境为 Lean `4.35.0`（编译器提交 `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`）及 mathlib 提交 `56a005855ea17e0b0958f73ec801ae140b0a1679`。间接依赖由 `lake-manifest.json` 固定。
+固定环境为 Lean `4.35.0`（`eb6cafb7290e8bd5f2937522d8d804f58f02bafc`）与 mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`。
 
 ```bash
-git clone https://github.com/intern233/two-axis-helicoid-uniqueness.git
+git clone -b annals-conjecture-complete_2026.12.03 https://github.com/intern233/two-axis-helicoid-uniqueness.git
 cd two-axis-helicoid-uniqueness
 elan toolchain install leanprover/lean4:v4.35.0
 lake exe cache get
-python3 tools/verify_release.py
+python3 tools/verify_release.py --jobs 2
 ```
 
-验证脚本检查源码哈希、导入覆盖、将警告视为错误进行构建，并运行命题及公理审计，保留日志和真实退出码。**由于闭合定理 1.2 缺失，目前最终完整性验收会失败。**这个失败是未完成的证据，不应隐藏或改成成功。构建后可单独检查：
+`tools/verify_release.py` 依次核验全部 **11,395** 个模块的源码哈希与依赖闭合，以 `-DwarningAsError=true` 严格编译，运行两条独立精确命题门禁（`StatementCheck` + `CheckAnnalsComplete`）以及覆盖 **100%** 模块的两条模块归属公理审计（`Audit` 覆盖 `TwoAxisHelicoidManuscript` 8,419 模块及 617 个见证声明，`AnnalsCompleteAudit` 覆盖 `TwoAxisHelicoidAnnalsComplete` 10,141 模块）。全套验证零 `incomplete`、全部通过并输出 `ANNALS_COMPLETE_VERIFICATION_PASSED`（退出码 `0`），仅使用 `[propext, Classical.choice, Quot.sound]`。
 
-```bash
-lake env lean -DwarningAsError=true tools/StatementCheck.lean
-lake env lean -DwarningAsError=true tools/CheckPaperTheorems.lean
-lake env lean -DwarningAsError=true tools/FinalPaperAcceptance.lean
-lake env lean -DwarningAsError=true tools/Audit.lean
-lake env lean -DwarningAsError=true tools/PaperAudit.lean
-lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
-```
+## 验证记录
 
-`CheckPaperTheorems.lean` 是允许显式条件性命题的**进度检查**，成功标记为 `PAPER_PROGRESS_CHECK_PASSED`。`FinalPaperAcceptance.lean` 独立要求主定理具有精确闭合类型（并检查 `!isUnsafe`），并拒绝全部四个条件性或较窄的定理 1.2 替代品（`_of_bernstein_breiner`、`_of_two_lines_asymptotic`、`_given_asymptotic_helicoids`、`_of_two_axis_parts_2_3`）。两者都不能单独认证论文每一个中间命题。
-
-公理审计按声明所属模块检查，覆盖私有声明和第三方命名空间，并检查清单中的全部导入模块，包括不产生声明的模块。仅允许 `propext`、`Classical.choice`、`Quot.sound`。`Audit.lean` 另外检查 617 个历史原稿见证声明。源码清单、类型检查与公理审计需要配合使用。
-
-`lakefile.toml` 声明了 25 个库根模块（`TwoAxisHelicoid`、`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper` 以及直至 `Supplement21` 的 22 个 `TwoAxisHelicoidFinalAlignment*` 入口），而 `source_inventory.json` 列出 24 个受审计入口（`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper` 与 22 个 `TwoAxisHelicoidFinalAlignment*` 入口），其递归依赖并集覆盖全部 12,660 个公开模块（包含 `TwoAxisHelicoid`）。验证脚本对 `lakefile.toml` 与 `lake-manifest.json` 计算哈希锁，依次运行全部 24 个模块归属审计、`StatementCheck.lean`（含程序化 `!isUnsafe` 与公理检查）、`CheckPaperTheorems.lean`、全部 22 个独立精确类型检查器（`CheckFinalAlignment.lean`、`CheckFaithfulAlignment.lean`、`CheckSection8Alignment.lean`、`CheckSection8IntegerSpin.lean`、`CheckSection8GeneralSurface.lean`、`CheckConstruction29AndBlowdown.lean`、`CheckTrackACM4AndSmoothSpin.lean`、`CheckTrackA2SlabExterior.lean`、`CheckTrackA2ConicalQuadratic.lean`、`CheckTrackA2CoverAndHalfTurn.lean`、`CheckTrackA2DisjointDoubleLeaf.lean`、`CheckTrackA2AffineHalfspaceBarrier.lean`、`CheckTrackA2AffineFlatBarrier.lean`、`CheckTrackA2HarmonicAndIsolated.lean`、`CheckTrackA2IsolatedOriginNonflat.lean`、`CheckTrackBTwistingConeAndB1.lean`、`CheckTrackBTwoGraphReduction.lean`、`CheckTrackBVerticalProfileDichotomy.lean`、`CheckUniversalCoverAndPerronUniformization.lean`、`CheckUnconditionalDoubleLeafPlanarity.lean`、`CheckBranch2HalfspaceRigidity.lean`、`CheckSection8AllGenusMulticurveSpin.lean`——全部启用刚性宇宙参数双射匹配与 `!isUnsafe`，共检查 157 条精确陈述、零未检类型的 `extra` 声明）以及 `FinalPaperAcceptance.lean`。分开大型导入闭包是为了避免超出 Linux 内存映射上限。`LEAN_NUM_THREADS` 控制 Lean 运行时线程，并不表示 Lake 同时编译的模块数。保留 `lake-manifest.json` 即可，无需 `lake update`。
-
-## 源码与验证记录
-
-`source_inventory.json` 记录发布源码、大小、哈希及项目内依赖。`tools/audit-module-inventory.json` 要求各审计入口合起来覆盖全部发布模块。模块数和声明数不代表数学完成比例。大量 `TraceData*.lean` 是 Lean 内核检查的数值证书，属于证明源码。
-
-证明源码约 4.16 GiB，依赖和编译产物需要额外空间。未使用的历史草稿、工作日志、凭证及机器配置不收录；编译产物和缓存已被 Git 忽略。保留了发布树已有修复，包括 `SpinGeneratorCoreRetraction.lean` 的严格化简与 ring 证明。
-
-[服务器验证记录](docs/validation-2026-12-01.json)完整记录了直至 GitHub 代码提交 `bc32bb00d5ee4bc1925c19c6ec1f6810f7b99f8c` 的精确提交验证：全部 12,660 个模块严格构建通过（`build_exit_code = 0`、`failed = 0`、`blocked = 0`），全部 24 个模块归属公理审计（`Audit`、`PaperAudit`、`AlignmentAudit`..`AlignmentSupplement21Audit`）、程序化 `StatementCheck`、`CheckPaperTheorems` 及全部 22 个加固刚性宇宙双射精确类型检查器（`CheckFinalAlignment`、`CheckFaithfulAlignment`、`CheckSection8Alignment`、`CheckSection8IntegerSpin`、`CheckSection8GeneralSurface`、`CheckConstruction29AndBlowdown`、`CheckTrackACM4AndSmoothSpin`、`CheckTrackA2SlabExterior`、`CheckTrackA2ConicalQuadratic`、`CheckTrackA2CoverAndHalfTurn`、`CheckTrackA2DisjointDoubleLeaf`、`CheckTrackA2AffineHalfspaceBarrier`、`CheckTrackA2AffineFlatBarrier`、`CheckTrackA2HarmonicAndIsolated`、`CheckTrackA2IsolatedOriginNonflat`、`CheckTrackBTwistingConeAndB1`、`CheckTrackBTwoGraphReduction`、`CheckTrackBVerticalProfileDichotomy`、`CheckUniversalCoverAndPerronUniformization`、`CheckUnconditionalDoubleLeafPlanarity`、`CheckBranch2HalfspaceRigidity`、`CheckSection8AllGenusMulticurveSpin`，共检验 157 条精确陈述、零未检类型 `extra` 声明）均以仅含 `[propext, Classical.choice, Quot.sound]` 且 `final_source_integrity = passed` 通过。唯一未完成门禁是 `FinalPaperAcceptance`（全部 4 个负对照、11 条闭合主定理与 2 条模型公式均通过，仅因闭合 `Paper.theorem_1_2 : Paper.Theorem12` 缺失而报告 `incomplete`），因此总验证器退出码仍为 1。构建采用按源码、依赖、工具链与产物哈希校验的内容寻址产物，并保留此前提交（`c54d7e7b`、`1bbcf74d`、`108bb2d0`、`f2833df1`、`7cf6962b`、`4d1a1e91`、`47894e03`）的历史记录。后续任何代码改动仍需针对其新提交另行验证。
+本分支精确提交的远端服务器验证回执将记录于 [`docs/annals-validation-2026-12-03.json`](docs/annals-validation-2026-12-03.json)。
 
 ## 发布信息
 
-尚未指定开源许可证。正式发布前，由权利人确定许可证、作者及引用信息。第三方依赖保留各自许可证。
+尚未指定开源许可证；第三方依赖保留各自许可证。

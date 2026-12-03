@@ -1,2 +1,0 @@
-import TwoAxisHelicoid.TwoAxisPuncturedDiskCoverStability
-import TwoAxisHelicoid.TwoAxisHalfTurnNormalAntisymmetry

@@ -1,2 +1,0 @@
-import TwoAxisHelicoid.PaperTwistingConeReductionToTheorem12
-import TwoAxisHelicoid.PaperB1MainReduction
