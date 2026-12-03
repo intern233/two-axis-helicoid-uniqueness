@@ -67,4 +67,4 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 - `paper/two-axis-helicoid-uniqueness.tex`：`f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`
 - `paper/two-axis-helicoid-uniqueness.pdf`：`3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c`
 
-本分支精确提交的远端服务器全量验证回执记录于 [`arxiv-validation-2026-12-03.json`](arxiv-validation-2026-12-03.json)，历史提交回执完整保留于 [`validation-2026-12-01.json`](validation-2026-12-01.json)。
+本分支精确提交 `f78801ce00b93cae6f07c1b9ba3ad9e93ea16692` 的远端服务器全量验证已完整跑通（`build_exit_code = 0`，`12,660/12,660` 模块，0 失败、0 阻塞；`verify_arxiv_scope.py` 返回 `verifier_exit_code = 0`，全部 `51/51` 项 arXiv 范围门禁以 `[propext, Classical.choice, Quot.sound]` 且 `final_source_integrity = passed` 通过，`FinalPaperAcceptance` 未作修改并如实记录为 `incomplete_expected_out_of_arxiv_scope`，仅因无条件 `Paper.theorem_1_2 : Paper.Theorem12` 尚未闭合）。脱敏验证回执记录于 [`arxiv-validation-2026-12-03.json`](arxiv-validation-2026-12-03.json)，历史提交回执完整保留于 [`validation-2026-12-01.json`](validation-2026-12-01.json)。

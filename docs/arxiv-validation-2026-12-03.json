@@ -1,0 +1,403 @@
+{
+  "scope": "Exact-commit server verification receipt for arXiv submission branch `arxiv-submission_2026.12.03`. All 12,660/12,660 modules built cleanly and all 51/51 arXiv-scope gates passed with exit_code = 0 using only [propext, Classical.choice, Quot.sound]. FinalPaperAcceptance was run unmodified as an honesty cross-check and recorded `incomplete_expected_out_of_arxiv_scope` solely for missing unconditional Paper.theorem_1_2 : Paper.Theorem12 (matching the manuscript pp. 5-6 and Appendix A).",
+  "branch": "arxiv-submission_2026.12.03",
+  "commit": "f78801ce00b93cae6f07c1b9ba3ad9e93ea16692",
+  "source_tree": "3704a78eb571327ad2fffd92180f477c612f8b01",
+  "server_only": true,
+  "build_exit_code": 0,
+  "verifier_exit_code": 0,
+  "arxiv_scope_passed": true,
+  "final_source_integrity": "passed",
+  "build_summary": {
+    "module_count": 12660,
+    "completed": 12660,
+    "reused": 12660,
+    "built": 0,
+    "failed": 0,
+    "blocked": 0
+  },
+  "source_modules": 12660,
+  "source_inventory_sha256": "ddc49e2cc980567d31e625e580bdafd8ed1f9791f14dc6930ea9f3b045ba71ea",
+  "audit_inventory_sha256": "91d10eeb097d713fae296f1aa5e6408dc69c3c1678508f2ad6fea220cd04914c",
+  "lakefile_toml_sha256": "4c2f09d4d8d816b060d10ac5f9c7ae8b7fc630f5425bfbb4d23afeeb6a7dc988",
+  "arxiv_checker_sha256": "4967e35eb173c9cac464c5b4df176da2e55003ecc175afe7708d8164bf7028a6",
+  "arxiv_verifier_sha256": "329d2cc8f2b41b6fbc6ecfceb27a51e04791ea8d522715e6cdaed5b76feff5a9",
+  "manuscript_tex_sha256": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
+  "manuscript_pdf_sha256": "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "explicitly_disclosed_not_formalized": [
+    "Theorem 1.2 (unconditional Paper.Theorem12 without asymptotic-end premise; conditional theorem_1_2_of_bernstein_breiner under [BB11a] is proved)",
+    "Construction-Theorem 2.9(2)-(3) from raw geometry (2.9(1) and (2)+(3) => 2.9(4) are unconditionally proved)",
+    "Unconditional Proposition 4.5 (implication 2.9(4) => 4.5 is unconditionally proved without [MP19])",
+    "Higher-genus g >= 2 homology-level Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) (complete for all genus-1 surfaces, open subsets of genus-1 surfaces, open plane domains, curve-level arbitrary genus, and Proposition 8.7)"
+  ],
+  "checks": [
+    {
+      "name": "LeanVersion",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:16:45.904221+00:00",
+      "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+    },
+    {
+      "name": "ContentAddressedBuild",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:17:25.109251+00:00"
+    },
+    {
+      "name": "StatementCheck",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:17:34.853979+00:00",
+      "log_sha256": "a84a639f1fc0dad8949b188cd811ac301a3e0b7561959e53d2766230a5393bee"
+    },
+    {
+      "name": "Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:18:29.767246+00:00",
+      "log_sha256": "3f461d007ea97461bfdb9480ef0df69e46942070f17e8407cc62ad0c3e83221a"
+    },
+    {
+      "name": "CheckPaperTheorems",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:18:40.393030+00:00",
+      "log_sha256": "36dcdf4b016b59259b9cd274730a2581f9c7c9295360df2f439d845d45052cff"
+    },
+    {
+      "name": "PaperAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:20:18.128038+00:00",
+      "log_sha256": "7310c63bb68d17a9afe7e9601bd8bdf708ae3d6209106e353f0070b28d83e417"
+    },
+    {
+      "name": "CheckFinalAlignment",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:20:35.466536+00:00",
+      "log_sha256": "ef77564284b56a88e61f985648c43ba7b43ed4a55d32dffe417a9d45bbd404a6"
+    },
+    {
+      "name": "CheckFaithfulAlignment",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:20:49.133702+00:00",
+      "log_sha256": "e06159c75620b0ff6daf2d1588ed3e609f9e9af5d45874c1dae0780c68ffd7e8"
+    },
+    {
+      "name": "CheckSection8Alignment",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:20:56.865970+00:00",
+      "log_sha256": "57d4f8635d542ca6da0cc2ce54cd20c28a40d14ddbc0a6345fd61292f3e67d70"
+    },
+    {
+      "name": "CheckSection8IntegerSpin",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:21:10.457854+00:00",
+      "log_sha256": "e8f19bf00f294b5037e7d456fded1e0eda5efce45ff2604d1936dbc8d1dcc4cd"
+    },
+    {
+      "name": "CheckSection8GeneralSurface",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:21:23.370493+00:00",
+      "log_sha256": "d76aa8efc2006c7561a421bc8506c616063fd6dfbd84c96cd6851d9a9b859ac6"
+    },
+    {
+      "name": "CheckConstruction29AndBlowdown",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:21:31.619964+00:00",
+      "log_sha256": "1a505ac300c8f1ad8de3b889eb71e0eace64027db37f167ca362c317838fd87e"
+    },
+    {
+      "name": "CheckTrackACM4AndSmoothSpin",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:21:41.625894+00:00",
+      "log_sha256": "1bc13168b44a9fc5dd47a17b8ba55c6b5824daf60be73fef6af8bbe922487529"
+    },
+    {
+      "name": "CheckTrackA2SlabExterior",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:21:50.427538+00:00",
+      "log_sha256": "2d43754c1f5931ff19bc0d260d50dbbbaae4ff1da83357c664c58cb46a4ec866"
+    },
+    {
+      "name": "CheckTrackA2ConicalQuadratic",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:22:00.507720+00:00",
+      "log_sha256": "bfa4aa62e68c4f8eaab070c3275a47c5ab19e2cc391beb881af44c31d7715b7b"
+    },
+    {
+      "name": "CheckTrackA2CoverAndHalfTurn",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:22:10.932755+00:00",
+      "log_sha256": "843827b7ff8f934fa375de3ed5e90fa8f1dc9739ee789566f2ae85e1647f0036"
+    },
+    {
+      "name": "CheckTrackA2DisjointDoubleLeaf",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:22:19.539986+00:00",
+      "log_sha256": "6e55d16e80794ec332dc171dea15673d4457c3d17dbc711875dc95f2016701de"
+    },
+    {
+      "name": "CheckTrackA2AffineHalfspaceBarrier",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:22:28.035969+00:00",
+      "log_sha256": "8ec6608bccf7040e18c6d84a45efbcfe05dd688b6a9a77e24436049c0926822d"
+    },
+    {
+      "name": "CheckTrackA2AffineFlatBarrier",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:22:37.578375+00:00",
+      "log_sha256": "70783c559dfb663d6b6cc157cb3fb42c13f478904b672a48535764c99df503d4"
+    },
+    {
+      "name": "CheckTrackA2HarmonicAndIsolated",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:22:47.327050+00:00",
+      "log_sha256": "2e1eb883c10b606c7e8d43b76a446191fa52b699d991f7c7b94e93fb70cca0e8"
+    },
+    {
+      "name": "CheckTrackA2IsolatedOriginNonflat",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:22:55.762160+00:00",
+      "log_sha256": "97dbeb60a10a5eeecfc2dfbe32e8d912da19616a0bef2caa2d4b37b1b2220e2c"
+    },
+    {
+      "name": "CheckTrackBTwistingConeAndB1",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:23:06.991045+00:00",
+      "log_sha256": "bbc73a653408fd7620471a71755db2ee2e53097e5ceef0f81e34e3ca4f0e22a9"
+    },
+    {
+      "name": "CheckTrackBTwoGraphReduction",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:23:20.035238+00:00",
+      "log_sha256": "498ed2518dfe44778e1ba48088da5fb6e271b1fa5b6adddda980c05dada2fa86"
+    },
+    {
+      "name": "CheckTrackBVerticalProfileDichotomy",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:23:27.246159+00:00",
+      "log_sha256": "2588e50399a8d7c041946d6b828d54b82b130d1e15befc16345b139ccd4b1d5d"
+    },
+    {
+      "name": "CheckUniversalCoverAndPerronUniformization",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:23:35.817391+00:00",
+      "log_sha256": "662338fd5cba4bd6339430f2a190266e3a0bf8db960406eeaedc648c840a411c"
+    },
+    {
+      "name": "CheckUnconditionalDoubleLeafPlanarity",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:23:44.716967+00:00",
+      "log_sha256": "eeb75e353e3479622bcd7911bc0339491543cd71a61d3110459cc3f9c5817e6e"
+    },
+    {
+      "name": "CheckBranch2HalfspaceRigidity",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:23:54.899407+00:00",
+      "log_sha256": "2e747cd1dcc402e9e13900bf4c6cd5f4b0201900d835890ed92794055e25713c"
+    },
+    {
+      "name": "CheckSection8AllGenusMulticurveSpin",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:24:01.978256+00:00",
+      "log_sha256": "e3a3aab079b8a17c0081de8038e7e79eb0be59e6724afeaa2e4678bcaa852afd"
+    },
+    {
+      "name": "AlignmentAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:25:36.788396+00:00",
+      "log_sha256": "117f381f7b1e03034e233e9b3d5f35ac3d8c0041796db5c1583a516b99c126d5"
+    },
+    {
+      "name": "AlignmentSupplementAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:27:08.837971+00:00",
+      "log_sha256": "82a68d4001a8968e63a08c42c61b449eb47bb294c99d7c3ad4fa16086a89d6d0"
+    },
+    {
+      "name": "AlignmentSupplement2Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:28:40.553835+00:00",
+      "log_sha256": "d763a7f8463907d57138cba448da455d7e14c8cd6829e7de947e0d91418690b0"
+    },
+    {
+      "name": "AlignmentSupplement3Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:30:01.467506+00:00",
+      "log_sha256": "ef62c9aee6b25f1c837c5703bf6a3d5234a019296e1cb1c92e7263905b243d63"
+    },
+    {
+      "name": "AlignmentSupplement4Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:31:37.489917+00:00",
+      "log_sha256": "4c9db2bef4ecb660c253b3ab131f6018cda180df68a97e2199a8f7e1ed5e73f3"
+    },
+    {
+      "name": "AlignmentSupplement5Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:33:14.420730+00:00",
+      "log_sha256": "0e53a74e97502e75b1bdb7a8817e5f710ce5ec5ff026c0e3a423d8f8b19129bf"
+    },
+    {
+      "name": "AlignmentSupplement6Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:34:45.279104+00:00",
+      "log_sha256": "80016a5c260b2a9f3ec3b0aaa52bd5557166629188482657cb14db1ac263a0b9"
+    },
+    {
+      "name": "AlignmentSupplement7Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:36:12.677153+00:00",
+      "log_sha256": "b91d17babbdb087b15faa53e244c862718d28480de443a4d3d0cc2c2aab71eb6"
+    },
+    {
+      "name": "AlignmentSupplement8Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:36:51.820817+00:00",
+      "log_sha256": "0157f4b10cea1a49e66bfc47f71caefc7ae357da7f2bb488cfa1bc02bbeb6315"
+    },
+    {
+      "name": "AlignmentSupplement9Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:37:27.146814+00:00",
+      "log_sha256": "65bb51fdd3ba7089189923001fc40e68874c7dabcf68d79d811537c4feb2b9f2"
+    },
+    {
+      "name": "AlignmentSupplement10Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:38:03.160984+00:00",
+      "log_sha256": "b83e911a0604f51bcbb39096abbd43ba04487d4036e248c5314ac1ffa6c095ec"
+    },
+    {
+      "name": "AlignmentSupplement11Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:38:41.943159+00:00",
+      "log_sha256": "1fb193995ef70ec2ee226044fd3d04b501bd802d2d5ae83b15652a9e14ded5b5"
+    },
+    {
+      "name": "AlignmentSupplement12Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:39:20.130834+00:00",
+      "log_sha256": "d24aaf6e747809f7109bed9bde7df043d34c0efcff84b27dd02860f6a9375bac"
+    },
+    {
+      "name": "AlignmentSupplement13Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:39:56.214375+00:00",
+      "log_sha256": "ca7bd0010efa70f7f13a31f294c562de0b5990b2058606e37990642cf9b8d359"
+    },
+    {
+      "name": "AlignmentSupplement14Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:40:35.563653+00:00",
+      "log_sha256": "c9bf8aec700b29606c0896bc3b12534d11b4013b33dee4cce8419768bc9a0cec"
+    },
+    {
+      "name": "AlignmentSupplement15Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:41:15.336748+00:00",
+      "log_sha256": "9f38710bb65a8be0afdae8f817671aedcc7c957cc662e3092b8357ea70842ac4"
+    },
+    {
+      "name": "AlignmentSupplement16Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:41:46.718578+00:00",
+      "log_sha256": "0a6085e8b84d768cea057088389f1f86314fcad2603211123976a049b3830b53"
+    },
+    {
+      "name": "AlignmentSupplement17Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:43:17.549283+00:00",
+      "log_sha256": "c41cda834005ce2db1d9933def71af5de2e49479ce7be2ea49c082094c54dd10"
+    },
+    {
+      "name": "AlignmentSupplement18Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:44:49.528862+00:00",
+      "log_sha256": "3bd118ca2997a40e9d38774a8683b725790a4a9d009350c39e59249930da49ea"
+    },
+    {
+      "name": "AlignmentSupplement19Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:45:24.826971+00:00",
+      "log_sha256": "666e2ac65d83999419350b1f700168022c1d48844be9efc1a6f2d8230aace0f6"
+    },
+    {
+      "name": "AlignmentSupplement20Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:46:03.378474+00:00",
+      "log_sha256": "b6d88e6bdf77f0487b01fa13234d857d1f552de6e1cd0d73abe9a1702a6a90cd"
+    },
+    {
+      "name": "AlignmentSupplement21Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:46:20.351122+00:00",
+      "log_sha256": "c00ccf8575e12e05bd9b0083d5630c39c62f573c62b89700c9e447b70af61551"
+    },
+    {
+      "name": "CheckArxivPaperScope",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-03T12:46:32.182073+00:00",
+      "log_sha256": "f8a8226e4f9616ad0043fe73007735654dccd546b7592830d0d614e113f10adc"
+    },
+    {
+      "name": "FinalPaperAcceptance",
+      "exit_code": 1,
+      "status": "incomplete_expected_out_of_arxiv_scope",
+      "finished_utc": "2026-12-03T12:46:45.944369+00:00",
+      "log_sha256": "f23e41f7c0f032d5939c7c4bb0195732c1e36d6855aad49ff4f97b7cd78b4e04"
+    }
+  ]
+}
