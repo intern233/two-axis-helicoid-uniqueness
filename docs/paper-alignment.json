@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T01:48:53.965436+00:00",
+  "generated_utc": "2026-12-03T02:23:51.223824+00:00",
   "scope": "All 92 numbered environments in the immutable final manuscript; every top-level numbered item, shared context, and trailing conclusion is retained. Not a completeness percentage.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -2989,7 +2989,7 @@
           "part": "item (2)",
           "tex": "Let $\\Theta(x)=\\lambda U(x)$ be a similarity, where $\\lambda>0$ and $U$ is a Euclidean isometry. If $M$ has a $C^1$ graph end over a helicoid $H$, then $\\Theta(M)$ has a $C^1$ graph end over the helicoid $\\Theta(H)$, and the axis of $\\Theta(H)$ is $\\Theta(Z_H)$, where $Z_H$ is the axis of $H$.",
           "semantic_status": "matched",
-          "alignment_note": "Combined similarity invariance of HasC1GraphEnd and IsHelicoidWithAxis for every similarity Theta(x) = c • U(x) with c > 0 and Euclidean isometry U (PaperSections1to4Alignment.paper_lemma_3_2_part_2).",
+          "alignment_note": "Combined similarity invariance of HasC1GraphEnd and IsHelicoidWithAxis for every similarity Theta(x) = c \u2022 U(x) with c > 0 and Euclidean isometry U (PaperSections1to4Alignment.paper_lemma_3_2_part_2).",
           "declared_names": [
             "graphEnd_isometry",
             "graphEnd_smul'",
@@ -3349,7 +3349,7 @@
           "part": "statement",
           "tex": "\\begin{lem}\\label{lem:class-invariance}\nThe class $\\mathcal C$ is invariant under similarities: if $M\\in\\mathcal C$, $H$ and $\\ell$ are as in Definition~\\ref{defn:class}(3), and $\\Theta$ is a similarity, then $\\Theta(M)\\in\\mathcal C$, and Definition~\\ref{defn:class}(3) holds for $\\Theta(M)$ with $\\Theta(H)$ and $\\Theta(\\ell)$.\n\\end{lem}",
           "semantic_status": "matched",
-          "alignment_note": "Complete similarity invariance of both InClassC and the explicit Definition 3.4(3) witness IsClassCData(Theta(M), Theta(H), Theta(Z), Theta(ell)) for every similarity Theta(x) = c • V(x), c > 0, with either ambient orientation (PaperSections1to4Alignment.paper_lemma_3_5).",
+          "alignment_note": "Complete similarity invariance of both InClassC and the explicit Definition 3.4(3) witness IsClassCData(Theta(M), Theta(H), Theta(Z), Theta(ell)) for every similarity Theta(x) = c \u2022 V(x), c > 0, with either ambient orientation (PaperSections1to4Alignment.paper_lemma_3_5).",
           "declared_names": [
             "classC_similarity",
             "graphEnd_isometry",
@@ -3487,7 +3487,7 @@
           "part": "item (2)",
           "tex": "There exists $R_0>0$ such that for any $R\\geq R_0$ we have $W_R\\subset W$, the set $K_R=M\\backslash\\Xi(W_R)$ is compact, and $K_R$, $W_R$, $u|_{W_R}$ are as in Definition~\\ref{defn:graph-end} for $M$ and $H_p$. Moreover $\\sup_{W_R}|u|\\rightarrow0$ as $R\\rightarrow+\\infty$.",
           "semantic_status": "matched",
-          "alignment_note": "Literal Euclidean round exteriors W_R (paperParameterNorm²=r²+θ²), all sufficiently large R, original u, compact actual K_R=M\\Ξ(W_R), and actual restriction homeomorphism.",
+          "alignment_note": "Literal Euclidean round exteriors W_R (paperParameterNorm\u00b2=r\u00b2+\u03b8\u00b2), all sufficiently large R, original u, compact actual K_R=M\\\u039e(W_R), and actual restriction homeomorphism.",
           "declared_names": [
             "original_graph_round_witnesses"
           ],
@@ -4636,7 +4636,7 @@
           "part": "statement",
           "tex": "\\begin{claim}\\label{claim:direction}\nLet $\\mathbf e'\\in\\mathbb R^3$ be a unit vector. Assume that $dh_{\\mathbf e'}$ extends to a meromorphic $1$-form on a neighborhood of $E$ in $\\overline M$. Then $\\mathbf e'\\in\\{\\mathbf e,-\\mathbf e\\}$.\n\\end{claim}",
           "semantic_status": "matched",
-          "alignment_note": "The literal prealignment direction e=U^{-1}e3 is retained: ANY unit e-prime whose actual directional height extends meromorphically must be ±e. U and its meromorphic rotated height are exactly those supplied by the end construction. The proof uses actual physical-coordinate poles and an acyclic rotation-alignment argument.",
+          "alignment_note": "The literal prealignment direction e=U^{-1}e3 is retained: ANY unit e-prime whose actual directional height extends meromorphically must be \u00b1e. U and its meromorphic rotated height are exactly those supplied by the end construction. The proof uses actual physical-coordinate poles and an acyclic rotation-alignment argument.",
           "declared_names": [
             "paper_claim_5_4"
           ],
@@ -4921,7 +4921,7 @@
           "part": "item (2)",
           "tex": "If $t>0$ and $J:\\overline M\\rightarrow\\mathbb T_t$ satisfy $(*)$, then $t$ and $-J$ satisfy $(*)$. If moreover $t'>0$ and a biholomorphism $J':\\overline M\\rightarrow\\mathbb T_{t'}$ satisfy $(*)$, then $t'=t$ and $J'\\in\\{J,-J\\}$.",
           "semantic_status": "matched",
-          "alignment_note": "ANY two biholomorphic markings J, J' of the SAME actual complex compactification, both zero-normalized and intertwining the actual reflection, give t' = t and J' = ±J; no assumed affine lift or multiplier. Separately -J is proved biholomorphic and preserves the puncture and BOTH physical reflections. HEq only expresses equality before substituting the proven target parameter equality. Canonically built and release-verified.",
+          "alignment_note": "ANY two biholomorphic markings J, J' of the SAME actual complex compactification, both zero-normalized and intertwining the actual reflection, give t' = t and J' = \u00b1J; no assumed affine lift or multiplier. Separately -J is proved biholomorphic and preserves the puncture and BOTH physical reflections. HEq only expresses equality before substituting the proven target parameter equality. Canonically built and release-verified.",
           "declared_names": [
             "paper_rhombic_marking_uniqueness",
             "paper_negative_rhombic_marking"
@@ -4952,7 +4952,7 @@
           "part": "item (3)",
           "tex": "If $t>0$ and $J:\\overline M\\rightarrow\\mathbb T_t$ satisfy $(*)$, then $J\\circ\\rho=-J$, $J(O)=1+\\Lambda_t$, and\n$$J(L)=\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\qquad\\text{and}\\qquad J(Z)=\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}.$$",
           "semantic_status": "matched",
-          "alignment_note": "For ANY zero-normalized marking of the actual OnePoint compactification intertwining the two actual half-turns, the physical origin maps to [1], the whole horizontal/vertical axes map exactly onto the real/imaginary projected lines minus the puncture, and their product is z↦−z. No assumed affine lift or fixed-set identification.",
+          "alignment_note": "For ANY zero-normalized marking of the actual OnePoint compactification intertwining the two actual half-turns, the physical origin maps to [1], the whole horizontal/vertical axes map exactly onto the real/imaginary projected lines minus the puncture, and their product is z\u21a6\u2212z. No assumed affine lift or fixed-set identification.",
           "declared_names": [
             "paper_actual_marked_axes"
           ],
@@ -5134,7 +5134,7 @@
           "part": "statement",
           "tex": "\\begin{deflem}\\label{deflem:height-differential}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}. Then there exists a unique $c\\in\\mathbb R\\backslash\\{0\\}$ with\n$$dh=ic\\big(\\wp_t(z)-\\nu(t)\\big)dz.$$\nFor a closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$ of homology class $2$, $\\tau$, or $2it$, the integral $\\int_\\gamma dh$ equals $-2\\pi ic/t$, $-\\pi ic/t$, or $0$, respectively. Replacing $J$ with $-J$ replaces $c$ with $-c$.\n\\end{deflem}",
           "semantic_status": "matched",
-          "alignment_note": "For the SAME original standard surface, ANY given normal-induced atlas, genuine holomorphic end and ANY admissible rhombic marking J, the ACTUAL height-plus-Hodge covector equals ic(wp−nu)dz with a unique nonzero real c. Negative marking replaces c by −c without changing N. The three numerical periods are proved; the actual integral singular-H1 class of EVERY closed punctured-torus curve controls every corresponding piecewise-C1 lifted integral, not merely the chosen straight generators.",
+          "alignment_note": "For the SAME original standard surface, ANY given normal-induced atlas, genuine holomorphic end and ANY admissible rhombic marking J, the ACTUAL height-plus-Hodge covector equals ic(wp\u2212nu)dz with a unique nonzero real c. Negative marking replaces c by \u2212c without changing N. The three numerical periods are proved; the actual integral singular-H1 class of EVERY closed punctured-torus curve controls every corresponding piecewise-C1 lifted integral, not merely the chosen straight generators.",
           "declared_names": [
             "paper_definition_lemma_6_3"
           ],
@@ -5179,7 +5179,7 @@
           "part": "item (1)",
           "tex": "$|g|=1$ on $Z$, that is, at the points $iy$ with $y\\in\\mathbb R\\backslash2t\\mathbb Z$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes \u00b1a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp\u2212wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -5200,7 +5200,7 @@
           "part": "item (2)",
           "tex": "$\\nu(t)>e(t)$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes \u00b1a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp\u2212wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -5221,7 +5221,7 @@
           "part": "item (3)",
           "tex": "$dh$ has exactly two zeros in $\\mathbb T_t$, both simple, namely the classes of $a$ and $-a$, where $a$ is the unique solution in $(0,1)$ of $\\wp_t(a)=\\nu(t)$, that is, of $G(t,a)=0$. In particular $dh=ic\\big(\\wp_t(z)-\\wp_t(a)\\big)dz$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes \u00b1a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp\u2212wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -10352,7 +10352,7 @@
           "part": "shared hypotheses / definitions",
           "tex": "\\begin{setup}\\label{setup:small}\nLet $t$, $a$, $q$, $Q$, $\\varrho$, $\\beta$, $\\kappa_0$, $\\kappa$, $\\epsilon$, $\\Pi_0$, $\\Pi$, $C_0$, $\\mathcal A$, $\\mathcal A_0$, $\\mathcal R$, $\\Pi^\\circ$, $\\mathcal U$, $\\mathcal V$, and $B$ be as follows.\n",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10423,7 +10423,7 @@
           "part": "item (1)",
           "tex": "A number $t$ with $0<t\\leq1/8$, so that $t<T_*$ by Lemma~\\ref{lem:root-upper}(3), and $a=a(t)$.",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10494,7 +10494,7 @@
           "part": "item (2)",
           "tex": "The numbers $q$, $Q$, $\\varrho$, $\\beta$, $\\kappa_0$, $\\kappa$, and $\\epsilon$ of Definition-Proposition~\\ref{defprop:dual} for this $a$, and $\\Pi_0$, $\\Pi$, $C_0$, $\\mathcal A$, $\\mathcal A_0$, and $\\mathcal R$ as in Definition-Proposition~\\ref{defprop:product}.",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10565,7 +10565,7 @@
           "part": "item (3)",
           "tex": "For $x\\in\\mathbb C\\backslash\\{0\\}$, the functions\n$$\\Pi^\\circ(x)=\\prod_{n\\geq1}(1-Q^n\\varrho x)\\prod_{n\\geq2}\\Big(1-\\frac{Q^n}{\\varrho x}\\Big)\\qquad\\text{and}\\qquad \\mathcal U(x)=(1-\\varrho x)\\Big(1+\\frac\\beta x\\Big).$$",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10636,7 +10636,7 @@
           "part": "item (4)",
           "tex": "For $x\\in\\mathbb C\\backslash\\{0\\}$ with $\\Pi(x)\\neq0$, the function\n$$\\mathcal V(x)=C_0\\Pi^\\circ(x)^2\\Pi(x)^{-2}\\exp\\Big(-2\\kappa\\frac{x\\Pi'(x)}{\\Pi(x)}\\Big).$$",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10707,7 +10707,7 @@
           "part": "item (5)",
           "tex": "For $x>0$, the function $B(x)=\\beta/x+\\varrho x$.",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -12220,5 +12220,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "ec9b503d7f7a1d5ea7f4845df74d43c94703978f8c9026a40f92e0dcb7f36c3c"
+  "publication_source_inventory_sha256": "000b0775d54b4007852100bfcaca576d562327553f304bd6f1cb42e9199418cc"
 }

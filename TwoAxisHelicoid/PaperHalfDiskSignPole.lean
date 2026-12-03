@@ -39,7 +39,7 @@ theorem simple_pole_of_half_disk_signs {H : ℂ → ℂ} {R : ℝ} (rp : 0<R)
   have d : ∀ᶠ z in 𝓝[≠] (0:ℂ), DifferentiableAt ℂ H z := by
     filter_upwards [self_mem_nhdsWithin,mem_nhdsWithin_of_mem_nhds (ball_mem_nhds (0:ℂ) rp)] with z hn hs
     exact hol z (norm_pos_iff.mpr hn) (mem_ball_zero_iff.mp hs)
-  have mer := meromorphicAt_of_omits_real_segment_of_differentiable ab d omitC
+  have mer := meromorphic_of_avoided_real_segment ab d omitC
   have negative : meromorphicOrderAt H 0 < 0 := by
     by_contra! nonneg
     obtain ⟨c,tc⟩ := (tendsto_nhds_iff_meromorphicOrderAt_nonneg mer).mpr nonneg

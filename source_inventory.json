@@ -3,7 +3,7 @@
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
   "module_count": 12515,
-  "total_source_bytes": 4472017086,
+  "total_source_bytes": 4472017068,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -43017,8 +43017,8 @@
     },
     "TwoAxisHelicoid/PaperHalfDiskSignPole.lean": {
       "module": "TwoAxisHelicoid.PaperHalfDiskSignPole",
-      "bytes": 4086,
-      "sha256": "942894dd45979c4f358d54d61cb4c2d314a35b8a72c76e75cf4edb8fb3988811",
+      "bytes": 4068,
+      "sha256": "242489e233b553e5db3f7584ee63be8d074cf05b6f58e7b978f72fee9472e985",
       "project_imports": [
         "TwoAxisHelicoid.PaperRealDiameterMono",
         "TwoAxisHelicoid.PaperRealRayPole",
@@ -116447,7 +116447,7 @@
     "TwoAxisHelicoidFinalAlignmentSupplement18",
     "TwoAxisHelicoidFinalAlignmentSupplement19"
   ],
-  "updated_utc": "2026-12-03T01:43:34.690878+00:00",
+  "updated_utc": "2026-12-03T02:23:51.223824+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
