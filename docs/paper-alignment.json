@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T08:26:03.679319+00:00",
+  "generated_utc": "2026-12-03T01:48:53.965436+00:00",
   "scope": "All 92 numbered environments in the immutable final manuscript; every top-level numbered item, shared context, and trailing conclusion is retained. Not a completeness percentage.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -16,9 +16,9 @@
   },
   "verification_policy": "Semantic statuses are reviewed claims about the listed scope; successful compilation does not establish statement fidelity. source_sha256 identifies the PUBLIC file. prepublication_work_source_sha256 and prepublication_work_namespace_runs describe earlier, differently named sources and are not public-namespace compilation receipts. Final committed-release build and audit results are recorded separately. An empty isolated receipt list is neither a compilation failure nor a fresh validation claim.",
   "primary_open_obligations": [
-    "Theorem 1.2 (open) and Proposition 4.5 (partial): from raw properly embedded minimal once-punctured-torus geometry with two orthogonal lines to existence of an asymptotic helicoid. PaperConstruction29Part4Bridge.theorem_1_2_of_two_axis_parts_2_3 reduces Theorem12 to Construction29Parts23Model via the unconditional 2.9(2)+(3) => 2.9(4) bridge, and PaperProposition45.paper_proposition_4_5 completely proves the implication 2.9(4) => 4.5 (C1 graph end, axis/ruling identification, and class-C membership without any external [MP19] curvature premise). PaperTwoAxisBlowdownStructure, PaperBlowdownLaminationLeaves, PaperOneSidedSlabBarrier, and PaperTwoAxisFoliationRigidity further establish unconditional blowdown half-turn symmetry, automatic helicoid-axis identification (Z = x1Axis or Z = x3Axis), raw regular lamination atlas with local C2 minimal graph charts, Colding-Minicozzi IV one-sided half-space multigraph tilt/slab barriers, and complete punctured-plane foliation rigidity (S = x3Axis or S = x1Axis automatically); deriving the global foliation and conformal compactification/meromorphic end data (Construction-Theorem 2.9(2)-(3)) from raw PaperSurface remains open.",
-    "Construction-Theorem 2.9(2)-(3) (open) and 2.9(4) (partial): PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 unconditionally proves the implication 2.9(2)+(3) => 2.9(4) (existence of a C0-asymptotic helicoid, with zero peripheral flux proved internally) for EVERY raw PaperSurface without straight-line, symmetry, or flux assumptions; deriving conformal compactification (2.9(2)) and meromorphic end data (2.9(3)) from raw properly embedded once-punctured-torus input remains open.",
-    "Section 8 (higher-genus g >= 2 homology-level theory): Definition 8.1(1)-(3), 8.1(6), Lemma 8.2(1), 8.2(7), Lemma 8.3(1)-(4), Lemma 8.4 (abstract IsSurfaceSpinSquare + canonical 8.1(3) holomorphic atlas interface), Definition-Proposition 8.5(1)-(4), and Proposition 8.7 are completely matched on arbitrary Riemann surfaces / arbitrary compact genus-1 surfaces. On ARBITRARY Riemann surfaces Y of ANY genus, PaperGeneralSurfaceSpinWinding proves the universal curve-level winding formula (8.1(4)), restriction (8.2(3)), isomorphism invariance (8.2(4)), and biholomorphic naturality (8.2(5)), while PaperGeneralSurfaceSpinTorsor proves the canonical H1(Y, Z/2) spin-torsor formula q_{E2}(u) = q_{E1}(u) + delta(E1, E2)([u]). Homology-level intrinsic spin quadratic forms and 8.1(4)-(5), 8.2(2)-(6) are proved on EVERY abstract compact genus-1 surface Y, EVERY open subset U subset Y of a compact genus-1 surface (PaperSection8GeneralSurfaceSpin), and EVERY open planar domain U subset C (PaperOpenPlaneSpin and PaperGeometricSpinRefinements.paper_lemma_8_2_part_3_open_plane / paper_lemma_8_2_part_4_open_plane). Only the homology-level mod-2 quadratic refinement / intersection-form / Arf / Atiyah spin-parity theory for higher-genus (g >= 2) Riemann surfaces (and non-curve homology-level biholomorphisms between arbitrary open subsets of genus-1 surfaces) remains partial."
+    "Theorem 1.2 (open) and Proposition 4.5 (partial): from raw properly embedded minimal once-punctured-torus geometry with two orthogonal lines to existence of an asymptotic helicoid. Unconditional Colding-Minicozzi IV Theorem 0.2 (OneSidedDiskCurvatureUnconditional.paper_unconditional_one_sided_disk_estimate) and Corollary 0.4 (TwoAxisUnconditionalCM4.paper_unconditional_two_near_sheets_estimate) are now proved without TraceData; Track A2 establishes global continuous unit normal (TwoAxisGlobalNormalAndThirdAxis.paper_surface_exists_continuous_unit_normal), third-axis blowdown regularity (paper_blowdown_third_axis_regular), two-plane slab exterior regularity and min/max flat planes (TwoAxisSlabExteriorRegularity, TwoAxisSlabExteriorAndFlatClosure), regular-closure leaf saturation and halfspace flat-plane extraction (TwoAxisRegularClosureAndSlab), unconditional conical regularity wedges around nonzero singularities (TwoAxisSingularConicalWedge), quadratic-decay vs nonzero-singularity dichotomy (TwoAxisQuadraticDecayDichotomy), punctured-disk exponential-cover stability (TwoAxisPuncturedDiskCoverStability), global half-turn normal antisymmetry & single-sheet loop exclusion (TwoAxisHalfTurnNormalAntisymmetry), double-leaf planarity barriers (TwoAxisDoubleLeafDisjointFlat, PaperAffineHalfspaceDoubleLeafPlane, PaperAffineFlatLeafDoubleBarrier, PaperIsolatedDoubleLeafPlaneBarrier), negative-Jacobi-disk single-sheet forcing (PaperNegativeHarmonicDiskForcesSingleSheet), and raw isolated-origin nonflat-leaf existence (PaperOriginalIsolatedBlowdownNonflatLeaf). Track B establishes compact-disk-absorption uniformization (PaperUniformizationFromDiskAbsorption), two-axis vertical blowdown profile dichotomy (PaperVerticalProfileDichotomy), and complete reductions to Theorem12 from CompactDoublePoleModel (PaperB1MainReduction), framed vertical-axis & twisting-cone data (PaperTwistingConeReductionToTheorem12), framed two-graph-pair & polar-bound data (PaperTwoGraphReductionToTheorem12), and Construction29Parts23Model (PaperConstruction29Part4Bridge), while PaperProposition45 proves 2.9(4) => 4.5 unconditionally. Closing the remaining minimal raw-PDE blowdown bridges (general single-accumulation double-leaf planarity without halfspace/flat-leaf barriers and local-to-global single-sheet / nonzero-singularity foliation extension) remains open.",
+    "Construction-Theorem 2.9(2)-(3) (open) and 2.9(4) (partial): PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 unconditionally proves 2.9(2)+(3) => 2.9(4) for every raw PaperSurface without straight-line, symmetry, or peripheral-flux assumptions; PaperUniformizationFromDiskAbsorption proves simply-connectedness and plane/disk conformal uniformization from compact disk absorption, PaperTwistingConeReductionToTheorem12 constructs CompactDoublePoleModel from a vertical axis and physical twisting cone, and PaperTwoGraphReductionToTheorem12 constructs an asymptotic helicoid directly from a framed twisting graph pair with polar curvature bound. Deriving conformal compactification (2.9(2)) and meromorphic end data (2.9(3)) unconditionally from raw once-punctured-torus geometry remains open.",
+    "Section 8 (higher-genus g >= 2 homology-level theory): Definition 8.1(1)-(3), 8.1(6), Lemma 8.2(1), 8.2(7), Lemma 8.3(1)-(4), Lemma 8.4 (abstract IsSurfaceSpinSquare + canonical 8.1(3) holomorphic atlas interface), Definition-Proposition 8.5(1)-(4), and Proposition 8.7 are completely matched. On ARBITRARY Riemann surfaces Y of ANY genus, PaperGeneralSurfaceSpinWinding proves curve-level 8.1(4) and 8.2(3)-(5), PaperGeneralSurfaceSpinTorsor proves the canonical H1(Y, Z/2) spin-torsor formula, and PaperSmoothClosedSpinField closes smooth closed spin-lift existence (paper_definition_8_1_part_4_smooth_closed_lift), exact equivalence of smooth and continuous lifting criteria (paper_definition_8_1_part_4_smooth_lift_iff), and smooth-field Definition 8.1(4) winding parity (paper_definition_8_1_part_4_smooth_winding). Homology-level 8.1(4)-(5) and 8.2(2)-(6) are proved on every compact genus-1 surface Y, every open subset U subset Y of a compact genus-1 surface (PaperSection8GeneralSurfaceSpin), and every open planar domain U subset C (PaperOpenPlaneSpin, PaperGeometricSpinRefinements). Higher-genus (g >= 2) homology-level quadratic-refinement/Arf/Atiyah theory (and non-curve homology-level biholomorphisms between arbitrary open subsets of genus-1 surfaces) remains partial."
   ],
   "statements": [
     {
@@ -112,7 +112,7 @@
           "part": "statement",
           "tex": "\\begin{thm}\\label{thm:two-lines}\nLet $M_1,M_2\\subset\\mathbb R^3$ be connected, properly embedded minimal surfaces of genus $1$ with one end, that is, each $M_j$ is homeomorphic to a torus with one point removed. Assume that each $M_j$ contains two straight lines with orthogonal directions. Then $M_1$ and $M_2$ are similar: there exist a real number $\\lambda>0$ and a Euclidean isometry $U$ of $\\mathbb R^3$, orientation preserving or reversing, with\n$$M_2=\\lambda U(M_1).$$\n\\end{thm}",
           "semantic_status": "open",
-          "alignment_note": "The target definition has the correct broad geometric premises. PaperConstruction29Part4Bridge.theorem_1_2_of_two_axis_parts_2_3 reduces Theorem12 to Construction29Parts23Model via the unconditional 2.9(2)+(3) => 2.9(4) bridge, and PaperTwoAxisBlowdownStructure, PaperBlowdownLaminationLeaves, PaperOneSidedSlabBarrier, and PaperTwoAxisFoliationRigidity establish unconditional blowdown half-turn symmetry, automatic helicoid-axis identification (Z = x1Axis or x3Axis), raw regular lamination atlas, CM IV one-sided multigraph tilt/slab barriers, and complete punctured-plane foliation rigidity (S = x3Axis or x1Axis). No closed proof of Theorem12 from raw geometry has been supplied by this audit.",
+          "alignment_note": "The target definition has the correct broad geometric premises. Unconditional Colding-Minicozzi IV Theorem 0.2 (paper_unconditional_one_sided_disk_estimate) and Corollary 0.4 (paper_unconditional_two_near_sheets_estimate), global continuous unit normal and third-axis blowdown regularity, two-plane slab exterior regularity, conical regularity wedges around nonzero singularities, quadratic-decay vs nonzero-singularity dichotomy, punctured-disk exponential-cover stability, half-turn normal antisymmetry & single-sheet loop exclusion, double-leaf planarity barriers, negative-Jacobi-disk single-sheet forcing, raw isolated-origin nonflat-leaf existence, and reductions to Theorem12 from Construction29Parts23Model, CompactDoublePoleModel, framed vertical-axis twisting cones, and framed twisting two-graph pairs are all verified. No closed unconditional proof of Theorem12 from raw geometry has been supplied by this release.",
           "declared_names": [
             "Theorem12",
             "TwoLinesAsymptoticHelicoid",
@@ -122,7 +122,18 @@
             "paper_two_axis_blowdown_symmetry",
             "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3",
             "paper_one_sided_end_multigraph_alignment",
-            "two_axis_horizontal_foliation_complete_rigidity"
+            "two_axis_horizontal_foliation_complete_rigidity",
+            "paper_unconditional_one_sided_disk_estimate",
+            "paper_unconditional_two_near_sheets_estimate",
+            "paper_surface_exists_continuous_unit_normal",
+            "paper_blowdown_third_axis_regular",
+            "paper_singular_blowdown_conical_wedge",
+            "paper_quadratic_decay_or_nonzero_blowdown_singularity",
+            "paper_two_axis_halfTurn_normal_anti",
+            "theorem12_of_two_axis_compactDoublePoles",
+            "theorem12_of_framed_vertical_axis_and_twisting_cone",
+            "theorem12_of_framed_graph_pair_and_polar_bound",
+            "select_vertical_regular_blowdowns_after_axis_exchange"
           ],
           "source_references": [
             {
@@ -205,6 +216,83 @@
               "prepublication_work_source_sha256": "f98db599ed73fb4819c2518be5553e60347126b7bafb7b5da76fd6674226f645",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "c849c17ebe76ba35aebe8ebafe9c1f4b2db55e1fc02571b2c46a031e87198b47"
+            },
+            {
+              "name": "paper_unconditional_one_sided_disk_estimate",
+              "file": "TwoAxisHelicoid/OneSidedDiskCurvatureUnconditional.lean",
+              "line": 935,
+              "kind": "theorem",
+              "source_sha256": "5547330c7d8688386d65b36be48e458d166d692fdbf748a91cd0f31c96be6f51"
+            },
+            {
+              "name": "paper_unconditional_two_near_sheets_estimate",
+              "file": "TwoAxisHelicoid/TwoAxisUnconditionalCM4.lean",
+              "line": 19,
+              "kind": "theorem",
+              "source_sha256": "82fc57e518b4fe6c7e63e6aab5699b81a498fe4782b8b39035e0122cf8892f28"
+            },
+            {
+              "name": "paper_surface_exists_continuous_unit_normal",
+              "file": "TwoAxisHelicoid/TwoAxisGlobalNormalAndThirdAxis.lean",
+              "line": 30,
+              "kind": "theorem",
+              "source_sha256": "f5c126efdb2bd9f325215c1b6962de8c5f6179533b661139742f06924380f814"
+            },
+            {
+              "name": "paper_blowdown_third_axis_regular",
+              "file": "TwoAxisHelicoid/TwoAxisGlobalNormalAndThirdAxis.lean",
+              "line": 112,
+              "kind": "theorem",
+              "source_sha256": "f5c126efdb2bd9f325215c1b6962de8c5f6179533b661139742f06924380f814"
+            },
+            {
+              "name": "paper_singular_blowdown_conical_wedge",
+              "file": "TwoAxisHelicoid/TwoAxisSingularConicalWedge.lean",
+              "line": 427,
+              "kind": "theorem",
+              "source_sha256": "80c8a5a54a21be7bd67493749633540222d1150c91f67d97b85355a52f145244"
+            },
+            {
+              "name": "paper_quadratic_decay_or_nonzero_blowdown_singularity",
+              "file": "TwoAxisHelicoid/TwoAxisQuadraticDecayDichotomy.lean",
+              "line": 36,
+              "kind": "theorem",
+              "source_sha256": "b234b8e2dc842605af67484065477b208362322bb7062e3e30148acf883b2fe5"
+            },
+            {
+              "name": "paper_two_axis_halfTurn_normal_anti",
+              "file": "TwoAxisHelicoid/TwoAxisHalfTurnNormalAntisymmetry.lean",
+              "line": 461,
+              "kind": "theorem",
+              "source_sha256": "e8fe8ae637f003974995512c22083f4ee239118470363cdc74a71d6692a4c714"
+            },
+            {
+              "name": "theorem12_of_two_axis_compactDoublePoles",
+              "file": "TwoAxisHelicoid/PaperB1MainReduction.lean",
+              "line": 12,
+              "kind": "theorem",
+              "source_sha256": "15a0ce0b0114b4556cea84756c9341d7766cbf62e5cdc63804f072593cf99972"
+            },
+            {
+              "name": "theorem12_of_framed_vertical_axis_and_twisting_cone",
+              "file": "TwoAxisHelicoid/PaperTwistingConeReductionToTheorem12.lean",
+              "line": 26,
+              "kind": "theorem",
+              "source_sha256": "441da8f77ca6a5cac4e9c6fec204b93da9981fd84ae0b85aa56477fe0850feea"
+            },
+            {
+              "name": "theorem12_of_framed_graph_pair_and_polar_bound",
+              "file": "TwoAxisHelicoid/PaperTwoGraphReductionToTheorem12.lean",
+              "line": 42,
+              "kind": "theorem",
+              "source_sha256": "8ff6d918dedaa048d7b5da0c236d6e0c254a60da7cf3559edd16501526bcdef0"
+            },
+            {
+              "name": "select_vertical_regular_blowdowns_after_axis_exchange",
+              "file": "TwoAxisHelicoid/PaperVerticalProfileDichotomy.lean",
+              "line": 64,
+              "kind": "theorem",
+              "source_sha256": "428f51506eb55db364caa2209b0a384c077decec55c3cafa5e8e03795615f523"
             }
           ]
         }
@@ -2465,14 +2553,19 @@
           "part": "item (2)",
           "tex": "With the complex structure of $(M,N)$, the surface $M$ is biholomorphic to $\\overline M\\backslash\\{E\\}$ for a compact Riemann surface $\\overline M$ of genus $1$ and a point $E\\in\\overline M$, and we identify $M$ with $\\overline M\\backslash\\{E\\}$.",
           "semantic_status": "open",
-          "alignment_note": "General conformal compactification from raw properly embedded once-punctured-torus input remains open. Unconditional raw-surface foundations proved in this audit include BlowdownRegularAtlas with local C2 minimal graph charts and path-connected leaves (PaperBlowdownLaminationLeaves.paper_raw_blowdown_regular_atlas), CM IV one-sided half-space multigraph tilt and slab barriers (PaperOneSidedSlabBarrier.paper_one_sided_end_multigraph_alignment), and the strict coordinate harmonic maximum principle (PaperTwoAxisBlowdownStructure.paper_coordinate_no_local_max), together with the formal Construction29Parts23Model interface.",
+          "alignment_note": "Open for arbitrary raw once-punctured-torus minimal surfaces. Unconditional CM IV Theorem 0.2 and Corollary 0.4 (paper_unconditional_one_sided_disk_estimate, paper_unconditional_two_near_sheets_estimate), compact-disk-absorption simply-connectedness and Riemann uniformization (simply_connected_of_disk_absorption, plane_or_disk_of_compact_disk_absorption), blowdown regular lamination atlases, conical regularity wedges, quadratic-decay dichotomy, punctured-disk cover stability, double-leaf planarity barriers, and compact double-pole construction from a vertical axis and physical twisting cone (PaperSurface.compact_poles_of_vertical_axis_and_twisting_cone) are verified; deriving conformal compactification unconditionally from raw geometry remains open.",
           "declared_names": [
             "BernsteinBreinerAsymptoticHelicoid",
             "TwoLinesAsymptoticHelicoid",
             "Construction29Parts23Model",
             "paper_raw_blowdown_regular_atlas",
             "paper_one_sided_end_multigraph_alignment",
-            "paper_coordinate_no_local_max"
+            "paper_coordinate_no_local_max",
+            "paper_unconditional_one_sided_disk_estimate",
+            "paper_unconditional_two_near_sheets_estimate",
+            "plane_or_disk_of_compact_disk_absorption",
+            "BlowdownRegularAtlas.double_leaf_punctured_plane_immersion_planar",
+            "PaperSurface.compact_poles_of_vertical_axis_and_twisting_cone"
           ],
           "source_references": [
             {
@@ -2528,6 +2621,41 @@
               "prepublication_work_source_sha256": "9deece03145d9f923722dc5ad3e70a63d50a00d857c3becc0bd15679b7aac5fd",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "8711e37ffd44f6a2120f6a9edf4a66b470f80846abdc446758230b716f5c2750"
+            },
+            {
+              "name": "paper_unconditional_one_sided_disk_estimate",
+              "file": "TwoAxisHelicoid/OneSidedDiskCurvatureUnconditional.lean",
+              "line": 935,
+              "kind": "theorem",
+              "source_sha256": "5547330c7d8688386d65b36be48e458d166d692fdbf748a91cd0f31c96be6f51"
+            },
+            {
+              "name": "paper_unconditional_two_near_sheets_estimate",
+              "file": "TwoAxisHelicoid/TwoAxisUnconditionalCM4.lean",
+              "line": 19,
+              "kind": "theorem",
+              "source_sha256": "82fc57e518b4fe6c7e63e6aab5699b81a498fe4782b8b39035e0122cf8892f28"
+            },
+            {
+              "name": "plane_or_disk_of_compact_disk_absorption",
+              "file": "TwoAxisHelicoid/PaperUniformizationFromDiskAbsorption.lean",
+              "line": 32,
+              "kind": "theorem",
+              "source_sha256": "355d5daa586e4b8fc2e4ba96769b68f6ac72cc9e0ab9887df5a0c46c8146b60f"
+            },
+            {
+              "name": "BlowdownRegularAtlas.double_leaf_punctured_plane_immersion_planar",
+              "file": "TwoAxisHelicoid/TwoAxisPuncturedDiskCoverStability.lean",
+              "line": 1226,
+              "kind": "theorem",
+              "source_sha256": "a3025d295274cbd01333df51af2a758f840710f6af97e042d8601afcccc56baa"
+            },
+            {
+              "name": "PaperSurface.compact_poles_of_vertical_axis_and_twisting_cone",
+              "file": "TwoAxisHelicoid/PaperTwistingConeReductionToTheorem12.lean",
+              "line": 14,
+              "kind": "theorem",
+              "source_sha256": "441da8f77ca6a5cac4e9c6fec204b93da9981fd84ae0b85aa56477fe0850feea"
             }
           ]
         },
@@ -2536,14 +2664,19 @@
           "part": "item (3)",
           "tex": "There exist a rotation $U$ of $\\mathbb R^3$ and a real number $\\alpha'$ such that the $1$-forms $U^*dh'$ and $U^*\\Omega'$ on $M$ extend to meromorphic $1$-forms on $\\overline M$, each with a pole of order exactly $2$ at $E$, and $U^*\\Omega'-i\\alpha'U^*dh'$ is holomorphic at $E$, where $g'$, $dh'$ are the Weierstrass data of $M'=U(M)$ with the unit normal field $N'=UN\\circ U^{-1}$, and $\\Omega'=dg'/g'$.",
           "semantic_status": "open",
-          "alignment_note": "Derivation of the meromorphic Weierstrass end data (double pole of dh and logarithmic remainder of Omega) from raw properly embedded once-punctured-torus input remains open. Unconditional two-axis blowdown structure proved in this audit includes half-turn leaf/tangent equivariance, discrete constant-normal classification (two_axis_blowdown_constant_normal_discrete), and complete punctured-plane foliation rigidity (two_axis_horizontal_foliation_complete_rigidity / two_axis_x1_foliation_complete_rigidity).",
+          "alignment_note": "Open for arbitrary raw once-punctured-torus minimal surfaces. Blowdown regular lamination atlases, slab exterior regularity, conical regularity wedges, half-turn normal antisymmetry, double-leaf barriers, vertical profile dichotomy, compact double-pole rotation (PaperSurface.rotation_of_compactDoublePoles), and vertical-axis twisting-cone compactification (PaperSurface.compact_poles_of_vertical_axis_and_twisting_cone) are verified; deriving meromorphic end data unconditionally from raw geometry remains open.",
           "declared_names": [
             "BernsteinBreinerAsymptoticHelicoid",
             "TwoLinesAsymptoticHelicoid",
             "Construction29Parts23Model",
             "paper_raw_blowdown_regular_atlas",
             "two_axis_blowdown_constant_normal_discrete",
-            "two_axis_horizontal_foliation_complete_rigidity"
+            "two_axis_horizontal_foliation_complete_rigidity",
+            "horizontal_two_planes_exterior_regular",
+            "double_leaf_flat_of_closure_disjoint_S",
+            "BlowdownRegularAtlas.physical_double_leaf_planar_if_flat_leaf_through_singular_center",
+            "PaperSurface.rotation_of_compactDoublePoles",
+            "HasTwoAxisBlowdownAlternative.common"
           ],
           "source_references": [
             {
@@ -2599,6 +2732,41 @@
               "prepublication_work_source_sha256": "f98db599ed73fb4819c2518be5553e60347126b7bafb7b5da76fd6674226f645",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "c849c17ebe76ba35aebe8ebafe9c1f4b2db55e1fc02571b2c46a031e87198b47"
+            },
+            {
+              "name": "horizontal_two_planes_exterior_regular",
+              "file": "TwoAxisHelicoid/TwoAxisSlabExteriorRegularity.lean",
+              "line": 1705,
+              "kind": "theorem",
+              "source_sha256": "3a86b526a901c0e6641e41c81cf26a49019a7985136e037c478f1324a4370518"
+            },
+            {
+              "name": "double_leaf_flat_of_closure_disjoint_S",
+              "file": "TwoAxisHelicoid/TwoAxisDoubleLeafDisjointFlat.lean",
+              "line": 27,
+              "kind": "theorem",
+              "source_sha256": "a80048351cb711584903921063a65b64c9e07749077ae55c40dd5f5bfa06e153"
+            },
+            {
+              "name": "BlowdownRegularAtlas.physical_double_leaf_planar_if_flat_leaf_through_singular_center",
+              "file": "TwoAxisHelicoid/PaperAffineFlatLeafDoubleBarrier.lean",
+              "line": 10,
+              "kind": "theorem",
+              "source_sha256": "be0a8af30109ba4620aa48a7a8dd152ddd2b01fd1846196782a03656dbf40b11"
+            },
+            {
+              "name": "PaperSurface.rotation_of_compactDoublePoles",
+              "file": "TwoAxisHelicoid/PaperB1MainReduction.lean",
+              "line": 23,
+              "kind": "theorem",
+              "source_sha256": "15a0ce0b0114b4556cea84756c9341d7766cbf62e5cdc63804f072593cf99972"
+            },
+            {
+              "name": "HasTwoAxisBlowdownAlternative.common",
+              "file": "TwoAxisHelicoid/PaperVerticalProfileDichotomy.lean",
+              "line": 34,
+              "kind": "theorem",
+              "source_sha256": "428f51506eb55db364caa2209b0a384c077decec55c3cafa5e8e03795615f523"
             }
           ]
         },
@@ -2607,7 +2775,7 @@
           "part": "item (4)",
           "tex": "There exists a helicoid $\\widehat H$ with $\\operatorname{dist}(x,\\widehat H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$.",
           "semantic_status": "partial",
-          "alignment_note": "Implication 2.9(2)+(3) => 2.9(4) is now UNCONDITIONALLY proved for EVERY raw PaperSurface (PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 and bernstein_breiner_asymptotic_helicoid_of_parts_2_3): given Construction29Parts23Model (conformal compactification with double-pole height differential and holomorphic logarithmic remainder of Omega), there exists a helicoid H with DistTendsToZero s.image H (zero peripheral flux is proved internally without straight lines or symmetry; and for two-axis surfaces, two_axis_asymptotic_helicoid_axis_eq_x1_or_x3 forces the axis Z to be x1Axis or x3Axis). Deriving parts (2)-(3) from raw properly embedded once-punctured-torus input remains open.",
+          "alignment_note": "Partial: PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 unconditionally proves 2.9(2)+(3) => 2.9(4) for every raw PaperSurface (with zero peripheral flux proved internally), and PaperTwoGraphReductionToTheorem12.PaperSurface.asymptotic_of_framed_twisting_pair_and_polar_bound directly constructs a C0-asymptotic helicoid from a framed twisting two-graph pair with polar curvature bound. Unconditional derivation of 2.9(4) from raw geometry awaits closing 2.9(2)-(3).",
           "declared_names": [
             "BernsteinBreinerAsymptoticHelicoid",
             "TwoLinesAsymptoticHelicoid",
@@ -2615,7 +2783,8 @@
             "bernstein_breiner_asymptotic_helicoid_of_parts_2_3",
             "paper_has_positive_curvature",
             "paper_blowdown_singular_origin",
-            "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3"
+            "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3",
+            "PaperSurface.asymptotic_of_framed_twisting_pair_and_polar_bound"
           ],
           "source_references": [
             {
@@ -2680,6 +2849,13 @@
               "prepublication_work_source_sha256": "9deece03145d9f923722dc5ad3e70a63d50a00d857c3becc0bd15679b7aac5fd",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "8711e37ffd44f6a2120f6a9edf4a66b470f80846abdc446758230b716f5c2750"
+            },
+            {
+              "name": "PaperSurface.asymptotic_of_framed_twisting_pair_and_polar_bound",
+              "file": "TwoAxisHelicoid/PaperTwoGraphReductionToTheorem12.lean",
+              "line": 30,
+              "kind": "theorem",
+              "source_sha256": "8ff6d918dedaa048d7b5da0c236d6e0c254a60da7cf3559edd16501526bcdef0"
             }
           ]
         }
@@ -6336,7 +6512,7 @@
           "part": "item (4)",
           "tex": "Let $\\gamma$ be a smooth embedded closed curve in $Y$. A nowhere-zero smooth vector field $v$ along $\\gamma$ \\emph{lifts to $\\mathcal S$ along $\\gamma$} if there exists a smooth section $\\varsigma$ of $\\mathcal S$ along $\\gamma$ with $\\mu(\\varsigma)(v)\\in\\mathbb R_{>0}$ at each point of $\\gamma$. The quadratic form of \\cite[Section~2]{KS96} is\n$$\\mathfrak q_{\\mathcal S}:\\mathrm H_1(Y;\\mathbb Z/2)\\rightarrow\\mathbb Z/2,\\qquad\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\operatorname{wind}(\\gamma,v)+1,$$\nwhere $\\gamma$ is a smooth embedded closed curve representing $\\mathfrak c$, $v$ is a nowhere-zero smooth vector field along $\\gamma$ that lifts to $\\mathcal S$ along $\\gamma$, and $\\operatorname{wind}(\\gamma,v)\\in\\mathbb Z/2$ is the total turning number mod $2$ of $\\gamma'$ against $v$. The right side does not depend on the choices of $\\gamma$ and $v$ \\cite[Section~2, Theorem~1]{KS96}.",
           "semantic_status": "partial",
-          "alignment_note": "Curve-level Definition 8.1(4) (existence of closed spin lift and lifting vector field, plus universal independence of lift/field choice for wind(u', v) + 1 mod 2) is now proved on ARBITRARY Riemann surfaces Y of ANY genus (PaperGeneralSurfaceSpinWinding.paper_definition_8_1_part_4_general_surface_curve), together with the canonical H1(Y, Z/2) spin-torsor difference formula (PaperGeneralSurfaceSpinTorsor.surfaceCurveSpinValue_add_difference). Homology-level factorization through H1(.; Z/2) matching the winding formula on all regular C1 embedded closed curves is proved for EVERY abstract compact genus-1 surface Y, EVERY open subset U subset Y of a compact genus-1 surface (PaperSection8GeneralSurfaceSpin.paper_definition_8_1_part_4_open_genus_one), and EVERY open planar domain U subset C (PaperOpenPlaneSpin.paper_definition_8_1_part_4_open_plane). Homology-level factorization on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate.",
+          "alignment_note": "Partial (arbitrary-genus curve-level & smooth closed spin-lift theory plus full genus-1 / open-genus-1 / open-plane homology theory closed; higher-genus g >= 2 homology-level factorization remains separate). On arbitrary Riemann surfaces Y of any genus, PaperGeneralSurfaceSpinWinding proves curve-level Definition 8.1(4), PaperGeneralSurfaceSpinTorsor proves the H1(Y, Z/2) difference formula, and PaperSmoothClosedSpinField proves smooth closed spin-lift existence (paper_definition_8_1_part_4_smooth_closed_lift), exact smooth/continuous lifting equivalence (paper_definition_8_1_part_4_smooth_lift_iff), and literal smooth-field winding parity (paper_definition_8_1_part_4_smooth_winding). Homology-level 8.1(4) is proved on every abstract compact genus-1 surface Y, every open subset U subset Y of a compact genus-1 surface, and every open planar domain U subset C.",
           "declared_names": [
             "paper_definition_8_1_part_4_genus_one",
             "actualSpinQuadratic_original_curve_winding",
@@ -6346,7 +6522,10 @@
             "paper_definition_8_1_part_4_general_surface_curve",
             "surfaceCurveSpinValue_add_difference",
             "paper_definition_8_1_part_4_open_plane",
-            "paper_definition_8_1_part_4_open_genus_one"
+            "paper_definition_8_1_part_4_open_genus_one",
+            "paper_definition_8_1_part_4_smooth_closed_lift",
+            "paper_definition_8_1_part_4_smooth_lift_iff",
+            "paper_definition_8_1_part_4_smooth_winding"
           ],
           "source_references": [
             {
@@ -6437,6 +6616,27 @@
               "prepublication_work_source_sha256": "7718aca52cfecde81c6a23e5e68ce21f8b0eb9d6521cacd9fa178eb5890cd9fe",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "fa0ed91fe3d249fde9d0fe7354ac2c86b29faae22416cb2d26765633a6facc67"
+            },
+            {
+              "name": "paper_definition_8_1_part_4_smooth_closed_lift",
+              "file": "TwoAxisHelicoid/PaperSmoothClosedSpinField.lean",
+              "line": 387,
+              "kind": "theorem",
+              "source_sha256": "2700da3613bc8a7502d66dcb234fc2bd0b472a59af1b7b5c8819d79becfa4ce0"
+            },
+            {
+              "name": "paper_definition_8_1_part_4_smooth_lift_iff",
+              "file": "TwoAxisHelicoid/PaperSmoothClosedSpinField.lean",
+              "line": 467,
+              "kind": "theorem",
+              "source_sha256": "2700da3613bc8a7502d66dcb234fc2bd0b472a59af1b7b5c8819d79becfa4ce0"
+            },
+            {
+              "name": "paper_definition_8_1_part_4_smooth_winding",
+              "file": "TwoAxisHelicoid/PaperSmoothClosedSpinField.lean",
+              "line": 516,
+              "kind": "theorem",
+              "source_sha256": "2700da3613bc8a7502d66dcb234fc2bd0b472a59af1b7b5c8819d79becfa4ce0"
             }
           ]
         },
@@ -12020,5 +12220,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "210851ecb2a8bc69f8ac8c4f050d34c477037d474bd66be1ee037a335939deec"
+  "publication_source_inventory_sha256": "ec9b503d7f7a1d5ea7f4845df74d43c94703978f8c9026a40f92e0dcb7f36c3c"
 }

@@ -30,7 +30,13 @@ MATHLIB_REV = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 CHECKS = ["StatementCheck", "Audit", "CheckPaperTheorems", "PaperAudit",
           "CheckFinalAlignment", "CheckFaithfulAlignment", "CheckSection8Alignment",
           "CheckSection8IntegerSpin", "CheckSection8GeneralSurface",
-          "CheckConstruction29AndBlowdown", "FinalPaperAcceptance"]
+          "CheckConstruction29AndBlowdown",
+          "CheckTrackACM4AndSmoothSpin", "CheckTrackA2SlabConicalQuadratic",
+          "CheckTrackA2CoverAndHalfTurn", "CheckTrackA2DoubleLeafBarriers",
+          "CheckTrackA2HarmonicAndIsolated", "CheckTrackA2IsolatedOriginNonflat",
+          "CheckTrackBTwistingConeAndB1", "CheckTrackBTwoGraphReduction",
+          "CheckTrackBVerticalProfileDichotomy",
+          "FinalPaperAcceptance"]
 MARKERS = {
     "StatementCheck": "STATEMENT_CHECK_PASSED",
     "Audit": "OWNED_AXIOM_AUDIT_PASSED",
@@ -42,6 +48,15 @@ MARKERS = {
     "CheckSection8IntegerSpin": "SECTION8_INT_SPIN_TYPES_CHECKED",
     "CheckSection8GeneralSurface": "SECTION8_GENERAL_SURFACE_TYPES_CHECKED",
     "CheckConstruction29AndBlowdown": "CONSTRUCTION29_BLOWDOWN_TYPES_CHECKED",
+    "CheckTrackACM4AndSmoothSpin": "TRACK_A_CM4_SPIN_TYPES_CHECKED",
+    "CheckTrackA2SlabConicalQuadratic": "TRACK_A2_SLAB_CONICAL_TYPES_CHECKED",
+    "CheckTrackA2CoverAndHalfTurn": "TRACK_A2_COVER_HALFTURN_TYPES_CHECKED",
+    "CheckTrackA2DoubleLeafBarriers": "TRACK_A2_DOUBLE_LEAF_TYPES_CHECKED",
+    "CheckTrackA2HarmonicAndIsolated": "TRACK_A2_HARMONIC_ISOLATED_TYPES_CHECKED",
+    "CheckTrackA2IsolatedOriginNonflat": "TRACK_A2_ISOLATED_NONFLAT_TYPES_CHECKED",
+    "CheckTrackBTwistingConeAndB1": "TRACK_B_TWISTING_B1_TYPES_CHECKED",
+    "CheckTrackBTwoGraphReduction": "TRACK_B_TWO_GRAPH_TYPES_CHECKED",
+    "CheckTrackBVerticalProfileDichotomy": "TRACK_B_VERTICAL_PROFILE_TYPES_CHECKED",
     "FinalPaperAcceptance": "FINAL_PAPER_ACCEPTANCE_PASSED",
 }
 HARD_FINAL_ACCEPTANCE_ERRORS = (
