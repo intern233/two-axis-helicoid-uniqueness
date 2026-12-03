@@ -817,6 +817,338 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "commit": "c54d7e7bd74ff96d082bc7e8d0e7e27cf8df73be",
+      "build_exit_code": 0,
+      "verifier_exit_code": 1,
+      "checks": [
+        {
+          "name": "LeanVersion",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:29:09.221937+00:00",
+          "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+        },
+        {
+          "name": "ContentAddressedBuild",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:29:46.850972+00:00"
+        },
+        {
+          "name": "StatementCheck",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:29:55.610225+00:00",
+          "log_sha256": "a84a639f1fc0dad8949b188cd811ac301a3e0b7561959e53d2766230a5393bee"
+        },
+        {
+          "name": "Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:30:55.523603+00:00",
+          "log_sha256": "3f461d007ea97461bfdb9480ef0df69e46942070f17e8407cc62ad0c3e83221a"
+        },
+        {
+          "name": "CheckPaperTheorems",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:31:07.835645+00:00",
+          "log_sha256": "36dcdf4b016b59259b9cd274730a2581f9c7c9295360df2f439d845d45052cff"
+        },
+        {
+          "name": "PaperAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:32:43.935122+00:00",
+          "log_sha256": "7310c63bb68d17a9afe7e9601bd8bdf708ae3d6209106e353f0070b28d83e417"
+        },
+        {
+          "name": "CheckFinalAlignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:33:02.834867+00:00",
+          "log_sha256": "ef77564284b56a88e61f985648c43ba7b43ed4a55d32dffe417a9d45bbd404a6"
+        },
+        {
+          "name": "CheckFaithfulAlignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:33:15.103368+00:00",
+          "log_sha256": "e06159c75620b0ff6daf2d1588ed3e609f9e9af5d45874c1dae0780c68ffd7e8"
+        },
+        {
+          "name": "CheckSection8Alignment",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:33:23.597750+00:00",
+          "log_sha256": "57d4f8635d542ca6da0cc2ce54cd20c28a40d14ddbc0a6345fd61292f3e67d70"
+        },
+        {
+          "name": "CheckSection8IntegerSpin",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:33:35.826738+00:00",
+          "log_sha256": "e8f19bf00f294b5037e7d456fded1e0eda5efce45ff2604d1936dbc8d1dcc4cd"
+        },
+        {
+          "name": "CheckSection8GeneralSurface",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:33:51.434818+00:00",
+          "log_sha256": "d76aa8efc2006c7561a421bc8506c616063fd6dfbd84c96cd6851d9a9b859ac6"
+        },
+        {
+          "name": "CheckConstruction29AndBlowdown",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:34:00.960322+00:00",
+          "log_sha256": "1a505ac300c8f1ad8de3b889eb71e0eace64027db37f167ca362c317838fd87e"
+        },
+        {
+          "name": "CheckTrackACM4AndSmoothSpin",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:34:10.547894+00:00",
+          "log_sha256": "1bc13168b44a9fc5dd47a17b8ba55c6b5824daf60be73fef6af8bbe922487529"
+        },
+        {
+          "name": "CheckTrackA2SlabExterior",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:34:21.358581+00:00",
+          "log_sha256": "2d43754c1f5931ff19bc0d260d50dbbbaae4ff1da83357c664c58cb46a4ec866"
+        },
+        {
+          "name": "CheckTrackA2ConicalQuadratic",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:34:32.846556+00:00",
+          "log_sha256": "bfa4aa62e68c4f8eaab070c3275a47c5ab19e2cc391beb881af44c31d7715b7b"
+        },
+        {
+          "name": "CheckTrackA2CoverAndHalfTurn",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:34:41.811317+00:00",
+          "log_sha256": "843827b7ff8f934fa375de3ed5e90fa8f1dc9739ee789566f2ae85e1647f0036"
+        },
+        {
+          "name": "CheckTrackA2DisjointDoubleLeaf",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:34:53.836174+00:00",
+          "log_sha256": "6e55d16e80794ec332dc171dea15673d4457c3d17dbc711875dc95f2016701de"
+        },
+        {
+          "name": "CheckTrackA2AffineHalfspaceBarrier",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:35:06.613236+00:00",
+          "log_sha256": "8ec6608bccf7040e18c6d84a45efbcfe05dd688b6a9a77e24436049c0926822d"
+        },
+        {
+          "name": "CheckTrackA2AffineFlatBarrier",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:35:18.026572+00:00",
+          "log_sha256": "70783c559dfb663d6b6cc157cb3fb42c13f478904b672a48535764c99df503d4"
+        },
+        {
+          "name": "CheckTrackA2HarmonicAndIsolated",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:35:29.337538+00:00",
+          "log_sha256": "2e1eb883c10b606c7e8d43b76a446191fa52b699d991f7c7b94e93fb70cca0e8"
+        },
+        {
+          "name": "CheckTrackA2IsolatedOriginNonflat",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:35:39.814950+00:00",
+          "log_sha256": "97dbeb60a10a5eeecfc2dfbe32e8d912da19616a0bef2caa2d4b37b1b2220e2c"
+        },
+        {
+          "name": "CheckTrackBTwistingConeAndB1",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:35:54.175245+00:00",
+          "log_sha256": "bbc73a653408fd7620471a71755db2ee2e53097e5ceef0f81e34e3ca4f0e22a9"
+        },
+        {
+          "name": "CheckTrackBTwoGraphReduction",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:36:04.453356+00:00",
+          "log_sha256": "498ed2518dfe44778e1ba48088da5fb6e271b1fa5b6adddda980c05dada2fa86"
+        },
+        {
+          "name": "CheckTrackBVerticalProfileDichotomy",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:36:18.369083+00:00",
+          "log_sha256": "2588e50399a8d7c041946d6b828d54b82b130d1e15befc16345b139ccd4b1d5d"
+        },
+        {
+          "name": "AlignmentAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:37:55.668195+00:00",
+          "log_sha256": "f6f3be9a33ef4372f8a23ae11dc031654b59063eb43dbe892f496d59695ee21d"
+        },
+        {
+          "name": "AlignmentSupplementAudit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:39:36.159341+00:00",
+          "log_sha256": "82a68d4001a8968e63a08c42c61b449eb47bb294c99d7c3ad4fa16086a89d6d0"
+        },
+        {
+          "name": "AlignmentSupplement2Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:41:16.107491+00:00",
+          "log_sha256": "d763a7f8463907d57138cba448da455d7e14c8cd6829e7de947e0d91418690b0"
+        },
+        {
+          "name": "AlignmentSupplement3Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:42:46.190650+00:00",
+          "log_sha256": "ef62c9aee6b25f1c837c5703bf6a3d5234a019296e1cb1c92e7263905b243d63"
+        },
+        {
+          "name": "AlignmentSupplement4Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:44:29.264706+00:00",
+          "log_sha256": "4c9db2bef4ecb660c253b3ab131f6018cda180df68a97e2199a8f7e1ed5e73f3"
+        },
+        {
+          "name": "AlignmentSupplement5Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:46:09.903555+00:00",
+          "log_sha256": "9317b87971cc028a9dfcc645f54e395d119d82e82410f3f83c87e6d7c1127848"
+        },
+        {
+          "name": "AlignmentSupplement6Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:47:51.986953+00:00",
+          "log_sha256": "3de4f2632a1b356fa8f346d0b20f4718f4c867d076708853b57b79fc030463bf"
+        },
+        {
+          "name": "AlignmentSupplement7Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:49:17.720713+00:00",
+          "log_sha256": "b91d17babbdb087b15faa53e244c862718d28480de443a4d3d0cc2c2aab71eb6"
+        },
+        {
+          "name": "AlignmentSupplement8Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:49:58.629011+00:00",
+          "log_sha256": "0157f4b10cea1a49e66bfc47f71caefc7ae357da7f2bb488cfa1bc02bbeb6315"
+        },
+        {
+          "name": "AlignmentSupplement9Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:51:29.306452+00:00",
+          "log_sha256": "69dd7276231576c897c995618e3a0cd058822a45d4ca954ca333883f877aaac2"
+        },
+        {
+          "name": "AlignmentSupplement10Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:53:08.611867+00:00",
+          "log_sha256": "ea735cc162311c1d9507962a797c4fc3730b236acec084b9a41a493d9a397a93"
+        },
+        {
+          "name": "AlignmentSupplement11Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:53:44.680590+00:00",
+          "log_sha256": "1fb193995ef70ec2ee226044fd3d04b501bd802d2d5ae83b15652a9e14ded5b5"
+        },
+        {
+          "name": "AlignmentSupplement12Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:55:36.431598+00:00",
+          "log_sha256": "277e147f6b41ed93c3bab310eb26cd1b05caab8391e38eefa9689f785b6fd671"
+        },
+        {
+          "name": "AlignmentSupplement13Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:57:16.641179+00:00",
+          "log_sha256": "9c44df67ab934bc7a0f4e6c56b03f3df5878bf8047e80541b501ece165738b7c"
+        },
+        {
+          "name": "AlignmentSupplement14Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T03:58:56.865607+00:00",
+          "log_sha256": "83cb95f8dac539f402688a2ac91ec729485d3d231a8bb1393d15d8953d1d0f5b"
+        },
+        {
+          "name": "AlignmentSupplement15Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T04:00:37.356660+00:00",
+          "log_sha256": "cdf4aef946dd8b00d8a6498f6c81c3ccb0bfe31286383a92c1d8e44ceb3d0a90"
+        },
+        {
+          "name": "AlignmentSupplement16Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T04:02:21.663014+00:00",
+          "log_sha256": "33442be2b0c2b8bcaa5dce22f844d75fbec53d5db6067cc07623f893dd96479b"
+        },
+        {
+          "name": "AlignmentSupplement17Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T04:04:09.723541+00:00",
+          "log_sha256": "a0f9729dccf942167257e1752b13a1fe9dc62820fecd26c946e229bae5d44930"
+        },
+        {
+          "name": "AlignmentSupplement18Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T04:05:46.240423+00:00",
+          "log_sha256": "55aefe0a4424ab799a76e3e1d304ed1b7ee16bd07055bd621b2de16acbfb612c"
+        },
+        {
+          "name": "AlignmentSupplement19Audit",
+          "exit_code": 0,
+          "status": "passed",
+          "finished_utc": "2026-12-03T04:07:20.691882+00:00",
+          "log_sha256": "6b05ce804672148e689348951dfd08aca777a068c35a9cdde1e4a8730d647c11"
+        },
+        {
+          "name": "FinalPaperAcceptance",
+          "exit_code": 1,
+          "status": "incomplete",
+          "finished_utc": "2026-12-03T04:07:34.554960+00:00",
+          "log_sha256": "f23e41f7c0f032d5939c7c4bb0195732c1e36d6855aad49ff4f97b7cd78b4e04"
+        }
+      ],
+      "scope": "Exact GitHub commit validation. All 44 positive build (12,515/12,515 modules, build_exit_code = 0, failed = 0, blocked = 0), hardened rigid-universe exact-type (140 exact statements across 18 alignment checkers, zero type-unchecked extra declarations), programmatic StatementCheck, CheckPaperTheorems, and 22 module-ownership axiom-audit gates (Audit, PaperAudit, AlignmentAudit..AlignmentSupplement19Audit) passed with only [propext, Classical.choice, Quot.sound] and final_source_integrity = passed; FinalPaperAcceptance passed all 4 negative controls, all 11 closed main theorems, and both model-formula checks, returning incomplete (exit 1) solely for missing closed Paper.theorem_1_2 : Paper.Theorem12.",
+      "server_only": true,
+      "source_modules": 12515,
+      "source_inventory_sha256": "000b0775d54b4007852100bfcaca576d562327553f304bd6f1cb42e9199418cc",
+      "audit_inventory_sha256": "27c14a271b795656f57ca1f006c52da12e04cab7ecec94f77e88055ac8c166bf",
+      "lakefile_toml_sha256": "6f0b0796783ba8895f1143dad6eca0be186f607a07b371730dfb395685969ab8",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }
