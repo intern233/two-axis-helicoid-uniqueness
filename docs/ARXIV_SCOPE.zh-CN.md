@@ -2,7 +2,7 @@
 
 [English](ARXIV_SCOPE.md) | **简体中文**
 
-本分支（`arxiv-submission_2026.12.03`）是随论文 *Proof of the Weber–Hoffman–Wolf conjecture*（[PDF](../paper/two-axis-helicoid-uniqueness.pdf)、[LaTeX](../paper/two-axis-helicoid-uniqueness.tex)）arXiv 投稿引用的可复现 Lean `4.35.0` 冻结快照。相较未改动的原始基线稿件（下方同时记录原始与 arXiv 版 SHA-256），第 1–12 节全部数学正文与全部 92 个编号数学陈述逐字未动，仅更新了 `Formal verification` 小节、附录 A 快照衔接说明、附录 A 中 6 个条目（`2.8`、`6.6`/`6.8`、`7.1`、`9.2`、`9.4`、`9.7`）的 `Relation` 栏（区分 `e5d5b1de` 部分对应与 `f78801ce` 全条款补齐，同时保留全部 `204` 个 `e5d5b1de` 声明名）、`[TAH26]` 文献条目及两处 `pdflatex` 兼容性细节（`xcolor`/`tikz` 加载顺序与 ASCII 引用键 `Per26`）。
+本分支（`arxiv-submission_2026.12.03`）是随论文 *Proof of the Weber–Hoffman–Wolf conjecture*（[PDF](../paper/two-axis-helicoid-uniqueness.pdf)、[LaTeX](../paper/two-axis-helicoid-uniqueness.tex)）arXiv 投稿引用的可复现 Lean `4.35.0` 冻结快照。相较未改动的原始基线稿件（下方分别记录代码验证基线稿与配套 arXiv 版 SHA-256），第 1–12 节全部数学正文与全部 92 个编号数学陈述逐字未动，仅更新了 `Formal verification` 小节、附录 A 快照衔接说明、附录 A 中 26 处 `Relation` 栏（区分 `e5d5b1de` 部分对应与 `f78801ce` 全条款补齐，同时保留全部 `204` 个 `e5d5b1de` 声明名）、`[TAH26]` 文献条目及两处 `pdflatex` 兼容性细节（`xcolor`/`tikz` 加载顺序与 ASCII 引用键 `Per26`）。
 
 ## 一键复现与完整跑通
 
@@ -29,7 +29,7 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 
 ## 逐项记录：哪些已完成 Lean 形式化、哪些暂未形式化
 
-对照未修改终稿 `paper/two-axis-helicoid-uniqueness.tex` 的全部 **92 个编号环境（228 个子项及公共上下文）**（逐行映射见 [`paper-alignment.json`](paper-alignment.json)，其中 `0` 个未独立审计项、`0` 个未解析符号）：
+对照 `paper/two-axis-helicoid-uniqueness.tex` 的全部 **92 个编号环境（228 个子项及公共上下文）**（逐行映射见 [`paper-alignment.json`](paper-alignment.json)，其 `reference_sha256`、行号与历史附录标签索引的是未改动基线稿，92 个编号数学陈述与本分支 arXiv 投稿版 `.tex` 逐字相同；其中 `0` 个未独立审计项、`0` 个未解析符号）：
 
 - **无 `open` 或 `partial` 子项的编号环境共 `87 / 92` 个（含 `206` 个子项及上下文）；全篇 92 个环境逐项合计 `216 / 228` 个子项及上下文无未闭合缺口（其中 `10` 个非开放项位于其余 `5` 个部分完成环境内）：**
   - 其中 `matched = 160`、`definition-matched = 23`、`shared-context = 32`、`interpretation = 1`（猜想 1.1）。
@@ -64,8 +64,8 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 
 ## 论文指纹
 
-- 本分支 arXiv 更新版 `paper/two-axis-helicoid-uniqueness.tex`：`69f68d9afb38cc93330a11e5b525664fc3dff34a5721868e3167da5da9fc8e45`
-- 本分支 arXiv 更新版 `paper/two-axis-helicoid-uniqueness.pdf`（100 页，`pdflatex` 三遍编译，0 错误、0 未定义引用）：`234a99ad28f62c3c7936811a3ad3acdc50966b3229d75cdf6118af53619d6a0f`
-- 原始未改动基线稿件（`main` 分支保留）：`.tex` `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`，`.pdf` `3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c`
+- 配套发布的 arXiv 更新版 `paper/two-axis-helicoid-uniqueness.tex`（仅改动稿件与文档；全部 `.lean` 源码、工具链、依赖与验证脚本与经全量验证的代码提交 `f78801ce` 逐字节一致）：`aad6521c4a3540c1641e23ae542142657a2233e01780615f2178f37c6700c5e0`
+- 配套发布的 arXiv 更新版 `paper/two-axis-helicoid-uniqueness.pdf`（103 页，`pdflatex` 三遍编译，0 错误、0 警告、0 未定义引用）：`302403cf47235aad0f65e58b5a2e210bdecd3bcaf6dd44293e6bfe3a81945389`
+- 代码验证提交 `f78801ce` 当时对应的原始基线稿件（亦完整保留于 `main` 分支）：`.tex` `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`，`.pdf` `3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c`
 
 本分支精确提交 `f78801ce00b93cae6f07c1b9ba3ad9e93ea16692` 的远端服务器全量验证已完整跑通（`build_exit_code = 0`，`12,660/12,660` 模块，0 失败、0 阻塞；`verify_arxiv_scope.py` 返回 `verifier_exit_code = 0`，全部 `51/51` 项 arXiv 范围门禁以 `[propext, Classical.choice, Quot.sound]` 且 `final_source_integrity = passed` 通过，`FinalPaperAcceptance` 未作修改并如实记录为 `incomplete_expected_out_of_arxiv_scope`，仅因无条件 `Paper.theorem_1_2 : Paper.Theorem12` 尚未闭合）。脱敏验证回执记录于 [`arxiv-validation-2026-12-03.json`](arxiv-validation-2026-12-03.json)，历史提交回执完整保留于 [`validation-2026-12-01.json`](validation-2026-12-01.json)。

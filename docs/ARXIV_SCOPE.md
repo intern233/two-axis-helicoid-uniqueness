@@ -2,7 +2,7 @@
 
 **English** | [简体中文](ARXIV_SCOPE.zh-CN.md)
 
-This branch (`arxiv-submission_2026.12.03`) is the reproducible Lean 4.35.0 citation snapshot accompanying the arXiv submission of *Proof of the Weber–Hoffman–Wolf conjecture* ([PDF](../paper/two-axis-helicoid-uniqueness.pdf), [LaTeX](../paper/two-axis-helicoid-uniqueness.tex)). Compared to the unamended baseline manuscript (`SHA-256` recorded below), the mathematical content and all 92 numbered statements of Sections 1–12 are verbatim untouched; only the `Formal verification` subsection, the Appendix A snapshot note, six Appendix A `Relation` cells (`2.8`, `6.6`/`6.8`, `7.1`, `9.2`, `9.4`, `9.7` — distinguishing `e5d5b1de` partial correspondences from `f78801ce` full closures while keeping all `204` `e5d5b1de` declaration names intact), the `[TAH26]` bibliography entry, and two minor `pdflatex` compatibility lines (`xcolor`/`tikz` load order and ASCII citation key `Per26`) were updated for arXiv submission.
+This branch (`arxiv-submission_2026.12.03`) is the reproducible Lean 4.35.0 citation snapshot accompanying the arXiv submission of *Proof of the Weber–Hoffman–Wolf conjecture* ([PDF](../paper/two-axis-helicoid-uniqueness.pdf), [LaTeX](../paper/two-axis-helicoid-uniqueness.tex)). Compared to the unamended baseline manuscript (`SHA-256` recorded below), the mathematical content and all 92 numbered statements of Sections 1–12 are verbatim untouched; only the `Formal verification` subsection, the Appendix A snapshot note, 26 Appendix A `Relation` cells (distinguishing `e5d5b1de` partial correspondences from `f78801ce` full closures while keeping all `204` `e5d5b1de` declaration names intact), the `[TAH26]` bibliography entry, and two minor `pdflatex` compatibility lines (`xcolor`/`tikz` load order and ASCII citation key `Per26`) were updated for arXiv submission.
 
 ## Quick Verification
 
@@ -29,7 +29,7 @@ For the stricter unconditional-Theorem-1.2 acceptance run (which returns exit co
 
 ## Complete Accounting: What IS Formalized vs. What Is NOT Yet Formalized
 
-Across all **92 numbered environments (228 clauses/contexts)** in `paper/two-axis-helicoid-uniqueness.tex` (catalogued line-by-line in [`paper-alignment.json`](paper-alignment.json), with `0` unaudited items and `0` unresolved symbol references):
+Across all **92 numbered environments (228 clauses/contexts)** in `paper/two-axis-helicoid-uniqueness.tex` (catalogued line-by-line in [`paper-alignment.json`](paper-alignment.json), whose `reference_sha256`, line numbers, and historical appendix labels index the unamended baseline manuscript whose 92 numbered statements are verbatim identical to the arXiv submission `.tex`, with `0` unaudited items and `0` unresolved symbol references):
 
 - **Environments with no `open` or `partial` clauses (`87 / 92` numbered environments, containing `206` clauses/contexts); across all `92` environments, `216 / 228` clauses/contexts have no open or partial gap (including `10` non-open items inside the `5` partially completed environments):**
   - `160` clauses `matched`, `23` `definition-matched`, `32` `shared-context`, `1` `interpretation` (Conjecture 1.1).
@@ -64,8 +64,8 @@ Across all **92 numbered environments (228 clauses/contexts)** in `paper/two-axi
 
 ## Manuscript Fingerprints
 
-- arXiv-updated `paper/two-axis-helicoid-uniqueness.tex`: `69f68d9afb38cc93330a11e5b525664fc3dff34a5721868e3167da5da9fc8e45`
-- arXiv-updated `paper/two-axis-helicoid-uniqueness.pdf` (100 pages, `pdflatex` 3 passes, 0 errors / 0 undefined refs): `234a99ad28f62c3c7936811a3ad3acdc50966b3229d75cdf6118af53619d6a0f`
-- Original unamended baseline manuscript (`main` / pre-arXiv): `.tex` `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`, `.pdf` `3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c`
+- Paired arXiv-updated `paper/two-axis-helicoid-uniqueness.tex` (subsequent manuscript-only revision; all `.lean` sources, toolchain, dependencies, and verification scripts remain byte-identical to verified code commit `f78801ce`): `aad6521c4a3540c1641e23ae542142657a2233e01780615f2178f37c6700c5e0`
+- Paired arXiv-updated `paper/two-axis-helicoid-uniqueness.pdf` (103 pages, `pdflatex` 3 passes, 0 errors / 0 warnings / 0 undefined refs): `302403cf47235aad0f65e58b5a2e210bdecd3bcaf6dd44293e6bfe3a81945389`
+- Baseline manuscript present at verified Lean code commit `f78801ce` (and preserved untouched on `main`): `.tex` `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`, `.pdf` `3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c`
 
 Exact-commit server verification for this branch passed cleanly at commit `f78801ce00b93cae6f07c1b9ba3ad9e93ea16692` (`build_exit_code = 0`, `12,660/12,660` modules, `0` failed, `0` blocked; `verify_arxiv_scope.py` `verifier_exit_code = 0`, all `51/51` arXiv-scope gates passed with `[propext, Classical.choice, Quot.sound]` and `final_source_integrity = passed`, with `FinalPaperAcceptance` honestly recorded as `incomplete_expected_out_of_arxiv_scope` solely for missing unconditional `Paper.theorem_1_2 : Paper.Theorem12`). The sanitized receipt is recorded in [`arxiv-validation-2026-12-03.json`](arxiv-validation-2026-12-03.json) alongside historical receipts in [`validation-2026-12-01.json`](validation-2026-12-01.json).

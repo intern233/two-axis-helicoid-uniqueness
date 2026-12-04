@@ -16,10 +16,10 @@ Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathema
 
 | 文件 | 内容 |
 | --- | --- |
-| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | arXiv 投稿版论文，99 页（仅更新 `Formal verification`、附录 A 快照说明与 `[TAH26]` 文献条目，数学正文未改） |
+| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | arXiv 投稿版论文，103 页（第 1–12 节全部 92 个编号数学陈述逐字未改；仅更新 `Formal verification`、附录 A 快照说明与 26 处 `Relation` 栏，及 `[TAH26]` 文献条目） |
 | [LaTeX 源码](paper/two-axis-helicoid-uniqueness.tex) | arXiv 投稿版排版源码 |
 
-附录 A 表格保留对提交 `e5d5b1de` 历史快照的描述；本分支正文第 1 节 `Formal verification`、附录 A 说明及 `[TAH26]` 同时标注了兼容且经全量复验的 arXiv Lean 代码快照 `f78801ce`（分支 `arxiv-submission_2026.12.03`）。未改动的原始基线稿件仍完整保留于 `main` 分支。
+附录 A 表格中栏保留全部 204 个提交 `e5d5b1de` 历史声明名，并在 26 处右栏 `Relation` 明确区分 `e5d5b1de` 部分对应与 `f78801ce` 全条款补齐；本分支正文第 1 节 `Formal verification`、附录 A 说明及 `[TAH26]` 同时标注了兼容且经全量复验的 arXiv Lean 代码快照 `f78801ce`（分支 `arxiv-submission_2026.12.03`）。未改动的原始基线稿件仍完整保留于 `main` 分支。
 
 ## 主要命题与范围
 

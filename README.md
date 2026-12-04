@@ -16,10 +16,10 @@ The final paper's Theorem 1.2 considers a broader class: properly embedded minim
 
 | File | Contents |
 | --- | --- |
-| [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | arXiv submission paper, 99 pages (updated `Formal verification`, Appendix A snapshot note, and `[TAH26]` citation; mathematics unchanged) |
+| [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | arXiv submission paper, 103 pages (Sections 1–12 mathematical statements verbatim unchanged; updated `Formal verification`, Appendix A snapshot note & 26 `Relation` cells, and `[TAH26]` citation) |
 | [LaTeX source](paper/two-axis-helicoid-uniqueness.tex) | Source of the arXiv submission paper |
 
-The historical tables in Appendix A describe the earlier formal snapshot at commit `e5d5b1de`, and Section 1 (`Formal verification`), Appendix A, and `[TAH26]` on this branch also cite the compatible verified arXiv Lean snapshot at commit `f78801ce` (`arxiv-submission_2026.12.03`). The unamended baseline manuscript remains untouched on `main`.
+The historical tables in Appendix A keep all 204 `e5d5b1de` declaration names intact while refining 26 `Relation` cells to distinguish `e5d5b1de` partial correspondences from `f78801ce` completions; Section 1 (`Formal verification`), Appendix A, and `[TAH26]` on this branch also cite the compatible verified arXiv Lean code snapshot at commit `f78801ce` (`arxiv-submission_2026.12.03`). The unamended baseline manuscript remains untouched on `main`.
 
 ## Main statements and scope
 

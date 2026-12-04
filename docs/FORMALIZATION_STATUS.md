@@ -6,7 +6,7 @@ The original asymptotic Annals conjecture has closed Lean proofs. **The whole fi
 
 ## Read the statements, not just the build result
 
-The [clause registry](paper-alignment.json) retains all 92 numbered environments of the unchanged [final manuscript](../paper/two-axis-helicoid-uniqueness.tex), with 228 clause/context entries. Each entry gives the paper text, semantic status, exact declaration and source line, public source hash, and the remaining obligation. These counts are an index, not a completion percentage.
+The [clause registry](paper-alignment.json) retains all 92 numbered environments of the unamended baseline manuscript (preserved on `main`; all 92 numbered mathematical statements in Sections 1–12 are verbatim identical to the arXiv submission [LaTeX source](../paper/two-axis-helicoid-uniqueness.tex)), with 228 clause/context entries. Its `reference_sha256`, `tex_line`, and `historical_appendix_candidates` fields index that baseline manuscript; each entry gives the paper text, semantic status, exact declaration and source line, public source hash, and the remaining obligation. These counts are an index, not a completion percentage.
 
 `matched` means the listed statement and its scope have been reviewed against the manuscript. `definition-matched` records an object or predicate, not a proof. `partial` identifies a narrower proved result and a remaining gap. `open` means a complete faithful proof is missing. `not-independently-audited` keeps a candidate correspondence unconfirmed. Shared context and interpretations are recorded separately.
 
@@ -34,4 +34,4 @@ Follow the pinned setup in the [README](../README.md), then run `python3 tools/v
 
 The separate alignment roots and their ownership audits cover the exact union recorded in the inventories. They avoid a per-process Linux memory-map limit; no dependency is omitted. Full server validation of the final public commit is recorded separately from earlier work-tree and isolated checks.
 
-The manuscript PDF and LaTeX source are unchanged. Their SHA-256 digests are recorded in the registry. The manuscript's introduction and Appendix A describe an earlier formal snapshot; the current code status is the one documented here.
+On branch `arxiv-submission_2026.12.03`, all 92 numbered mathematical statements in Sections 1–12 remain verbatim identical to the unamended baseline manuscript on `main` (whose `reference_sha256` is recorded in `docs/paper-alignment.json`), while the `Formal verification` subsection, the Appendix A snapshot note and 26 `Relation` cells, the `[TAH26]` bibliography entry, and two `pdflatex` compatibility lines were updated for arXiv submission. Exact SHA-256 digests of both the baseline manuscript at verified code commit `f78801ce` and the paired 103-page arXiv submission PDF/LaTeX are recorded in [`ARXIV_SCOPE.md`](ARXIV_SCOPE.md) and [`arxiv-validation-2026-12-03.json`](arxiv-validation-2026-12-03.json).

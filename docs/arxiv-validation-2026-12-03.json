@@ -22,8 +22,15 @@
   "lakefile_toml_sha256": "4c2f09d4d8d816b060d10ac5f9c7ae8b7fc630f5425bfbb4d23afeeb6a7dc988",
   "arxiv_checker_sha256": "4967e35eb173c9cac464c5b4df176da2e55003ecc175afe7708d8164bf7028a6",
   "arxiv_verifier_sha256": "329d2cc8f2b41b6fbc6ecfceb27a51e04791ea8d522715e6cdaed5b76feff5a9",
-  "manuscript_tex_sha256": "69f68d9afb38cc93330a11e5b525664fc3dff34a5721868e3167da5da9fc8e45",
-  "manuscript_pdf_sha256": "234a99ad28f62c3c7936811a3ad3acdc50966b3229d75cdf6118af53619d6a0f",
+  "baseline_manuscript_tex_sha256": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
+  "baseline_manuscript_pdf_sha256": "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c",
+  "paired_arxiv_manuscript": {
+    "note": "Subsequent manuscript-only and documentation revisions published on branch `arxiv-submission_2026.12.03` paired with verified Lean code commit `f78801ce00b93cae6f07c1b9ba3ad9e93ea16692`. All `.lean` sources, Lean toolchain (`v4.35.0`), dependencies (`lakefile.toml`, `lake-manifest.json`), and verification scripts remain byte-identical to `f78801ce`; all 92 numbered mathematical statements in Sections 1-12 remain verbatim identical to the baseline manuscript.",
+    "verified_lean_code_commit": "f78801ce00b93cae6f07c1b9ba3ad9e93ea16692",
+    "tex_sha256": "aad6521c4a3540c1641e23ae542142657a2233e01780615f2178f37c6700c5e0",
+    "pdf_sha256": "302403cf47235aad0f65e58b5a2e210bdecd3bcaf6dd44293e6bfe3a81945389",
+    "pdf_pages": 103
+  },
   "allowed_axioms": [
     "propext",
     "Classical.choice",
