@@ -11,12 +11,13 @@ import TwoAxisHelicoid.WeierstrassSpinors
 This module closes the two remaining faithfulness gaps in Section 8 of `reference/main_sysv2.tex`
 (Definition-Proposition 8.5 (`defprop:spinor`)):
 
-* **Definition-Proposition 8.5(2)** (`paper_defprop_8_5_part_2`): under all conditions of Set-up 6.5
+* **Definition-Proposition 8.5(2)** (`paper_defprop_8_5_part_2`): under all conditions of Set-up 6.9
   (`setup:normal`) for arbitrary `t > 0`, `a ∈ (0, 1)`, `c ≠ 0`, `m : ℤ`, proves the literal
-  geometric Weierstrass-spinor cotangent-form equality
-  `g dh = c σ_t(a)⁻² ψ_m(z)² dz = c σ_t(a)⁻² μ_m([z, ψ_m(z)])` on `𝕋_t \ {0}`.
+  geometric Weierstrass-spinor cotangent-form equality away from the Gauss divisor
+  `g dh = c σ_t(a)⁻² ψ_m(z)² dz = c σ_t(a)⁻² μ_m([z, ψ_m(z)])` on the regular locus. The global differential extends across the divisor by
+  `harmonic_integer_data_has_spinor_differential`.
 * **Definition-Proposition 8.5(3) (Sentence 4)** (`paper_defprop_8_5_part_3_induced_iso`): for
-  **arbitrary** `(M, N, S, t, a, c, m, X, Xg)` in Set-up 6.5 (no `m = 1` specialization!),
+  **arbitrary** `(M, N, S, t, a, c, m, X, Xg)` in Set-up 6.9 (no `m = 1` specialization!),
   proves that `ι_M ∘ X : 𝕋_t \ {0} → ℝ³` is a conformal immersion whose canonical induced spin
   structure `𝓢_{ι_M ∘ X}` (`InducedSpinFiber`) is smoothly spin-isomorphic
   (`SurfaceSpinIsomorphic`) to `𝓢_m|_{𝕋_t \ {0}}` (`OpenSubsetSpinFiber` of
@@ -80,10 +81,10 @@ private theorem sec8_isConformalSurfaceImmersion_of_isComplexStructureOf {M : Se
   · exact hsq
   · linarith
 
-/-- **Definition-Proposition 8.5(2) (`defprop:spinor(2)`)**: under all conditions of Set-up 6.5
+/-- **Definition-Proposition 8.5(2) (`defprop:spinor(2)`)**: under all conditions of Set-up 6.9
 for arbitrary `t > 0`, `a ∈ (0, 1)`, `c : ℝ`, `m : ℤ`, proves both the geometric Weierstrass
 equality `g(z) dh_z(v) = c σ_t(a)⁻² ψ_m(z)² v` and its cotangent-bundle identification with
-`c σ_t(a)⁻² μ_m([z, ψ_m(z)])` on `𝕋_t \ {0}`. -/
+`c σ_t(a)⁻² μ_m([z, ψ_m(z)])` for `z ∉ gaussLogPoleSet (rhombicPeriodPair t ht) a`. -/
 theorem paper_defprop_8_5_part_2
     {N : E3 → E3}
     {t a c : ℝ} (ht : 0 < t) (ha : a ∈ Ioo (0 : ℝ) 1) (m : ℤ)
@@ -140,7 +141,7 @@ theorem paper_defprop_8_5_part_2
   ring
 
 /-- **Definition-Proposition 8.5(3) (Sentence 4, General Arbitrary `m : ℤ`)**:
-under all conditions of Set-up 6.5 (`setup:normal`) for **any** `t > 0`, `a ∈ (0, 1)`, `c ≠ 0`,
+under all conditions of Set-up 6.9 (`setup:normal`) for **any** `t > 0`, `a ∈ (0, 1)`, `c ≠ 0`,
 and **any** integer branch `m : ℤ`, the conformal immersion `ι_M ∘ X : 𝕋_t \ {0} → ℝ³` has
 canonical induced spin structure `𝓢_{ι_M ∘ X}` smoothly isomorphic (`SurfaceSpinIsomorphic`) to
 the restriction `𝓢_m|_{𝕋_t \ {0}}` of the holomorphic multiplier spin structure `𝓢_m`. -/

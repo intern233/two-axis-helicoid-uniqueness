@@ -21,7 +21,7 @@ open scoped Topology ContDiff Manifold RealInnerProductSpace
 
 /-- A connected, properly embedded minimal surface of `ℝ³` homeomorphic to a
 torus with one point removed (the standing hypothesis of Theorem 1.2 and
-Definition 3.3(1)(2) of the paper): a smooth surface, a proper (closed)
+Definition 3.4(1)–(2) of the paper): a smooth surface, a proper (closed)
 smooth embedding with injective differential, and vanishing mean curvature
 computed from the actual first and second derivatives. -/
 structure PaperSurface where
