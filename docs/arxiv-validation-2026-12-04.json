@@ -122,7 +122,7 @@
     "pdf_pages_source": "publication registry",
     "verified_lean_code_commit": "b68d5f638b81aad49ec9e004559e6704af8a4810"
   },
-  "alignment_registry_sha256": "ce29832f8f074e4e5d6f60215e116f3f49feb87ece4926bab65e0c11879991b9",
+  "alignment_registry_sha256": "369047a96766d40e31385c920137392bb1b99e23ea281e3ad5268828c3b2db6f",
   "baseline_manuscript_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
     "paper/two-axis-helicoid-uniqueness.pdf": "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c"

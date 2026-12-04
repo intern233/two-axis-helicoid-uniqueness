@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T10:55:55.657862+00:00",
+  "generated_utc": "2026-12-04T11:04:09.973332+00:00",
   "scope": "All 92 numbered environments in the baseline and paired submission manuscripts. The recorded statuses include top-level clauses, definitions, shared context, and the interpretation of Conjecture 1.1.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -1285,7 +1285,7 @@
           "part": "statement",
           "tex": "\\begin{defn}\\label{defn:weierstrass}\nLet $M\\subset\\mathbb R^3$ be a connected minimal surface with a unit normal field $N$, or, more generally, let $X:Y\\rightarrow\\mathbb R^3$ be a conformal minimal immersion of a connected Riemann surface $Y$ with a unit normal field $N:Y\\rightarrow\\mathbb S^2$. In the second case $M$, $T_xM$, and $x_3$ below stand for $Y$, $dX(T_xY)$, and $x_3\\circ X$. Write $N=(n_1,n_2,n_3)$. The \\emph{complex structure} of $(M,N)$ is the structure of a Riemann surface on $M$ given by the conformal class of the induced metric and the orientation in which a basis $(v_1,v_2)$ of a tangent plane $T_xM$ is positive if and only if $v_1\\times v_2\\in\\mathbb R_{>0}N(x)$. Assume that the coordinate $x_3$ is not constant on $M$. The \\emph{Weierstrass data} of $(M,N)$ are the \\emph{Gauss map} $g$ and the \\emph{height differential} $dh$,\n$$g=\\frac{n_1+in_2}{1-n_3}\\quad(g^{-1}(\\infty)=N^{-1}(e_3))\\qquad\\text{and}\\qquad dh=dx_3+i{*dx_3}=2\\partial x_3,$$\nwhere $*$ is the Hodge star of the induced metric and orientation. We write\n$$\\Omega=\\frac{dg}g\\qquad\\text{and}\\qquad\\Phi=\\Big(\\tfrac12\\big(g^{-1}-g\\big),\\ \\tfrac i2\\big(g^{-1}+g\\big),\\ 1\\Big)dh.$$\nThe definitions of $g$ and $dh$ follow the convention of \\cite[(1.1)]{BB11a}, in which $\\operatorname{Re}dh=dx_3$ and $g$ is the stereographic projection of $N$.\n\\end{defn}",
           "semantic_status": "definition-matched",
-          "alignment_note": "The induced complex structure is expressed by actual conformal chart derivatives and oriented cross products, in both inclusion and immersion formulations. The sphere-valued Gauss map includes infinity; the Hodge action is proved on every positive orthonormal tangent basis, and the actual height covector equals twice the (1,0) projection. Logarithmic derivatives and the coordinate triple have their literal local formulas. This is definition correspondence, not a new existence theorem for arbitrary induced atlases.",
+          "alignment_note": "The induced complex structure is expressed by actual conformal chart derivatives and oriented cross products, in both inclusion and immersion formulations. The Riemann-sphere-valued Gauss map sphereGauss : E3 -> OnePoint C takes infinity precisely at the north pole e_3 (whereas the finite stereographic coordinate stereoGauss : E3 -> C in PaperStandardStatements.lean is used off the north pole and returns 0 at e_3 by Lean division by zero, despite its informal docstring remark); the Hodge action is proved on every positive orthonormal tangent basis, and the actual height covector equals twice the (1,0) projection. Logarithmic derivatives and the coordinate triple have their literal local formulas. This is definition correspondence, not a new existence theorem for arbitrary induced atlases.",
           "declared_names": [
             "IsComplexStructureOf",
             "IsImmersionComplexStructure",
@@ -1443,7 +1443,7 @@
           "part": "item (1)",
           "tex": "The unit normal is\n$$N=\\frac{(2\\operatorname{Re}g,\\ 2\\Ima g,\\ |g|^2-1)}{|g|^2+1}.$$\nIn particular $|g|=1$ exactly at the points where $n_3=0$.",
           "semantic_status": "matched",
-          "alignment_note": "Generic unit-normal inverse stereographic formula and exact equator iff, with no marking premise. The true sphere-valued object supplies the north-pole/infinity interpretation.",
+          "alignment_note": "Generic unit-normal inverse stereographic formula and exact equator iff for the finite stereographic coordinate stereoGauss : E3 -> C (used off the north pole e_3, where it returns 0 by Lean division by zero), with no marking premise. The Riemann-sphere-valued map sphereGauss : E3 -> OnePoint C supplies the exact north-pole/infinity value.",
           "declared_names": [
             "inverseStereoGauss_stereoGauss",
             "stereoGauss_unit_iff_equator"
@@ -3143,7 +3143,7 @@
           "part": "item (1)",
           "tex": "$|p'|=|p|$, and there exist $\\epsilon_1,\\epsilon_2,\\epsilon_3\\in\\{1,-1\\}$ and $\\vartheta_1\\in\\mathbb R$ such that the map $\\iota_V:\\mathbb R^2\\rightarrow\\mathbb R^2$ defined by\n$$\\iota_V(r,\\theta)=(\\epsilon_1r,\\epsilon_2\\theta+\\vartheta_1)$$\nsatisfies\n$$V\\circ H_p=H_{p'}\\circ\\iota_V\\qquad\\text{and}\\qquad DV\\circ N_p=\\epsilon_3N_{p'}\\circ\\iota_V\\qquad\\text{on }\\mathbb R^2.$$\nMoreover $\\iota_V$ is an isometry from $(\\mathbb R^2,dr^2+(r^2+p^2)d\\theta^2)$ onto $(\\mathbb R^2,dr^2+(r^2+p'^2)d\\theta^2)$.",
           "semantic_status": "matched",
-          "alignment_note": "Completely formalized in PaperClaim33.paper_claim_3_3_part_1: for any Euclidean isometry V with V(H_p) = H_{p'}, proves |p'| = |p|, existence of signs epsilon_1, epsilon_2, epsilon_3 in {1, -1} and shift theta_1, the exact affine diffeomorphism iota_V intertwining helicoidMap p and V o helicoidMap p', preservation of the induced helicoid metric, and the exact normal sign formula DV(N_p(r, theta)) = epsilon_3 N_{p'}(iota_V(r, theta)).",
+          "alignment_note": "Completely formalized in PaperClaim33.paper_claim_3_3_part_1: for any Euclidean isometry V with V(H_p) = H_{p'}, proves |p'| = |p|, existence of signs epsilon_1, epsilon_2, epsilon_3 in {1, -1} and shift theta_1, the exact affine diffeomorphism iota_V satisfying V o helicoidMap p = helicoidMap p' o iota_V, preservation of the induced helicoid metric, and the exact normal sign formula DV(N_p(r, theta)) = epsilon_3 N_{p'}(iota_V(r, theta)).",
           "declared_names": [
             "helicoidInducedMetric",
             "paper_claim_3_3_part_1",
