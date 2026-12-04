@@ -1,3 +1,6 @@
+import TwoAxisHelicoid.PaperFilledGraphCompactness
 import TwoAxisHelicoid.PaperFilledLeafCountability
+import TwoAxisHelicoid.PaperRawDiskPatchContact
 import TwoAxisHelicoid.PaperRawRegularSliceFilling
 import TwoAxisHelicoid.PaperRawSingularStableDisk
+import TwoAxisHelicoid.PaperTiltedGraphSequence

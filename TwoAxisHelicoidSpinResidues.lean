@@ -1,2 +1,5 @@
 import TwoAxisHelicoid.PaperRealHyperellipticAllSpinParity
-import TwoAxisHelicoid.PaperSpinGeneralParametricBeltrami
+import TwoAxisHelicoid.PaperSpinMarkedAnalyticAtlas
+import TwoAxisHelicoid.PaperSpinMarkedGeometricArf
+import TwoAxisHelicoid.PaperSpinMovingPhysicalOverlap
+import TwoAxisHelicoid.PaperSpinPhysicalChartRealRegularity
