@@ -4,11 +4,11 @@
 
 本分支（`annals-conjecture-complete_2026.12.03`）是 Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathematics* **169** (2009), 347–448，[DOI](https://doi.org/10.4007/annals.2009.169.347)、[期刊 PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v169-n2-p01.pdf)）中提出的 **Conjecture 1（原始猜想）**的**100% 自包含、完全闭合、零 `sorry`、零预设外部定理前提的 Lean 4.35.0 形式化**。
 
-> **重要范围说明：** 本分支**不按照**配套论文终稿 `main_sysv2.tex` 的表述结构（后者以无渐近前提的定理 1.2、`[BB11a]`、`[MP19]` 及全亏格 `[KS96]` 自旋为主线，对应仓库的 `main` 与 `arxiv-submission_2026.12.03` 分支）。本分支专门针对 **Annals 2009 原始猜想 1 本身**——同时覆盖最弱位置渐近 $\operatorname{dist}(x, H) \to 0$ 下的**两种 “(the axis)” 理解方式**以及更强的 **$C^1$ 图端读法**——提供**无任何未证明前提、无 `sorry`、无 `unsafe`、全部归约到 Lean 三大标准公理 `[propext, Classical.choice, Quot.sound]`** 的完整形式化证明。
+> **重要范围说明：** 本分支**不按照**配套论文终稿 `main_sysv2.tex` 的表述结构（后者以无渐近前提的定理 1.2、`[BB11a]`、`[MP19]` 及全亏格 `[KS96]` 自旋为主线，对应仓库的 `main` 与 `arxiv-submission_2026.12.03` 分支）。本分支专门针对 **Annals 2009 原始猜想 1 本身**——同时覆盖最弱位置渐近 $\mathrm{dist}(x, H) \to 0$ 下的**两种 “(the axis)” 理解方式**以及更强的 **$C^1$ 图端读法**——提供**无任何未证明前提、无 `sorry`、无 `unsafe`、全部归约到 Lean 三大标准公理 `[propext, Classical.choice, Quot.sound]`** 的完整形式化证明。
 
 ## 为何无需任何外部假设（自包含 Colding–Minicozzi 路线）
 
-在最弱位置渐近读法（仅假设存在螺旋面 $H$ 使 $\operatorname{dist}(x, H) \to 0$，不预先假设 $C^1$ 图端或外部曲率有界）下，要导出单叶 $C^1$ 法向图端，必须先证曲面外部曲率有界。本分支不把 `[MP19, Corollary 1.2]` 当作 Lean 公理，而是**在 Lean 内部独立完整形式化了 Colding–Minicozzi I & IV 薄带嵌入极小圆盘曲率估计**（`TwoAxisHelicoid.OriginalAnnalsTheorem`），从而无条件导出有界物理端曲率，并仅凭 Lean 三大标准公理闭合原始猜想的两种理解方式。
+在最弱位置渐近读法（仅假设存在螺旋面 $H$ 使 $\mathrm{dist}(x, H) \to 0$，不预先假设 $C^1$ 图端或外部曲率有界）下，要导出单叶 $C^1$ 法向图端，必须先证曲面外部曲率有界。本分支不把 `[MP19, Corollary 1.2]` 当作 Lean 公理，而是**在 Lean 内部独立完整形式化了 Colding–Minicozzi I & IV 薄带嵌入极小圆盘曲率估计**（`TwoAxisHelicoid.OriginalAnnalsTheorem`），从而无条件导出有界物理端曲率，并仅凭 Lean 三大标准公理闭合原始猜想的两种理解方式。
 
 对于更强的 $C^1$ 图端读法（`TwoAxisHelicoidManuscript`，8,419 个模块），图端本身已蕴含曲率有界，其证明闭包完全不依赖任何 Colding–Minicozzi 模块。
 
@@ -18,8 +18,8 @@
 
 | 原始猜想理解方式 / 主定理 | Lean 精确声明 | 数学内容与范围 |
 | --- | --- | --- |
-| **Annals 原始猜想 — 理解 1（弱位置渐近 + 一般竖直线读法）** | `Paper.corollary_1_3` | `Paper.Corollary13`：存在嵌入 $\mathcal{H}e_1$ 且任意两个嵌入 $\mathcal{H}e_1$ 相似；仅要求 $\operatorname{dist}(x, H)\to 0$ 且含唯一竖直线与唯一水平线（不限定竖直线是 $H$ 的轴）。 |
-| **Annals 原始猜想 — 理解 2（弱位置渐近 + 轴读法）** | `Paper.corollary_1_3_axis_reading` | `Paper.Corollary13AxisReading`：同样采用最弱 $\operatorname{dist}(x, H)\to 0$，并将 “(the axis)” 理解为要求该竖直线就是渐近螺旋面 $H$ 的轴。 |
+| **Annals 原始猜想 — 理解 1（弱位置渐近 + 一般竖直线读法）** | `Paper.corollary_1_3` | `Paper.Corollary13`：存在嵌入 $\mathcal{H}e_1$ 且任意两个嵌入 $\mathcal{H}e_1$ 相似；仅要求 $\mathrm{dist}(x, H)\to 0$ 且含唯一竖直线与唯一水平线（不限定竖直线是 $H$ 的轴）。 |
+| **Annals 原始猜想 — 理解 2（弱位置渐近 + 轴读法）** | `Paper.corollary_1_3_axis_reading` | `Paper.Corollary13AxisReading`：同样采用最弱 $\mathrm{dist}(x, H)\to 0$，并将 “(the axis)” 理解为要求该竖直线就是渐近螺旋面 $H$ 的轴。 |
 | **HW08 对称非周期亏格一螺旋面类** | `Paper.corollary_1_3_hw08`、`Paper.corollary_1_3_whw_hw_statement`、`Paper.hw08_class_nonempty` | 闭合存在性以及嵌入 $\mathcal{H}e_1$ 与 `[HW08]` 曲面类之间的相似唯一性比较。 |
 | **唯一性按相似理解（两种读法均非单元素集）** | `Paper.remark_whw_scope` | `Paper.RemarkWHWScope`：证明两种读法下的嵌入 $\mathcal{H}e_1$ 集合都不止一个元素，因此唯一性必然在相似意义下理解。 |
 | **任意两条正交直线 + 渐近螺旋面** | `Paper.theorem_1_2_given_asymptotic_helicoids` | `Paper.Theorem12GivenAsymptoticHelicoids`：任意两个包含两条方向正交直线且渐近于某个螺旋面的穿孔环面适当嵌入极小曲面均相似。 |
