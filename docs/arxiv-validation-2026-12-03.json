@@ -22,8 +22,8 @@
   "lakefile_toml_sha256": "4c2f09d4d8d816b060d10ac5f9c7ae8b7fc630f5425bfbb4d23afeeb6a7dc988",
   "arxiv_checker_sha256": "4967e35eb173c9cac464c5b4df176da2e55003ecc175afe7708d8164bf7028a6",
   "arxiv_verifier_sha256": "329d2cc8f2b41b6fbc6ecfceb27a51e04791ea8d522715e6cdaed5b76feff5a9",
-  "manuscript_tex_sha256": "a88945f8b68a7754462b4dd34cce9df4dfe6f68d04d53746dfdbf902f156b957",
-  "manuscript_pdf_sha256": "a27b75bfedccba4bcfab47c6da81ac5cec3f71acf1993b13333d3fb6fae50de7",
+  "manuscript_tex_sha256": "69f68d9afb38cc93330a11e5b525664fc3dff34a5721868e3167da5da9fc8e45",
+  "manuscript_pdf_sha256": "234a99ad28f62c3c7936811a3ad3acdc50966b3229d75cdf6118af53619d6a0f",
   "allowed_axioms": [
     "propext",
     "Classical.choice",
@@ -33,7 +33,7 @@
     "Theorem 1.2 (environment 1.2: unconditional Paper.Theorem12 without asymptotic-end premise; conditional theorem_1_2_of_bernstein_breiner under [BB11a] is proved)",
     "Construction-Theorem 2.9(2)-(3) and partial 2.9(4) (environment 2.9: 2.9(1) and (2)+(3) => 2.9(4) are unconditionally proved; raw-PDE (2)-(3) remain open)",
     "Unconditional Proposition 4.5 (environment 4.5: implication 2.9(4) => 4.5 is unconditionally proved without [MP19])",
-    "Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) (environments 8.1 and 8.2: homology-level biholomorphic naturality 8.2(5) on non-curve classes of general non-punctured genus-1 open subsets and higher-genus g >= 2 homology-level quadratic refinement/Arf remain open; closed for compact genus-1 surfaces, punctured genus-1 surfaces, open plane domains, regular-curve level arbitrary genus, and Proposition 8.7)"
+    "Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) (environments 8.1 and 8.2: homology-level biholomorphic naturality 8.2(5) on non-curve classes of general non-punctured genus-1 open subsets and planar open domains, plus higher-genus g >= 2 homology-level quadratic refinement/Arf, remain open; full homology level closed for compact genus-1 surfaces and punctured genus-1 surfaces; homology-level 8.1(4) and 8.2(2)-(4) plus regular-curve 8.2(5) closed for general non-punctured genus-1 open subsets and planar open domains; regular-curve 8.1(4) and 8.2(3)-(5) closed for arbitrary genus; Proposition 8.7 and Theorem 8.8 closed)"
   ],
   "checks": [
     {

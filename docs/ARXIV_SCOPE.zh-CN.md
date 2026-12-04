@@ -2,7 +2,7 @@
 
 [English](ARXIV_SCOPE.md) | **简体中文**
 
-本分支（`arxiv-submission_2026.12.03`）是随论文 *Proof of the Weber–Hoffman–Wolf conjecture*（[PDF](../paper/two-axis-helicoid-uniqueness.pdf)、[LaTeX](../paper/two-axis-helicoid-uniqueness.tex)）arXiv 投稿引用的可复现 Lean `4.35.0` 冻结快照。相较未改动的原始基线稿件（下方同时记录原始与 arXiv 版 SHA-256），第 1–12 节全部数学正文与附录 A 针对 `e5d5b1de` 的全部表格保持原样，仅更新了 `Formal verification` 小节、附录 A 快照衔接说明、`[TAH26]` 文献条目及两处 `pdflatex` 兼容性细节（`xcolor`/`tikz` 加载顺序与 ASCII 引用键 `Per26`）。
+本分支（`arxiv-submission_2026.12.03`）是随论文 *Proof of the Weber–Hoffman–Wolf conjecture*（[PDF](../paper/two-axis-helicoid-uniqueness.pdf)、[LaTeX](../paper/two-axis-helicoid-uniqueness.tex)）arXiv 投稿引用的可复现 Lean `4.35.0` 冻结快照。相较未改动的原始基线稿件（下方同时记录原始与 arXiv 版 SHA-256），第 1–12 节全部数学正文与全部 92 个编号数学陈述逐字未动，仅更新了 `Formal verification` 小节、附录 A 快照衔接说明、附录 A 中 6 个条目（`2.8`、`6.6`/`6.8`、`7.1`、`9.2`、`9.4`、`9.7`）的 `Relation` 栏（区分 `e5d5b1de` 部分对应与 `f78801ce` 全条款补齐，同时保留全部 `204` 个 `e5d5b1de` 声明名）、`[TAH26]` 文献条目及两处 `pdflatex` 兼容性细节（`xcolor`/`tikz` 加载顺序与 ASCII 引用键 `Per26`）。
 
 ## 一键复现与完整跑通
 
@@ -31,7 +31,7 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 
 对照未修改终稿 `paper/two-axis-helicoid-uniqueness.tex` 的全部 **92 个编号环境（228 个子项及公共上下文）**（逐行映射见 [`paper-alignment.json`](paper-alignment.json)，其中 `0` 个未独立审计项、`0` 个未解析符号）：
 
-- **无 `open` 或 `partial` 子项（`87 / 92` 个编号环境；`216 / 228` 个子项及上下文）：**
+- **无 `open` 或 `partial` 子项的编号环境共 `87 / 92` 个（含 `206` 个子项及上下文）；全篇 92 个环境逐项合计 `216 / 228` 个子项及上下文无未闭合缺口（其中 `10` 个非开放项位于其余 `5` 个部分完成环境内）：**
   - 其中 `matched = 160`、`definition-matched = 23`、`shared-context = 32`、`interpretation = 1`（猜想 1.1）。
   - 论文原稿 `e5d5b1de` 快照（第 5–6 页、第 11 节及附录 A 第 90–97 页）全文去重引用的 **204 / 204 个项目内 Lean 名称**（另含 2 个 Mathlib 名称 `tsum`、`deriv`）100% 完整保留且验证通过。
   - 论文正文直接引用 Lean 作为证明（`cited as the proof`）的 **第 11 节全部数值/区间引理**（引理 11.3–11.7、定义-引理 11.9、引理 11.10，外加定义-定理 11.8）100% 无条件闭合。
@@ -47,7 +47,7 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 | **第 3 节**（`3.1`–`3.10`） | **全部闭合：** `C¹` 图端不变性、曲面类 $\mathcal{C}$、Claim 3.3(1)–(2)、图端外部界、直线相交与方向分类、以及去除竖直轴限制的完整命题 3.10 标准位置。 |
 | **第 4 节**（`4.1`–`4.4`、`4.6`，以及 `2.9(4) ⇒ 4.5`） | **除无条件 4.5 外全部闭合：** 法管状邻域及导数界（4.1）、字面常数尾部角度估计（4.2）、单端拓扑（4.3）、一般单端 `C¹` 图端判据（4.4，消除了 `e5d5b1de` 的较窄曲面类限制）、命题 4.6（含直接由 `coordinateMeanCurvature = 0` 证得的无紧致无边极小曲面定理及 HW08/$\mathcal{H}e_1$ 归属），以及不依赖外部 `[MP19]` 曲率假设的 `paper_proposition_4_5 : 2.9(4) ⇒ 4.5`。 |
 | **第 5–7 节**（`5.1`–`5.6`、`6.1`–`6.9`、`7.1`–`7.4`） | **全部闭合：** 半周旋转与 `OnePoint M` 紧化反射、原稿 `e5d5b1de` 标为 `none found` 的引理 5.2–5.3、端部二阶极点结构、菱形环面正规化与 `t` 及 `±J` 的唯一性、高度与 Gauss 除子、整数正规形 `g_m`、唯一对数微分公式、7.2 全部六条几何与相位结论、螺旋面交集原理 7.3 以及 `m ∈ {0, 1}`（7.4）。 |
-| **第 8 节**（`8.1(1)–(3)(6)`、`8.2(1)(7)`、`8.3`–`8.8`，及紧致/穿孔亏格 1 与平面开域同调级） | **紧致亏格 1、穿孔亏格 1、平面开域、全亏格正则曲线级（含一般亏格 1 开子集曲线代表）与命题 8.7 闭合：** 真实 `[KS96]` 自旋结构、Weierstrass 旋量截面 `g dh / 4`（8.3）、经由抽象 `SpinHolomorphicAtlas` 的引理 8.4、定义-命题 8.5(1)–(4) 含任意 `m : ℤ` 字面诱导自旋同构、球面区域光滑封口（8.6）、**命题 8.7**（任意 `M ∈ 𝒞` 证得 `Arf = +1`）、定理 8.8（`m = 1`），以及任意亏格黎曼面上的曲线级 8.1(4)/8.2(3)–(5)、`H¹(Y; ℤ/2)` 扭子公式、商圆周光滑闭合自旋场提升与 `Supplement21` 新增的 49 个全亏格自旋/多曲线模块。（一般非穿孔亏格 1 开子集间双全纯映射在任意非曲线同调类上的自然性 8.2(5) 仍有缺口。） |
+| **第 8 节**（`8.1(1)–(3)(6)`、`8.2(1)(7)`、`8.3`–`8.8`，紧致/穿孔亏格 1 同调级，及一般亏格 1 开子集与平面开域的 `8.1(4), 8.2(2)–(4)`） | **紧致亏格 1 与单点穿孔亏格 1 全同调级闭合；一般非穿孔亏格 1 开子集与一般平面开域闭合到同调级 `8.1(4), 8.2(2)–(4)` 与曲线级 `8.2(5)`；全亏格正则曲线级及命题 8.7、定理 8.8 闭合：** 真实 `[KS96]` 自旋结构、Weierstrass 旋量截面 `g dh / 4`（8.3）、经由抽象 `SpinHolomorphicAtlas` 的引理 8.4、定义-命题 8.5(1)–(4) 含任意 `m : ℤ` 字面诱导自旋同构、球面区域光滑封口（8.6）、**命题 8.7**（任意 `M ∈ 𝒞` 证得 `Arf = +1`）、定理 8.8（`m = 1`），以及任意亏格黎曼面上的曲线级 8.1(4)/8.2(3)–(5)、`H¹(Y; ℤ/2)` 扭子公式、商圆周光滑闭合自旋场提升与 `Supplement21` 新增的 49 个全亏格自旋/多曲线模块。（一般非穿孔亏格 1 开子集与一般平面开域间双全纯映射在任意非曲线同调类上的自然性 8.2(5) 仍有缺口。） |
 | **第 9–12 节**（`9.1`–`9.8`、`10.1`–`10.16`、`11.1`–`11.10`、`12.1`） | **全部闭合：** 周期约化（含连续闭路周期消失）、对偶格小 `t` 渐近分析、第 11 节全部被正文引作证明的数值证书（`11.3`–`11.7`、`11.9`、`11.10`）与全局唯一零点（`11.8`），以及完整模型重建（`12.1(1)–(2)` 含显式全纯微分与路径积分公式）。 |
 | **超出 `e5d5b1de` 的额外无条件成果** | **本文应用所需的 CM IV 单侧曲率估计已独立形式化**（`OneSidedEmbeddedMinimalDiskEstimate` / `paper_unconditional_one_sided_disk_estimate`，对全局闭嵌入极小曲面上的盘片量化并验证应用所需的边界条件；CM IV 原文 `[CM04, Theorem 0.2]` 对半球内局部嵌入极小圆盘量化，范围更广）及推论 0.4、全局连续单位法向与爆破正则叠层图册、无条件半空间/原点平面双叶障壁、无条件 Osserman/Bernstein Gauss 球冠省略平面性定理（`PaperUnconditionalGaussCapPlanarity`）、内蕴光滑万有覆盖与 Perron–Green 单值化框架，以及扭转锥/双图对/竖直爆破剖面到定理 1.2 的多条归约。 |
 
@@ -58,14 +58,14 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 | **定理 1.2** | `open` | 引言第 6 页（*“No theorem of [TAH26] states Theorem 1.2 or Corollary 1.3”*）；附录 A 第 97 页（`related`）。 | 不带渐近端前提的无条件闭合证明 `Paper.theorem_1_2 : Paper.Theorem12`。（与论文论证一致的条件版 `theorem_1_2_of_bernstein_breiner` 在 `[BB11a]` 前提下已完成证明。） |
 | **构造定理 2.9(2)–(3)** 与 **2.9(4)** | `open` / `partial` | 附录 A 第 90 页（*“appears only as a hypothesis (a Lean proposition without proof)”*）。 | 从不带直线前提的原始极小曲面几何无条件推出共形紧化 `2.9(2)` 与亚纯二阶极点端数据 `2.9(3)`。（注：`2.9(1)` 及 `(2)+(3) ⇒ (4)` 已无条件证明。） |
 | **命题 4.5** | `partial` | 附录 A 第 92 页（*“related (`[BB11a, Theorem 1.1]` appears in Lean only as a hypothesis)”*）。 | 无条件归属 `M ∈ 𝒞` 等待无条件 `2.9(4)`。（注：不依赖 `[MP19]` 的推论 `2.9(4) ⇒ 4.5` 已无条件证明。） |
-| **定义 8.1(4)–(5)** 与 **引理 8.2(2)–(6)**（`2` 个环境） | `partial` | 附录 A 第 93 页（`8.1–8.4` 标为 *“none (Lean does not formalize spin structures in the sense of `[KS96, Definition 1]`)”*）。 | 任意紧致高亏格（`g ≥ 2`）黎曼面同调层上的模 2 相交二次加细（`8.1(4)–(5)`、`8.2(2)–(5)`）与 Atiyah–Mumford 奇偶定理 `Arf(q_S) = (-1)^{dim H⁰(Y, S)}`（`8.2(6)`），以及一般非穿孔亏格 1 开子集间双全纯映射在非曲线同调类上的自然性（`8.2(5)`）。（紧致亏格 1、穿孔亏格 1、平面开域及全亏格正则曲线级——含一般亏格 1 开子集曲线代表——均已闭合。） |
+| **定义 8.1(4)–(5)** 与 **引理 8.2(2)–(6)**（`2` 个环境） | `partial` | 附录 A 第 93 页（`8.1–8.4` 标为 *“none (Lean does not formalize spin structures in the sense of `[KS96, Definition 1]`)”*）。 | 任意紧致高亏格（`g ≥ 2`）黎曼面同调层上的模 2 相交二次加细（`8.1(4)–(5)`、`8.2(2)–(5)`）与 Atiyah–Mumford 奇偶定理 `Arf(q_S) = (-1)^{dim H⁰(Y, S)}`（`8.2(6)`），以及一般非穿孔亏格 1 开子集与一般平面开域间双全纯映射在任意非曲线同调类上的自然性（`8.2(5)`）。（紧致亏格 1 与穿孔亏格 1 全同调级闭合；一般非穿孔亏格 1 开子集与平面开域在同调级闭合了 `8.1(4)` 与 `8.2(2)–(4)`，在正则闭曲线层闭合了 `8.2(5)`；任意亏格的曲线级 `8.1(4)` 与 `8.2(3)–(5)` 均已闭合。） |
 
 ---
 
 ## 论文指纹
 
-- 本分支 arXiv 更新版 `paper/two-axis-helicoid-uniqueness.tex`：`a88945f8b68a7754462b4dd34cce9df4dfe6f68d04d53746dfdbf902f156b957`
-- 本分支 arXiv 更新版 `paper/two-axis-helicoid-uniqueness.pdf`（99 页，`pdflatex` 三遍编译，0 错误、0 未定义引用）：`a27b75bfedccba4bcfab47c6da81ac5cec3f71acf1993b13333d3fb6fae50de7`
+- 本分支 arXiv 更新版 `paper/two-axis-helicoid-uniqueness.tex`：`69f68d9afb38cc93330a11e5b525664fc3dff34a5721868e3167da5da9fc8e45`
+- 本分支 arXiv 更新版 `paper/two-axis-helicoid-uniqueness.pdf`（100 页，`pdflatex` 三遍编译，0 错误、0 未定义引用）：`234a99ad28f62c3c7936811a3ad3acdc50966b3229d75cdf6118af53619d6a0f`
 - 原始未改动基线稿件（`main` 分支保留）：`.tex` `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`，`.pdf` `3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c`
 
 本分支精确提交 `f78801ce00b93cae6f07c1b9ba3ad9e93ea16692` 的远端服务器全量验证已完整跑通（`build_exit_code = 0`，`12,660/12,660` 模块，0 失败、0 阻塞；`verify_arxiv_scope.py` 返回 `verifier_exit_code = 0`，全部 `51/51` 项 arXiv 范围门禁以 `[propext, Classical.choice, Quot.sound]` 且 `final_source_integrity = passed` 通过，`FinalPaperAcceptance` 未作修改并如实记录为 `incomplete_expected_out_of_arxiv_scope`，仅因无条件 `Paper.theorem_1_2 : Paper.Theorem12` 尚未闭合）。脱敏验证回执记录于 [`arxiv-validation-2026-12-03.json`](arxiv-validation-2026-12-03.json)，历史提交回执完整保留于 [`validation-2026-12-01.json`](validation-2026-12-01.json)。
