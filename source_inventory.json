@@ -3,7 +3,7 @@
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
   "module_count": 12660,
-  "total_source_bytes": 4473610282,
+  "total_source_bytes": 4473610337,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -38651,8 +38651,8 @@
     },
     "TwoAxisHelicoid/OriginalAnnalsTheorem.lean": {
       "module": "TwoAxisHelicoid.OriginalAnnalsTheorem",
-      "bytes": 4196,
-      "sha256": "f8b1a0125271d808b016939a758edd1056aaf31d1439055edf409349dbbef5fb",
+      "bytes": 4251,
+      "sha256": "0803b2c158f2ecf34b2b55ad0b812e1fa1d31208c27ea7445d6c821bf1c1d293",
       "project_imports": [
         "TwoAxisHelicoid.OriginalAnnalsReduction",
         "TwoAxisHelicoid.CM1PropIII11",
@@ -117791,7 +117791,7 @@
     "TwoAxisHelicoidFinalAlignmentSupplement20",
     "TwoAxisHelicoidFinalAlignmentSupplement21"
   ],
-  "updated_utc": "2026-12-04T08:59:10.131333+00:00",
+  "updated_utc": "2026-12-04T09:12:17.883671+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",

@@ -13,10 +13,11 @@ import Lean.Meta.Basic
 This independent kernel gate verifies every closed main theorem, explicit model
 formula, and Section 11 `cited as the proof` numerical certificate within the
 formalized scope of the accompanying arXiv paper (`paper/two-axis-helicoid-uniqueness.tex`),
-while explicitly recording the four items declared unformalized / partial in the
-manuscript (unconditional Theorem 1.2, Construction-Theorem 2.9(2)-(3),
-unconditional Proposition 4.5, and higher-genus `g >= 2` Section 8 homology-level
-spin refinement/Arf).
+with the disclosure of five open or partial environments. They comprise
+unconditional Theorem 1.2, Construction-Theorem 2.9(2)–(4), obtaining the end
+used in Proposition 4.5, and Definition 8.1 and Lemma 8.2 in general genus.
+Lemma 8.2(5) also has a remaining naturality problem on the general planar and
+genus-one open domains for classes without a supplied embedded representative.
 
 This gate supplements — and NEVER weakens or replaces — `tools/FinalPaperAcceptance.lean`,
 which independently continues to require an unconditional `Paper.theorem_1_2 : Paper.Theorem12`.
@@ -124,7 +125,7 @@ run_cmd do
   -- Explicitly record unconditional Theorem 1.2 omission matching the manuscript (pp. 5-6).
   match env.find? `TwoAxisHelicoid.Paper.theorem_1_2 with
   | none =>
-    logInfo "ARXIV_SCOPE_DISCLOSED_OMISSION: unconditional Paper.theorem_1_2 : Paper.Theorem12 is not formalized in this branch (matches paper pp. 5-6 and Appendix A)"
+    logInfo "ARXIV_SCOPE_DISCLOSED_OMISSION: unconditional Paper.theorem_1_2 : Paper.Theorem12 is not formalized in this branch (see Formal verification and Appendix A)"
   | some _ =>
     logInfo "ARXIV_SCOPE_NOTE: Paper.theorem_1_2 is present"
 
@@ -158,7 +159,7 @@ run_cmd do
         throwError "ARXIV_SCOPE_UNAPPROVED_AXIOM: {ax} in {proof}"
     logInfo m!"ARXIV_SCOPE_CLOSED_CHECKED: {proof} : {goal}; axioms = {axioms}"
 
-  -- 3. Both explicit model formulas, conditional Theorem 1.2 under [BB11a], and all 10 Section 11 cited proofs.
+  -- 3. Both explicit model formulas, conditional Theorem 1.2 under [BB11a], and ten Section 11 checks: eight direct citations plus monotonicity and global uniqueness.
   let exactDefEqChecks : Array (Name × Name) := #[
     (`TwoAxisHelicoid.Paper.paper_model_holomorphic_differential, ``expectedModelDifferential),
     (`TwoAxisHelicoid.Paper.paper_model_integral_formula, ``expectedModelIntegral),
@@ -190,4 +191,4 @@ run_cmd do
         throwError "ARXIV_SCOPE_UNAPPROVED_AXIOM: {ax} in {proof}"
     logInfo m!"ARXIV_SCOPE_EXACT_CHECKED: {proof}; axioms = {axioms}"
 
-  logInfo "ARXIV_PAPER_SCOPE_CHECK_PASSED: 11 closed main theorems, 2 model formulas, 4 negative controls, conditional [BB11a]=>1.2, and all 10 Section 11 cited declarations verified with standard axioms only"
+  logInfo "ARXIV_PAPER_SCOPE_CHECK_PASSED: 11 closed main theorems, 2 model formulas, 4 negative controls, conditional [BB11a]=>1.2, and 10 Section 11 declarations (8 direct proof citations and 2 additional checks) verified with standard axioms only"

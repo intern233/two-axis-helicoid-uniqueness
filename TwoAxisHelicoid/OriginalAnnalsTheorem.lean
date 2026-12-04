@@ -55,12 +55,12 @@ theorem original_positional_bounded_physical_end_curvature :
   (original_annals_theorems_of_remaining_inputs
     cm1_prop_III_1_1 thin_slab_prop_II_1_3_of_cm1_thmIII24 thin_slab_pstar_data).2.1
 
-/-- **Unconditional Original Annals 2009 Theorem 1.1** (`OriginalPositionalTheoremOneOne`). -/
+/-- **Weber–Hoffman–Wolf (2009), Conjecture 1, in the normalized positional class** (`OriginalPositionalTheoremOneOne`). -/
 theorem original_annals_theorem_one_one : OriginalPositionalTheoremOneOne :=
   (original_annals_theorems_of_remaining_inputs
     cm1_prop_III_1_1 thin_slab_prop_II_1_3_of_cm1_thmIII24 thin_slab_pstar_data).2.2.1
 
-/-- **Unconditional Placed Original Annals 2009 Theorem 1.1**
+/-- **Weber–Hoffman–Wolf (2009), Conjecture 1, in the placed positional class**
 (`PlacedPositionalJointTheoremOneOne`). -/
 theorem placed_original_annals_theorem_one_one : PlacedPositionalJointTheoremOneOne :=
   (original_annals_theorems_of_remaining_inputs
