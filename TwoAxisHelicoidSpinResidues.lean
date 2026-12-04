@@ -1,2 +1,1 @@
-import TwoAxisHelicoid.PaperSpinAnnihilatorOriginalSection
-import TwoAxisHelicoid.PaperSpinJetFamilyParity
+import TwoAxisHelicoid.PaperSpinJetPlaneIncidence

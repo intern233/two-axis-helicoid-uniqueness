@@ -1,5 +1,4 @@
+import TwoAxisHelicoid.PaperSpinActualSaddleExteriors
 import TwoAxisHelicoid.PaperSpinExtremumSlabParity
 import TwoAxisHelicoid.PaperSpinPlanarBoundaryGluing
 import TwoAxisHelicoid.PaperSpinSaddleExteriorGluing
-import TwoAxisHelicoid.PaperSpinSaddleLocalizedResolutions
-import TwoAxisHelicoid.PaperSpinUnparametrizedMulticurve
