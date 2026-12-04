@@ -5,19 +5,19 @@ Run from any directory: python3 tools/verify_arxiv_scope.py --jobs 2
 
 This runner checks:
   1. Complete source/dependency/toolchain integrity (`verify_release.source_preflight`)
-     covering all 12,660 published modules.
+     covering all 12,660 published modules, plus the manuscript/registry pairing.
   2. Strict Lean 4.35.0 compilation (or verified content-addressed `--build-receipt`).
   3. All 24 module-ownership axiom audits (`Audit`, `PaperAudit`,
      `AlignmentAudit`..`AlignmentSupplement21Audit`) covering 100% of modules with
      only `[propext, Classical.choice, Quot.sound]`.
   4. `StatementCheck`, `CheckPaperTheorems`, all 22 hardened rigid-universe
-     exact-type alignment checkers (157 exact statements), and
+     exact-type alignment checkers, and
      `CheckArxivPaperScope` (11 closed main theorems, 2 model formulas,
-     4 negative controls, conditional `[BB11a] => Theorem 1.2`, and all 10
-     Section 11 `cited as the proof` / zero-uniqueness declarations).
+     4 negative controls, conditional `[BB11a] => Theorem 1.2`, and 10 selected
+     Section 11 declarations, including the eight direct proof citations).
   5. Honest recording of `FinalPaperAcceptance` (must produce zero hard errors;
      its anticipated `incomplete` status for unconditional `Paper.Theorem12` —
-     explicitly outside the manuscript's formalized scope on pp. 5-6 — is
+     disclosed in the manuscript's Formal verification subsection — is
      recorded transparently without failing the arXiv scope exit code).
   6. Final source/tool integrity re-verification.
 
@@ -36,6 +36,7 @@ import sys
 import time
 
 import verify_release as vr
+from check_paper_alignment import check_alignment
 
 ROOT = vr.ROOT
 
@@ -69,6 +70,7 @@ def main() -> int:
         "external_build_receipt": str(args.build_receipt) if args.build_receipt else None,
         "checks": [],
         "verifier_sha256": vr.sha(Path(__file__)),
+        "alignment_checker_sha256": vr.sha(ROOT / "tools/check_paper_alignment.py"),
         "release_verifier_sha256": vr.sha(ROOT / "tools/verify_release.py"),
         "build_receipt_verifier_sha256": vr.sha(ROOT / "tools/content_build_receipt.py"),
     }
@@ -94,6 +96,7 @@ def main() -> int:
 
     try:
         receipt["sources"] = vr.source_preflight(ROOT)
+        receipt["paper_alignment"] = check_alignment(ROOT, require_paired_receipt=True)
         owner_manifest = json.loads((ROOT / "tools/audit-module-inventory.json").read_text())
         audit_names = [Path(name).stem for name in owner_manifest["audits"]]
         positive_checks = (
@@ -130,11 +133,16 @@ def main() -> int:
             code = 127
         text = log_path.read_text(errors="replace")
         marker_ok = expected is None or expected in text
+        if label == "CheckArxivPaperScope":
+            marker_ok = marker_ok and "HISTORICAL_CITATIONS_PASSED project=204 mathlib=2 total=206" in text
         status = "passed" if code == 0 and marker_ok else "failed"
-        if (label == "FinalPaperAcceptance"
-                and "FINAL_PAPER_INCOMPLETE" in text
-                and not any(err in text for err in vr.HARD_FINAL_ACCEPTANCE_ERRORS)):
-            status = "incomplete_expected_out_of_arxiv_scope" if informational_incomplete else "incomplete"
+        if informational_incomplete:
+            scope_log = (output / "CheckArxivPaperScope.log").read_text(errors="replace")
+            disclosed_absence = ("ARXIV_SCOPE_DISCLOSED_OMISSION: unconditional Paper.theorem_1_2 "
+                                 ": Paper.Theorem12 is not formalized" in scope_log
+                                 and "ARXIV_SCOPE_NOTE: Paper.theorem_1_2 is present" not in scope_log)
+            status = ("incomplete_expected_out_of_arxiv_scope"
+                      if disclosed_absence and vr.expected_strict_gap(code, text) else "failed")
         record.update(
             exit_code=code,
             status=status,
@@ -205,6 +213,10 @@ def main() -> int:
             vr.require(vr.sha(ROOT / "tools/content_build_receipt.py") ==
                        receipt["build_receipt_verifier_sha256"],
                        "Build receipt verifier changed while verification was running")
+            vr.require(vr.sha(ROOT / "tools/check_paper_alignment.py") == receipt["alignment_checker_sha256"],
+                       "Manuscript alignment checker changed during verification")
+            vr.require(check_alignment(ROOT, require_paired_receipt=True) == receipt["paper_alignment"],
+                       "Manuscript alignment evidence changed during verification")
             receipt["final_source_integrity"] = "passed"
         except Exception as error:
             failed = True

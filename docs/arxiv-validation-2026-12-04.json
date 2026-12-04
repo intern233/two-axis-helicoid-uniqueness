@@ -1,0 +1,537 @@
+{
+  "scope": "Server verification of the frozen Lean code plus SHA-256 pairing with the published manuscript.",
+  "branch": "arxiv-submission_2026.12.03",
+  "commit": "b68d5f638b81aad49ec9e004559e6704af8a4810",
+  "source_tree": "74f5930f728952665fe4a92d1ccebf499f4383d2",
+  "verified_lean_code_commit": "b68d5f638b81aad49ec9e004559e6704af8a4810",
+  "server_only": true,
+  "start_utc": "2026-12-04T09:14:05.977417+00:00",
+  "finished_utc": "2026-12-04T09:53:19.928095+00:00",
+  "build_exit_code": 0,
+  "verifier_exit_code": 0,
+  "arxiv_scope_passed": true,
+  "final_source_integrity": "passed",
+  "checks_executed": 52,
+  "positive_checks_passed": 51,
+  "expected_incomplete_checks": 1,
+  "kernel_exact_type_checks": {
+    "alignment_checkers": 22,
+    "distinct_statements": 158
+  },
+  "build_summary": {
+    "module_count": 12660,
+    "completed": 12660,
+    "built": 5,
+    "reused": 12655,
+    "failed": 0,
+    "blocked": 0
+  },
+  "build_count_scope": "One b68d5f63 build. 'built' counts fresh modules in that run; 'reused' counts content-verified prior artifacts.",
+  "module_ownership_audits": 24,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source_inventory_sha256": "a5b733cb928b2cfe773adf2ba1fe9c6546a4cfc4104ccb5fb8f8b7366138f6f3",
+  "audit_inventory_sha256": "6643aaea8fa28fb705929affbcea0f97daf4565b06297116338bfb1e33f24b70",
+  "lakefile_toml_sha256": "4c2f09d4d8d816b060d10ac5f9c7ae8b7fc630f5425bfbb4d23afeeb6a7dc988",
+  "lake_manifest_sha256": "c5c8843430c6f5ec9783089f72821e850697cef271e75dfe8752bce46162cf5e",
+  "tested_runner_sha256": "329d2cc8f2b41b6fbc6ecfceb27a51e04791ea8d522715e6cdaed5b76feff5a9",
+  "tested_release_verifier_sha256": "6a80dae8bf6ea98f8287b160774d35a3deb37f6a4bd7bf420a43460896303654",
+  "build_receipt_verifier_sha256": "c666eb84eb4ae6e144f5b27a238cac22908cc5c9bb6784a1b4e2634f9f61d9e4",
+  "public_lean_gate_source_sha256": {
+    "StatementCheck": "3ab5314b711d43972617f8de33d4cf6cc49c7b47ec4aea3af61de5c1e3491f02",
+    "Audit": "bcc64231980b69f47d5670f8d7abb4001bd859968f3ee087c6b382a00893fe4d",
+    "CheckPaperTheorems": "f080a29d5a780210523c6e6f8c45635ccdeb6e8a0e4d913370fe232952669aa5",
+    "PaperAudit": "e40edbbe89098c991ad1891cc0b5a4daf60f61ea0adf6c3fa49e04a7532e1fb5",
+    "CheckFinalAlignment": "46974b9c0b8ee572c1eb9e2627b50362f8d4e4babc35a5865c77155d01b61cb6",
+    "CheckFaithfulAlignment": "22cbf1068cf19ab0e7ab553293eab8691eef0016d9eff376e24dc438d72444b4",
+    "CheckSection8Alignment": "82d6c9d755fc162eaabb689b7053fed0f1695d6048f92379da334ac7a1d49fe9",
+    "CheckSection8IntegerSpin": "247ca8c0a093d3f38d5aa54e233ba1e72653c3e9c48281d680911eab5c2233d5",
+    "CheckSection8GeneralSurface": "4522cedb56df794d00913cc7e5e5e5f8cd8a79096b84a59f79fabb3f2b669fa6",
+    "CheckConstruction29AndBlowdown": "24de6be18280ec4e367cee2ddbb3d6cb64f2aec0abd8ad57e339119805ed4d07",
+    "CheckTrackACM4AndSmoothSpin": "d337ebfdfe11171d15af8b8a0f220fe08455c4e054d3c00c0693e36ec32f1aae",
+    "CheckTrackA2SlabExterior": "f3830628261b04e1931b87689b65336538a3e69e61fe799c6e41b6ab3f45cbc8",
+    "CheckTrackA2ConicalQuadratic": "ca84bdaf4a14c224f25a4f20f00fbd23c18de27bf3ca3a0f467a2592c142b12c",
+    "CheckTrackA2CoverAndHalfTurn": "89d090d65cff2b84a12ec8514483c9b99e44b5bc0aab7d1a3338891f472db8d1",
+    "CheckTrackA2DisjointDoubleLeaf": "4298a3f09cbffe4f7f3de74c00cf0f69408a880c26cac78f6dfcdad6ffc035ad",
+    "CheckTrackA2AffineHalfspaceBarrier": "15ac04d06f8897eca13605df613554d5b67842cab0c48f75a441e0726978d1f5",
+    "CheckTrackA2AffineFlatBarrier": "5bbe4f2054c370ab4a527e6e3266c4935b1eb99a2153aba29a327f3926c13cf7",
+    "CheckTrackA2HarmonicAndIsolated": "de76b5fc08eee1a2695f641ba0dedef03736d64389ab889a5ba97d88ac9086f0",
+    "CheckTrackA2IsolatedOriginNonflat": "bbf0da639e80fd1ca1a09ca94b032aab514ff8bb40a0a30715c0ed5d49a2d80d",
+    "CheckTrackBTwistingConeAndB1": "32ee2f1c78d07f3acbc9cdc905b9e616bd3134156f3770910bbc8185c4ff7cfc",
+    "CheckTrackBTwoGraphReduction": "4244b477ac842e616af7b12f2429d18413334c4fad0b9f1ca9896337c44a3966",
+    "CheckTrackBVerticalProfileDichotomy": "2b66d77921f5900ee806a92b8a94a8ee93755fff7b2375f1583ca38999dce8dc",
+    "CheckUniversalCoverAndPerronUniformization": "4189f22ba2502c109835dfa06e1d10ed1cdc72ba233f0562c5df9b554dbe34e0",
+    "CheckUnconditionalDoubleLeafPlanarity": "4b5cde771f2a2bf07cb8c9dacadf68e53e2028f5d802275c7485186768a687db",
+    "CheckBranch2HalfspaceRigidity": "ec7e2860cef6eebaa899caf407f293eaa108254da5fadf40113a806437f5bfa1",
+    "CheckSection8AllGenusMulticurveSpin": "1ef0160cb82ac336d2ab9a43810da6c02d2fc05b64e23c48e5301bdbc0a4dd16",
+    "AlignmentAudit": "4eb3651f4444a3125458895ca948132b6216ced32bc94545f51f00db2d7fa086",
+    "AlignmentSupplementAudit": "7548700d53c29e5918df7c8f665a661db030b8c433d783e35daca66895409183",
+    "AlignmentSupplement2Audit": "6e2e41365985f88911398654930ac0174f82dbb9ceabaa31f4bc59744bb2274a",
+    "AlignmentSupplement3Audit": "56218c5bc83d5eee5309db3e1ef0697e7d0b31dbe265117f555bdbf461858b53",
+    "AlignmentSupplement4Audit": "adfe6006b074c9bb1f7d6d3564c237a3edff8772b195d12fef7192029503c21c",
+    "AlignmentSupplement5Audit": "2640b21c60a68727931c6987387adf1e5d74ca0b224321d5ead8cc79cf7df5b3",
+    "AlignmentSupplement6Audit": "f64ffa600ec6deddc1e6ca287183b9d5cc8bc48bb6ce7d35fccbee6c0ec090ac",
+    "AlignmentSupplement7Audit": "b1e4a32bdbfbc333a3aaf780f50c93ef4c1b2cac5bf3f66b8319690f0298366c",
+    "AlignmentSupplement8Audit": "e0eb456922b0301d8fb1c4d2dfa3a5e6760a47555d2f993b5473d638e0685b1d",
+    "AlignmentSupplement9Audit": "37ce6944feb7944edf58d94f8140beea1bf1369692746450f43c4b372a523da7",
+    "AlignmentSupplement10Audit": "3d42e50b7bf0905ae7bec3e9b8dd95edd7aa4e5719246167d0aa2ad671a7bf42",
+    "AlignmentSupplement11Audit": "4f00b2d8f1e148e802379a8eeee84b3bc915d7020f5183368d6e0cb18462fed3",
+    "AlignmentSupplement12Audit": "75e9449e2257a55c93d4f7ad0183e00d26abea19535397fb9ac91606dd46bab5",
+    "AlignmentSupplement13Audit": "d24298f2813d6f1e602de626dbc1e47d0f5e86b358488bf87e70f9bba6a4b419",
+    "AlignmentSupplement14Audit": "fe8a1d951adff75db8268c3172924e326eae541d1e265fcaa17e4ee33b31fd55",
+    "AlignmentSupplement15Audit": "776f10599478a6847be9aa8b139dceba2e50a89a9ef49d04501b65a8f51b221d",
+    "AlignmentSupplement16Audit": "efaa098eb44b3c24cedb37fc632b8e5754c8c75b7210cf2e0d9e503b6d4c69a6",
+    "AlignmentSupplement17Audit": "fecf270813e3cab3123326d5ccc5b60f347ac1b7e7d3240e44e9db796a08980b",
+    "AlignmentSupplement18Audit": "5f4d6ac41fbb2af110b244716f2465ae087f0e16372bc3082d5a983f6f99f3cf",
+    "AlignmentSupplement19Audit": "c076d503447cfd52fd1b5dfd0f0d595b9c6215a3321013f3262c2362ee980d1e",
+    "AlignmentSupplement20Audit": "6e6aa75aabd35fd4ed4fc2199afb268030af20c70bef5b2c413a249f2c64b016",
+    "AlignmentSupplement21Audit": "f5a20d153a011933879e453233cbeaff2d7a4f3d0b20341d9bce9dadb9b8fd51",
+    "CheckArxivPaperScope": "0d895323c63c1c7c0f37b278e0f98c84b862f93ffd1c2101b4204bfe184f6f33",
+    "FinalPaperAcceptance": "fa35c5af3a63e2a6987c4c071d8f0aa8b908a6be08605f6cd882e8261b45d4ce"
+  },
+  "raw_gate_receipt_sha256": "38865a42078e30bfb175c59322e37de80fbce3f2b26c137cd061c12ed31a36d6",
+  "build_evidence": {
+    "build_result_sha256": "d9681e6b3c04b884a89ccd56130dafa035536f7f2df390d8d41d04c9c1134147",
+    "build_configuration_sha256": "633f42a376969e7305cb38b8bcb22fb4e2452d461d2ae9f1b93e12ffa37c03fd",
+    "module_records_sha256": "731044455f55c68e3dd17409ee3b5bf2e1cad63ee3e087f680e64ab7b72c8790",
+    "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+    "artifact_count": 25490,
+    "artifact_bytes": 28113354177
+  },
+  "gate_logs_independently_rehashed": 51,
+  "strict_gate": {
+    "exit_code": 1,
+    "status": "incomplete_expected_out_of_arxiv_scope",
+    "missing": "TwoAxisHelicoid.Paper.theorem_1_2",
+    "target": "TwoAxisHelicoid.Paper.Theorem12",
+    "distinct_closed_statements": 11,
+    "negative_controls": 4,
+    "model_formulas": 2,
+    "error_diagnostics": 2,
+    "positive_scope_confirms_declaration_absent": true
+  },
+  "paired_manuscript": {
+    "tex_sha256": "80e965e778ce9c63a42432ba954bb4d0ebd86d0234fc677c3d1f7f6b43fdc727",
+    "pdf_sha256": "5f94aa6b7f38fa43032df2c97551af5056cec244e84030f81510c6f15049bbac",
+    "pdf_pages": 104,
+    "pdf_pages_source": "publication registry",
+    "verified_lean_code_commit": "b68d5f638b81aad49ec9e004559e6704af8a4810"
+  },
+  "alignment_registry_sha256": "625768ef101815e87c3b2f733877afe1480196fa07d952b8a946cc92627eba0c",
+  "baseline_manuscript_sha256": {
+    "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
+    "paper/two-axis-helicoid-uniqueness.pdf": "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c"
+  },
+  "history": {
+    "e5d5b1de": "Historical source snapshot for the paper's Lean citations.",
+    "f78801ce": "Earlier code verification, retained in the separate 2026-12-03 receipt.",
+    "e7cd53b2": "Introduced the global Proposition 8.5(2) identity; ancestor of the verified code."
+  },
+  "checks": [
+    {
+      "name": "LeanVersion",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:14:19.967704+00:00",
+      "log_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a"
+    },
+    {
+      "name": "ContentAddressedBuild",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:15:02.122876+00:00",
+      "log_sha256": null,
+      "evidence_kind": "build result JSON",
+      "evidence_sha256": "d9681e6b3c04b884a89ccd56130dafa035536f7f2df390d8d41d04c9c1134147"
+    },
+    {
+      "name": "StatementCheck",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:15:11.275388+00:00",
+      "log_sha256": "a84a639f1fc0dad8949b188cd811ac301a3e0b7561959e53d2766230a5393bee"
+    },
+    {
+      "name": "Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:16:15.996479+00:00",
+      "log_sha256": "3f461d007ea97461bfdb9480ef0df69e46942070f17e8407cc62ad0c3e83221a"
+    },
+    {
+      "name": "CheckPaperTheorems",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:16:30.208008+00:00",
+      "log_sha256": "36dcdf4b016b59259b9cd274730a2581f9c7c9295360df2f439d845d45052cff"
+    },
+    {
+      "name": "PaperAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:18:26.333739+00:00",
+      "log_sha256": "7310c63bb68d17a9afe7e9601bd8bdf708ae3d6209106e353f0070b28d83e417"
+    },
+    {
+      "name": "CheckFinalAlignment",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:18:43.825918+00:00",
+      "log_sha256": "ef77564284b56a88e61f985648c43ba7b43ed4a55d32dffe417a9d45bbd404a6"
+    },
+    {
+      "name": "CheckFaithfulAlignment",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:18:59.622411+00:00",
+      "log_sha256": "e06159c75620b0ff6daf2d1588ed3e609f9e9af5d45874c1dae0780c68ffd7e8"
+    },
+    {
+      "name": "CheckSection8Alignment",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:19:08.369701+00:00",
+      "log_sha256": "57d4f8635d542ca6da0cc2ce54cd20c28a40d14ddbc0a6345fd61292f3e67d70"
+    },
+    {
+      "name": "CheckSection8IntegerSpin",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:19:23.379275+00:00",
+      "log_sha256": "c2d54c183aa94bb71acec8d0ec979641fceec07c623580d9f37b704890d268d7"
+    },
+    {
+      "name": "CheckSection8GeneralSurface",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:19:39.963414+00:00",
+      "log_sha256": "d76aa8efc2006c7561a421bc8506c616063fd6dfbd84c96cd6851d9a9b859ac6"
+    },
+    {
+      "name": "CheckConstruction29AndBlowdown",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:19:52.058474+00:00",
+      "log_sha256": "1a505ac300c8f1ad8de3b889eb71e0eace64027db37f167ca362c317838fd87e"
+    },
+    {
+      "name": "CheckTrackACM4AndSmoothSpin",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:20:04.545135+00:00",
+      "log_sha256": "1bc13168b44a9fc5dd47a17b8ba55c6b5824daf60be73fef6af8bbe922487529"
+    },
+    {
+      "name": "CheckTrackA2SlabExterior",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:20:15.417923+00:00",
+      "log_sha256": "2d43754c1f5931ff19bc0d260d50dbbbaae4ff1da83357c664c58cb46a4ec866"
+    },
+    {
+      "name": "CheckTrackA2ConicalQuadratic",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:20:27.393786+00:00",
+      "log_sha256": "bfa4aa62e68c4f8eaab070c3275a47c5ab19e2cc391beb881af44c31d7715b7b"
+    },
+    {
+      "name": "CheckTrackA2CoverAndHalfTurn",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:20:38.996613+00:00",
+      "log_sha256": "843827b7ff8f934fa375de3ed5e90fa8f1dc9739ee789566f2ae85e1647f0036"
+    },
+    {
+      "name": "CheckTrackA2DisjointDoubleLeaf",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:20:49.532255+00:00",
+      "log_sha256": "6e55d16e80794ec332dc171dea15673d4457c3d17dbc711875dc95f2016701de"
+    },
+    {
+      "name": "CheckTrackA2AffineHalfspaceBarrier",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:21:00.772185+00:00",
+      "log_sha256": "8ec6608bccf7040e18c6d84a45efbcfe05dd688b6a9a77e24436049c0926822d"
+    },
+    {
+      "name": "CheckTrackA2AffineFlatBarrier",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:21:12.015264+00:00",
+      "log_sha256": "70783c559dfb663d6b6cc157cb3fb42c13f478904b672a48535764c99df503d4"
+    },
+    {
+      "name": "CheckTrackA2HarmonicAndIsolated",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:21:24.880669+00:00",
+      "log_sha256": "2e1eb883c10b606c7e8d43b76a446191fa52b699d991f7c7b94e93fb70cca0e8"
+    },
+    {
+      "name": "CheckTrackA2IsolatedOriginNonflat",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:21:35.903034+00:00",
+      "log_sha256": "97dbeb60a10a5eeecfc2dfbe32e8d912da19616a0bef2caa2d4b37b1b2220e2c"
+    },
+    {
+      "name": "CheckTrackBTwistingConeAndB1",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:21:50.391812+00:00",
+      "log_sha256": "bbc73a653408fd7620471a71755db2ee2e53097e5ceef0f81e34e3ca4f0e22a9"
+    },
+    {
+      "name": "CheckTrackBTwoGraphReduction",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:22:05.712863+00:00",
+      "log_sha256": "498ed2518dfe44778e1ba48088da5fb6e271b1fa5b6adddda980c05dada2fa86"
+    },
+    {
+      "name": "CheckTrackBVerticalProfileDichotomy",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:22:16.025264+00:00",
+      "log_sha256": "2588e50399a8d7c041946d6b828d54b82b130d1e15befc16345b139ccd4b1d5d"
+    },
+    {
+      "name": "CheckUniversalCoverAndPerronUniformization",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:22:26.912792+00:00",
+      "log_sha256": "662338fd5cba4bd6339430f2a190266e3a0bf8db960406eeaedc648c840a411c"
+    },
+    {
+      "name": "CheckUnconditionalDoubleLeafPlanarity",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:22:37.432702+00:00",
+      "log_sha256": "eeb75e353e3479622bcd7911bc0339491543cd71a61d3110459cc3f9c5817e6e"
+    },
+    {
+      "name": "CheckBranch2HalfspaceRigidity",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:22:48.630010+00:00",
+      "log_sha256": "2e747cd1dcc402e9e13900bf4c6cd5f4b0201900d835890ed92794055e25713c"
+    },
+    {
+      "name": "CheckSection8AllGenusMulticurveSpin",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:22:55.170171+00:00",
+      "log_sha256": "e3a3aab079b8a17c0081de8038e7e79eb0be59e6724afeaa2e4678bcaa852afd"
+    },
+    {
+      "name": "AlignmentAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:25:02.848059+00:00",
+      "log_sha256": "117f381f7b1e03034e233e9b3d5f35ac3d8c0041796db5c1583a516b99c126d5"
+    },
+    {
+      "name": "AlignmentSupplementAudit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:26:59.274853+00:00",
+      "log_sha256": "9b3845662b37c15693922aca9e505be06329efe79c82cf9eb4de505613ec1349"
+    },
+    {
+      "name": "AlignmentSupplement2Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:29:03.992375+00:00",
+      "log_sha256": "d763a7f8463907d57138cba448da455d7e14c8cd6829e7de947e0d91418690b0"
+    },
+    {
+      "name": "AlignmentSupplement3Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:31:00.402350+00:00",
+      "log_sha256": "ef62c9aee6b25f1c837c5703bf6a3d5234a019296e1cb1c92e7263905b243d63"
+    },
+    {
+      "name": "AlignmentSupplement4Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:33:02.426475+00:00",
+      "log_sha256": "4c9db2bef4ecb660c253b3ab131f6018cda180df68a97e2199a8f7e1ed5e73f3"
+    },
+    {
+      "name": "AlignmentSupplement5Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:35:11.596164+00:00",
+      "log_sha256": "0e53a74e97502e75b1bdb7a8817e5f710ce5ec5ff026c0e3a423d8f8b19129bf"
+    },
+    {
+      "name": "AlignmentSupplement6Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:37:20.723115+00:00",
+      "log_sha256": "80016a5c260b2a9f3ec3b0aaa52bd5557166629188482657cb14db1ac263a0b9"
+    },
+    {
+      "name": "AlignmentSupplement7Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:39:03.482835+00:00",
+      "log_sha256": "b91d17babbdb087b15faa53e244c862718d28480de443a4d3d0cc2c2aab71eb6"
+    },
+    {
+      "name": "AlignmentSupplement8Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:39:47.390884+00:00",
+      "log_sha256": "0157f4b10cea1a49e66bfc47f71caefc7ae357da7f2bb488cfa1bc02bbeb6315"
+    },
+    {
+      "name": "AlignmentSupplement9Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:40:34.212622+00:00",
+      "log_sha256": "65bb51fdd3ba7089189923001fc40e68874c7dabcf68d79d811537c4feb2b9f2"
+    },
+    {
+      "name": "AlignmentSupplement10Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:41:26.334590+00:00",
+      "log_sha256": "b83e911a0604f51bcbb39096abbd43ba04487d4036e248c5314ac1ffa6c095ec"
+    },
+    {
+      "name": "AlignmentSupplement11Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:42:16.287626+00:00",
+      "log_sha256": "1fb193995ef70ec2ee226044fd3d04b501bd802d2d5ae83b15652a9e14ded5b5"
+    },
+    {
+      "name": "AlignmentSupplement12Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:43:13.085044+00:00",
+      "log_sha256": "d24aaf6e747809f7109bed9bde7df043d34c0efcff84b27dd02860f6a9375bac"
+    },
+    {
+      "name": "AlignmentSupplement13Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:43:58.329425+00:00",
+      "log_sha256": "ca7bd0010efa70f7f13a31f294c562de0b5990b2058606e37990642cf9b8d359"
+    },
+    {
+      "name": "AlignmentSupplement14Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:44:47.732341+00:00",
+      "log_sha256": "c9bf8aec700b29606c0896bc3b12534d11b4013b33dee4cce8419768bc9a0cec"
+    },
+    {
+      "name": "AlignmentSupplement15Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:45:45.543547+00:00",
+      "log_sha256": "9f38710bb65a8be0afdae8f817671aedcc7c957cc662e3092b8357ea70842ac4"
+    },
+    {
+      "name": "AlignmentSupplement16Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:46:26.013825+00:00",
+      "log_sha256": "0a6085e8b84d768cea057088389f1f86314fcad2603211123976a049b3830b53"
+    },
+    {
+      "name": "AlignmentSupplement17Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:48:19.270774+00:00",
+      "log_sha256": "c41cda834005ce2db1d9933def71af5de2e49479ce7be2ea49c082094c54dd10"
+    },
+    {
+      "name": "AlignmentSupplement18Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:50:39.900712+00:00",
+      "log_sha256": "3bd118ca2997a40e9d38774a8683b725790a4a9d009350c39e59249930da49ea"
+    },
+    {
+      "name": "AlignmentSupplement19Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:51:30.687192+00:00",
+      "log_sha256": "666e2ac65d83999419350b1f700168022c1d48844be9efc1a6f2d8230aace0f6"
+    },
+    {
+      "name": "AlignmentSupplement20Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:52:19.947754+00:00",
+      "log_sha256": "b6d88e6bdf77f0487b01fa13234d857d1f552de6e1cd0d73abe9a1702a6a90cd"
+    },
+    {
+      "name": "AlignmentSupplement21Audit",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:52:38.208886+00:00",
+      "log_sha256": "c00ccf8575e12e05bd9b0083d5630c39c62f573c62b89700c9e447b70af61551"
+    },
+    {
+      "name": "CheckArxivPaperScope",
+      "exit_code": 0,
+      "status": "passed",
+      "finished_utc": "2026-12-04T09:52:52.120750+00:00",
+      "log_sha256": "61416743c9d7a3764d846e4a024844d17384779f4f78aebfec3f8df4e008429b"
+    },
+    {
+      "name": "FinalPaperAcceptance",
+      "exit_code": 1,
+      "status": "incomplete_expected_out_of_arxiv_scope",
+      "finished_utc": "2026-12-04T09:53:08.426026+00:00",
+      "log_sha256": "f23e41f7c0f032d5939c7c4bb0195732c1e36d6855aad49ff4f97b7cd78b4e04"
+    }
+  ],
+  "supplementary_checks": {
+    "historical_citations": {
+      "entrypoint": "TwoAxisHelicoidManuscript",
+      "exit_code": 0,
+      "project": 204,
+      "mathlib": [
+        "deriv",
+        "tsum"
+      ],
+      "distinct": 206,
+      "check_source_sha256": "d27c4913e53d32d895581eee5e9d49351459eeb9ff46f321288ef0b2f12c59b0",
+      "log_sha256": "b207cd426c17ff41690f8c33ba3813514564b359ce2762578c3923045cbd0117"
+    },
+    "proof_source_scan": {
+      "files": 12660,
+      "source_bytes": 4473610337,
+      "tokens": [
+        "sorry",
+        "admit",
+        "sorryAx",
+        "native_decide",
+        "axiom"
+      ],
+      "matches": {},
+      "method": "Lean proof sources scanned outside nested comments and strings. The kernel ownership audits independently check axioms and unsafe declarations."
+    },
+    "rendered_manuscript": {
+      "numbered_pdf_destinations_checked": 92,
+      "printed_statement_openings_matched": 92,
+      "pages": 104,
+      "tex_passes": 3,
+      "unresolved_reference_or_overfull_box": false
+    }
+  }
+}

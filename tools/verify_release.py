@@ -14,6 +14,7 @@ slot limits, perform a controlled build first, then use --skip-build.
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -71,17 +72,67 @@ MARKERS = {
     "CheckSection8AllGenusMulticurveSpin": "SECTION8_ALL_GENUS_MULTICURVE_SPIN_TYPES_CHECKED",
     "FinalPaperAcceptance": "FINAL_PAPER_ACCEPTANCE_PASSED",
 }
-HARD_FINAL_ACCEPTANCE_ERRORS = (
-    "FINAL_PAPER_WRONG_TYPE",
-    "FINAL_PAPER_UNAPPROVED_AXIOM",
-    "FINAL_PAPER_UNSAFE",
-    "FINAL_PAPER_CONTROL_FAILED",
-    "FINAL_PAPER_CONTROL_MISSING",
-    "MODEL_FORMULA_INCOMPLETE",
-    "MODEL_FORMULA_WRONG_TYPE",
-    "MODEL_FORMULA_UNAPPROVED_AXIOM",
-    "MODEL_FORMULA_UNSAFE",
+_PAPER_NAMESPACE = "TwoAxisHelicoid.Paper."
+_STRICT_PROOFS = {
+    _PAPER_NAMESPACE + "corollary_1_3": _PAPER_NAMESPACE + "Corollary13",
+    _PAPER_NAMESPACE + "corollary_1_3_axis_reading": _PAPER_NAMESPACE + "Corollary13AxisReading",
+    _PAPER_NAMESPACE + "corollary_1_3_hw08": _PAPER_NAMESPACE + "Corollary13HW08",
+    _PAPER_NAMESPACE + "hw08_class_nonempty": _PAPER_NAMESPACE + "HW08ClassNonempty",
+    _PAPER_NAMESPACE + "remark_whw_scope": _PAPER_NAMESPACE + "RemarkWHWScope",
+    _PAPER_NAMESPACE + "theorem_1_5_part_1": _PAPER_NAMESPACE + "Theorem15Part1",
+    _PAPER_NAMESPACE + "theorem_1_5_part_2": _PAPER_NAMESPACE + "Theorem15Part2",
+    _PAPER_NAMESPACE + "theorem_1_5_part_2_sphere": _PAPER_NAMESPACE + "Theorem15Part2Sphere",
+    _PAPER_NAMESPACE + "theorem_1_5_part_3": _PAPER_NAMESPACE + "Theorem15Part3",
+    "TwoAxisHelicoid.original_annals_theorem_one_one": "TwoAxisHelicoid.OriginalPositionalTheoremOneOne",
+    "TwoAxisHelicoid.placed_original_annals_theorem_one_one": "TwoAxisHelicoid.PlacedPositionalJointTheoremOneOne",
+}
+_STRICT_CONTROLS = (
+    "theorem_1_2_of_bernstein_breiner", "theorem_1_2_of_two_lines_asymptotic",
+    "theorem_1_2_given_asymptotic_helicoids", "theorem_1_2_of_two_axis_parts_2_3",
 )
+_STRICT_MODELS = ("paper_model_holomorphic_differential", "paper_model_integral_formula")
+_STRICT_MISSING = "FINAL_PAPER_INCOMPLETE: no closed theorem " + _PAPER_NAMESPACE + "theorem_1_2 : " + _PAPER_NAMESPACE + "Theorem12"
+_STRICT_SUMMARY = "FINAL_PAPER_ACCEPTANCE_FAILED: a required closed theorem is missing or invalid"
+
+
+def expected_strict_gap(exit_code: int, text: str) -> bool:
+    """True only for the complete 11/4/2 transcript with exactly the two allowed errors."""
+    if exit_code != 1:
+        return False
+    # Lean wraps its axiom array; consume only a closed list of allowed axiom identifiers.
+    # Other whitespace or whole diagnostic blocks must never disappear in normalization.
+    allowed = r"(?:propext|Classical\.choice|Quot\.sound)"
+    closed = re.compile(r"^FINAL_PAPER_CLOSED_TYPE_CHECKED: (\S+) : (\S+); axioms = "
+                        r"\[\s*(" + allowed + r"(?:,\s*" + allowed + r")*)?\s*\]$", re.M)
+    seen = Counter()
+
+    def consume_closed(match):
+        proof, goal, axioms = match.groups()
+        if _STRICT_PROOFS.get(proof) != goal:
+            return match[0]
+        names = [s.strip() for s in axioms.split(",")] if axioms else []
+        if len(names) != len(set(names)):
+            return match[0]
+        seen[proof] += 1
+        return ""
+
+    rest = closed.sub(consume_closed, text.replace("\r\n", "\n"))
+    if seen != Counter(_STRICT_PROOFS.keys()):
+        return False
+    remaining = Counter()
+    for line in rest.splitlines():
+        if not line.strip():
+            continue
+        # Accept either relative or absolute invocation of this exact file.
+        line = re.sub(r"^(?:[^\n]*/)?tools/FinalPaperAcceptance\.lean:\d+:\d+: error: ",
+                      "strict error: ", line)
+        remaining[line] += 1
+    expected = ["strict error: " + _STRICT_MISSING, "strict error: " + _STRICT_SUMMARY]
+    expected.extend("FINAL_PAPER_NEGATIVE_CONTROL_PASSED: " + _PAPER_NAMESPACE + c + " is not closed Theorem 1.2"
+                    for c in _STRICT_CONTROLS)
+    expected.extend("MODEL_FORMULA_CHECKED: " + _PAPER_NAMESPACE + m + "; exact explicit statement and axioms"
+                    for m in _STRICT_MODELS)
+    return remaining == Counter(expected)
 
 
 def utc() -> str:
@@ -273,9 +324,7 @@ def main() -> int:
         text = log_path.read_text(errors="replace")
         marker_ok = expected is None or expected in text
         status = "passed" if code == 0 and marker_ok else "failed"
-        if (label == "FinalPaperAcceptance"
-                and "FINAL_PAPER_INCOMPLETE" in text
-                and not any(err in text for err in HARD_FINAL_ACCEPTANCE_ERRORS)):
+        if label == "FinalPaperAcceptance" and expected_strict_gap(code, text):
             status = "incomplete"
         record.update(exit_code=code, status=status, success_marker_present=marker_ok,
                       seconds=time.monotonic() - start, finished_utc=utc(),

@@ -2,36 +2,48 @@
 
 [English](FORMALIZATION_STATUS.md) | **简体中文**
 
-含渐近螺旋端题设的原始 Annals 猜想已有闭合 Lean 证明。**整份终稿仍未完成忠实形式化。** 尤其是范围更宽的定理 1.2，本版本没有闭合证明。完整性检查会如实报告该定理缺失并失败。
+按下文给出的拓扑表述，Annals 原始渐近类的唯一性猜想已有闭合的 Lean 证明。**终稿清单还有 12 项开放或部分完成。** 其中，范围更广的定理 1.2 仍缺无条件证明；独立的全文验收会报告这条缺失。
 
-## 核对命题，不能只看编译结果
+## 如何核对命题
 
-[逐条对应表](paper-alignment.json) 保留了未修改的原始基线稿件（保留于 `main` 分支；其第 1–12 节全部 92 个编号数学陈述与本分支 arXiv 投稿版 [LaTeX 源码](../paper/two-axis-helicoid-uniqueness.tex) 逐字相同）的全部 92 个编号环境，共 228 个子项及公共上下文。表中的 `reference_sha256`、行号 `tex_line` 与历史附录字段 `historical_appendix_candidates` 索引的是该原始基线稿件；每项记录论文原文、语义状态、精确声明及源码行号、公开源码哈希以及剩余义务。这些数量用于检索，不表示完成百分比。
+清单覆盖第 1–12 节全部 92 个编号数学环境，分成 228 个条款或上下文。`reference_sha256`、`tex_line` 与历史附录 A 候选项对应 `f78801ce` 的基线稿。配套投稿稿保留同样的 92 个编号数学陈述；`paired_tex_line` 指向投稿 TeX 的实际位置。源码引用给出声明、文件、行号及该文件的 SHA-256。[逐条对应清单](paper-alignment.json)
 
 `matched` 表示已核对列出的命题及范围；`definition-matched` 表示对象或谓词对应，不等于证明；`partial` 明确指出较窄的已证结论和剩余缺口；`open` 表示缺少完整忠实证明；`not-independently-audited` 表示候选对应尚未逐项确认。公共上下文和原猜想的解释另行记录。
 
 源码哈希对应公开的 `TwoAxisHelicoid` 文件。标为 `prepublication_work_*` 的证据来自改名前的工作文件，不能作为公开文件的编译回执。公开提交的完整验证另外记录。
 
+论文在命题 4.6 中援引 Richards 曲面分类定理，将亏格一、单端的可定向曲面识别为穿孔环面。Lean 的曲面谓词直接使用该同胚；已验证的分类定理量化于这个谓词。
+
 ## 已闭合结论与缺口
 
 | 终稿部分 | 当前结果 |
 | --- | --- |
-| 推论 1.3、注记 1.4 | 原始渐近类的唯一性已闭合，包括“the axis”的两种读法、轴读法非唯一性、精确相似距离缩放恒等式（`infDist_similarity_eq`）以及具备 `C¹` 图端的 HW08 见证（`hw08_class_nonempty_c1_graph`）。说明：`IsEmbeddedHe1` 通过 `IsEmbeddedMinimalPuncturedTorus` 编码“单端亏格 1 适当嵌入极小曲面”（携带穿孔环面同胚，内含连通性、可定向性与 `[Ric63]`）。 |
+| 推论 1.3、注记 1.4 | 推论 1.3 对含渐近端题设的曲面类证明了欧氏等距与正缩放意义下的存在唯一性，覆盖括号中 “the axis” 的两种读法。两个曲面谓词均要求竖直和水平直线各恰好一条。与 HW08 的比较量化于两类曲面的成员，且有 `C¹` 图端的非空见证（`hw08_class_nonempty_c1_graph`）。历史文献中具体构造的例子属于相应的类，由论文引用的原文给出。注记 1.4 刻画轴读法下彼此相似且作为子集相异的曲面，并给出距离缩放恒等式 `infDist_similarity_eq`。 谓词 `IsEmbeddedMinimalPuncturedTorus` 用到穿孔环面的同胚来表示可定向、亏格一且只有一个端的拓扑。 |
 | 定理 1.5 | 对论文曲面类 𝒞 的分类已闭合，保留其图端题设，包含显式 `IsProperMap paperX0`、实际复标记、Gauss 映射及有理参数界。 |
 | 定理 1.2 | **未闭合。** 该曲面类没有渐近端题设。现已无条件证明本文应用所需的 CM IV 单侧曲率估计（`paper_unconditional_one_sided_disk_estimate`，对全局闭嵌入极小曲面上的盘片量化并验证应用所需的边界条件，而非 `[CM04, Theorem 0.2]` 原文更广的局部圆盘陈述）与本文应用所需的双分支曲率估计（`paper_unconditional_two_near_sheets_estimate` / `TwoNearSheetsCurvatureEstimate`，针对同一全局闭嵌入极小曲面在球内的两个不同局部连通分支、在给定全局路径连通与 `TransverseDiskCutAt` 横截切盘条件下给出指定近中心点的曲率界，而非 `[CM04, Corollary 0.4]` 原文对球内两张互不相交极小曲面的更广陈述）、全局连续单位法向与第三轴爆破正则性、双平面带外正则性与平坦闭包、非零奇点周边的圆锥正则楔、二次衰减与非零奇点二分法、穿孔圆盘指数覆盖稳定性、全局半周旋转法向反对称性与单叶闭圈排除、Branch 1/2 半空间/带状刚性（`TwoAxisBranch2HalfspaceRigidity`）与角亏估计（`PaperNonflatDoubleAngularDefect`）、内蕴光滑万有覆盖、定向双覆盖、Perron–Green 抛物/双曲二分法、双曲单值化拉回与抛物 Liouville 理论（`PaperSmoothUniversalCover`..`PaperParabolicLiouville`）、**无条件**半空间/原点平面双叶障壁（`PaperUnconditionalHalfspaceDoubleLeafBarrier`）、**无条件 Osserman/Bernstein Gauss-cap 遗漏平面性定理**（`PaperUnconditionalGaussCapPlanarity`）、负 Jacobi 圆盘迫使单叶、原始孤立原点爆破非平坦叶存在性，以及从 `Construction29Parts23Model`、`CompactDoublePoleModel`、带标架竖直轴扭转锥、带标架扭转双图对与竖直爆破剖面二分法到 `Theorem12` 的多条归约；但从原始几何推出全局爆破叶状分类与共形紧化的剩余 raw-PDE 桥梁仍未闭合。条件性定理不能代替原命题。 |
-| 构造定理 2.9 | 第 (1) 部分已从原始几何及给定实际单位法向推出，不需要端部或轴线前提。第 (4) 部分为**部分完成**：推论关系 `(2)+(3) ⇒ (4)`（`paper_construction_2_9_part_4_of_parts_2_3`）已对任意原始 `PaperSurface` 无条件闭合（内部证明端通量为零，不依赖直线或对称假设）。第 (2)–(3) 部分仍**未闭合**：从原始一次穿孔环面几何推出一般共形紧化与亚纯端数据尚未完成，但已建立无条件 CM IV 曲率估计、爆破叠层叶、带状/圆锥/双叶障壁、紧圆盘吸收单值化（`PaperUniformizationFromDiskAbsorption`）以及从扭转锥/双图对到 `CompactDoublePoleModel` 的归约。 |
+| 构造定理 2.9 | 第 (1) 部分已从原始几何及给定实际单位法向推出，不需要端部或轴线前提。第 (4) 部分为**部分完成**：推论关系 `(2)+(3) ⇒ (4)`（`paper_construction_2_9_part_4_of_parts_2_3`）已对任意原始 `PaperSurface` 无条件闭合（内部证明端通量为零，不依赖直线或对称假设）。第 (2)–(3) 部分仍**未闭合**：从原始一次穿孔环面几何推出一般共形紧化与亚纯端数据尚未完成，但已建立上文所述的应用版 CM IV 曲率估计、爆破叠层叶、带状/圆锥/双叶障壁、紧圆盘吸收单值化（`PaperUniformizationFromDiskAbsorption`）以及从扭转锥/双图对到 `CompactDoublePoleModel` 的归约。 |
 | 第 3–7 节 | **除命题 4.5（现如实标注为 `partial`）外**，其余编号几何与解析陈述均已对齐闭合：`paper_proposition_4_5` 在不依赖外部 `[MP19]` 曲率前提下闭合了推论关系 `2.9(4) ⇒ 4.5`（导出 `C¹` 图端、轴/母线识别与 `M ∈ 𝒞`），而无条件成员性等待开放的 2.9(4)。已闭合项包括引理 3.2(1)–(2)、Claim 3.3(1)–(2)、引理 3.5、引理 3.8（含 `paper_asymptotic_line_classification`）、命题 3.10(5)、4.2 的字面尾部角度常数、4.4 的一般单端图判据、命题 4.6（含直接由 `coordinateMeanCurvature = 0` 证得的 `no_compact_boundaryless_minimal_surface` 与 `hw08_class_nonempty_c1_graph`）、引理 5.3 的逐点与端穿孔芽等式 `U^* Ω' = ε Ω`、引理 5.6 含 `OnePoint M` 紧化反射的完整打包、Weierstrass 端阶数、高度与 Gauss 除子、整数对数微分公式及整数唯一性，以及 7.2 的六项实际几何与相位结论。具体范围见逐条表。 |
-| 第 8 节 | 定义 8.1(1)–(3) 与 8.1(6)、引理 8.2(1) 与 8.2(7)、引理 8.3(1)–(4)（真实几何 Weierstrass 数据 `g dh / 4`）、引理 8.4（经由抽象定义 8.1(3) 的 `SpinHolomorphicAtlas` 接口直接导出 `genusOneSpinArf`）、定义-命题 8.5(1)–(4)（字面 `g dh = c σ_t(a)⁻² ψ_m² dz` 及任意 `m : ℤ` 的字面诱导自旋同构 `𝓢_{ι_M ∘ X} ≅ 𝓢_m|_{𝕋_t \ {0}}`）以及命题 8.7（任意 `M ∈ 𝒞` 证明 `Arf = +1`）均已完全闭合。在**任意**亏格的黎曼面 `Y` 上完成了曲线级定义 8.1(4)——含**商圆周上的光滑闭合自旋场提升**（`PaperSmoothClosedSpinField`）——与引理 8.2(3)–(5) 以及规范 `H¹(Y; ℤ/2)` 自旋扭子公式 `q_{E₂}(u) = q_{E₁}(u) + δ(E₁, E₂)([u])`（`PaperGeneralSurfaceSpinWinding`、`PaperGeneralSurfaceSpinTorsor`、`PaperSmoothClosedSpinField`），并且 `Supplement21` 新增双全纯/自旋同构 `H⁰` 不变性与归一化 Gauss 和拓扑同胚不变性（`PaperAllGenusSpinInvariance`）、紧曲面上的有限维 `H₁(Y; ℤ/2)` 与有限横截曲线基（`PaperCompactSurfaceSingularH1Finite`、`PaperEverySurfaceFiniteTransverseCurves`）及一般位置多曲线交点有限性与平移/重排不变性（`PaperAllGenusMulticurveShiftAndCount`、`PaperActualCompactSpinGaussTwist`）；在全同调层上，任意抽象紧致亏格 1 黎曼面 `Y` 闭合了定义 8.1(4)–(5) 与引理 8.2(2)–(6)，单点穿孔亏格 1 曲面 `Y \ {y₀}` 闭合了定义 8.1(4)、引理 8.2(2)–(5) 及 8.2(1) 延拓（Arf 与奇偶公式应用于其紧致延拓）；在任意紧致亏格 1 黎曼面的**一般非穿孔开子集** `U ⊂ Y`（`PaperSection8GeneralSurfaceSpin`，含嵌套开子集 `V ⊆ U` 限制）以及任意平面开域 `U ⊂ ℂ`（`PaperOpenPlaneSpin` 与 `PaperGeometricSpinRefinements`，含嵌套限制 8.2(3) 与自旋同构不变性 8.2(4)）上，同调级 8.1(4) 与 8.2(2)–(4) 已闭合，双全纯自然性 8.2(5) 在给定正则嵌入闭曲线代表的同调类上成立。仅高亏格 `g ≥ 2` 同调层二次加细/Arf 收口以及一般非穿孔亏格 1 开子集与平面开域上任意同调类（未给定正则嵌入闭曲线代表）的全同调层双全纯自然性 8.2(5) 仍标注为部分完成。 |
+| 第 8 节 | 对给定的光滑自旋结构，8.1(1)–(3) 刻画其丛、拉回和规范全纯结构。对共形浸入，8.1(6) 构造其诱导自旋，8.3(1)–(2) 给出限制及双全纯拉回的自然性。8.3(3) 在极小性、高度非常数及单位法向与复结构相容的题设下，给出平方为 g dh/4 的非零全纯截面。第 (4) 款从非零亚纯截面的平方相等推出自旋同构，并应用于第 (3) 款的浸入。任意亏格上均有曲线层的 8.1(4)、8.2(3)–(5)，包括正则曲线上的自旋差特征公式。紧致亏格一曲面上，8.1(4)–(5) 和 8.2(2)–(7) 适用于实际奇异同调。对紧致亏格一曲面的单点穿孔，8.2(1) 给出同构意义下唯一的紧致延拓，8.1(4) 与 8.2(2)–(5) 对穿孔曲面本身成立，紧致 Arf 与奇偶公式适用于延拓。对紧致亏格一曲面的一般开子集及平面开域，8.1(4) 与 8.2(2)–(4) 在同调层成立；8.2(5) 已验证到给定嵌入正则闭曲线代表的同调类。清单还列有带球面同胚标记的绕数、高斯和与奇偶公式。对设定 6.9 的正规形，`paper_defprop_8_5_part_2_global` 以实际浸入的微分系数 `−(Φ₁+iΦ₂)` 表示延拓后的 `g dh`。该定理在整个穿孔环面证明其全纯性及其等于下降到环面的 theta 自旋子平方形式乘以 c σₜ(a)⁻²，覆盖高度微分的两个零点。直接使用立体投影的乘积公式写在 0、±a 的格平移之外。8.5(3) 的整数分支 m 须满足同一浸入的高斯映射公式。引理 8.4 从指定的亚纯截面平方公式得到环面上两条奇偶性结论。8.5 其余各款、类 𝒞 曲面的紧致封帽（8.6）、嵌入诱导自旋的紧致延拓为偶（8.7），以及设定 6.9 下 m = 1（8.8）均有证明。封帽与奇偶性的 Lean 证明使用了曲面类 𝒞 的分类，依赖顺序与论文不同。 |
 | 第 9–12 节（解析周期、计算证书、模型重建） | 全部编号陈述均已对齐闭合，含 9.1(3)、10.5(2)（`paper_lemma_10_5_part_2_full`）、10.8（独立 `t > 0, a ∈ (0, 1)`）、10.11（直接 `0 < t ≤ 1/8` 及环域任意复数 `x`）、11.3、11.9（`paper_lemma_11_9_full`）、11.10（`paper_lemma_11_10_full`）及 12.1(1)（`paper_defthm_12_1_part_1_continuous` 含连续闭路周期消失）的完整字面打包；这些结果不替代一般几何（1.2、2.9(2)–(3)、4.5）与高亏格 `g ≥ 2` 自旋缺口。 |
 
-定理 1.2 当前的几何断点位于已证明的爆破叠层/单侧多图障壁与全局叶状化/紧化步骤之间：尚缺从原始嵌入极小圆盘几何推出全局爆破叶的稳定性、平行叶状结构与相对闭性（以构造 `Construction29Parts23Model`）。这些结论没有被加入候选曲面的定义作为前提。
+定理 1.2 的其余几何步骤，是从已证曲率估计与局部吹降性质得到构造定理 2.9 所需的全局端部数据。候选曲面的几何定义仍采用原始题设。
+
+### 开放或部分完成的条款
+
+| 编号环境 | 清单状态 | 仍需证明的内容 |
+| --- | --- | --- |
+| 定理 1.2 | `open` | 证明任意两张满足原始双直线题设的曲面彼此相似。现有归约在给定相应渐近螺旋面后得到相似性；构造定理 2.9(4) 可提供这些渐近螺旋面。以 Bernstein–Breiner 端部结论为输入的蕴含式已证。 |
+| 构造定理 2.9 | (2)、(3) 为 `open`，(4) 为 `partial` | 从原始单点穿孔极小曲面的几何推出共形紧化 (2)、旋转后微分的精确二阶极点及所述主部关系 (3)，以及渐近螺旋面的存在性 (4)。第 (1) 款及 (2) + (3) ⇒ (4) 已证。 |
+| 命题 4.5 | `partial` | 给定命题写明的渐近螺旋面 H，`paper_proposition_4_5` 已对同一个 H 证明全部结论：曲面有 C¹ 图端，两条指定直线一条为轴、另一条为母线，并推出曲面属于 𝒞。尚缺从原始曲面和两条直线构造这样的 H；2.9(4) 可提供 H。所需曲率界已在证明内推出。 |
+| 定义 8.1 | (4)、(5) 为 `partial` | 为一般高亏格曲面的奇异同调构造相关几何二次型，并对任意亏格 g ≥ 2 的紧致曲面构造其归一化 Arf 和。曲线绕数与抽象有限维高斯和结果已有证明。 |
+| 引理 8.2 | (2)–(6) 为 `partial` | 一般高亏格的同调层二次恒等式、限制与自然性，以及紧致亏格 g ≥ 2 的解析奇偶公式仍需完成。对于紧致亏格一曲面的一般开子集和平面开域，第 (5) 款对没有给定嵌入正则代表的任意同调类仍待证明。 |
 
 ## 复现检查
 
-按 [README](../README.zh-CN.md) 配置固定环境，再运行 `python3 tools/verify_release.py`。脚本检查源码与依赖清单、严格编译、精确命题类型及模块归属公理审计。每个公开模块都必须覆盖，包括没有声明的模块。公理仅允许 `propext`、`Classical.choice`、`Quot.sound`。
+按固定环境配置后，运行 `python3 tools/verify_arxiv_scope.py --jobs 2` 可验证投稿范围。运行 `python3 tools/verify_release.py --jobs 2` 可检查要求无条件主定理的全文验收条件。两者都核对源码、依赖与公理；允许的公理是 `propext`、`Classical.choice`、`Quot.sound`。[环境配置](../README.zh-CN.md) · [投稿范围](ARXIV_SCOPE.zh-CN.md)
 
 `tools/CheckPaperTheorems.lean` 是允许显式条件性结果的进度检查。`tools/FinalPaperAcceptance.lean` 要求没有额外定理参数的 `Paper.theorem_1_2 : Paper.Theorem12`，并用负对照拒绝条件性替代品。**后一个检查目前失败。** 即使将来主定理检查通过，也不能代替全部中间命题的逐项核对。
 
 各独立对齐入口及其归属审计共同覆盖清单记录的完整并集。拆分入口用于避免 Linux 单进程内存映射数量上限，没有省略依赖。最终公开提交的服务器验证与此前工作树检查、单文件检查分别记录。
 
-在 `arxiv-submission_2026.12.03` 分支上，第 1–12 节全部 92 个编号数学陈述与 `main` 分支保留的原始基线稿件（`docs/paper-alignment.json` 记录了其 `reference_sha256`）逐字相同，仅更新了 `Formal verification` 小节、附录 A 快照说明与 29 处 `Relation` 栏、`[TAH26]` 文献条目及两处 `pdflatex` 兼容行。经全量验证的代码提交 `f78801ce` 所对应的基线稿指纹，以及配套发布的 103 页 arXiv 投稿版 PDF/LaTeX 指纹，均分别记录在 [`ARXIV_SCOPE.zh-CN.md`](ARXIV_SCOPE.zh-CN.md) 与 [`arxiv-validation-2026-12-03.json`](arxiv-validation-2026-12-03.json) 中。
+历史形式化披露描述 `e5d5b1de` 当时可用的代码，附录 A 的历史标签保留该版本的信息。12 月 3 日的回执对应 `f78801ce`。本次 Lean 代码检查点为 `b68d5f63`，新增 8.5(2) 的全域定理及其精确类型检查。本次服务器回执给出实际验证的源码、输入、模块构建和门禁结果。[本次回执](arxiv-validation-2026-12-04.json) · [历史回执](arxiv-validation-2026-12-03.json)

@@ -1,3 +1,12 @@
+import TwoAxisHelicoid.CertifiedPositionalDiskConclusion
+import TwoAxisHelicoid.LeftProductLiteralError
+import TwoAxisHelicoid.ManuscriptGaussHeightMetric
+import TwoAxisHelicoid.ManuscriptSigmaZetaNormalizations
+import TwoAxisHelicoid.OriginalHorizontalRuling
+import TwoAxisHelicoid.OriginalPeriodFiveRegions
+import TwoAxisHelicoid.PdfPeriodRows
+import TwoAxisHelicoid.PositionalDoublePoleEndGraph
+import TwoAxisHelicoid.UnmarkedHeightEndDifferential
 import TwoAxisHelicoidPaper
 import TwoAxisHelicoid.PaperSphereTheorem15
 import TwoAxisHelicoid.PaperModelIntegralFormula
@@ -99,6 +108,234 @@ private def expectedLemma11_10 : Prop :=
 private def expectedThm12OfBB : Prop :=
   TwoAxisHelicoid.Paper.BernsteinBreinerAsymptoticHelicoid → TwoAxisHelicoid.Paper.Theorem12
 
+/- Historical Lean names printed by the baseline manuscript in its introduction,
+Section 11 and Appendix A. The gate imports the owners of the historically cited names and looks them up by full name. The three short field labels are resolved to structure projections. -/
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let project : Array Name := #[
+    `TwoAxisHelicoid.CertificateSemantics.actual_period_on_original_rows,
+    `TwoAxisHelicoid.ClosedPeriodParameters,
+    `TwoAxisHelicoid.GaussZeroPoleData,
+    `TwoAxisHelicoid.GeometricDoublePoleEnd,
+    `TwoAxisHelicoid.HasCompactComplementC1Graph,
+    `TwoAxisHelicoid.HasCompactComplementC1Graph.round_exterior,
+    `TwoAxisHelicoid.HasHelicoidC1End.exists_compact_cap_fixing_core,
+    `TwoAxisHelicoid.ManuscriptC1Surface,
+    `TwoAxisHelicoid.OneSidedEmbeddedMinimalDiskEstimate,
+    `TwoAxisHelicoid.OriginalHelicoidAxes,
+    `TwoAxisHelicoid.OriginalSmoothHelicoid,
+    `TwoAxisHelicoid.OriginalSmoothHelicoid.HasManuscriptGraph,
+    `TwoAxisHelicoid.OriginalSmoothHelicoid.no_nonzero_screw_step,
+    `TwoAxisHelicoid.PeriodHypotheses.derivative,
+    `TwoAxisHelicoid.PeriodHypotheses.negative,
+    `TwoAxisHelicoid.PeriodHypotheses.positive,
+    `TwoAxisHelicoid.PublishedFiniteOneEndDifferentialGeometry,
+    `TwoAxisHelicoid.PublishedMarkedEmbeddedHelicoidExample,
+    `TwoAxisHelicoid.RhombicHelicoidIntersectionPrinciple,
+    `TwoAxisHelicoid.TwoAxisNullDifferential,
+    `TwoAxisHelicoid.actualPeriodAlong,
+    `TwoAxisHelicoid.actualPeriodAlong_deriv_lt_neg_one_middle,
+    `TwoAxisHelicoid.actualPeriodAlong_eq_dual,
+    `TwoAxisHelicoid.actualPeriodAlong_left_lower_bound,
+    `TwoAxisHelicoid.actualPeriodAlong_negative_compact,
+    `TwoAxisHelicoid.actualPeriodAlong_positive_compact,
+    `TwoAxisHelicoid.actualPeriodAlong_positive_left,
+    `TwoAxisHelicoid.actualPeriodAlong_right_certificate,
+    `TwoAxisHelicoid.actualPeriodAlong_strictAntiOn_middle,
+    `TwoAxisHelicoid.actual_dual_comparison_factorization,
+    `TwoAxisHelicoid.actual_embedded_integer_branch_cap_arf,
+    `TwoAxisHelicoid.actual_right_parameters_in_rectangle,
+    `TwoAxisHelicoid.analytic_integer_spin_section_finrank,
+    `TwoAxisHelicoid.axisClosedRegularOmega_integral,
+    `TwoAxisHelicoid.axisRuledHelicoid,
+    `TwoAxisHelicoid.axisSpatialNormalization,
+    `TwoAxisHelicoid.capAmbientSpinQuadratic,
+    `TwoAxisHelicoid.certifiedTorusImmersion,
+    `TwoAxisHelicoid.coordinateData_eq_original,
+    `TwoAxisHelicoid.dualProductIntegrand_factor,
+    `TwoAxisHelicoid.dualThetaA_eq_product,
+    `TwoAxisHelicoid.ellipticCriticalT,
+    `TwoAxisHelicoid.ellipticFReal,
+    `TwoAxisHelicoid.ellipticFReal_neg_iff,
+    `TwoAxisHelicoid.ellipticFReal_pos_iff,
+    `TwoAxisHelicoid.ellipticFReal_positive_coefficient_series,
+    `TwoAxisHelicoid.ellipticFReal_strictMono_of_pos,
+    `TwoAxisHelicoid.ellipticF_eq_ellipticFReal,
+    `TwoAxisHelicoid.ellipticVerticalUpper,
+    `TwoAxisHelicoid.euclideanHelicoidNormalMap_infDist,
+    `TwoAxisHelicoid.euclideanHelicoid_distance_lt_one_iff,
+    `TwoAxisHelicoid.existsUnique_actual_common_period_full_domain,
+    `TwoAxisHelicoid.existsUnique_ellipticFReal_root,
+    `TwoAxisHelicoid.existsUnique_originalPeriodAlong_zero_full_domain,
+    `TwoAxisHelicoid.existsUnique_thetaG_zero_full_domain,
+    `TwoAxisHelicoid.exists_oriented_null_gauss_data,
+    `TwoAxisHelicoid.gauss_log_coefficients_real,
+    `TwoAxisHelicoid.gauss_log_differential_principal_parts,
+    `TwoAxisHelicoid.gauss_map_complete_integer_classification,
+    `TwoAxisHelicoid.general_thin_tube_lemma_4_3,
+    `TwoAxisHelicoid.halfPeriodPositiveCoefficient_bounds,
+    `TwoAxisHelicoid.harmonic_integer_axis_parameter_by_equal_angle_contact,
+    `TwoAxisHelicoid.harmonic_meromorphic_oriented_integer_data,
+    `TwoAxisHelicoid.helicoidGraphGradientNorm,
+    `TwoAxisHelicoid.helicoidGraphGradientNorm_le_of_angle,
+    `TwoAxisHelicoid.helicoidNormalMap,
+    `TwoAxisHelicoid.helicoidNormalMap_injective,
+    `TwoAxisHelicoid.helicoid_jacobian_neg,
+    `TwoAxisHelicoid.horizontal_line_axes_placement,
+    `TwoAxisHelicoid.horizontal_line_tangent_to_ruling,
+    `TwoAxisHelicoid.horizontal_period_centered,
+    `TwoAxisHelicoid.horizontal_period_dual,
+    `TwoAxisHelicoid.horizontal_schwarz_on_original_surface,
+    `TwoAxisHelicoid.integerAxisPhase_total_increment,
+    `TwoAxisHelicoid.integer_branch_one_by_contact_and_spin,
+    `TwoAxisHelicoid.jacobiNome_eq_neg_exp,
+    `TwoAxisHelicoid.jacobiProductError_factor,
+    `TwoAxisHelicoid.jacobiRealE_at_q_pos,
+    `TwoAxisHelicoid.jacobiRealE_half_q_lt_neg_q,
+    `TwoAxisHelicoid.jacobiSmallCorrection_bound,
+    `TwoAxisHelicoid.leftBeta_bounds,
+    `TwoAxisHelicoid.leftBeta_mul_rootR,
+    `TwoAxisHelicoid.leftComparisonPeriod_eq_chord,
+    `TwoAxisHelicoid.leftComparisonPeriod_gt_seventy,
+    `TwoAxisHelicoid.leftEpsilon_bounds,
+    `TwoAxisHelicoid.leftKappa0_gt,
+    `TwoAxisHelicoid.leftKappa_bounds,
+    `TwoAxisHelicoid.leftKappa_eq_kappa0_sub_epsilon,
+    `TwoAxisHelicoid.leftKappa_gt,
+    `TwoAxisHelicoid.leftKappa_mul_nome_lt,
+    `TwoAxisHelicoid.leftNome,
+    `TwoAxisHelicoid.leftNome_lt_one_hundredth,
+    `TwoAxisHelicoid.leftNome_lt_ten_neg_five,
+    `TwoAxisHelicoid.leftPeriod_error_lt,
+    `TwoAxisHelicoid.leftRootR_bounds,
+    `TwoAxisHelicoid.left_product_error_bound,
+    `TwoAxisHelicoid.left_product_literal_error_on_annulus,
+    `TwoAxisHelicoid.line_approaching_helicoid_horizontal_or_vertical,
+    `TwoAxisHelicoid.manuscript_ellipticF_endpoint_enclosures,
+    `TwoAxisHelicoid.manuscript_exact_root_abscissa,
+    `TwoAxisHelicoid.manuscript_from_general_finite_topology_end,
+    `TwoAxisHelicoid.manuscript_gauss_height_line_element,
+    `TwoAxisHelicoid.manuscript_root_endpoint_period_enclosures,
+    `TwoAxisHelicoid.manuscript_sigma_zeta_normalizations,
+    `TwoAxisHelicoid.manuscript_theorem_one_one,
+    `TwoAxisHelicoid.marked_embedded_helicoid_example_proved,
+    `TwoAxisHelicoid.marked_rhombic_helicoid_intersection,
+    `TwoAxisHelicoid.normalized_helicoid_side_identity,
+    `TwoAxisHelicoid.nullGauss,
+    `TwoAxisHelicoid.nullGauss_vertical_half_turn,
+    `TwoAxisHelicoid.null_gauss_conjugation,
+    `TwoAxisHelicoid.null_gauss_neg_product,
+    `TwoAxisHelicoid.null_gauss_zero_pole_data,
+    `TwoAxisHelicoid.originalPeriodAlong,
+    `TwoAxisHelicoid.originalPeriodAlong_eq_actual,
+    `TwoAxisHelicoid.originalPeriodAlong_zero_global_simple,
+    `TwoAxisHelicoid.originalSigmaPeriod_re_eq_horizontal,
+    `TwoAxisHelicoid.original_axes_meet_before_compactification,
+    `TwoAxisHelicoid.original_exterior_of_closed_ball_connected,
+    `TwoAxisHelicoid.original_graph_poles_cap_and_index,
+    `TwoAxisHelicoid.original_horizontal_line_equals_ruling,
+    `TwoAxisHelicoid.original_one_one_from_published_curvature,
+    `TwoAxisHelicoid.original_one_one_from_published_finite_end,
+    `TwoAxisHelicoid.original_one_period_on_punctured_torus,
+    `TwoAxisHelicoid.original_sigma_period_five_regions,
+    `TwoAxisHelicoid.periodic_actual_primitive_period_equations,
+    `TwoAxisHelicoid.placed_manuscript_theorem_one_one,
+    `TwoAxisHelicoid.positional_c1_graph_of_bounded_shape,
+    `TwoAxisHelicoid.positional_double_pole_end_is_C1,
+    `TwoAxisHelicoid.positional_one_one_from_disk_curvature,
+    `TwoAxisHelicoid.product_linear_factor_imaginary,
+    `TwoAxisHelicoid.rhombic_height_coefficient_classification,
+    `TwoAxisHelicoid.rhombic_horizontal_fixed_iff_real,
+    `TwoAxisHelicoid.rhombic_reciprocal_mem_iff,
+    `TwoAxisHelicoid.rhombic_reflections_common_fixed_points,
+    `TwoAxisHelicoid.rhombic_vertical_fixed_iff_imaginary,
+    `TwoAxisHelicoid.rhombic_weierstrassP_conj,
+    `TwoAxisHelicoid.rhombic_weierstrassP_critical_iff_of_pos,
+    `TwoAxisHelicoid.rhombic_weierstrassP_eq_iff,
+    `TwoAxisHelicoid.rhombic_weierstrassP_imaginary_le_one,
+    `TwoAxisHelicoid.rhombic_weierstrassP_imaginary_real,
+    `TwoAxisHelicoid.rhombic_weierstrassP_reciprocal,
+    `TwoAxisHelicoid.rhombic_weierstrassP_strictAnti_to_one,
+    `TwoAxisHelicoid.rhombic_weierstrassP_tendsto_top,
+    `TwoAxisHelicoid.right_rectangle_horizontal_period_lt,
+    `TwoAxisHelicoid.right_vertical_boundary_gt_one_twentieth,
+    `TwoAxisHelicoid.rootTLower,
+    `TwoAxisHelicoid.rootTUpper,
+    `TwoAxisHelicoid.small_height_mem_vertical_domain,
+    `TwoAxisHelicoid.spatialSimilaritySetoid,
+    `TwoAxisHelicoid.spatial_similarity_iff_positive_scale_isometry,
+    `TwoAxisHelicoid.spin_cap_parameters_and_gauss_divisor,
+    `TwoAxisHelicoid.straight_axes_harmonic_torus_rhombic_reflections,
+    `TwoAxisHelicoid.symmetric_height_normalized_root_and_simple,
+    `TwoAxisHelicoid.thetaA,
+    `TwoAxisHelicoid.thetaA_analyticAt_off_lattice,
+    `TwoAxisHelicoid.thetaA_complex_period,
+    `TwoAxisHelicoid.thetaA_conj,
+    `TwoAxisHelicoid.thetaA_periodic,
+    `TwoAxisHelicoid.thetaA_zero_iff_shift_lattice,
+    `TwoAxisHelicoid.thetaEtaExpression_reciprocal,
+    `TwoAxisHelicoid.thetaG,
+    `TwoAxisHelicoid.thetaG_eq_jacobiRealE,
+    `TwoAxisHelicoid.thetaG_eq_weierstrassP_of_pos,
+    `TwoAxisHelicoid.thetaG_one_reciprocal_real,
+    `TwoAxisHelicoid.thetaG_re_half_pos,
+    `TwoAxisHelicoid.thetaG_re_smallVerticalUpper_neg,
+    `TwoAxisHelicoid.thetaGauss,
+    `TwoAxisHelicoid.thetaGauss_axis_midpoint_eq_I,
+    `TwoAxisHelicoid.thetaGauss_axis_normSq,
+    `TwoAxisHelicoid.thetaGauss_eq_I_mul_unrestricted,
+    `TwoAxisHelicoid.thetaGauss_height_kernel_of_pos,
+    `TwoAxisHelicoid.thetaGauss_height_sigma_of_pos,
+    `TwoAxisHelicoid.thetaHorizontalPeriod,
+    `TwoAxisHelicoid.thetaJet,
+    `TwoAxisHelicoid.thetaLogSecond_eq_weierstrassP_add_eta_of_pos,
+    `TwoAxisHelicoid.thetaSigmaKernel,
+    `TwoAxisHelicoid.thetaSigmaKernel_eq_thetaA_of_pos,
+    `TwoAxisHelicoid.thetaSigma_add_half,
+    `TwoAxisHelicoid.thetaSigma_add_two,
+    `TwoAxisHelicoid.thetaSigma_addition_of_pos,
+    `TwoAxisHelicoid.thetaSigma_conj,
+    `TwoAxisHelicoid.thetaSigma_reciprocal,
+    `TwoAxisHelicoid.thetaSigma_zero_iff_lattice_of_pos,
+    `TwoAxisHelicoid.thetaSpinor_multiplier_half,
+    `TwoAxisHelicoid.thetaSpinor_period_two,
+    `TwoAxisHelicoid.thetaSpinor_zero_iff,
+    `TwoAxisHelicoid.thetaZeta_add_half_of_pos,
+    `TwoAxisHelicoid.thetaZeta_add_two,
+    `TwoAxisHelicoid.thetaZeta_add_vertical,
+    `TwoAxisHelicoid.thetaZeta_conj,
+    `TwoAxisHelicoid.thetaZeta_one,
+    `TwoAxisHelicoid.thetaZeta_reciprocal,
+    `TwoAxisHelicoid.torus_horizontal_periods_iff,
+    `TwoAxisHelicoid.torus_two_reflections_rhombic_normalization,
+    `TwoAxisHelicoid.unmarked_height_graph_gives_finite_end_differential,
+    `TwoAxisHelicoid.unrestrictedGauss_periods_quantize,
+    `TwoAxisHelicoid.verticalA,
+    `TwoAxisHelicoid.verticalA_small_bounds,
+    `TwoAxisHelicoid.verticalA_spec,
+    `TwoAxisHelicoid.verticalA_unique,
+    `TwoAxisHelicoid.vertical_line_in_helicoid_end_is_central,
+    `TwoAxisHelicoid.vertical_schwarz_on_original_surface,
+    `TwoAxisHelicoid.weierstrassTriple
+  ]
+  let mathlib : Array Name := #[
+    `deriv,
+    `tsum
+  ]
+  unless project.size == 204 && mathlib.size == 2 do
+    throwError "Historical citation registry has an incorrect category count"
+  let cited := project ++ mathlib
+  unless cited.toList.eraseDups.length == 206 do
+    throwError "Duplicate name in the historical citation registry"
+  for name in cited do
+    let some decl := env.find? name | throwError "Missing historical declaration {name}"
+    unless decl.name == name do throwError "Historical name resolution mismatch at {name}"
+    if decl.isUnsafe then throwError "Unsafe historical declaration {name}"
+    logInfo m!"HISTORICAL_CITATION_FOUND {name}"
+  logInfo m!"HISTORICAL_CITATIONS_PASSED project={project.size} mathlib={mathlib.size} total={cited.size}"
+
 open Lean Elab Command Meta in
 run_cmd do
   let env ← getEnv
@@ -122,7 +359,7 @@ run_cmd do
       throwError "ARXIV_SCOPE_CONTROL_FAILED: conditional or narrower {proof} passed as Theorem 1.2"
     logInfo m!"ARXIV_SCOPE_NEGATIVE_CONTROL_PASSED: {proof} is distinct from unconditional Theorem 1.2"
 
-  -- Explicitly record unconditional Theorem 1.2 omission matching the manuscript (pp. 5-6).
+  -- Explicitly record unconditional Theorem 1.2 omission as disclosed in the Formal verification subsection.
   match env.find? `TwoAxisHelicoid.Paper.theorem_1_2 with
   | none =>
     logInfo "ARXIV_SCOPE_DISCLOSED_OMISSION: unconditional Paper.theorem_1_2 : Paper.Theorem12 is not formalized in this branch (see Formal verification and Appendix A)"
