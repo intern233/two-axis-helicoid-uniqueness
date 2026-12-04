@@ -3,7 +3,7 @@
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
   "module_count": 12660,
-  "total_source_bytes": 4473605387,
+  "total_source_bytes": 4473610282,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -47306,8 +47306,8 @@
     },
     "TwoAxisHelicoid/PaperSection8IntegerSpinBridge.lean": {
       "module": "TwoAxisHelicoid.PaperSection8IntegerSpinBridge",
-      "bytes": 24049,
-      "sha256": "9f9c6c207f445c5125290759366e595d8ed4c9ee5bad7de530e3c53b28bee5cf",
+      "bytes": 28944,
+      "sha256": "19645a3b1b9f4be01e9e2660a485ec7e210fac5a8af03b41396aaf7cf71e723a",
       "project_imports": [
         "TwoAxisHelicoid.PaperGeometricIntegerSpin",
         "TwoAxisHelicoid.PaperLemma83",
@@ -117791,7 +117791,7 @@
     "TwoAxisHelicoidFinalAlignmentSupplement20",
     "TwoAxisHelicoidFinalAlignmentSupplement21"
   ],
-  "updated_utc": "2026-12-04T08:48:21.390393+00:00",
+  "updated_utc": "2026-12-04T08:59:10.131333+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
