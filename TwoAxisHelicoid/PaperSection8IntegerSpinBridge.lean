@@ -11,12 +11,13 @@ import TwoAxisHelicoid.WeierstrassSpinors
 This module closes the two remaining faithfulness gaps in Section 8 of `reference/main_sysv2.tex`
 (Definition-Proposition 8.5 (`defprop:spinor`)):
 
-* **Definition-Proposition 8.5(2)** (`paper_defprop_8_5_part_2`): under all conditions of Set-up 6.5
+* **Definition-Proposition 8.5(2)** (`paper_defprop_8_5_part_2`): under all conditions of Set-up 6.9
   (`setup:normal`) for arbitrary `t > 0`, `a ∈ (0, 1)`, `c ≠ 0`, `m : ℤ`, proves the literal
-  geometric Weierstrass-spinor cotangent-form equality
-  `g dh = c σ_t(a)⁻² ψ_m(z)² dz = c σ_t(a)⁻² μ_m([z, ψ_m(z)])` on `𝕋_t \ {0}`.
+  geometric Weierstrass-spinor cotangent-form equality away from the Gauss divisor
+  `g dh = c σ_t(a)⁻² ψ_m(z)² dz = c σ_t(a)⁻² μ_m([z, ψ_m(z)])` on the regular locus. The global differential extends across the divisor by
+  `harmonic_integer_data_has_spinor_differential`.
 * **Definition-Proposition 8.5(3) (Sentence 4)** (`paper_defprop_8_5_part_3_induced_iso`): for
-  **arbitrary** `(M, N, S, t, a, c, m, X, Xg)` in Set-up 6.5 (no `m = 1` specialization!),
+  **arbitrary** `(M, N, S, t, a, c, m, X, Xg)` in Set-up 6.9 (no `m = 1` specialization!),
   proves that `ι_M ∘ X : 𝕋_t \ {0} → ℝ³` is a conformal immersion whose canonical induced spin
   structure `𝓢_{ι_M ∘ X}` (`InducedSpinFiber`) is smoothly spin-isomorphic
   (`SurfaceSpinIsomorphic`) to `𝓢_m|_{𝕋_t \ {0}}` (`OpenSubsetSpinFiber` of
@@ -80,10 +81,10 @@ private theorem sec8_isConformalSurfaceImmersion_of_isComplexStructureOf {M : Se
   · exact hsq
   · linarith
 
-/-- **Definition-Proposition 8.5(2) (`defprop:spinor(2)`)**: under all conditions of Set-up 6.5
+/-- **Definition-Proposition 8.5(2) (`defprop:spinor(2)`)**: under all conditions of Set-up 6.9
 for arbitrary `t > 0`, `a ∈ (0, 1)`, `c : ℝ`, `m : ℤ`, proves both the geometric Weierstrass
 equality `g(z) dh_z(v) = c σ_t(a)⁻² ψ_m(z)² v` and its cotangent-bundle identification with
-`c σ_t(a)⁻² μ_m([z, ψ_m(z)])` on `𝕋_t \ {0}`. -/
+`c σ_t(a)⁻² μ_m([z, ψ_m(z)])` for `z ∉ gaussLogPoleSet (rhombicPeriodPair t ht) a`. -/
 theorem paper_defprop_8_5_part_2
     {N : E3 → E3}
     {t a c : ℝ} (ht : 0 < t) (ha : a ∈ Ioo (0 : ℝ) 1) (m : ℤ)
@@ -140,7 +141,7 @@ theorem paper_defprop_8_5_part_2
   ring
 
 /-- **Definition-Proposition 8.5(3) (Sentence 4, General Arbitrary `m : ℤ`)**:
-under all conditions of Set-up 6.5 (`setup:normal`) for **any** `t > 0`, `a ∈ (0, 1)`, `c ≠ 0`,
+under all conditions of Set-up 6.9 (`setup:normal`) for **any** `t > 0`, `a ∈ (0, 1)`, `c ≠ 0`,
 and **any** integer branch `m : ℤ`, the conformal immersion `ι_M ∘ X : 𝕋_t \ {0} → ℝ³` has
 canonical induced spin structure `𝓢_{ι_M ∘ X}` smoothly isomorphic (`SurfaceSpinIsomorphic`) to
 the restriction `𝓢_m|_{𝕋_t \ {0}}` of the holomorphic multiplier spin structure `𝓢_m`. -/
@@ -389,6 +390,90 @@ theorem paper_defprop_8_5_part_3_induced_iso {M : Set E3}
     fin_cases j <;> simp only [cotangentPairForm, puncturedCotangentPairForm, hsq_eq] <;> rfl
   exact hpair_eq.trans (hL.trans hR.symm)
 
+/-- Definition-Proposition 8.5(2) on the entire punctured torus in Set-up 6.9. The
+actual immersion coefficient `-(Phi_1 + i Phi_2)` gives a holomorphic continuation of
+the finite stereographic product `g dh`. Its evaluation, including at both height zeros,
+agrees with the scaled square of the descended theta spinor. -/
+theorem paper_defprop_8_5_part_2_global {M : Set E3}
+    (hM : IsEmbeddedMinimalPuncturedTorus M) {N : E3 → E3}
+    {S : ChartedSpace ℂ M} (hS : IsComplexStructureOf M N S)
+    (normal : ContinuousOn N M) (unit : ∀ x∈M,‖N x‖=1)
+    {t a c : ℝ} (ht : 0<t) (ha : a∈Ioo (0:ℝ) 1) (hc : c≠0) (m : ℤ) :
+    letI:=S
+    ∀ X : PuncturedPeriodTorus (rhombicPeriodPair t ht) ≃ₜ M,
+    ContMDiff 𝓘(ℂ,ℂ) 𝓘(ℂ,ℂ) ω X → ContMDiff 𝓘(ℂ,ℂ) 𝓘(ℂ,ℂ) ω X.symm →
+    ∀ Xg : ℂ → Fin 3 → ℝ,
+    (∀ z,∀ hz : z∉(rhombicPeriodPair t ht).lattice,
+      WithLp.ofLp (X ⟨periodTorusProjection (rhombicPeriodPair t ht) z,
+        fun h => hz ((periodTorusProjection_eq_zero _ z).mp h)⟩:E3)=Xg z) →
+    (∀ z∉(rhombicPeriodPair t ht).lattice,Xg (-z)=![-Xg z 0,Xg z 1,-Xg z 2]) →
+    (∀ z∉(rhombicPeriodPair t ht).lattice,Xg (conj z)=![Xg z 0,-Xg z 1,-Xg z 2]) →
+    (∀ z∉(rhombicPeriodPair t ht).lattice,∀ v : ℂ,
+      paperHeightDifferentialAmbient (N (coordinateToEuclidean (Xg z)))
+        (fderiv ℝ (coordinateToEuclidean ∘ Xg) z v)=
+        I*(c:ℂ)*((rhombicPeriodPair t ht).weierstrassP z-
+          (((Real.pi/t:ℝ):ℂ)-thetaZeta t 1))*v) →
+    (rhombicPeriodPair t ht).weierstrassP (a:ℂ)=(((Real.pi/t:ℝ):ℂ)-thetaZeta t 1) →
+    (∀ z∉gaussLogPoleSet (rhombicPeriodPair t ht) a,
+      stereoGauss (N (coordinateToEuclidean (Xg z)))=thetaGauss t a m z) →
+    let L := rhombicPeriodPair t ht
+    let G := fun z : ℂ => -(puncturedImmersionCoefficient L Xg z 0 +
+      I * puncturedImmersionCoefficient L Xg z 1)
+    (∀ z ∉ L.lattice, AnalyticAt ℂ G z ∧ ∀ v : ℂ,
+      G z * v = (c : ℂ) * (thetaSigma t a)⁻¹ ^ 2 * thetaSpinor t a m z ^ 2 * v ∧
+      G z * v = ((c : ℂ) * (thetaSigma t a)⁻¹ ^ 2) *
+        (multiplierSpinCotangentMap L (latticeSpinParity L m)
+          (thetaSpinorSectionMap ht a m (periodTorusProjection L z))).2
+            (mfderiv 𝓘(ℂ) 𝓘(ℂ) (periodTorusProjection L) z v)) ∧
+    (∀ z ∉ gaussLogPoleSet L a, ∀ v : ℂ, G z * v =
+      stereoGauss (N (coordinateToEuclidean (Xg z))) *
+        paperHeightDifferentialAmbient (N (coordinateToEuclidean (Xg z)))
+          (fderiv ℝ (coordinateToEuclidean ∘ Xg) z v)) := by
+  let _ := S
+  let _ := hS.1
+  intro X hX hi Xg cover neg conjugation height root gauss
+  let L := rhombicPeriodPair t ht
+  let G := fun z : ℂ => -(puncturedImmersionCoefficient L Xg z 0 +
+    I * puncturedImmersionCoefficient L Xg z 1)
+  obtain ⟨imm, hh, hg⟩ := paper_geometric_integer_differential_data hM hS normal unit ht ha hc m
+    X hX hi Xg cover neg conjugation height root gauss
+  have haL : (a : ℂ) ∉ L.lattice :=
+    real_not_mem_rhombic_lattice_of_pos ht ha.1 (by linarith [ha.2])
+  obtain ⟨C, _, hC⟩ := exists_spinor_normalizing_constant ht haL hc
+  have hn := imm.null_differential (fun _ hz => rhombic_conj_mem ht hz)
+  have he := null_coefficients_eq_spinorCoordinateData ht ha hc m hC hn.null
+    (fun _ hz j => puncturedImmersionCoefficient_analyticAt imm hz j) hh hg
+  have hσ : thetaSigma t a ≠ 0 := mt (thetaSigma_zero_iff_lattice_of_pos ht ht a).mp haL
+  have hconst : 2 * C ^ 2 = (c : ℂ) * (thetaSigma t a)⁻¹ ^ 2 := by
+    rw [hC]
+    field_simp [hσ]
+  have square (z : ℂ) (hz : z ∉ L.lattice) :
+      G z = (c : ℂ) * (thetaSigma t a)⁻¹ ^ 2 * thetaSpinor t a m z ^ 2 := by
+    change -(puncturedImmersionCoefficient L Xg z 0 +
+      I * puncturedImmersionCoefficient L Xg z 1) = _
+    rw [he z hz]
+    calc
+      _ = 2 * (weierstrassSpinorOne t a m C z) ^ 2 := by
+        change -((weierstrassSpinorTwo t a m C z ^ 2 - weierstrassSpinorOne t a m C z ^ 2) +
+          I * (I * (weierstrassSpinorTwo t a m C z ^ 2 + weierstrassSpinorOne t a m C z ^ 2))) = _
+        rw [← mul_assoc I I, I_mul_I]
+        ring
+      _ = _ := by rw [weierstrassSpinorOne, mul_pow, ← mul_assoc, hconst]
+  constructor
+  · intro z hz
+    constructor
+    · exact ((puncturedImmersionCoefficient_analyticAt imm hz 0).add
+        (analyticAt_const.mul (puncturedImmersionCoefficient_analyticAt imm hz 1))).neg
+    · intro v
+      change G z * v = _ ∧ G z * v = _
+      rw [square z hz, thetaSpinorSectionMap_square ht a m z v]
+      exact ⟨rfl, by ring⟩
+  · intro z hz v
+    have hregular := (paper_defprop_8_5_part_2 ht ha m Xg height root gauss hz v).1
+    exact (congrArg (fun x : ℂ => x * v)
+      (square z ((not_mem_gaussLogPoleSet L a z).mp hz).1)).trans hregular.symm
+
 end TwoAxisHelicoid.Paper
 #print axioms TwoAxisHelicoid.Paper.paper_defprop_8_5_part_2
 #print axioms TwoAxisHelicoid.Paper.paper_defprop_8_5_part_3_induced_iso
+#print axioms TwoAxisHelicoid.Paper.paper_defprop_8_5_part_2_global
