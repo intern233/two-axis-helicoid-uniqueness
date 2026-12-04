@@ -1,4 +1,5 @@
 import TwoAxisHelicoid.PaperAllPlaneCompactComponentCount
+import TwoAxisHelicoid.PaperDeckWindowDirichlet
 import TwoAxisHelicoid.PaperMixedHeightGaussSecondDerivative
 import TwoAxisHelicoid.PaperRawEveryBlowdownHeightComponent
 import TwoAxisHelicoid.PaperRawMaterialCommutator

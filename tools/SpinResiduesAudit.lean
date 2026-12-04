@@ -926,6 +926,7 @@ private def twoAxisHelicoidSpinResiduesOwners4 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinActualMorseSaddleBlock,
   `TwoAxisHelicoid.PaperSpinActualSaddleExteriors,
   `TwoAxisHelicoid.PaperSpinActualSaddlePantsBand,
+  `TwoAxisHelicoid.PaperSpinActualSaddleSmoothPants,
   `TwoAxisHelicoid.PaperSpinActualWindowFiber,
   `TwoAxisHelicoid.PaperSpinAffineInfinityInverse,
   `TwoAxisHelicoid.PaperSpinAffineRamifiedAtlas,
@@ -1008,10 +1009,10 @@ private def twoAxisHelicoidSpinResiduesOwners4 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinCompactTimeWindow,
   `TwoAxisHelicoid.PaperSpinCompactTransitionBounds,
   `TwoAxisHelicoid.PaperSpinComplexReferenceCharts,
-  `TwoAxisHelicoid.PaperSpinConstructedDivisorParity,
-  `TwoAxisHelicoid.PaperSpinCoordinateBumpExtension]
+  `TwoAxisHelicoid.PaperSpinConstructedDivisorParity]
 
 private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperSpinCoordinateBumpExtension,
   `TwoAxisHelicoid.PaperSpinCoordinateCoefficientUnit,
   `TwoAxisHelicoid.PaperSpinCoordinateGermJet,
   `TwoAxisHelicoid.PaperSpinCoordinateUnitFrame,
@@ -1046,6 +1047,7 @@ private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinDipoleCutCoordinate,
   `TwoAxisHelicoid.PaperSpinDiskAntipodalTangent,
   `TwoAxisHelicoid.PaperSpinDiskCircle,
+  `TwoAxisHelicoid.PaperSpinDiskCoordinateCorrection,
   `TwoAxisHelicoid.PaperSpinDiskTangentCharacter,
   `TwoAxisHelicoid.PaperSpinDistinctCriticalHeights,
   `TwoAxisHelicoid.PaperSpinDivisorAtlasSections,
@@ -1072,7 +1074,10 @@ private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinFiniteCriticalPropagation,
   `TwoAxisHelicoid.PaperSpinFiniteCriticalSet,
   `TwoAxisHelicoid.PaperSpinFiniteDeletedDomains,
+  `TwoAxisHelicoid.PaperSpinFiniteDisjointDiskActions,
+  `TwoAxisHelicoid.PaperSpinFiniteDiskCenterGerms,
   `TwoAxisHelicoid.PaperSpinFiniteMorseCharts,
+  `TwoAxisHelicoid.PaperSpinFiniteParametrizedDiskMatching,
   `TwoAxisHelicoid.PaperSpinFinitePhysicalWindow,
   `TwoAxisHelicoid.PaperSpinFinitePointMatching,
   `TwoAxisHelicoid.PaperSpinFiniteRadialInterpolation,
@@ -1082,6 +1087,7 @@ private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinFourierSmoothReconstruction,
   `TwoAxisHelicoid.PaperSpinFrameVelocityWinding,
   `TwoAxisHelicoid.PaperSpinFredholmSolvability,
+  `TwoAxisHelicoid.PaperSpinFullDiskCompression,
   `TwoAxisHelicoid.PaperSpinGeneralParametricBeltrami,
   `TwoAxisHelicoid.PaperSpinGenuineParityWindow,
   `TwoAxisHelicoid.PaperSpinGeometricBranchWinding,
@@ -1094,6 +1100,7 @@ private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinHomologicalDifference,
   `TwoAxisHelicoid.PaperSpinHomologyTurning,
   `TwoAxisHelicoid.PaperSpinHyperellipticDifferenceCoverage,
+  `TwoAxisHelicoid.PaperSpinIdentityJetExtension,
   `TwoAxisHelicoid.PaperSpinIncreasingArcBlend,
   `TwoAxisHelicoid.PaperSpinIncreasingArcJoin,
   `TwoAxisHelicoid.PaperSpinIntegrateHeightGerm,
@@ -1109,6 +1116,7 @@ private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinLevelShiftDerivative,
   `TwoAxisHelicoid.PaperSpinLevelTangentDifferential,
   `TwoAxisHelicoid.PaperSpinLiftUniqueness,
+  `TwoAxisHelicoid.PaperSpinLinearJetPathTransport,
   `TwoAxisHelicoid.PaperSpinLiteralMarkedAtiyah,
   `TwoAxisHelicoid.PaperSpinLiteralSmoothMarkedParity,
   `TwoAxisHelicoid.PaperSpinLocalBeltramiFamily,
@@ -1179,12 +1187,15 @@ private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinOpenCompactAmbient,
   `TwoAxisHelicoid.PaperSpinOpenSmoothCollars,
   `TwoAxisHelicoid.PaperSpinOrientedCircleParameters,
+  `TwoAxisHelicoid.PaperSpinOrientedDiskMatching,
   `TwoAxisHelicoid.PaperSpinOrientedMarkCover,
   `TwoAxisHelicoid.PaperSpinOrientedSaddleFamilies,
   `TwoAxisHelicoid.PaperSpinOriginalHolomorphicSections,
   `TwoAxisHelicoid.PaperSpinPairedCircleCuts,
+  `TwoAxisHelicoid.PaperSpinPairedDiskCompression,
   `TwoAxisHelicoid.PaperSpinParameterBoxRoots,
   `TwoAxisHelicoid.PaperSpinParametricIsothermalMetric,
+  `TwoAxisHelicoid.PaperSpinParametrizedDiskCoordinates,
   `TwoAxisHelicoid.PaperSpinPhysicalChartRealRegularity,
   `TwoAxisHelicoid.PaperSpinPhysicalChartWindows,
   `TwoAxisHelicoid.PaperSpinPhysicalCoreCover,
@@ -1194,11 +1205,15 @@ private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinPhysicalHolomorphicTransitions,
   `TwoAxisHelicoid.PaperSpinPhysicalInverseFamily,
   `TwoAxisHelicoid.PaperSpinPhysicalMarkingCoefficient,
+  `TwoAxisHelicoid.PaperSpinPhysicalSaddlePatchTypes,
+  `TwoAxisHelicoid.PaperSpinPhysicalSaddleSmoothTransfer,
   `TwoAxisHelicoid.PaperSpinPhysicalWindowGauges,
   `TwoAxisHelicoid.PaperSpinPlanarCurveHomotopy,
   `TwoAxisHelicoid.PaperSpinPlanarPantsInnerDisks,
   `TwoAxisHelicoid.PaperSpinPlanarPantsOuterDisk,
-  `TwoAxisHelicoid.PaperSpinPlanarQuarticLobe,
+  `TwoAxisHelicoid.PaperSpinPlanarQuarticLobe]
+
+private def twoAxisHelicoidSpinResiduesOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinPlanarQuarticSaddle,
   `TwoAxisHelicoid.PaperSpinPlanarSaddleCoordinate,
   `TwoAxisHelicoid.PaperSpinPlanarSmoothMorseChart,
@@ -1210,10 +1225,11 @@ private def twoAxisHelicoidSpinResiduesOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinPoleKernelEquivalence,
   `TwoAxisHelicoid.PaperSpinPolePartRemovable,
   `TwoAxisHelicoid.PaperSpinPositiveFieldExistence,
+  `TwoAxisHelicoid.PaperSpinPositiveFinitePointMatching,
+  `TwoAxisHelicoid.PaperSpinPositiveGermExtension,
+  `TwoAxisHelicoid.PaperSpinPositivePlaneMatrixPath,
   `TwoAxisHelicoid.PaperSpinPrescribedHeightTransport,
-  `TwoAxisHelicoid.PaperSpinPrincipalCutChart]
-
-private def twoAxisHelicoidSpinResiduesOwners6 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperSpinPrincipalCutChart,
   `TwoAxisHelicoid.PaperSpinPrincipalObstruction,
   `TwoAxisHelicoid.PaperSpinPullbackPreservesSquare,
   `TwoAxisHelicoid.PaperSpinPunctureCircleMove,
@@ -1268,19 +1284,26 @@ private def twoAxisHelicoidSpinResiduesOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinSaddleClosedPieces,
   `TwoAxisHelicoid.PaperSpinSaddleComponentLifts,
   `TwoAxisHelicoid.PaperSpinSaddleCoordinateWeight,
+  `TwoAxisHelicoid.PaperSpinSaddleCoreSmoothTrace,
   `TwoAxisHelicoid.PaperSpinSaddleCutKernel,
   `TwoAxisHelicoid.PaperSpinSaddleCutPresentation,
   `TwoAxisHelicoid.PaperSpinSaddleCutSeams,
   `TwoAxisHelicoid.PaperSpinSaddleCutSquare,
+  `TwoAxisHelicoid.PaperSpinSaddleCylinderSmoothPatches,
   `TwoAxisHelicoid.PaperSpinSaddleDiagonalCoorientation,
   `TwoAxisHelicoid.PaperSpinSaddleExteriorArc,
   `TwoAxisHelicoid.PaperSpinSaddleExteriorComponents,
   `TwoAxisHelicoid.PaperSpinSaddleGraphJets,
+  `TwoAxisHelicoid.PaperSpinSaddleHeightLabels,
   `TwoAxisHelicoid.PaperSpinSaddleInteriorArcs,
   `TwoAxisHelicoid.PaperSpinSaddleJetCycle,
   `TwoAxisHelicoid.PaperSpinSaddleLocalizedResolutions,
+  `TwoAxisHelicoid.PaperSpinSaddleMatchedChartGerms,
   `TwoAxisHelicoid.PaperSpinSaddleNormalizedPieces,
+  `TwoAxisHelicoid.PaperSpinSaddleParameterNeighborhoods,
   `TwoAxisHelicoid.PaperSpinSaddleParityAlgebra,
+  `TwoAxisHelicoid.PaperSpinSaddleRightSmoothPatches,
+  `TwoAxisHelicoid.PaperSpinSaddleSeamParameterGerms,
   `TwoAxisHelicoid.PaperSpinSaddleSegmentCycles,
   `TwoAxisHelicoid.PaperSpinSaddleSlabParity,
   `TwoAxisHelicoid.PaperSpinSaddleSplitHomeomorph,
@@ -1301,6 +1324,7 @@ private def twoAxisHelicoidSpinResiduesOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinSlitRegularPullback,
   `TwoAxisHelicoid.PaperSpinSlitTransverseDerivative,
   `TwoAxisHelicoid.PaperSpinSmallDisplacementDiffeomorphism,
+  `TwoAxisHelicoid.PaperSpinSmallLinearJetExtension,
   `TwoAxisHelicoid.PaperSpinSmoothBeltramiSolution,
   `TwoAxisHelicoid.PaperSpinSmoothChartGluing,
   `TwoAxisHelicoid.PaperSpinSmoothDiskParity,
@@ -1322,6 +1346,7 @@ private def twoAxisHelicoidSpinResiduesOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinStarCurveIndex,
   `TwoAxisHelicoid.PaperSpinStarCurveVelocity,
   `TwoAxisHelicoid.PaperSpinStepCoordinates,
+  `TwoAxisHelicoid.PaperSpinSurfaceArcAmbientParameter,
   `TwoAxisHelicoid.PaperSpinSurfaceChartMotion,
   `TwoAxisHelicoid.PaperSpinSurfacePointMotions,
   `TwoAxisHelicoid.PaperSpinSurfaceRegularStability,
@@ -1336,6 +1361,7 @@ private def twoAxisHelicoidSpinResiduesOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSpinTwoChartCanonicalSquare,
   `TwoAxisHelicoid.PaperSpinTwoChartDivisorLine,
   `TwoAxisHelicoid.PaperSpinTwoPointSmoothDisk,
+  `TwoAxisHelicoid.PaperSpinUniformScaledDiskCutoff,
   `TwoAxisHelicoid.PaperSpinUnparametrizedCircle,
   `TwoAxisHelicoid.PaperSpinUnparametrizedMulticurve,
   `TwoAxisHelicoid.PaperSpinWienerFourierSynthesis,
@@ -1387,7 +1413,9 @@ private def twoAxisHelicoidSpinResiduesOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTransverseEmbeddedMulticurves,
   `TwoAxisHelicoid.PaperTransverseEmbeddedPairValues,
   `TwoAxisHelicoid.PaperTransverseFamiliesByTrace,
-  `TwoAxisHelicoid.PaperTransverseOrdinaryImageGerm,
+  `TwoAxisHelicoid.PaperTransverseOrdinaryImageGerm]
+
+private def twoAxisHelicoidSpinResiduesOwners7 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTransverseTangentChart,
   `TwoAxisHelicoid.PaperTripleCollisionParameterSets,
   `TwoAxisHelicoid.PaperTrueNormalBumpDerivative,
@@ -1413,9 +1441,7 @@ private def twoAxisHelicoidSpinResiduesOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.PeriodicPuncturePrimitive,
   `TwoAxisHelicoid.PerronGreenPotential,
   `TwoAxisHelicoid.PerronHarmonicReplacement,
-  `TwoAxisHelicoid.PhysicalAnnulusFilling]
-
-private def twoAxisHelicoidSpinResiduesOwners7 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PhysicalAnnulusFilling,
   `TwoAxisHelicoid.PhysicalCenterPunctureRay,
   `TwoAxisHelicoid.PhysicalConformalPoleAlignment,
   `TwoAxisHelicoid.PhysicalDifferentialHeightGerm,
@@ -1589,7 +1615,9 @@ private def twoAxisHelicoidSpinResiduesOwners7 : Array Lean.Name := #[
   `TwoAxisHelicoid.RootDerivativeCell009,
   `TwoAxisHelicoid.RootDerivativeCell010,
   `TwoAxisHelicoid.RootDerivativeCell011,
-  `TwoAxisHelicoid.RootDerivativeCell012,
+  `TwoAxisHelicoid.RootDerivativeCell012]
+
+private def twoAxisHelicoidSpinResiduesOwners8 : Array Lean.Name := #[
   `TwoAxisHelicoid.RootDerivativeCell013,
   `TwoAxisHelicoid.RootDerivativeCell014,
   `TwoAxisHelicoid.RootDerivativeCell015,
@@ -1615,9 +1643,7 @@ private def twoAxisHelicoidSpinResiduesOwners7 : Array Lean.Name := #[
   `TwoAxisHelicoid.RootDerivativeCell035,
   `TwoAxisHelicoid.RootDerivativeCell036,
   `TwoAxisHelicoid.RootDerivativeCell037,
-  `TwoAxisHelicoid.RootDerivativeCell038]
-
-private def twoAxisHelicoidSpinResiduesOwners8 : Array Lean.Name := #[
+  `TwoAxisHelicoid.RootDerivativeCell038,
   `TwoAxisHelicoid.RootDerivativeCell039,
   `TwoAxisHelicoid.RootDerivativeComposite,
   `TwoAxisHelicoid.RootDerivativeData,
@@ -1791,7 +1817,9 @@ private def twoAxisHelicoidSpinResiduesOwners8 : Array Lean.Name := #[
   `TwoAxisHelicoid.SpinGeneratorCoreRetraction,
   `TwoAxisHelicoid.SpinGeneratorHolonomy,
   `TwoAxisHelicoid.SpinLiftUniqueness,
-  `TwoAxisHelicoid.SpinPhaseTopology,
+  `TwoAxisHelicoid.SpinPhaseTopology]
+
+private def twoAxisHelicoidSpinResiduesOwners9 : Array Lean.Name := #[
   `TwoAxisHelicoid.SpinSquareFundamentalDomain,
   `TwoAxisHelicoid.SpinorActualDifferential,
   `TwoAxisHelicoid.SpinorFramePullback,
@@ -1817,9 +1845,7 @@ private def twoAxisHelicoidSpinResiduesOwners8 : Array Lean.Name := #[
   `TwoAxisHelicoid.SurfacePerronPoleData,
   `TwoAxisHelicoid.SurfacePotentialArithmetic,
   `TwoAxisHelicoid.SymmetricCapPrincipalParts,
-  `TwoAxisHelicoid.SymmetricHeightRoot]
-
-private def twoAxisHelicoidSpinResiduesOwners9 : Array Lean.Name := #[
+  `TwoAxisHelicoid.SymmetricHeightRoot,
   `TwoAxisHelicoid.SymmetricHeightZero,
   `TwoAxisHelicoid.SymmetricNullDifferential,
   `TwoAxisHelicoid.TangentPhaseMonodromy,
@@ -1993,7 +2019,9 @@ private def twoAxisHelicoidSpinResiduesOwners9 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Lp.Lipschitz,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Lp.OperatorConvergence,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.LpNorm,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Measure.Affine,
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Measure.Affine]
+
+private def twoAxisHelicoidSpinResiduesOwners10 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Measure.Chart.Density,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Measure.Chart.Localization,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Measure.Chart.MeasureComparison,
@@ -2019,9 +2047,7 @@ private def twoAxisHelicoidSpinResiduesOwners9 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Approximation.Density.FirstOrder,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Approximation.Density.Preliminaries,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Approximation.Density.Smooth,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Chart.AtlasNorm.Atlas]
-
-private def twoAxisHelicoidSpinResiduesOwners10 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Chart.AtlasNorm.Atlas,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Chart.BanachCompleteness.Banach,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Chart.BanachCompleteness.BanachManifold,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Chart.BanachCompleteness.Completeness,
@@ -2195,7 +2221,9 @@ private def twoAxisHelicoidSpinResiduesOwners10 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Coordinates.Fields.Vector,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Coordinates.Frame.Chart,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.LieDerivative.Tensor,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Basic,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Basic]
+
+private def twoAxisHelicoidSpinResiduesOwners11 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Comparison.BallMonotonicity,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Coordinates.ChartGram,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Duality,
@@ -2221,9 +2249,7 @@ private def twoAxisHelicoidSpinResiduesOwners10 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Bundle.Section,
   `TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Bundle.TensorProduct,
   `TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Composition,
-  `TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Curry.Basic]
-
-private def twoAxisHelicoidSpinResiduesOwners11 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Curry.Basic,
   `TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Flip,
   `TwoAxisHelicoid.Vendor.Plateau.Tensor.Multilinear.Smoothness.LinearIsometry,
   `TwoAxisHelicoid.Vendor.Plateau.Tensor.Product.Basis,
@@ -2397,7 +2423,9 @@ private def twoAxisHelicoidSpinResiduesOwners11 : Array Lean.Name := #[
   `TwoAxisHelicoid.WeierstrassNormalVariation,
   `TwoAxisHelicoid.WeierstrassRealMonotone,
   `TwoAxisHelicoid.WeierstrassRotation,
-  `TwoAxisHelicoid.WeierstrassScaling,
+  `TwoAxisHelicoid.WeierstrassScaling]
+
+private def twoAxisHelicoidSpinResiduesOwners12 : Array Lean.Name := #[
   `TwoAxisHelicoid.WeierstrassSecondForm,
   `TwoAxisHelicoid.WeierstrassSecondOrder,
   `TwoAxisHelicoid.WeierstrassSimilarity,
@@ -2420,7 +2448,7 @@ private def twoAxisHelicoidSpinResiduesOwners11 : Array Lean.Name := #[
 open Lean Elab Command in
 run_cmd do
   let env ← getEnv
-  let modules : Array Name := twoAxisHelicoidSpinResiduesOwners0 ++ twoAxisHelicoidSpinResiduesOwners1 ++ twoAxisHelicoidSpinResiduesOwners2 ++ twoAxisHelicoidSpinResiduesOwners3 ++ twoAxisHelicoidSpinResiduesOwners4 ++ twoAxisHelicoidSpinResiduesOwners5 ++ twoAxisHelicoidSpinResiduesOwners6 ++ twoAxisHelicoidSpinResiduesOwners7 ++ twoAxisHelicoidSpinResiduesOwners8 ++ twoAxisHelicoidSpinResiduesOwners9 ++ twoAxisHelicoidSpinResiduesOwners10 ++ twoAxisHelicoidSpinResiduesOwners11
+  let modules : Array Name := twoAxisHelicoidSpinResiduesOwners0 ++ twoAxisHelicoidSpinResiduesOwners1 ++ twoAxisHelicoidSpinResiduesOwners2 ++ twoAxisHelicoidSpinResiduesOwners3 ++ twoAxisHelicoidSpinResiduesOwners4 ++ twoAxisHelicoidSpinResiduesOwners5 ++ twoAxisHelicoidSpinResiduesOwners6 ++ twoAxisHelicoidSpinResiduesOwners7 ++ twoAxisHelicoidSpinResiduesOwners8 ++ twoAxisHelicoidSpinResiduesOwners9 ++ twoAxisHelicoidSpinResiduesOwners10 ++ twoAxisHelicoidSpinResiduesOwners11 ++ twoAxisHelicoidSpinResiduesOwners12
   let owners : NameSet := modules.foldl (fun s n => s.insert n) {}
   let allowed := #[`propext, `Classical.choice, `Quot.sound]
   let rootNames := #[`TwoAxisHelicoidManuscript, `TwoAxisHelicoidPaper, `TwoAxisHelicoidFinalAlignment, `TwoAxisHelicoidFinalAlignmentSupplement, `TwoAxisHelicoidFinalAlignmentSupplement2, `TwoAxisHelicoidFinalAlignmentSupplement3, `TwoAxisHelicoidFinalAlignmentSupplement4, `TwoAxisHelicoidFinalAlignmentSupplement5, `TwoAxisHelicoidFinalAlignmentSupplement6, `TwoAxisHelicoidFinalAlignmentSupplement7, `TwoAxisHelicoidFinalAlignmentSupplement8, `TwoAxisHelicoidFinalAlignmentSupplement9, `TwoAxisHelicoidFinalAlignmentSupplement10, `TwoAxisHelicoidFinalAlignmentSupplement11, `TwoAxisHelicoidFinalAlignmentSupplement12, `TwoAxisHelicoidFinalAlignmentSupplement13, `TwoAxisHelicoidFinalAlignmentSupplement14, `TwoAxisHelicoidFinalAlignmentSupplement15, `TwoAxisHelicoidFinalAlignmentSupplement16, `TwoAxisHelicoidFinalAlignmentSupplement17, `TwoAxisHelicoidFinalAlignmentSupplement18, `TwoAxisHelicoidFinalAlignmentSupplement19, `TwoAxisHelicoidFinalAlignmentSupplement20, `TwoAxisHelicoidFinalAlignmentSupplement21, `TwoAxisHelicoidEndGeometry, `TwoAxisHelicoidOpenSpinNaturality, `TwoAxisHelicoidSpinResidues, `TwoAxisHelicoidSingleLeafTopology, `TwoAxisHelicoidSpinBoundaryGeometry, `TwoAxisHelicoidSingularSetGeometry]
