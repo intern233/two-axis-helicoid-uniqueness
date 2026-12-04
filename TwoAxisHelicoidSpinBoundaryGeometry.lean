@@ -1,3 +1,4 @@
 import TwoAxisHelicoid.PaperActualCompactGeometricArf
 import TwoAxisHelicoid.PaperSpinPlanarBoundaryGluing
 import TwoAxisHelicoid.PaperSpinSaddleExteriorGluing
+import TwoAxisHelicoid.PaperSpinSingleRepresentativeWinding

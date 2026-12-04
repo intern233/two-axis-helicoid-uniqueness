@@ -1,2 +1,2 @@
-import TwoAxisHelicoid.PaperHyperellipticOriginalDimension
-import TwoAxisHelicoid.PaperSpinBranchVelocityIndex
+import TwoAxisHelicoid.PaperRealBranchAffineRetraction
+import TwoAxisHelicoid.PaperSpinPlanarCurveHomotopy
