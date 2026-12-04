@@ -1,2 +1,2 @@
-import TwoAxisHelicoid.PaperOriginalSpinDolbeaultRange
+import TwoAxisHelicoid.PaperSpinAnnihilatorOriginalSection
 import TwoAxisHelicoid.PaperSpinJetFamilyParity
