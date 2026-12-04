@@ -40,7 +40,7 @@ CHECKS = ["StatementCheck", "Audit", "CheckPaperTheorems", "PaperAudit",
           "CheckUniversalCoverAndPerronUniformization",
           "CheckUnconditionalDoubleLeafPlanarity",
           "CheckBranch2HalfspaceRigidity",
-          "CheckSection8AllGenusMulticurveSpin",
+          "CheckSection8AllGenusMulticurveSpin", "CheckOpenSpinNaturality",
           "FinalPaperAcceptance"]
 MARKERS = {
     "StatementCheck": "STATEMENT_CHECK_PASSED",
@@ -69,6 +69,7 @@ MARKERS = {
     "CheckUnconditionalDoubleLeafPlanarity": "UNCONDITIONAL_DOUBLE_LEAF_PLANARITY_TYPES_CHECKED",
     "CheckBranch2HalfspaceRigidity": "BRANCH2_HALFSPACE_RIGIDITY_TYPES_CHECKED",
     "CheckSection8AllGenusMulticurveSpin": "SECTION8_ALL_GENUS_MULTICURVE_SPIN_TYPES_CHECKED",
+    "CheckOpenSpinNaturality": "OPEN_SPIN_NATURALITY_TYPES_CHECKED",
     "FinalPaperAcceptance": "FINAL_PAPER_ACCEPTANCE_PASSED",
 }
 HARD_FINAL_ACCEPTANCE_ERRORS = (
