@@ -133,14 +133,14 @@ theorem paper_dilated_transverse_ball_disks (s : PaperSurface) :
 set_option maxHeartbeats 800000 in
 /-- Anchored version of `paper_singular_blowdown_large_multigraphs`: retains an inner point `w₀`
 with `Real.exp w₀.re < η` and `|u w₀| < η`, so the sheets pass arbitrarily close to `x`. -/
-theorem paper_singular_blowdown_large_multigraphs_anchored (s : PaperSurface)
+theorem paper_uniform_anchored_singular_multigraph_radius (s : PaperSurface)
     (a : ℕ → ℝ) (positive : ∀ n, 0 < a n) (shrinks : Tendsto a atTop (𝓝 0))
-    {x : 𝔼} (nonzero : x ≠ 0)
-    (singular : ∀ V ∈ 𝓝 x, ∀ K : ℝ, ∀ᶠ n in atTop,
-      ∃ p : s.carrier, a n • coordinateToEuclidean (s.position p) ∈ V ∧
-        K < surfaceCurvatureScale (fun q => a n • s.position q) p)
     {ε : ℝ} {N : ℕ} (εp : 0 < ε) (Np : 0 < N) :
-    ∃ L : ℝ, 0 < L ∧ ∀ η : ℝ, 0 < η → ∀ᶠ n in atTop,
+    ∃ c : ℝ, 0<c ∧ ∀ {x : 𝔼}, x≠0 →
+      (∀ V ∈ 𝓝 x, ∀ K : ℝ, ∀ᶠ n in atTop,
+      ∃ p : s.carrier, a n • coordinateToEuclidean (s.position p) ∈ V ∧
+        K < surfaceCurvatureScale (fun q => a n • s.position q) p) →
+    ∃ L : ℝ, 0 < L ∧ c*‖x‖≤L ∧ ∀ η : ℝ, 0 < η → ∀ᶠ n in atTop,
       ∃ (p : s.carrier) (ρ₁ ρ₂ : ℝ)
         (T : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ))
         (Ψ : ℂ → s.carrier) (u : ℂ → ℝ) (α : ℝ),
@@ -158,10 +158,13 @@ theorem paper_singular_blowdown_large_multigraphs_anchored (s : PaperSurface)
   have Nip : 0 < Ni := lt_of_lt_of_le Np NNi
   obtain ⟨C, lo, hi, C1, _, _, _, initial⟩ := minimal_ball_disk_multigraph ωp εip Nip
   obtain ⟨B, Bp, disks⟩ := paper_dilated_centered_disks s
+  refine ⟨4 / (20*Ω),by positivity,?_⟩
+  intro x nonzero singular
   let t := ‖x‖ / 20
   have xp : 0 < ‖x‖ := norm_pos_iff.mpr nonzero
   have tp : 0 < t := by dsimp [t]; positivity
-  refine ⟨4 * t / Ω, by positivity, ?_⟩
+  refine ⟨4 * t / Ω, by positivity, le_of_eq ?_, ?_⟩
+  · dsimp [t]; ring
   intro η ηp
   let M_anc : ℝ := 4 + εi * (ω₁ + 2 * Real.pi * (Ni : ℝ) * ω₁) + 2 * d + 1
   have hM_anc_pos : 0 < M_anc := by dsimp [M_anc]; positivity
@@ -423,6 +426,28 @@ theorem paper_singular_blowdown_large_multigraphs_anchored (s : PaperSurface)
   exact ⟨p, d * ρ, R / Ω, T, Ψ, u, α, near.trans_le δη, mul_pos dp ρp, smallInner, innerOuter,
     (div_le_div_iff_of_pos_right Ωp).mpr bounds.1.le, graph, injective,
     w₁, hw₁_reg, hexp_w₁, hu_w₁⟩
+
+/-- The anchored multigraph for an individual singular point. -/
+theorem paper_singular_blowdown_large_multigraphs_anchored (s : PaperSurface)
+    (a : ℕ → ℝ) (positive : ∀ n, 0 < a n) (shrinks : Tendsto a atTop (𝓝 0))
+    {x : 𝔼} (nonzero : x ≠ 0)
+    (singular : ∀ V ∈ 𝓝 x, ∀ K : ℝ, ∀ᶠ n in atTop,
+      ∃ p : s.carrier, a n • coordinateToEuclidean (s.position p) ∈ V ∧
+        K < surfaceCurvatureScale (fun q => a n • s.position q) p)
+    {ε : ℝ} {N : ℕ} (εp : 0 < ε) (Np : 0 < N) :
+    ∃ L : ℝ, 0 < L ∧ ∀ η : ℝ, 0 < η → ∀ᶠ n in atTop,
+      ∃ (p : s.carrier) (ρ₁ ρ₂ : ℝ)
+        (T : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ))
+        (Ψ : ℂ → s.carrier) (u : ℂ → ℝ) (α : ℝ),
+        dist (a n • coordinateToEuclidean (s.position p)) x < η ∧
+        0 < ρ₁ ∧ ρ₁ < η ∧ ρ₁ < ρ₂ ∧ L ≤ ρ₂ ∧
+        AlmostFlatMultigraph (fun q => a n • s.position q - a n • s.position p)
+          (surfaceCurvatureScale (fun q => a n • s.position q)) T Ψ u ρ₁ ρ₂ α N ε ∧
+        InjOn Ψ (almostFlatLogRegion ρ₁ ρ₂ α N) ∧
+        ∃ w₀ ∈ almostFlatLogRegion ρ₁ ρ₂ α N, Real.exp w₀.re < η ∧ |u w₀| < η := by
+  obtain ⟨c,_,uniform⟩ := paper_uniform_anchored_singular_multigraph_radius s a positive shrinks εp Np
+  obtain ⟨r,rp,_,data⟩ := uniform nonzero singular
+  exact ⟨r,rp,data⟩
 
 /-! ### Part 3: One-Sided Two-Sheet Regularity -/
 
@@ -826,3 +851,5 @@ theorem dilated_surface_curvature_bound_of_two_ordered_graphs
       (by linarith)
 
 end TwoAxisHelicoid.Paper
+
+#print axioms TwoAxisHelicoid.Paper.paper_uniform_anchored_singular_multigraph_radius

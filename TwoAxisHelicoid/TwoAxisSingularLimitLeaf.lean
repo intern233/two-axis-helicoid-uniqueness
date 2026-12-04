@@ -644,7 +644,7 @@ set_option maxHeartbeats 1600000 in
 `u_lim` in `L \ S` around `x₀ ∈ S \ {0}`, but also the approximating orthogonal frames `T_n → T_lim`,
 anchors `a n • X (p_n n) → x₀`, and local smooth strictly ordered two-sheet graphs
 `(Φ₁ n, Φ₂ n, h₁ n, h₂ n)` converging uniformly to `u_lim` on `closedBall z (‖z‖ / 3)`. -/
-theorem paper_singular_blowdown_punctured_limit_graph_with_sheets
+theorem paper_uniform_punctured_singular_graph_with_sheets
     (cm : OneSidedEmbeddedMinimalDiskEstimate) (s : PaperSurface)
     (a : ℕ → ℝ) (positive : ∀ n, 0 < a n) (shrinks : Tendsto a atTop (𝓝 0))
     {l : Ultrafilter ℕ} (hfiner : (l : Filter ℕ) ≤ atTop)
@@ -654,10 +654,10 @@ theorem paper_singular_blowdown_punctured_limit_graph_with_sheets
         K < surfaceCurvatureScale (fun q => a n • s.position q) p)
     (outside : ∀ x ∉ L, ∃ V ∈ 𝓝 x, ∀ᶠ n in atTop, ∀ p : s.carrier,
       a n • coordinateToEuclidean (s.position p) ∉ V)
-    {x₀ : E3} (hx₀_S : x₀ ∈ S) (hx₀_ne : x₀ ≠ 0) :
+    : ∃ c : ℝ, 0<c ∧ ∀ {x₀ : E3}, x₀∈S → x₀≠0 →
     ∃ (r₀ : ℝ) (T_lim : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (u_lim : ℂ → ℝ)
       (T_n : ℕ → (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (p_n : ℕ → s.carrier),
-      0 < r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧
+      0 < r₀ ∧ c*‖x₀‖≤r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧
       (∀ u v, T_lim u ⬝ᵥ T_lim v = u ⬝ᵥ v) ∧
       (∀ n u v, T_n n u ⬝ᵥ T_n n v = u ⬝ᵥ v) ∧
       Tendsto (fun n => (T_n n).toContinuousLinearMap) (l : Filter ℕ) (𝓝 T_lim.toContinuousLinearMap) ∧
@@ -700,9 +700,12 @@ theorem paper_singular_blowdown_punctured_limit_graph_with_sheets
     have h2 := (le_div_iff₀ (by positivity : (0 : ℝ) < 8 * (2 * Real.pi * (N_tot : ℝ) + 1))).mp h1
     linarith
   -- Step 2: Obtain anchored `N_tot`-valued multigraphs at `x₀` and diagonalize `η_k = 1 / (k + 1)`.
-  obtain ⟨L_mg, hL_mg_pos, hmg_all⟩ :=
-    paper_singular_blowdown_large_multigraphs_anchored s a positive shrinks hx₀_ne
-      (blowup x₀ hx₀_S) hε_pos (by omega : 0 < N_tot)
+  obtain ⟨κ,κp,anchored⟩ := paper_uniform_anchored_singular_multigraph_radius s a positive shrinks hε_pos (by omega : 0<N_tot)
+  let c := min (κ/(4*M_rad)) (1/32:ℝ)
+  have cp : 0<c := lt_min (by positivity) (by norm_num)
+  refine ⟨c,cp,?_⟩
+  intro x₀ hx₀_S hx₀_ne
+  obtain ⟨L_mg,hL_mg_pos,outer,hmg_all⟩ := anchored hx₀_ne (blowup x₀ hx₀_S)
   let P_diag (k n : ℕ) : Prop :=
     ∃ (p : s.carrier) (ρ₁ ρ₂ : ℝ)
       (T : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ))
@@ -789,6 +792,15 @@ theorem paper_singular_blowdown_punctured_limit_graph_with_sheets
   have hx₀_pos : 0 < ‖x₀‖ := norm_pos_iff.mpr hx₀_ne
   let r₀ : ℝ := min (L_mg / (4 * M_rad)) (‖x₀‖ / 32)
   have hr₀_pos : 0 < r₀ := by dsimp [r₀]; positivity
+  have scaleLower : c*‖x₀‖≤r₀ := by
+    apply le_min
+    · calc
+        c*‖x₀‖ ≤ (κ/(4*M_rad))*‖x₀‖ := mul_le_mul_of_nonneg_right (min_le_left _ _) (norm_nonneg _)
+        _ = (κ*‖x₀‖)/(4*M_rad) := by ring
+        _ ≤ L_mg/(4*M_rad) := div_le_div_of_nonneg_right outer (by positivity)
+    · calc
+        c*‖x₀‖ ≤ (1/32:ℝ)*‖x₀‖ := mul_le_mul_of_nonneg_right (min_le_right _ _) (norm_nonneg _)
+        _ = ‖x₀‖/32 := by ring
   have hr₀_L : 4 * M_rad * r₀ ≤ L_mg := by
     have h1 : r₀ ≤ L_mg / (4 * M_rad) := min_le_left _ _
     have h2 : r₀ * (4 * M_rad) ≤ L_mg := (le_div_iff₀ (by positivity)).mp h1
@@ -1619,12 +1631,51 @@ theorem paper_singular_blowdown_punctured_limit_graph_with_sheets
     intro δ hδ
     filter_upwards [hh1_unif δ hδ, hh2_unif δ hδ] with n h1 h2 w hw
     exact ⟨h1 w hw, h2 w hw⟩
-  refine ⟨r₀, T_lim, u_lim, T_n, p_n, hr₀_pos, hr₀_x₀, hT_lim_orth, hT_orth_all,
+  refine ⟨r₀, T_lim, u_lim, T_n, p_n, hr₀_pos, scaleLower, hr₀_x₀, hT_lim_orth, hT_orth_all,
     hT_norm_lim, hp_lim_all, hu_lim_bdd, ?_⟩
   intro z hz
   obtain ⟨hlip, hy, hsheets⟩ := hlocal_sheet z hz
   exact ⟨fun w₁ hw₁ w₂ hw₂ => (hlip w₁ hw₁ w₂ hw₂).trans (mul_le_mul_of_nonneg_right hε_le_100 dist_nonneg),
     hy, hsheets⟩
+
+/-- Limit graph and ordered approximating sheets at one singular point. -/
+theorem paper_singular_blowdown_punctured_limit_graph_with_sheets
+    (cm : OneSidedEmbeddedMinimalDiskEstimate) (s : PaperSurface)
+    (a : ℕ → ℝ) (positive : ∀ n, 0 < a n) (shrinks : Tendsto a atTop (𝓝 0))
+    {l : Ultrafilter ℕ} (hfiner : (l : Filter ℕ) ≤ atTop)
+    {S L : Set E3}
+    (blowup : ∀ x ∈ S, ∀ V ∈ 𝓝 x, ∀ K : ℝ, ∀ᶠ n in atTop,
+      ∃ p : s.carrier, a n • coordinateToEuclidean (s.position p) ∈ V ∧
+        K < surfaceCurvatureScale (fun q => a n • s.position q) p)
+    (outside : ∀ x ∉ L, ∃ V ∈ 𝓝 x, ∀ᶠ n in atTop, ∀ p : s.carrier,
+      a n • coordinateToEuclidean (s.position p) ∉ V)
+    {x₀ : E3} (hx₀_S : x₀ ∈ S) (hx₀_ne : x₀ ≠ 0) :
+    ∃ (r₀ : ℝ) (T_lim : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (u_lim : ℂ → ℝ)
+      (T_n : ℕ → (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (p_n : ℕ → s.carrier),
+      0 < r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧
+      (∀ u v, T_lim u ⬝ᵥ T_lim v = u ⬝ᵥ v) ∧
+      (∀ n u v, T_n n u ⬝ᵥ T_n n v = u ⬝ᵥ v) ∧
+      Tendsto (fun n => (T_n n).toContinuousLinearMap) (l : Filter ℕ) (𝓝 T_lim.toContinuousLinearMap) ∧
+      Tendsto (fun n => a n • coordinateToEuclidean (s.position (p_n n))) (l : Filter ℕ) (𝓝 x₀) ∧
+      (∀ w ∈ ball (0 : ℂ) r₀ \ {0}, |u_lim w| ≤ 4 * ‖w‖) ∧
+      (∀ z ∈ ball (0 : ℂ) r₀ \ {0},
+        (∀ w₁ ∈ ball z (‖z‖ / 3), ∀ w₂ ∈ ball z (‖z‖ / 3),
+          |u_lim w₁ - u_lim w₂| ≤ (1 / 100 : ℝ) * dist w₁ w₂) ∧
+        x₀ + coordinateToEuclidean (T_lim.symm ![z.re, z.im, u_lim z]) ∈ L \ S ∧
+        ∃ (Φ₁ Φ₂ : ℕ → ℂ → s.carrier) (h₁ h₂ : ℕ → ℂ → ℝ),
+          (∀ᶠ n in atTop,
+            ContinuousOn (Φ₁ n) (ball z (‖z‖ / 3)) ∧
+            ContinuousOn (Φ₂ n) (ball z (‖z‖ / 3)) ∧
+            ∀ w ∈ ball z (‖z‖ / 3),
+              ContDiffAt ℝ ∞ (h₁ n) w ∧ ContDiffAt ℝ ∞ (h₂ n) w ∧
+              h₁ n w < h₂ n w ∧
+              T_n n (a n • s.position (Φ₁ n w) - a n • s.position (p_n n)) = ![w.re, w.im, h₁ n w] ∧
+              T_n n (a n • s.position (Φ₂ n w) - a n • s.position (p_n n)) = ![w.re, w.im, h₂ n w]) ∧
+          (∀ δ : ℝ, 0 < δ → ∀ᶠ n in (l : Filter ℕ), ∀ w ∈ closedBall z (‖z‖ / 3),
+            |h₁ n w - u_lim w| < δ ∧ |h₂ n w - u_lim w| < δ)) := by
+  obtain ⟨c,_,allPoints⟩ := paper_uniform_punctured_singular_graph_with_sheets cm s a positive shrinks hfiner blowup outside
+  obtain ⟨r,T,u,Tn,pn,rp,_,rest⟩ := allPoints hx₀_S hx₀_ne
+  exact ⟨r,T,u,Tn,pn,rp,rest⟩
 
 /-- **Track A2-3b Main Theorem**: given `OneSidedEmbeddedMinimalDiskEstimate` (CM IV Theorem 0.2),
 at EVERY nonzero blowdown singular point `x₀ ∈ S \ {0}` of a `PaperSurface`, there exist:
@@ -1661,3 +1712,5 @@ theorem paper_singular_blowdown_punctured_limit_graph
     fun z hz => (hloc z hz).1, fun w hw => (hloc w hw).2.1⟩
 
 end TwoAxisHelicoid.Paper
+
+#print axioms TwoAxisHelicoid.Paper.paper_uniform_punctured_singular_graph_with_sheets

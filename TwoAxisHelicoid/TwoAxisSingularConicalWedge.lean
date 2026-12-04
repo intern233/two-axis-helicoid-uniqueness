@@ -424,7 +424,7 @@ together with universal constants `α_cone > 0`, `C_cone > 0` such that for ever
 1. `ball y_z (α_cone * ‖z‖)` is **completely disjoint from `S`**, and
 2. along the blowdown ultrafilter `l`, every dilated surface point in `ball y_z (α_cone * ‖z‖)`
    satisfies `surfaceCurvatureScale (fun w => a n • s.position w) q ≤ C_cone / ‖z‖`! -/
-theorem paper_singular_blowdown_conical_wedge
+theorem paper_uniform_singular_conical_wedges
     (cm : OneSidedEmbeddedMinimalDiskEstimate) (s : PaperSurface)
     {N : s.carrier → E3} (hN_cont : Continuous N) (hN_unit : ∀ q, ‖N q‖ = 1)
     (hN_perp : ∀ q v, ⟪coordinateToEuclidean (fderiv ℝ (s.position ∘ (chartAt ℂ q).symm) ((chartAt ℂ q) q) v), N q⟫ = 0)
@@ -441,10 +441,9 @@ theorem paper_singular_blowdown_conical_wedge
       a n • coordinateToEuclidean (s.position q) ∈ V)
     (outside : ∀ x ∉ L, ∃ V ∈ 𝓝 x, ∀ᶠ n in atTop, ∀ q : s.carrier,
       a n • coordinateToEuclidean (s.position q) ∉ V)
-    {x₀ : E3} (hx₀_S : x₀ ∈ S) (hx₀_ne : x₀ ≠ 0) :
-    ∃ (r₀ : ℝ) (T_lim : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (u_ext : ℂ → ℝ) (y₀ : E3)
-      (α_cone C_cone : ℝ),
-      0 < r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧ 0 < α_cone ∧ 0 < C_cone ∧
+    : ∃ (c α_cone C_cone : ℝ), 0<c ∧ 0<α_cone ∧ 0<C_cone ∧ ∀ {x₀:E3},x₀∈S → x₀≠0 →
+    ∃ (r₀ : ℝ) (T_lim : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (u_ext : ℂ → ℝ) (y₀ : E3),
+      0 < r₀ ∧ c*‖x₀‖≤r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧
       (∀ u v, T_lim u ⬝ᵥ T_lim v = u ⬝ᵥ v) ∧
       u_ext 0 = 0 ∧
       (∀ w ∈ ball (0 : ℂ) r₀, ContDiffAt ℝ ∞ u_ext w ∧ MinimalGraphEquation u_ext w) ∧
@@ -463,11 +462,13 @@ theorem paper_singular_blowdown_conical_wedge
   -- Unconditional CM IV Corollary 0.4 (`TwoNearSheetsCurvatureEstimate`)
   obtain ⟨k, A_cm, hk_pos, hk_le, hA_gt1, hcm2⟩ := paper_unconditional_two_near_sheets_estimate
   have hA_pos : 0 < A_cm := lt_trans zero_lt_one hA_gt1
-  -- Smooth extended minimal disk + double sheets from Module 6 and Module 7
-  obtain ⟨r₀, T_lim, u_ext, y₀, T_n, p_n, hr₀_pos, hr₀_x₀, hT_lim_orth, hT_orth_all,
-      hT_norm_lim, hp_lim, hu_ext0, hu_ext_sm, hu_ext_bdd, hy₀_reg, hall_leaf, hsheets⟩ :=
-    paper_singular_blowdown_smooth_extended_leaf cm s a shrinks hfiner A
-      blowup regular hits outside hx₀_S hx₀_ne
+  let α_cone : ℝ := k / (32 * A_cm)
+  let C_cone : ℝ := 32 * A_cm
+  obtain ⟨c,cp,disks⟩ := paper_uniform_singular_smooth_extended_disks cm s a shrinks hfiner A blowup regular hits outside
+  refine ⟨c,α_cone,C_cone,cp,by positivity,by positivity,?_⟩
+  intro x₀ hx₀_S hx₀_ne
+  obtain ⟨r₀, T_lim, u_ext, y₀, T_n, p_n, hr₀_pos, scaleLower, hr₀_x₀, hT_lim_orth, hT_orth_all,
+      hT_norm_lim, hp_lim, hu_ext0, hu_ext_sm, hu_ext_bdd, hy₀_reg, hall_leaf, hsheets⟩ := disks hx₀_S hx₀_ne
   have hdouble_all : ∀ y ∈ A.leaf y₀, HasDoubleNormalSheets s N a l S L y := by
     let w_half : ℂ := ((r₀ / 2 : ℝ) : ℂ)
     have hw_half_ne : w_half ≠ 0 := Complex.ofReal_ne_zero.mpr (by positivity)
@@ -497,9 +498,7 @@ theorem paper_singular_blowdown_conical_wedge
   -- Dilated transverse disk cuts helper
   obtain ⟨B_cut, hB_cut_pos, hcuts_ioo⟩ := paper_dilated_transverseDiskCutAt_Ioo_9g s
   have hT_symm_lim := orth_equiv_symm_tendsto_9g hT_orth_all hT_lim_orth hT_norm_lim
-  let α_cone : ℝ := k / (32 * A_cm)
-  let C_cone : ℝ := 32 * A_cm
-  refine ⟨r₀, T_lim, u_ext, y₀, α_cone, C_cone, hr₀_pos, hr₀_x₀, by positivity, by positivity,
+  refine ⟨r₀, T_lim, u_ext, y₀, hr₀_pos, scaleLower, hr₀_x₀,
     hT_lim_orth, hu_ext0, hu_ext_sm, hu_ext_bdd, hy₀_reg, hall_leaf, hdouble_all, ?_⟩
   intro z hz
   dsimp only
@@ -691,6 +690,47 @@ theorem paper_singular_blowdown_conical_wedge
   obtain ⟨n, ⟨q, hq_in, hq_hi⟩, hq_le⟩ := (hbl.and hcurv_l).exists
   exact hq_hi.not_ge (hq_le q hq_in)
 
+/-- The conical wedge around an individual singular center. -/
+theorem paper_singular_blowdown_conical_wedge
+    (cm : OneSidedEmbeddedMinimalDiskEstimate) (s : PaperSurface)
+    {N : s.carrier → E3} (hN_cont : Continuous N) (hN_unit : ∀ q, ‖N q‖ = 1)
+    (hN_perp : ∀ q v, ⟪coordinateToEuclidean (fderiv ℝ (s.position ∘ (chartAt ℂ q).symm) ((chartAt ℂ q) q) v), N q⟫ = 0)
+    (a : ℕ → ℝ) (shrinks : Tendsto a atTop (𝓝 0))
+    {l : Ultrafilter ℕ} (hfiner : (l : Filter ℕ) ≤ atTop)
+    {S L : Set E3} (A : BlowdownRegularAtlas s a l S L)
+    (blowup : ∀ x ∈ S, ∀ V ∈ 𝓝 x, ∀ K : ℝ, ∀ᶠ n in atTop,
+      ∃ p : s.carrier, a n • coordinateToEuclidean (s.position p) ∈ V ∧
+        K < surfaceCurvatureScale (fun q => a n • s.position q) p)
+    (regular : ∀ x ∉ S, ∃ V ∈ 𝓝 x, ∃ B : ℝ, ∀ᶠ n in atTop, ∀ q : s.carrier,
+      a n • coordinateToEuclidean (s.position q) ∈ V →
+        surfaceCurvatureScale (fun w => a n • s.position w) q ≤ B)
+    (hits : ∀ x ∈ L, ∀ V ∈ 𝓝 x, ∀ᶠ n in atTop, ∃ q : s.carrier,
+      a n • coordinateToEuclidean (s.position q) ∈ V)
+    (outside : ∀ x ∉ L, ∃ V ∈ 𝓝 x, ∀ᶠ n in atTop, ∀ q : s.carrier,
+      a n • coordinateToEuclidean (s.position q) ∉ V)
+    {x₀ : E3} (hx₀_S : x₀ ∈ S) (hx₀_ne : x₀ ≠ 0) :
+    ∃ (r₀ : ℝ) (T_lim : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (u_ext : ℂ → ℝ) (y₀ : E3)
+      (α_cone C_cone : ℝ),
+      0 < r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧ 0 < α_cone ∧ 0 < C_cone ∧
+      (∀ u v, T_lim u ⬝ᵥ T_lim v = u ⬝ᵥ v) ∧
+      u_ext 0 = 0 ∧
+      (∀ w ∈ ball (0 : ℂ) r₀, ContDiffAt ℝ ∞ u_ext w ∧ MinimalGraphEquation u_ext w) ∧
+      (∀ w ∈ ball (0 : ℂ) r₀ \ {(0 : ℂ)}, |u_ext w| ≤ 4 * ‖w‖ ∧ ‖fderiv ℝ u_ext w‖ ≤ 1 / 100) ∧
+      y₀ ∈ L \ S ∧
+      (∀ w ∈ ball (0 : ℂ) r₀ \ {(0 : ℂ)},
+        x₀ + coordinateToEuclidean (T_lim.symm ![w.re, w.im, u_ext w]) ∈ A.leaf y₀) ∧
+      (∀ y ∈ A.leaf y₀, HasDoubleNormalSheets s N a l S L y) ∧
+      (∀ z ∈ ball (0 : ℂ) r₀ \ {(0 : ℂ)},
+        let y_z : E3 := x₀ + coordinateToEuclidean (T_lim.symm ![z.re, z.im, u_ext z])
+        (∀ y ∈ ball y_z (α_cone * ‖z‖), y ∉ S) ∧
+        (∀ᶠ n in (l : Filter ℕ), ∀ q : s.carrier,
+          a n • coordinateToEuclidean (s.position q) ∈ ball y_z (α_cone * ‖z‖) →
+            surfaceCurvatureScale (fun w => a n • s.position w) q ≤ C_cone / ‖z‖)) := by
+  obtain ⟨_,α,C,_,ap,cp,points⟩ := paper_uniform_singular_conical_wedges cm s hN_cont hN_unit hN_perp
+    a shrinks hfiner A blowup regular hits outside
+  obtain ⟨r,T,u,y,rp,_,upper,data⟩ := points hx₀_S hx₀_ne
+  exact ⟨r,T,u,y,α,C,rp,upper,ap,cp,data⟩
+
 /-- Direct geometric corollary: around every `x₀ ∈ S \ {0}`, the singular set `S` avoids the
 open normal conical wedge `{x₀ + T_lim⁻¹(z, u_ext z + t) | 0 < ‖z‖ < r₀, |t| < α_cone * ‖z‖}`! -/
 theorem singular_set_avoids_conical_wedge
@@ -745,3 +785,5 @@ theorem singular_set_avoids_conical_wedge
   rw [hnorm_t]; exact ht
 
 end TwoAxisHelicoid.Paper
+
+#print axioms TwoAxisHelicoid.Paper.paper_uniform_singular_conical_wedges

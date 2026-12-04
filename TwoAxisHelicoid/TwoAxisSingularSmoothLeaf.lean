@@ -897,7 +897,7 @@ private lemma singular_limit_graph_smooth_minimal_and_leaf_at
   `x₀ + coordinateToEuclidean (T_lim.symm ![w.re, w.im, u_ext w])` (`w ∈ ball 0 r₀ \ {0}`), and
 - the approximating frames `T_n → T_lim`, anchors `a n • X (p_n n) → x₀`, and local strictly
   ordered two-sheet graphs `(Φ₁, Φ₂, h₁, h₂)` converging uniformly to `u_ext`! -/
-theorem paper_singular_blowdown_smooth_extended_leaf
+theorem paper_uniform_singular_smooth_extended_disks
     (cm : OneSidedEmbeddedMinimalDiskEstimate) (s : PaperSurface)
     (a : ℕ → ℝ) (shrinks : Tendsto a atTop (𝓝 0))
     {l : Ultrafilter ℕ} (hfiner : (l : Filter ℕ) ≤ atTop)
@@ -912,10 +912,10 @@ theorem paper_singular_blowdown_smooth_extended_leaf
       a n • coordinateToEuclidean (s.position q) ∈ V)
     (outside : ∀ x ∉ L, ∃ V ∈ 𝓝 x, ∀ᶠ n in atTop, ∀ q : s.carrier,
       a n • coordinateToEuclidean (s.position q) ∉ V)
-    {x₀ : E3} (hx₀_S : x₀ ∈ S) (hx₀_ne : x₀ ≠ 0) :
+    : ∃ c : ℝ, 0<c ∧ ∀ {x₀ : E3}, x₀∈S → x₀≠0 →
     ∃ (r₀ : ℝ) (T_lim : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (u_ext : ℂ → ℝ) (y₀ : E3)
       (T_n : ℕ → (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (p_n : ℕ → s.carrier),
-      0 < r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧
+      0 < r₀ ∧ c*‖x₀‖≤r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧
       (∀ u v, T_lim u ⬝ᵥ T_lim v = u ⬝ᵥ v) ∧
       (∀ n u v, T_n n u ⬝ᵥ T_n n v = u ⬝ᵥ v) ∧
       Tendsto (fun n => (T_n n).toContinuousLinearMap) (l : Filter ℕ) (𝓝 T_lim.toContinuousLinearMap) ∧
@@ -939,10 +939,11 @@ theorem paper_singular_blowdown_smooth_extended_leaf
           (∀ δ : ℝ, 0 < δ → ∀ᶠ n in (l : Filter ℕ), ∀ w ∈ closedBall z (‖z‖ / 3),
             |h₁ n w - u_ext w| < δ ∧ |h₂ n w - u_ext w| < δ)) := by
   classical
-  obtain ⟨r₀, T_lim, u_lim, T_n, p_n, hr₀_pos, hr₀_x₀, hT_lim_orth, hT_orth_all,
-      hT_norm_lim, hp_lim, hu_bdd, hloc⟩ :=
-    paper_singular_blowdown_punctured_limit_graph_with_sheets cm s a A.positive shrinks hfiner
-      blowup outside hx₀_S hx₀_ne
+  obtain ⟨c,cp,allPoints⟩ := paper_uniform_punctured_singular_graph_with_sheets cm s a A.positive shrinks hfiner blowup outside
+  refine ⟨c,cp,?_⟩
+  intro x₀ hx₀_S hx₀_ne
+  obtain ⟨r₀, T_lim, u_lim, T_n, p_n, hr₀_pos, scaleLower, hr₀_x₀, hT_lim_orth, hT_orth_all,
+      hT_norm_lim, hp_lim, hu_bdd, hloc⟩ := allPoints hx₀_S hx₀_ne
   let u_ext : ℂ → ℝ := fun w => if w = 0 then 0 else u_lim w
   have hu_ext0 : u_ext 0 = 0 := by simp [u_ext]
   have hu_ext_eq_nz : ∀ w ≠ (0 : ℂ), u_ext w = u_lim w := fun w hw => by simp [u_ext, hw]
@@ -1043,7 +1044,7 @@ theorem paper_singular_blowdown_smooth_extended_leaf
     obtain ⟨z, _, hz₁, hz₂⟩ := (isPreconnected_ball_diff_zero_aux hr₀_pos) V₁ V₂
       hV₁_open hV₂_open hcover hne₁ ⟨w, hw, hw, hnot⟩
     exact hz₂.2 hz₁.2
-  refine ⟨r₀, T_lim, u_ext, y₀, T_n, p_n, hr₀_pos, hr₀_x₀, hT_lim_orth, hT_orth_all,
+  refine ⟨r₀, T_lim, u_ext, y₀, T_n, p_n, hr₀_pos, scaleLower, hr₀_x₀, hT_lim_orth, hT_orth_all,
     hT_norm_lim, hp_lim, hu_ext0, ?_, ?_, hy₀_reg, hall_leaf, ?_⟩
   · intro w hw
     by_cases hw0 : w = 0
@@ -1064,4 +1065,52 @@ theorem paper_singular_blowdown_smooth_extended_leaf
     rw [hu_ext_eq_nz w hw_nz]
     exact hn w hw
 
+/-- A smoothly extended leaf at an individual nonzero singular point. -/
+theorem paper_singular_blowdown_smooth_extended_leaf
+    (cm : OneSidedEmbeddedMinimalDiskEstimate) (s : PaperSurface)
+    (a : ℕ → ℝ) (shrinks : Tendsto a atTop (𝓝 0))
+    {l : Ultrafilter ℕ} (hfiner : (l : Filter ℕ) ≤ atTop)
+    {S L : Set E3} (A : BlowdownRegularAtlas s a l S L)
+    (blowup : ∀ x ∈ S, ∀ V ∈ 𝓝 x, ∀ K : ℝ, ∀ᶠ n in atTop,
+      ∃ p : s.carrier, a n • coordinateToEuclidean (s.position p) ∈ V ∧
+        K < surfaceCurvatureScale (fun q => a n • s.position q) p)
+    (regular : ∀ x ∉ S, ∃ V ∈ 𝓝 x, ∃ B : ℝ, ∀ᶠ n in atTop, ∀ q : s.carrier,
+      a n • coordinateToEuclidean (s.position q) ∈ V →
+        surfaceCurvatureScale (fun w => a n • s.position w) q ≤ B)
+    (hits : ∀ x ∈ L, ∀ V ∈ 𝓝 x, ∀ᶠ n in atTop, ∃ q : s.carrier,
+      a n • coordinateToEuclidean (s.position q) ∈ V)
+    (outside : ∀ x ∉ L, ∃ V ∈ 𝓝 x, ∀ᶠ n in atTop, ∀ q : s.carrier,
+      a n • coordinateToEuclidean (s.position q) ∉ V)
+    {x₀ : E3} (hx₀_S : x₀ ∈ S) (hx₀_ne : x₀ ≠ 0) :
+    ∃ (r₀ : ℝ) (T_lim : (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (u_ext : ℂ → ℝ) (y₀ : E3)
+      (T_n : ℕ → (Fin 3 → ℝ) ≃L[ℝ] (Fin 3 → ℝ)) (p_n : ℕ → s.carrier),
+      0 < r₀ ∧ r₀ ≤ ‖x₀‖ / 32 ∧
+      (∀ u v, T_lim u ⬝ᵥ T_lim v = u ⬝ᵥ v) ∧
+      (∀ n u v, T_n n u ⬝ᵥ T_n n v = u ⬝ᵥ v) ∧
+      Tendsto (fun n => (T_n n).toContinuousLinearMap) (l : Filter ℕ) (𝓝 T_lim.toContinuousLinearMap) ∧
+      Tendsto (fun n => a n • coordinateToEuclidean (s.position (p_n n))) (l : Filter ℕ) (𝓝 x₀) ∧
+      u_ext 0 = 0 ∧
+      (∀ w ∈ ball (0 : ℂ) r₀, ContDiffAt ℝ ∞ u_ext w ∧ MinimalGraphEquation u_ext w) ∧
+      (∀ w ∈ ball (0 : ℂ) r₀ \ {(0 : ℂ)}, |u_ext w| ≤ 4 * ‖w‖ ∧ ‖fderiv ℝ u_ext w‖ ≤ 1 / 100) ∧
+      y₀ ∈ L \ S ∧
+      (∀ w ∈ ball (0 : ℂ) r₀ \ {(0 : ℂ)},
+        x₀ + coordinateToEuclidean (T_lim.symm ![w.re, w.im, u_ext w]) ∈ A.leaf y₀) ∧
+      (∀ z ∈ ball (0 : ℂ) r₀ \ {(0 : ℂ)},
+        ∃ (Φ₁ Φ₂ : ℕ → ℂ → s.carrier) (h₁ h₂ : ℕ → ℂ → ℝ),
+          (∀ᶠ n in atTop,
+            ContinuousOn (Φ₁ n) (ball z (‖z‖ / 3)) ∧
+            ContinuousOn (Φ₂ n) (ball z (‖z‖ / 3)) ∧
+            ∀ w ∈ ball z (‖z‖ / 3),
+              ContDiffAt ℝ ∞ (h₁ n) w ∧ ContDiffAt ℝ ∞ (h₂ n) w ∧
+              h₁ n w < h₂ n w ∧
+              T_n n (a n • s.position (Φ₁ n w) - a n • s.position (p_n n)) = ![w.re, w.im, h₁ n w] ∧
+              T_n n (a n • s.position (Φ₂ n w) - a n • s.position (p_n n)) = ![w.re, w.im, h₂ n w]) ∧
+          (∀ δ : ℝ, 0 < δ → ∀ᶠ n in (l : Filter ℕ), ∀ w ∈ closedBall z (‖z‖ / 3),
+            |h₁ n w - u_ext w| < δ ∧ |h₂ n w - u_ext w| < δ)) := by
+  obtain ⟨c,_,allPoints⟩ := paper_uniform_singular_smooth_extended_disks cm s a shrinks hfiner A blowup regular hits outside
+  obtain ⟨r,T,u,y,Tn,pn,rp,_,rest⟩ := allPoints hx₀_S hx₀_ne
+  exact ⟨r,T,u,y,Tn,pn,rp,rest⟩
+
 end TwoAxisHelicoid.Paper
+
+#print axioms TwoAxisHelicoid.Paper.paper_uniform_singular_smooth_extended_disks
