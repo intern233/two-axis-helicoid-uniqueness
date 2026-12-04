@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T11:16:54.610869+00:00",
+  "generated_utc": "2026-12-04T15:43:30.824061+00:00",
   "scope": "All 92 numbered environments in the baseline and paired submission manuscripts. The recorded statuses include top-level clauses, definitions, shared context, and the interpretation of Conjecture 1.1.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -91,7 +91,7 @@
           ]
         }
       ],
-      "paired_tex_line": 220
+      "paired_tex_line": 245
     },
     {
       "number": "1.2",
@@ -298,7 +298,7 @@
           ]
         }
       ],
-      "paired_tex_line": 272
+      "paired_tex_line": 297
     },
     {
       "number": "1.3",
@@ -421,7 +421,7 @@
           ]
         }
       ],
-      "paired_tex_line": 279
+      "paired_tex_line": 304
     },
     {
       "number": "1.4",
@@ -513,7 +513,7 @@
           ]
         }
       ],
-      "paired_tex_line": 285
+      "paired_tex_line": 310
     },
     {
       "number": "1.5",
@@ -704,7 +704,7 @@
           ]
         }
       ],
-      "paired_tex_line": 301
+      "paired_tex_line": 326
     },
     {
       "number": "2.1",
@@ -776,7 +776,7 @@
           ]
         }
       ],
-      "paired_tex_line": 387
+      "paired_tex_line": 412
     },
     {
       "number": "2.2",
@@ -1131,7 +1131,7 @@
           ]
         }
       ],
-      "paired_tex_line": 393
+      "paired_tex_line": 418
     },
     {
       "number": "2.3",
@@ -1263,7 +1263,7 @@
           ]
         }
       ],
-      "paired_tex_line": 416
+      "paired_tex_line": 441
     },
     {
       "number": "2.4",
@@ -1412,7 +1412,7 @@
           ]
         }
       ],
-      "paired_tex_line": 428
+      "paired_tex_line": 453
     },
     {
       "number": "2.5",
@@ -1632,7 +1632,7 @@
           ]
         }
       ],
-      "paired_tex_line": 436
+      "paired_tex_line": 461
     },
     {
       "number": "2.6",
@@ -1987,7 +1987,7 @@
           ]
         }
       ],
-      "paired_tex_line": 455
+      "paired_tex_line": 480
     },
     {
       "number": "2.7",
@@ -2282,7 +2282,7 @@
           ]
         }
       ],
-      "paired_tex_line": 504
+      "paired_tex_line": 529
     },
     {
       "number": "2.8",
@@ -2562,7 +2562,7 @@
           ]
         }
       ],
-      "paired_tex_line": 543
+      "paired_tex_line": 568
     },
     {
       "number": "2.9",
@@ -2929,7 +2929,7 @@
           ]
         }
       ],
-      "paired_tex_line": 574
+      "paired_tex_line": 599
     },
     {
       "number": "3.1",
@@ -2987,7 +2987,7 @@
           ]
         }
       ],
-      "paired_tex_line": 602
+      "paired_tex_line": 627
     },
     {
       "number": "3.2",
@@ -3119,7 +3119,7 @@
           ]
         }
       ],
-      "paired_tex_line": 610
+      "paired_tex_line": 635
     },
     {
       "number": "3.3",
@@ -3217,7 +3217,7 @@
           ]
         }
       ],
-      "paired_tex_line": 621
+      "paired_tex_line": 646
     },
     {
       "number": "3.4",
@@ -3399,7 +3399,7 @@
           ]
         }
       ],
-      "paired_tex_line": 679
+      "paired_tex_line": 704
     },
     {
       "number": "3.5",
@@ -3512,7 +3512,7 @@
           ]
         }
       ],
-      "paired_tex_line": 688
+      "paired_tex_line": 713
     },
     {
       "number": "3.6",
@@ -3631,7 +3631,7 @@
           ]
         }
       ],
-      "paired_tex_line": 698
+      "paired_tex_line": 723
     },
     {
       "number": "3.7",
@@ -3705,7 +3705,7 @@
           ]
         }
       ],
-      "paired_tex_line": 744
+      "paired_tex_line": 769
     },
     {
       "number": "3.8",
@@ -3787,7 +3787,7 @@
           ]
         }
       ],
-      "paired_tex_line": 773
+      "paired_tex_line": 798
     },
     {
       "number": "3.9",
@@ -3839,7 +3839,7 @@
           ]
         }
       ],
-      "paired_tex_line": 815
+      "paired_tex_line": 840
     },
     {
       "number": "3.10",
@@ -4014,7 +4014,7 @@
           ]
         }
       ],
-      "paired_tex_line": 820
+      "paired_tex_line": 845
     },
     {
       "number": "4.1",
@@ -4165,7 +4165,7 @@
           ]
         }
       ],
-      "paired_tex_line": 871
+      "paired_tex_line": 896
     },
     {
       "number": "4.2",
@@ -4232,7 +4232,7 @@
           ]
         }
       ],
-      "paired_tex_line": 973
+      "paired_tex_line": 998
     },
     {
       "number": "4.3",
@@ -4291,7 +4291,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1009
+      "paired_tex_line": 1034
     },
     {
       "number": "4.4",
@@ -4367,7 +4367,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1016
+      "paired_tex_line": 1041
     },
     {
       "number": "4.5",
@@ -4405,7 +4405,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1183
+      "paired_tex_line": 1208
     },
     {
       "number": "4.6",
@@ -4500,7 +4500,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1203
+      "paired_tex_line": 1228
     },
     {
       "number": "5.1",
@@ -4620,7 +4620,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1219
+      "paired_tex_line": 1244
     },
     {
       "number": "5.2",
@@ -4665,7 +4665,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1240
+      "paired_tex_line": 1265
     },
     {
       "number": "5.3",
@@ -4720,7 +4720,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1267
+      "paired_tex_line": 1292
     },
     {
       "number": "5.4",
@@ -4752,7 +4752,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1323
+      "paired_tex_line": 1348
     },
     {
       "number": "5.5",
@@ -4902,7 +4902,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1380
+      "paired_tex_line": 1405
     },
     {
       "number": "5.6",
@@ -4961,7 +4961,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1400
+      "paired_tex_line": 1425
     },
     {
       "number": "6.1",
@@ -5071,7 +5071,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1437
+      "paired_tex_line": 1462
     },
     {
       "number": "6.2",
@@ -5218,7 +5218,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1501
+      "paired_tex_line": 1526
     },
     {
       "number": "6.3",
@@ -5255,7 +5255,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1510
+      "paired_tex_line": 1535
     },
     {
       "number": "6.4",
@@ -5343,7 +5343,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1535
+      "paired_tex_line": 1560
     },
     {
       "number": "6.5",
@@ -5391,7 +5391,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1551
+      "paired_tex_line": 1576
     },
     {
       "number": "6.6",
@@ -5536,7 +5536,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1567
+      "paired_tex_line": 1592
     },
     {
       "number": "6.7",
@@ -5597,7 +5597,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1595
+      "paired_tex_line": 1620
     },
     {
       "number": "6.8",
@@ -5933,7 +5933,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1656
+      "paired_tex_line": 1681
     },
     {
       "number": "6.9",
@@ -6110,7 +6110,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1695
+      "paired_tex_line": 1720
     },
     {
       "number": "7.1",
@@ -6241,7 +6241,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1708
+      "paired_tex_line": 1733
     },
     {
       "number": "7.2",
@@ -6393,7 +6393,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1842
+      "paired_tex_line": 1867
     },
     {
       "number": "7.3",
@@ -6431,7 +6431,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1950
+      "paired_tex_line": 1975
     },
     {
       "number": "7.4",
@@ -6470,7 +6470,7 @@
           ]
         }
       ],
-      "paired_tex_line": 1974
+      "paired_tex_line": 1999
     },
     {
       "number": "8.1",
@@ -6972,7 +6972,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2001
+      "paired_tex_line": 2026
     },
     {
       "number": "8.2",
@@ -7523,7 +7523,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2021
+      "paired_tex_line": 2046
     },
     {
       "number": "8.3",
@@ -7787,7 +7787,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2067
+      "paired_tex_line": 2092
     },
     {
       "number": "8.4",
@@ -7905,7 +7905,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2098
+      "paired_tex_line": 2123
     },
     {
       "number": "8.5",
@@ -8364,7 +8364,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2112
+      "paired_tex_line": 2137
     },
     {
       "number": "8.6",
@@ -8535,7 +8535,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2170
+      "paired_tex_line": 2195
     },
     {
       "number": "8.7",
@@ -8611,7 +8611,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2290
+      "paired_tex_line": 2315
     },
     {
       "number": "8.8",
@@ -8660,7 +8660,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2335
+      "paired_tex_line": 2360
     },
     {
       "number": "9.1",
@@ -8851,7 +8851,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2376
+      "paired_tex_line": 2401
     },
     {
       "number": "9.2",
@@ -8953,7 +8953,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2417
+      "paired_tex_line": 2442
     },
     {
       "number": "9.3",
@@ -9076,7 +9076,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2433
+      "paired_tex_line": 2458
     },
     {
       "number": "9.4",
@@ -9251,7 +9251,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2464
+      "paired_tex_line": 2489
     },
     {
       "number": "9.5",
@@ -9523,7 +9523,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2483
+      "paired_tex_line": 2508
     },
     {
       "number": "9.6",
@@ -9612,7 +9612,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2530
+      "paired_tex_line": 2555
     },
     {
       "number": "9.7",
@@ -9754,7 +9754,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2548
+      "paired_tex_line": 2573
     },
     {
       "number": "9.8",
@@ -9890,7 +9890,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2585
+      "paired_tex_line": 2610
     },
     {
       "number": "10.1",
@@ -10015,7 +10015,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2621
+      "paired_tex_line": 2646
     },
     {
       "number": "10.2",
@@ -10078,7 +10078,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2647
+      "paired_tex_line": 2672
     },
     {
       "number": "10.3",
@@ -10141,7 +10141,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2655
+      "paired_tex_line": 2680
     },
     {
       "number": "10.4",
@@ -10233,7 +10233,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2694
+      "paired_tex_line": 2719
     },
     {
       "number": "10.5",
@@ -10407,7 +10407,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2713
+      "paired_tex_line": 2738
     },
     {
       "number": "10.6",
@@ -10459,7 +10459,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2750
+      "paired_tex_line": 2775
     },
     {
       "number": "10.7",
@@ -10570,7 +10570,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2783
+      "paired_tex_line": 2808
     },
     {
       "number": "10.8",
@@ -10646,7 +10646,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2811
+      "paired_tex_line": 2836
     },
     {
       "number": "10.9",
@@ -10723,7 +10723,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2831
+      "paired_tex_line": 2856
     },
     {
       "number": "10.10",
@@ -11160,7 +11160,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2915
+      "paired_tex_line": 2940
     },
     {
       "number": "10.11",
@@ -11218,7 +11218,7 @@
           ]
         }
       ],
-      "paired_tex_line": 2928
+      "paired_tex_line": 2953
     },
     {
       "number": "10.12",
@@ -11277,7 +11277,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3019
+      "paired_tex_line": 3044
     },
     {
       "number": "10.13",
@@ -11344,7 +11344,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3038
+      "paired_tex_line": 3063
     },
     {
       "number": "10.14",
@@ -11381,7 +11381,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3111
+      "paired_tex_line": 3136
     },
     {
       "number": "10.15",
@@ -11418,7 +11418,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3170
+      "paired_tex_line": 3195
     },
     {
       "number": "10.16",
@@ -11476,7 +11476,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3252
+      "paired_tex_line": 3277
     },
     {
       "number": "11.1",
@@ -11641,7 +11641,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3268
+      "paired_tex_line": 3293
     },
     {
       "number": "11.2",
@@ -11839,7 +11839,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3347
+      "paired_tex_line": 3372
     },
     {
       "number": "11.3",
@@ -11896,7 +11896,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3379
+      "paired_tex_line": 3404
     },
     {
       "number": "11.4",
@@ -11956,7 +11956,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3390
+      "paired_tex_line": 3415
     },
     {
       "number": "11.5",
@@ -12016,7 +12016,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3397
+      "paired_tex_line": 3422
     },
     {
       "number": "11.6",
@@ -12077,7 +12077,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3404
+      "paired_tex_line": 3429
     },
     {
       "number": "11.7",
@@ -12155,7 +12155,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3413
+      "paired_tex_line": 3438
     },
     {
       "number": "11.8",
@@ -12215,7 +12215,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3433
+      "paired_tex_line": 3458
     },
     {
       "number": "11.9",
@@ -12304,7 +12304,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3452
+      "paired_tex_line": 3477
     },
     {
       "number": "11.10",
@@ -12371,7 +12371,7 @@
           ]
         }
       ],
-      "paired_tex_line": 3468
+      "paired_tex_line": 3493
     },
     {
       "number": "12.1",
@@ -12636,15 +12636,15 @@
           ]
         }
       ],
-      "paired_tex_line": 3506
+      "paired_tex_line": 3531
     }
   ],
   "unresolved_symbol_references": [],
   "publication_source_inventory_sha256": "a5b733cb928b2cfe773adf2ba1fe9c6546a4cfc4104ccb5fb8f8b7366138f6f3",
   "paired_manuscript": {
     "verified_lean_code_commit": "b68d5f638b81aad49ec9e004559e6704af8a4810",
-    "tex_sha256": "ec853169c44fa5b8538a7eb9c3ae63a44e679629988dee63da260ec4817da13a",
-    "pdf_sha256": "535abd9bbff6b257a74246b4743741384c2092607769538df59f17782bd1fbd9",
+    "tex_sha256": "ec147a55c98856ba57cf49a728649efae0d059a42985cf6ede3512fb9de7c351",
+    "pdf_sha256": "c2c079e738e2f8beac77d4075387c7690c314307a6bde6188fe4d7a72d5db3da",
     "pdf_pages": 100,
     "appendix_rows": 92
   }
