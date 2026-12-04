@@ -1,2 +1,2 @@
-import TwoAxisHelicoid.PaperHalfspaceDiskLevelEscape
-import TwoAxisHelicoid.PaperIsolatedHalfspaceDiskHeightRange
+import TwoAxisHelicoid.PaperIsolatedRotatedLeafPair
+import TwoAxisHelicoid.PaperThirdAxisForcesDoubleSheets

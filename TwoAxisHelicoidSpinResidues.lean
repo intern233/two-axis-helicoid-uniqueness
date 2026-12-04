@@ -1,2 +1,2 @@
-import TwoAxisHelicoid.PaperFiniteBoundedSpinPoleSpace
+import TwoAxisHelicoid.PaperOnePoleSpinMittagLeffler
 import TwoAxisHelicoid.PaperSpinJetFamilyParity
