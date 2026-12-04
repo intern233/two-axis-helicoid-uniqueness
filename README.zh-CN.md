@@ -4,7 +4,7 @@
 
 本仓库包含论文 *Proof of the Weber–Hoffman–Wolf conjecture* 及配套 Lean 4 代码。
 
-`arxiv-submission_2026.12.03` 分支的投稿稿件与冻结在 `b68d5f63` 的 Lean 证明源码配对。附录 A 同时讨论历史提交 `e5d5b1de`。12 月 3 日与 4 日的服务器收据分别标明各次验证的代码版本。[形式化范围](docs/ARXIV_SCOPE.zh-CN.md) · [12 月 3 日收据](docs/arxiv-validation-2026-12-03.json) · [12 月 4 日收据](docs/arxiv-validation-2026-12-04.json)
+`arxiv-submission_2026.12.03` 分支的投稿稿件直接与已验证的 Lean 4 证明源码 `b68d5f63` 配对（共 100 页；第 1–12 节全部 92 个编号环境原文不变，附录 A 按正文顺序逐一列出全部 92 行并直接指向 `b68d5f63`）。[形式化范围](docs/ARXIV_SCOPE.zh-CN.md) · [服务器验证回执](docs/arxiv-validation-2026-12-04.json)
 
 **在注记 1.4 对轴的两种读法下，带渐近端条件的原始唯一性猜想已有闭合 Lean 证明。** 终稿定理 1.2 针对包含两条方向正交直线的适当嵌入极小穿孔环面，范围更广，其现有证明仍需一项外部端结构结论或相应的 Lean 证明。下文列出仍有开放或部分完成条款的五个编号环境。
 
@@ -16,10 +16,10 @@ Weber、Hoffman 与 Wolf 在 *Annals of Mathematics* **169** (2009), 347–448 �
 
 | 文件 | 内容 |
 | --- | --- |
-| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | 当前配对的投稿稿件，含历史及当前形式化范围说明 |
+| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | 当前配对的 100 页投稿稿件，直接对齐 `b68d5f63` |
 | [LaTeX 源码](paper/two-axis-helicoid-uniqueness.tex) | arXiv 投稿版排版源码 |
 
-第 1–12 节的 92 个编号数学陈述保留了基线稿的原文。附录 A 中栏记录论文在 `e5d5b1de` 引用的声明，右栏说明这些声明与正文的对应，并按快照标注后续证据。某项结论可能在同一历史提交中已有另一条声明证明。后来的验证日期指认被检查的代码版本。要确定某项结果首次形式化的时间，需要另外查证。历史引用含 204 个不同的项目内部名称，另有 Mathlib 的 `tsum` 与 `deriv`。稿件指纹和各条款的源码出处见范围文档与清单。[范围与指纹](docs/ARXIV_SCOPE.zh-CN.md) · [逐条清单](docs/paper-alignment.json)
+第 1–12 节全部 92 个编号数学陈述与证明保留了基线稿原文。附录 A 按正文顺序（`1.1`–`12.1`）为全部 92 个编号环境各列一行，中栏直接给出冻结提交 `b68d5f63` 的主要 Lean 声明，右栏如实说明对应关系与剩余范围。此前基线稿引用的 204 个项目内部名称及 Mathlib 的 `tsum`、`deriv` 也继续完整保留在代码库中。稿件指纹和完整的逐条款源码索引（663 个声明、261 个文件、805 条源码引用）见范围文档与清单。[范围与指纹](docs/ARXIV_SCOPE.zh-CN.md) · [逐条清单](docs/paper-alignment.json)
 
 ## 主要命题与范围
 
@@ -34,7 +34,7 @@ Weber、Hoffman 与 Wolf 在 *Annals of Mathematics* **169** (2009), 347–448 �
 | 定理 1.5(1)–(3) | `Paper.theorem_1_5_part_1`、`_part_2`、`_part_3` | 对论文的曲面类 𝒞 已闭合，含明确的图端、实际诱导复结构与 Gauss 映射，以及参数有理数界。 |
 | 逐条清单 | [paper-alignment.json](docs/paper-alignment.json) | 92 个编号环境中，87 个没有开放或部分完成的子项。228 条登记也包括定义、共享上下文与猜想 1.1 的解释。 |
 
-曲面的几何谓词包含光滑闭嵌入、与一次穿孔环面的拓扑同胚、微分单射，以及从实际浸入计算得到的平均曲率为零。推论 1.3 的两条证明使用 `Paper.IsEmbeddedHe1` 与 `Paper.IsEmbeddedHe1AxisReading`。渐近端及两条直线各自的唯一性都写在定义中。弱位置渐近结论也以 `OriginalPositionalTheoremOneOne` 和 `PlacedPositionalJointTheoremOneOne` 两个类型单独验收。[曲面谓词](TwoAxisHelicoid/PaperStatements.lean) · 命题 4.6 的纸面证明用 Richards 曲面分类定理把“亏格一且恰有一端”转成穿孔环面同胚。Lean 以这个同胚作为拓扑定义的入口。 [推论的证明](TwoAxisHelicoid/PaperMainTheorems.lean)
+曲面的几何谓词包含光滑闭嵌入、与一次穿孔环面的拓扑同胚、微分单射，以及从实际浸入计算得到的平均曲率为零。推论 1.3 的两条证明使用 `Paper.IsEmbeddedHe1` 与 `Paper.IsEmbeddedHe1AxisReading`。渐近端及两条直线各自的唯一性都写在定义中。弱位置渐近结论也以 `OriginalPositionalTheoremOneOne` 和 `PlacedPositionalJointTheoremOneOne` 两个类型单独验收。命题 4.6 的纸面证明用 Richards 曲面分类定理把“亏格一且恰有一端”转成穿孔环面同胚。Lean 以这个同胚作为拓扑定义的入口。[曲面谓词](TwoAxisHelicoid/PaperStatements.lean) · [推论的证明](TwoAxisHelicoid/PaperMainTheorems.lean)
 
 ### 尚待完成的部分
 
@@ -54,7 +54,7 @@ Weber、Hoffman 与 Wolf 在 *Annals of Mathematics* **169** (2009), 347–448 �
 
 附录 A 标为 *cited as the proof* 的七行属于第 11 节的 11.3–11.7、11.9 与 11.10，共直接引用八条 Lean 证明声明，其中 11.7 引用两条。定义–定理 11.8 在正文用区间结果推导。其零点唯一性、位置与单性也有 Lean 定理。[论文与附录 A](paper/two-axis-helicoid-uniqueness.pdf)
 
-投稿范围门禁在导入相应定义模块后，按全名查找历史稿出现的 204 个项目常量以及 Mathlib 的 `tsum` 和 `deriv`。附录 A 的三个简写字段名对应结构体的投影。
+投稿范围门禁在 Lean 内核中按全名解析全部 204 个保留的基线项目常量及 Mathlib 的 `tsum`、`deriv`；同时 `tools/check_paper_alignment.py` 对照 `docs/paper-alignment.json` 与 `source_inventory.json`，逐条核验引言、第 11 节及附录 A 全部 92 行中出现的每一条 Lean 声明。
 
 ## 复现编译与审计
 
@@ -95,11 +95,9 @@ lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
 
 | 提交 | 用途与依据 |
 | --- | --- |
-| `e5d5b1de` | 论文及附录 A 引用的历史代码。 |
-| `f78801ce` | 较早的已验证代码快照。12 月 3 日收据记录了这次提交的严格构建与投稿范围检查。[12 月 3 日收据](docs/arxiv-validation-2026-12-03.json) |
-| `b68d5f63` | 与本次投稿稿件配对的冻结 Lean 代码，包含 8.5(2) 的全域证明。12 月 4 日收据记录了这份快照的验证。[12 月 4 日收据](docs/arxiv-validation-2026-12-04.json) |
+| `b68d5f63` | 与本次投稿稿件直接配对的已验证 Lean 4 证明源码（12,660 个模块、51/51 投稿范围门禁全部通过，包含 8.5(2) 全域证明）。[服务器验证回执](docs/arxiv-validation-2026-12-04.json) |
 
-更早的开发记录保留了 `bc32bb00` 及之前提交的检查。当前配对的 TeX 和 PDF 文件指纹见逐条清单。[历史验证记录](docs/validation-2026-12-01.json) · [投稿稿件指纹](docs/paper-alignment.json)
+较早的归档验证记录（`docs/arxiv-validation-2026-12-03.json`、`docs/validation-2026-12-01.json`）保留于 `docs/` 目录备查。当前配对的 TeX 和 PDF 文件指纹见逐条清单。[投稿稿件指纹](docs/paper-alignment.json)
 
 ## 发布信息
 

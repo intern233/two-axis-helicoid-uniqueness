@@ -312,25 +312,23 @@ The surfaces of Theorem~\ref{thm:two-lines}, in particular the embedded $\mathca
 
 \subsection*{Formal verification}
 
-The Lean~4 development \cite{TAH26}, commit \texttt{e5d5b1de} of the repository \url{https://github.com/intern233/two-axis-helicoid-uniqueness}, contains formal counterparts of several statements of this paper. The development builds on the Lean library Mathlib \cite{TMC20}. The formal counterpart of Theorem~\ref{thm:class} is the theorem \texttt{manuscript\_theorem\_one\_one}, which has no hypotheses. It differs from Theorem~\ref{thm:class} in two points. First, in Lean the properties of the Gauss map in Theorem~\ref{thm:class}(2) are proved for the Gauss map of a model immersion that is related to the surface by a distance-preserving map of $\mathbb R^3$. Second, the model immersion of Lean is the translate $X_0-X_0(-1/2+it_0/2)$ of $X_0$. One difference between the proofs is that Lean proves inside the development that the model immersion is a closed embedding without a published existence theorem, whereas in this paper $\mathcal C\neq\emptyset$ follows from \cite[Theorem~1]{WHW09} (Proposition~\ref{prop:examples}) and the embeddedness of $X_0$ is deduced from the embeddedness of a surface of $\mathcal C$.
+The Lean~4 formalization \cite{TAH26} (branch \path{arxiv-submission_2026.12.03}, verified Lean code commit \texttt{b68d5f63}) builds on Mathlib \cite{TMC20} in Lean~4.35.0 and uses only the standard Lean axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. Its $12{,}660$ published modules, axiom-ownership audits, exact-type gates, and manuscript-alignment checks are reproducible end-to-end via \path{tools/verify_arxiv_scope.py}.
 
-The formal counterpart of Proposition~\ref{prop:graph-end}, the passage from distance tending to $0$ to a $C^1$ graph end, is the theorem \texttt{positional\_\allowbreak c1\_\allowbreak graph\_\allowbreak of\_\allowbreak bounded\_\allowbreak shape}. It has no hypothesis other than a bound on the shape operator outside a compact set, the counterpart of the bound on the Gauss curvature in Proposition~\ref{prop:graph-end}. The class of surfaces in \texttt{positional\_\allowbreak c1\_\allowbreak graph\_\allowbreak of\_\allowbreak bounded\_\allowbreak shape} is narrower than that of Proposition~\ref{prop:graph-end}: the surfaces are homeomorphic to a torus with one point removed, contain the $x_3$-axis and a horizontal straight line, and have distance tending to $0$ to a helicoid with axis the $x_3$-axis.
-
-If the words ``asymptotic to the helicoid'' in Conjecture~\ref{conj:whw} are read only as $\operatorname{dist}(x,H)\rightarrow0$ as $|x|\rightarrow+\infty$ (the weakest reading), Lean has the classification theorem \texttt{positional\_\allowbreak one\_\allowbreak one\_\allowbreak from\_\allowbreak disk\_\allowbreak curvature} for the properly embedded minimal surfaces homeomorphic to a torus with one point removed that contain the $x_3$-axis and a horizontal straight line and have distance tending to $0$ to a helicoid with axis the $x_3$-axis. The only hypothesis of \texttt{positional\_\allowbreak one\_\allowbreak one\_\allowbreak from\_\allowbreak disk\_\allowbreak curvature} is the one-sided curvature estimate of Colding and Minicozzi \cite[Theorem~0.2]{CM04}, which in Lean is the proposition \texttt{OneSidedEmbeddedMinimalDiskEstimate}. At that historical commit the estimate is a hypothesis.
-
-At commit \texttt{e5d5b1de}, no theorem of \cite{TAH26} states Theorem~\ref{thm:two-lines} or Corollary~\ref{cor:whw}: their proofs use the end structure of \cite{BB11a} (Construction-Theorem~\ref{consthm:bb}) and the curvature bound of \cite[Corollary~1.2]{MP19}. The development \cite{TAH26} contains classification theorems whose only hypothesis is the Lean statement of one published result (the end theorem \cite[Theorem~1.1]{BB11a}, the curvature bound \cite[Corollary~1.2]{MP19}, or the one-sided curvature estimate \cite[Theorem~0.2]{CM04}), and in each of them the class of surfaces assumes that the vertical line is the axis of the helicoid approached at infinity. The numerical inequalities of Section~\ref{sec:zero} (Lemmas~\ref{lem:Tstar}--\ref{lem:right-boxes}, Definition-Lemma~\ref{deflem:zero-t}, and Lemma~\ref{lem:zero-a}) follow from theorems of \cite{TAH26} without hypotheses. The Lean proofs of the theorems of \cite{TAH26} from which the inequalities of Section~\ref{sec:zero} follow use interval data written in the Lean files of the repository, and are checked by Lean. Reproducing these certificates requires no external numerical program. Appendix~\ref{app:lean} lists the formal counterparts of the statements of this paper at commit \texttt{e5d5b1de}.
-
-The submission branch of \cite{TAH26} preserves the $204$ project-internal Lean names cited at \texttt{e5d5b1de} and the Mathlib identifiers \texttt{tsum} and \texttt{deriv}. At \texttt{f78801ce}, it proves Corollary~\ref{cor:whw} for both readings in Remark~\ref{rem:whw-scope}, the comparison with the \cite{HW08} class, and all three parts of Theorem~\ref{thm:class}, including properness of the normalized $X_0$ and the identity $g\circ X=g_1$ for the surface Gauss map. In Proposition~\ref{prop:examples} the manuscript uses \cite[Theorem~1]{Ric63} to identify the orientable genus-one, one-end surface with a punctured torus. The Lean surface predicate takes this homeomorphism as its topological input. The development proves existence and uniqueness in the stated classes. To identify the particular examples of \cite{WHW09} and \cite{HW08} as members of these classes we use the geometric properties established in those papers. The proof of Proposition~\ref{prop:graph-end} applies to the general one-end class in its statement. The development also proves the form of \cite[Theorem~0.2]{CM04} used in the classification, for disk patches in globally closed-embedded minimal surfaces with the boundary conditions required by the application. This discharges the curvature premise in the historical classification theorem above.
-
-The Lean code paired with this version is \texttt{b68d5f63}. It also proves the identity in Definition-Proposition~\ref{defprop:spinor}(2) as an equality of differentials on the entire punctured torus. Away from the two divisor classes $\pm a$, the coefficient is the product of the Gauss map and the height coefficient. Its holomorphic extension, obtained from the coordinate differentials of the immersion, equals the displayed scaled spinor square $c\sigma_t(a)^{-2}\psi_m(z)^2\,dz$ also at the two marked points $\pm a$. The registry \path{docs/paper-alignment.json} records the source declarations and the precise domains of the identities.
-
-Of the $92$ numbered environments, $87$ have no open or partial clause. Of the $228$ entries in the registry, $216$ have no open or partial gap. These counts include definitions, shared contexts, and the interpretation of Conjecture~\ref{conj:whw}. The $12$ open or partial entries occur in five environments:
+The main results formalized without unproved external-theorem hypotheses are:
 \begin{itemize}
-\item Theorem~\ref{thm:two-lines}, Construction-Theorem~\ref{consthm:bb}, and Proposition~\ref{prop:membership}. Part~(1) of Construction-Theorem~\ref{consthm:bb} and the implication $(2)+(3)\Rightarrow(4)$ are proved. Independent proofs of (2), (3), and the unconditional assertion (4) are open. Theorem~\ref{thm:two-lines} follows formally from (4). Given the helicoid $\widehat H$ stipulated in Proposition~\ref{prop:membership}, Lean proves all its conclusions for that same $\widehat H$ and the two original lines, without a curvature assumption from \cite[Corollary~1.2]{MP19}. The outstanding step for membership from the raw surface hypotheses is to obtain such a helicoid. The inventory records this use of (4) as partial.
-\item Definition~\ref{defn:spin}(4)--(5) and Lemma~\ref{lem:spin-forms}(2)--(6). The homology statements and the compact parity formula are proved for compact genus one. For once-punctured genus one the homology statements (including naturality) and the spin extension are proved, with compact parity applying to the extension. On general planar domains and open subsets of compact genus-one surfaces, the quadratic function is defined on all of $H_1(-;\mathbb Z/2)$ and satisfies Lemma~\ref{lem:spin-forms}(2)--(4) with the hypotheses of those clauses. The winding formula and biholomorphic naturality hold for each supplied regular embedded closed representative. Naturality on arbitrary classes without such a representative is still open in this generality. For arbitrary genus the curve formulas of Definition~\ref{defn:spin}(4) and Lemma~\ref{lem:spin-forms}(3)--(5) are proved. A general homology-level quadratic refinement and the compact parity theorem for genus $g\ge2$ remain open. Proposition~\ref{prop:cap-parity} and Theorem~\ref{thm:m1} have closed proofs.
+\item Corollary~\ref{cor:whw} for both readings of ``the axis'' in Remark~\ref{rem:whw-scope} (\path{Paper.corollary_1_3}, \path{Paper.corollary_1_3_axis_reading}), together with the comparison between the \cite{WHW09} and \cite{HW08} classes (\path{Paper.corollary_1_3_hw08}, \path{Paper.hw08_class_nonempty_c1_graph}) and Remark~\ref{rem:whw-scope} (\path{Paper.remark_whw_scope}, \path{Paper.infDist_similarity_eq}). In Proposition~\ref{prop:examples}, the paper uses \cite[Theorem~1]{Ric63} to identify an orientable genus-$1$, one-end surface with a once-punctured torus; the Lean surface predicate takes this homeomorphism as its topological input. Membership of the particular historical surfaces of \cite{WHW09} and \cite{HW08} in these classes is supplied by those papers, while Lean independently constructs a witness in each class.
+\item All three parts of Theorem~\ref{thm:class} (\path{Paper.theorem_1_5_part_1}, \path{Paper.theorem_1_5_part_2}, \path{Paper.theorem_1_5_part_3}), including properness of the normalized model immersion \path{Paper.paperX0} (\path{Paper.paperX0_isProperMap}), the actual complex marking and surface Gauss map identity $g\circ X=g_1$, and the rational parameter enclosures. Unlike the paper's deduction from \cite[Theorem~1]{WHW09}, Lean proves internally that the model immersion is a closed embedding.
+\item Proposition~\ref{prop:graph-end} in its general one-end class (\path{Paper.proposition_4_4}); Definition-Proposition~\ref{defprop:spinor}(2) on the entire punctured torus (\path{Paper.paper_defprop_8_5_part_2_global}), showing that the holomorphic continuation obtained from the coordinate differentials equals the displayed scaled spinor square $c\sigma_t(a)^{-2}\psi_m(z)^2\,dz$ everywhere on $\mathbb T_t\backslash\{0\}$ (including $\pm a$) and agrees with the stereographic product off $\pm a$; Proposition~\ref{prop:cap-parity} and Theorem~\ref{thm:m1}; and the application-specific forms of the one-sided and two-sheet curvature estimates (\path{Paper.paper_unconditional_one_sided_disk_estimate}, \path{Paper.paper_unconditional_two_near_sheets_estimate}) for disk patches and local ball components inside globally closed-embedded minimal surfaces (narrower than the general local statements of \cite[Theorem~0.2, Corollary~0.4]{CM04}).
+\item All numerical inequalities of Section~\ref{sec:zero} (Lemmas~\ref{lem:Tstar}--\ref{lem:right-boxes}, Definition-Lemma~\ref{deflem:zero-t}, and Lemma~\ref{lem:zero-a}), whose proofs in Section~\ref{sec:zero} directly cite eight verified Lean declarations. The interval data are written inside the Lean files and checked by the Lean kernel; reproducing these certificates requires no external numerical program.
 \end{itemize}
 
-The submission verifier \path{tools/verify_arxiv_scope.py} checks the $12{,}660$ modules in Lean~4.35.0 and their use of the axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The separate completion check \path{tools/FinalPaperAcceptance.lean} also requires the unconditional Theorem~\ref{thm:two-lines} and reports the absence of precisely this declaration. Appendix~\ref{app:lean} distinguishes the historical citations from the current proof records.
+Across the $92$ numbered mathematical environments of Sections~\ref{sec:introduction}--\ref{sec:proofs}, $87$ have no open or partial clause ($216$ of $228$ indexed clauses and contexts in \path{docs/paper-alignment.json}). The remaining $12$ open or partial clauses lie in five environments:
+\begin{itemize}
+\item Theorem~\ref{thm:two-lines}, Construction-Theorem~\ref{consthm:bb}, and Proposition~\ref{prop:membership}. Part~(1) of Construction-Theorem~\ref{consthm:bb} and the implication $(2)+(3)\Rightarrow(4)$ are proved unconditionally. Independent proofs of (2), (3), and the unconditional assertion (4) from raw two-line geometry remain open, and consequently an unconditional Lean proof of Theorem~\ref{thm:two-lines} (\path{Paper.Theorem12}) remains open; the conditional implications from asymptotic helicoids, \cite{BB11a}, or (2)--(3) are proved. Given the helicoid $\widehat H$ stipulated in Proposition~\ref{prop:membership}, \path{Paper.paper_proposition_4_5} proves all conclusions of Proposition~\ref{prop:membership} for that same $\widehat H$ without assuming \cite[Corollary~1.2]{MP19}; producing $\widehat H$ from the raw hypotheses awaits Construction-Theorem~\ref{consthm:bb}(4).
+\item Definition~\ref{defn:spin}(4)--(5) and Lemma~\ref{lem:spin-forms}(2)--(6). All homology statements and the compact parity identity are proved for compact genus-$1$ surfaces. For once-punctured genus-$1$ surfaces, the intrinsic homology statements (including biholomorphic naturality) and the unique compact spin extension are proved, with compact parity applying to the extension. On general planar domains and open subsets of compact genus-$1$ surfaces, the quadratic function is defined on all of $H_1(-;\mathbb Z/2)$ and satisfies Lemma~\ref{lem:spin-forms}(2)--(4) under their stated hypotheses, while the winding formula and biholomorphic naturality are proved for classes supplied with a regular embedded closed-curve representative; naturality on arbitrary classes without such a representative remains open in this generality. In arbitrary genus, the curve formulas of Definition~\ref{defn:spin}(4) and Lemma~\ref{lem:spin-forms}(3)--(5) are proved, whereas the general homology-level quadratic refinement and compact parity theorem for genus $g\ge2$ remain open.
+\end{itemize}
+
+The stricter completion gate \path{tools/FinalPaperAcceptance.lean} checks the closed main theorems and explicitly reports the absence of unconditional \path{Paper.theorem_1_2}. Appendix~\ref{app:lean} lists the Lean counterparts of all $92$ numbered environments at commit \texttt{b68d5f63}; the complete per-clause index of source files, line numbers, and hashes is recorded in \path{docs/paper-alignment.json}.
 
 \subsection*{Sketch of the proof}
 
@@ -3579,11 +3577,34 @@ There exists an embedded $\mathcal He_1$ \cite[Theorem~1]{WHW09}. Thus Conjectur
 
 \appendix\section{The formal development}\label{app:lean}
 
-The declarations listed in the middle columns below are in the directory \path{TwoAxisHelicoid/} of \cite{TAH26} at commit \texttt{e5d5b1de}. The rows follow the order in which the first statement of each row appears in the paper, except that the statements of Section~\ref{sec:introduction} come at the end. In the rows marked cited as the proof, the proof in Section~\ref{sec:zero} cites the first declaration of the row (\path{right_vertical_boundary_gt_one_twentieth} and \path{right_rectangle_horizontal_period_lt} for Lemma~\ref{lem:right-boxes}). In the column Relation, \emph{corresponds} (for a definition, \emph{same notion} or \emph{same class}) means that the declarations state all clauses of the statement, up to the differences named in the cell. \emph{Corresponds to $(k)$} means that the declarations state clause $(k)$, up to the differences named in the cell. \emph{Partial correspondence} means that the declarations state only some of the clauses or objects of the statement. \emph{Related} means that the listed declarations concern objects of the statement without asserting its full conclusion. \emph{None} and \emph{none found} mean that no declaration of the development on the statement was found. \emph{Correspondence of objects} means that the declarations define the objects of the statement.
+Every declaration listed below is in the directory \path{TwoAxisHelicoid/} of \cite{TAH26} at verified Lean code commit \texttt{b68d5f63}, under namespace \texttt{TwoAxisHelicoid} (with prefix \texttt{Paper.} denoting \texttt{TwoAxisHelicoid.Paper}). The $92$ rows follow the exact order of the numbered environments in Sections~\ref{sec:introduction}--\ref{sec:proofs}. In the rows marked \emph{cited as the proof}, the proof in Section~\ref{sec:zero} directly cites the first declaration of the row (\path{right_vertical_boundary_gt_one_twentieth} and \path{right_rectangle_horizontal_period_lt} for Lemma~\ref{lem:right-boxes}).
 
-The two left columns retain the historical citations at \texttt{e5d5b1de}. Descriptions of omissions refer to the declarations in that row unless another source is specified. Statements reported as available at \texttt{f78801ce} may have had proofs elsewhere in the earlier development. The current release (Lean code \texttt{b68d5f63}) preserves all $204$ historical project names. The current proof of each clause, including results spread across several declarations, is described in \path{docs/paper-alignment.json} and summarized in \path{docs/ARXIV_SCOPE.md}.
+In the column Relation, \emph{corresponds} (or \emph{same notion}, \emph{same class}, \emph{setup} for definitions and set-ups) means that all clauses of the statement are formalized and verified at commit \texttt{b68d5f63}; for multi-clause environments whose formalization spans several declarations, the middle column lists the principal declarations and \path{docs/paper-alignment.json} gives the complete per-clause index of files, line numbers, and source hashes. \emph{Partial correspondence} and \emph{open} record the five environments with remaining obligations and state the exact proved scope.
 
 \setlength{\tabcolsep}{4pt}\raggedbottom
+
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\multicolumn{3}{l}{Section~\ref{sec:introduction}}\tabularnewline
+\hline
+\raggedright Statement & \raggedright Lean declarations & \raggedright Relation\tabularnewline
+\hline
+\end{tabular}\par\nointerlineskip\nopagebreak
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{conj:whw} & \raggedright \path{Paper.IsEmbeddedHe1}, \path{Paper.IsEmbeddedHe1AxisReading}, \path{Paper.UniqueUpToSimilarity}, \path{Paper.corollary_1_3}, \path{Paper.corollary_1_3_axis_reading} & \raggedright formalized under both axis readings in Remark~\ref{rem:whw-scope} (proved in Corollary~\ref{cor:whw})\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{thm:two-lines} & \raggedright \path{Paper.Theorem12}, \path{Paper.theorem_1_2_of_bernstein_breiner}, \path{Paper.theorem_1_2_of_two_lines_asymptotic}, \path{Paper.theorem_1_2_of_two_axis_parts_2_3} & \raggedright open: no unconditional proof of \path{Paper.Theorem12}; conditional implications from asymptotic helicoids, \cite{BB11a}, and Construction-Theorem~\ref{consthm:bb}(2)--(3) are proved\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{cor:whw} & \raggedright \path{Paper.corollary_1_3}, \path{Paper.corollary_1_3_axis_reading}, \path{Paper.corollary_1_3_hw08}, \path{Paper.hw08_class_nonempty_c1_graph}, \path{original_annals_theorem_one_one}, \path{placed_original_annals_theorem_one_one} & \raggedright corresponds (both axis readings and class comparison; membership of the concrete \cite{WHW09} and \cite{HW08} surfaces uses those papers)\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{rem:whw-scope} & \raggedright \path{Paper.remark_whw_scope}, \path{Paper.remark_whw_scope_axis_reading_nonunique}, \path{Paper.infDist_similarity_eq} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{thm:class} & \raggedright \path{Paper.theorem_1_5_part_1}, \path{Paper.paperX0_isProperMap}, \path{Paper.theorem_1_5_part_2}, \path{Paper.theorem_1_5_part_2_sphere}, \path{Paper.theorem_1_5_part_3} & \raggedright corresponds (all three parts, including properness of \path{Paper.paperX0} and the surface Gauss map identity $g\circ X=g_1$)\tabularnewline
+\hline
+\end{tabular}
 
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
 \multicolumn{3}{l}{Section~\ref{sec:prelim}}\tabularnewline
@@ -3592,19 +3613,31 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:helicoid}, \ref{deflem:axis} & \raggedright \path{axisRuledHelicoid}, \path{helicoidNormalMap}, \path{helicoidGraphGradientNorm}, \path{normalized_helicoid_side_identity} & \raggedright partial correspondence (definitions and identities; the Lean pitch parameter equals $1/p$ for $H_p$)\tabularnewline
+\raggedright \ref{defn:helicoid} & \raggedright \path{Paper.helicoidMap}, \path{Paper.helicoidSurface}, \path{Paper.IsHelicoid}, \path{Paper.IsHelicoidWithAxis}, \path{Paper.IsSimilar} & \raggedright same notion\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defn:weierstrass}, \ref{lem:weierstrass} & \raggedright \path{weierstrassTriple}, \path{nullGauss}, \path{manuscript_gauss_height_line_element} & \raggedright partial correspondence (for coefficient vectors; the orientation conventions of Lemma~\ref{lem:weierstrass}(2)(3) have no counterpart)\tabularnewline
+\raggedright \ref{deflem:helicoid} & \raggedright \path{Paper.helicoidMap_isClosedEmbedding}, \path{Paper.helicoidMap_isProperMap}, \path{Paper.helicoidSurface_implicit_equation}, \path{Paper.helicoidNormal_is_smooth_unit_normal}, \path{Paper.helicoidSurface_smul}, \path{Paper.helicoidSurface_vertical_half_turn}, \path{Paper.helicoidSurface_horizontal_half_turn} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:lattice}, \ref{lem:lattice-real} & \raggedright \path{thetaZeta_add_two}, \path{thetaZeta_add_half_of_pos}, \path{thetaSigma_add_two}, \path{thetaSigma_add_half}, \path{thetaZeta_add_vertical}, \path{thetaSigma_addition_of_pos}, \path{rhombic_weierstrassP_conj}, \path{thetaZeta_conj}, \path{thetaSigma_conj}, \path{rhombic_horizontal_fixed_iff_real}, \path{rhombic_vertical_fixed_iff_imaginary}, \path{rhombic_reflections_common_fixed_points} & \raggedright partial correspondence to Definition-Proposition~\ref{defprop:lattice}: (1) for conjugation, (2) for $2,\tau,2it$, (3) for $2,\tau$, and (4). For (0) see the row of Definition-Lemma~\ref{deflem:theta}. The listed results give the fixed sets and their intersection in Lemma~\ref{lem:lattice-real}(1). The remaining lattice identities in (1) and parts (2)--(3) are available at \texttt{f78801ce}\tabularnewline
+\raggedright \ref{deflem:axis} & \raggedright \path{Paper.helicoid_line_cases}, \path{Paper.helicoidRuling_line}, \path{Paper.helicoidRuling_disjoint}, \path{Paper.helicoid_isometry_axis}, \path{Paper.helicoid_axis_representation_independent} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:wp-real} & \raggedright \path{rhombic_weierstrassP_strictAnti_to_one}, \path{rhombic_weierstrassP_tendsto_top}, \path{rhombic_weierstrassP_imaginary_real}, \path{rhombic_weierstrassP_imaginary_le_one}, \path{rhombic_weierstrassP_eq_iff}, \path{rhombic_weierstrassP_critical_iff_of_pos} & \raggedright partial correspondence at \texttt{e5d5b1de} (omits simplicity of the critical zeros in (1), strict monotonicity and limit on the imaginary axis in (3), and solution multiplicities in (4)); all clauses completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{defn:weierstrass} & \raggedright \path{Paper.IsComplexStructureOf}, \path{Paper.sphereGauss}, \path{Paper.paperTangentHodge}, \path{Paper.paperHeightDifferentialAmbient}, \path{weierstrassTriple} & \raggedright same notion\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{consthm:bb} & \raggedright \path{PublishedFiniteOneEndDifferentialGeometry} & \raggedright related external-input proposition, unproved at \texttt{e5d5b1de}: it assumes nonplanarity and includes one-sided approach of the helicoid to the surface, whereas (4) states approach of the surface to a helicoid; in snapshot \texttt{f78801ce}, (1) and the implication $(2)+(3)\Rightarrow(4)$ are proved without further external-theorem assumptions, while (2)--(3) and an unconditional proof of (4) remain open\tabularnewline
+\raggedright \ref{lem:weierstrass} & \raggedright \path{Paper.inverseStereoGauss_stereoGauss}, \path{Paper.paper_lemma_2_5_part2}, \path{Paper.isComplexStructureOf_opposite}, \path{Paper.paper_lemma_2_5_vertical}, \path{Paper.paper_lemma_2_5_horizontal} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{defprop:lattice} & \raggedright \path{rhombicPeriodPair}, \path{classicalZetaSeries_eq_thetaZeta}, \path{classicalSigmaProduct_eq_thetaSigma}, \path{thetaZeta_add_lattice}, \path{thetaSigma_add_lattice}, \path{thetaSigma_addition_of_pos} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{lem:lattice-real} & \raggedright \path{paper_real_axis_kernel}, \path{paper_imaginary_axis_kernel}, \path{paperHorizontalFixedCircleHomeomorph}, \path{paperVerticalFixedCircleHomeomorph}, \path{Paper.paper_lemma_2_7_singular_homology}, \path{paper_lemma_2_7_joint_analytic} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{lem:wp-real} & \raggedright \path{paper_lemma_2_8_critical_points}, \path{paper_wp_real_axis_bijOn}, \path{paper_wp_imaginary_axis_bijOn}, \path{paper_wp_real_fiber_above}, \path{paper_wp_real_fiber_equal}, \path{paper_wp_real_fiber_below} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{consthm:bb} & \raggedright \path{Paper.paper_construction_2_9_part_1}, \path{Paper.paper_construction_2_9_part_4_of_parts_2_3}, \path{Paper.BernsteinBreinerAsymptoticHelicoid}, \path{Paper.paper_unconditional_one_sided_disk_estimate}, \path{Paper.paper_unconditional_two_near_sheets_estimate} & \raggedright partial correspondence: (1) and $(2)+(3)\Rightarrow(4)$ are proved unconditionally; (2), (3), and unconditional (4) remain open\tabularnewline
 \hline
 \end{tabular}
 
@@ -3615,22 +3648,34 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defn:graph-end}, \ref{lem:graph-end-invariance} & \raggedright \path{HasCompactComplementC1Graph}, \path{OriginalSmoothHelicoid.HasManuscriptGraph} & \raggedright same notion for \ref{defn:graph-end} (after normalizing the pitch to $1$, with an arbitrary parameter domain having compact complement), partial correspondence at \texttt{e5d5b1de} (omits the invariance statements of Lemma~\ref{lem:graph-end-invariance}(1)--(2)); both \ref{defn:graph-end} and \ref{lem:graph-end-invariance} completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{defn:graph-end} & \raggedright \path{Paper.HasC1GraphEndOverStandard}, \path{Paper.HasC1GraphEnd}, \path{Paper.helicoidGradNorm} & \raggedright same notion\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defn:class}, \ref{lem:class-invariance} & \raggedright \path{OriginalSmoothHelicoid}, \path{OriginalHelicoidAxes}, \path{ManuscriptC1Surface}, \path{spatialSimilaritySetoid}, \path{spatial_similarity_iff_positive_scale_isometry} & \raggedright same class for \ref{defn:class} (a member of $\mathcal C$ is the image under an isometry of the image of a surface in \path{ManuscriptC1Surface}; Lean surfaces have vertical axis), partial correspondence at \texttt{e5d5b1de} (omits Lemma~\ref{lem:class-invariance} for the transported data $(\Theta(H),\Theta(\ell))$); both \ref{defn:class} and \ref{lem:class-invariance} completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{lem:graph-end-invariance} & \raggedright \path{Paper.paper_lemma_3_2_part_1}, \path{Paper.paper_lemma_3_2_part_2} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:graph-end-exterior} & \raggedright \path{HasCompactComplementC1Graph.round_exterior} & \raggedright partial correspondence to (2) at \texttt{e5d5b1de} (gives one exterior radius with $\lvert u\rvert\leq 1/2$, omitting uniformity for all $R\geq R_0$ and $\sup_{W_R}\lvert u\rvert\rightarrow 0$, as well as (1), (3), (4)); all clauses (1)--(4) completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright 3.3 & \raggedright \path{Paper.paper_claim_3_3_part_1}, \path{Paper.paper_claim_3_3_part_2} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:lines-meet} & \raggedright \path{horizontal_schwarz_on_original_surface}, \path{vertical_schwarz_on_original_surface}, \path{original_axes_meet_before_compactification}, \path{OriginalSmoothHelicoid.no_nonzero_screw_step} & \raggedright related (the hypotheses of \path{original_axes_meet_before_compactification} include $\operatorname{dist}(x,H_p)\rightarrow0$ as $\lvert x\rvert\rightarrow+\infty$, $x\in M$, for some $p\neq0$, and the $x_3$-axis $\subset M$, not the genus)\tabularnewline
+\raggedright \ref{defn:class} & \raggedright \path{Paper.PaperSurface}, \path{Paper.IsEmbeddedMinimalPuncturedTorus}, \path{Paper.InClassC}, \path{Paper.IsClassCData} & \raggedright same class\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:line} & \raggedright \path{line_approaching_helicoid_horizontal_or_vertical}, \path{vertical_line_in_helicoid_end_is_central}, \path{horizontal_line_tangent_to_ruling}, \path{original_horizontal_line_equals_ruling} & \raggedright partial correspondence at \texttt{e5d5b1de} (\path{original_horizontal_line_equals_ruling} treats the marked horizontal line of a surface rather than arbitrary intersecting orthogonal lines in (2)); all clauses completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{lem:class-invariance} & \raggedright \path{Paper.paper_lemma_3_5}, \path{Paper.classC_similarity} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{prop:standard} & \raggedright \path{original_horizontal_line_equals_ruling}, \path{original_axes_meet_before_compactification}, \path{axisSpatialNormalization}, \path{horizontal_line_axes_placement} & \raggedright partial correspondence (the Lean surfaces have vertical axis)\tabularnewline
+\raggedright \ref{lem:graph-end-exterior} & \raggedright \path{Paper.paper_graph_end_exterior_parts_1_2_3}, \path{Paper.original_graph_round_witnesses}, \path{Paper.original_graph_round_sup_decay}, \path{Paper.paper_graph_end_distance_part_4} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{lem:lines-meet} & \raggedright \path{Paper.PaperSurface.orthogonal_lines_half_turns}, \path{Paper.PaperSurface.orthogonal_lines_intersection_singleton} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{lem:line} & \raggedright \path{Paper.paper_asymptotic_line_classification}, \path{Paper.paper_lemma_3_8_part1}, \path{Paper.paper_lemma_3_8_part2} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{defn:standard} & \raggedright \path{Paper.InStandardPosition}, \path{Paper.x3Axis}, \path{Paper.x1Axis} & \raggedright same notion\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{prop:standard} & \raggedright \path{Paper.paper_proposition_3_10_part1}, \path{Paper.paper_proposition_3_10_part2}, \path{Paper.standard_position}, \path{Paper.paper_proposition_3_10_part4}, \path{Paper.paper_proposition_3_10_part_5} & \raggedright corresponds\tabularnewline
 \hline
 \end{tabular}
 
@@ -3641,22 +3686,22 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:tube} & \raggedright \path{helicoidNormalMap_injective}, \path{helicoid_jacobian_neg}, \path{euclideanHelicoidNormalMap_infDist}, \path{euclideanHelicoid_distance_lt_one_iff} & \raggedright partial correspondence to (1). The listed declarations give injectivity, the sign of the Jacobian, and the distance properties. A separate historical lemma gives the smooth inverse. The derivative bounds in (2) and the tube of radius $\lvert p\rvert$ for nonzero pitch in (3) are available at \texttt{f78801ce}\tabularnewline
+\raggedright \ref{deflem:tube} & \raggedright \path{Paper.paper_deflem_4_1_part1}, \path{Paper.paper_deflem_4_1_part2}, \path{Paper.paper_deflem_4_1_part3} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:angle} & \raggedright \path{helicoidGraphGradientNorm_le_of_angle} & \raggedright related\tabularnewline
+\raggedright \ref{deflem:angle} & \raggedright \path{Paper.paper_definition_lemma_4_2}, \path{Paper.paper_tangent_tail_angle} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:one-end} & \raggedright \path{original_exterior_of_closed_ball_connected} & \raggedright partial correspondence at \texttt{e5d5b1de} (takes \path{OriginalSmoothHelicoid}, which assumes punctured-torus topology and two complete straight axes rather than merely one end); general one-end statement completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{lem:one-end} & \raggedright \path{Paper.HasExactlyOneEnd}, \path{Paper.exactly_one_end_iff_connected_compact_tails}, \path{Paper.paper_lemma_4_3} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{prop:graph-end} & \raggedright \path{positional_c1_graph_of_bounded_shape}; general form: \path{general_thin_tube_lemma_4_3} & \raggedright partial correspondence. The first theorem assumes a punctured torus with two straight axes. The second uses the normalized helicoid and a bound on the derivative of the unit normal. The general one-end statement for arbitrary $H$ is proved at \texttt{f78801ce}\tabularnewline
+\raggedright \ref{prop:graph-end} & \raggedright \path{Paper.ProperMinimalSurface}, \path{Paper.Proposition44}, \path{Paper.proposition_4_4}, \path{Paper.graph_end_of_one_end_bounded_curvature} & \raggedright corresponds (in the full general one-end class of Proposition~\ref{prop:graph-end})\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{prop:membership} & \raggedright \path{positional_double_pole_end_is_C1}, \path{manuscript_from_general_finite_topology_end} & \raggedright related (\cite[Theorem~1.1]{BB11a} appears in Lean only as a hypothesis, see the row of \ref{consthm:bb})\tabularnewline
+\raggedright \ref{prop:membership} & \raggedright \path{Paper.paper_proposition_4_5} & \raggedright partial correspondence: proves all conclusions for the given asymptotic helicoid $\widehat H$ without \cite[Corollary~1.2]{MP19}; producing $\widehat H$ from raw two-line geometry awaits Construction-Theorem~\ref{consthm:bb}(4)\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{prop:examples} & \raggedright \path{manuscript_theorem_one_one}, \path{PublishedMarkedEmbeddedHelicoidExample}, \path{marked_embedded_helicoid_example_proved} & \raggedright related (no declaration on $M_{\text{WHW}}$ and $M_{\text{HW}}$; in the first declaration the non-emptiness comes directly from the model immersion of Lean (Section~\ref{sec:introduction}); the third declaration proves the second)\tabularnewline
+\raggedright \ref{prop:examples} & \raggedright \path{Paper.paper_proposition_4_6}, \path{Paper.he1_mem_classC}, \path{Paper.hw08_mem_classC}, \path{Paper.hw08_class_nonempty_c1_graph}, \path{Paper.no_compact_boundaryless_minimal_surface} & \raggedright corresponds (with the punctured-torus homeomorphism from \cite{Ric63} taken as the topological input of the surface predicate)\tabularnewline
 \hline
 \end{tabular}
 
@@ -3667,16 +3712,22 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:half-turns}, \ref{lem:half-turn-data} & \raggedright \path{TwoAxisNullDifferential}, \path{null_gauss_conjugation}, \path{null_gauss_neg_product} & \raggedright related (the declarations are identities for coefficient vectors, not for surfaces)\tabularnewline
+\raggedright \ref{deflem:half-turns} & \raggedright \path{Paper.paper_definition_lemma_5_1}, \path{Paper.paper_standard_compactified_schwarz} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:axis-normal} & \raggedright none & \raggedright none found\tabularnewline
+\raggedright \ref{lem:axis-normal} & \raggedright \path{Paper.paper_lemma_5_2}, \path{Paper.paper_lemma_5_2_geometric} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:rotation} & \raggedright none & \raggedright none found (the Lean main theorem does not use \cite{BB11a})\tabularnewline
+\raggedright \ref{lem:rotation} & \raggedright \path{Paper.paper_lemma_5_3}, \path{Paper.paper_aligned_rotation_omega_total}, \path{Paper.paper_lemma_5_3_puncture_omega} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:end} & \raggedright \path{GeometricDoublePoleEnd}, \path{unmarked_height_graph_gives_finite_end_differential}, \path{original_graph_poles_cap_and_index} & \raggedright related\tabularnewline
+\raggedright \ref{claim:direction} & \raggedright \path{Paper.paper_claim_5_4} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{defprop:end} & \raggedright \path{Paper.paper_definition_proposition_5_5}, \path{Paper.paper_chart_coefficients_actual}, \path{Paper.paper_chart_forms_regular} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{lem:half-turn-data} & \raggedright \path{Paper.paper_lemma_5_6}, \path{Paper.paper_half_turn_weierstrass_laws}, \path{Paper.paper_lemma_5_6_compactified} & \raggedright corresponds\tabularnewline
 \hline
 \end{tabular}
 
@@ -3687,22 +3738,31 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:rhombic} & \raggedright \path{torus_two_reflections_rhombic_normalization}, \path{straight_axes_harmonic_torus_rhombic_reflections}, \path{rhombic_reflections_common_fixed_points} & \raggedright partial correspondence; the uniqueness of $t$ and of $\pm J$ has no counterpart\tabularnewline
+\raggedright \ref{defprop:rhombic} & \raggedright \path{Paper.paper_actual_rhombic_marking_exists}, \path{Paper.paper_standard_rhombic_marking_exists}, \path{Paper.paper_rhombic_marking_uniqueness}, \path{Paper.paper_negative_rhombic_marking} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:height-differential} & \raggedright \path{rhombic_height_coefficient_classification} & \raggedright partial correspondence at \texttt{e5d5b1de} (states existence of the normal form for $dh$, omitting uniqueness of $c$, the three homology periods, and $J\mapsto -J\Rightarrow c\mapsto -c$); all clauses completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{setup:rhombic} & \raggedright \path{Paper.paperChartHeight}, \path{Paper.paperChartGauss}, \path{Paper.paperChartOmega}, \path{Paper.paperMarkedCover}, \path{Paper.paper_given_rhombic_cover_immersion} & \raggedright setup\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:height-zeros} & \raggedright \path{symmetric_height_normalized_root_and_simple} & \raggedright partial correspondence at \texttt{e5d5b1de} (gives a simple real root $a\in(0,1)$ allowing complex coefficients, omitting (1) $\lvert g\rvert=1$ on $Z$, (2) $\nu(t)>e(t)$, and the full zero list $\pm a$ in (3)); all clauses (1)--(3) completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{deflem:height-differential} & \raggedright \path{Paper.paper_definition_lemma_6_3} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:gauss-divisor} & \raggedright \path{GaussZeroPoleData}, \path{null_gauss_zero_pole_data} & \raggedright partial correspondence. The listed theorem assumes a null differential with the given height formula and a nonvanishing horizontal component. The existence of exactly one choice of $J$ or $-J$ from Set-up~\ref{setup:rhombic} is proved at \texttt{f78801ce}\tabularnewline
+\raggedright \ref{deflem:height-zeros} & \raggedright \path{Paper.paper_definition_lemma_6_4} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:gm}, \ref{defthm:normal-form} & \raggedright \path{thetaGauss} (definition of $g_m$), \path{harmonic_meromorphic_oriented_integer_data}, \path{nullGauss_vertical_half_turn}, \path{gauss_map_complete_integer_classification}, \path{thetaGauss_eq_I_mul_unrestricted}, \path{exists_oriented_null_gauss_data}, \path{thetaGauss_axis_midpoint_eq_I} & \raggedright partial correspondence at \texttt{e5d5b1de} (the listed classification theorem takes a rhombic-torus immersion with double poles as input rather than starting from $M\in\mathcal C$ in standard position, omits $X(1)=O$ and the integral formula~(5), normalizes by a possibly orientation-reversing isometry, and includes $t<T_*$ and $a=a(t)$ via \path{verticalA}); in snapshot \texttt{f78801ce}, \ref{defprop:gm} is completed for all $t>0$, $0<a<1$, $m\in\mathbb Z$ and \ref{defthm:normal-form} is completed from standard position\tabularnewline
+\raggedright \ref{lem:gauss-divisor} & \raggedright \path{Paper.paper_lemma_6_5}, \path{Paper.paper_marked_gauss_unique_choice} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:gauss-log} & \raggedright \path{gauss_log_differential_principal_parts}, \path{gauss_log_coefficients_real}, \path{unrestrictedGauss_periods_quantize} & \raggedright partial correspondence (the Lean statements take the principal parts, the symmetry, and the periodicity as hypotheses on a function)\tabularnewline
+\raggedright \ref{defprop:gm} & \raggedright \path{thetaGauss}, \path{paper_thetaGauss_add_lattice}, \path{paper_thetaGauss_meromorphic}, \path{paper_thetaGauss_divisor}, \path{thetaGauss_conj}, \path{thetaGauss_neg_product}, \path{paper_thetaGauss_vertical_reflection} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{deflem:gauss-log} & \raggedright \path{Paper.paper_definition_lemma_6_7}, \path{GaussZeroPoleData.unique_integer_log_formula} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{defthm:normal-form} & \raggedright \path{Paper.HasFullCertifiedNormalForm}, \path{Paper.paper_definition_theorem_6_8}, \path{Paper.scaled_model_axis_images}, \path{Paper.marked_model_weierstrass_displayed}, \path{Paper.scaled_model_all_continuous_torus_periods} & \raggedright corresponds\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{setup:normal} & \raggedright \path{Paper.HasFaithfulCertifiedNormalForm}, \path{Paper.standard_surface_faithful_normal_form}, \path{Paper.paper_geometric_normal_form_rigidity} & \raggedright setup\tabularnewline
 \hline
 \end{tabular}
 
@@ -3713,16 +3773,16 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:axial-integral} & \raggedright \path{axisClosedRegularOmega_integral} & \raggedright partial correspondence at \texttt{e5d5b1de} (states only the full-segment integral $\int_0^{2t}$ in (2), omitting the symmetry and holomorphicity properties of (1) and the two half-segment integrals in (2)); all clauses completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{lem:axial-integral} & \raggedright \path{paper_axial_coefficient_even}, \path{paper_axial_coefficient_conj}, \path{paper_axial_coefficient_periodic}, \path{paper_axial_coefficient_analytic}, \path{paper_axial_coefficient_imaginary}, \path{paper_lemma_7_1_integrals} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:axis} & \raggedright \path{integerAxisPhase_total_increment}, \path{thetaGauss_axis_normSq} & \raggedright related (no single declaration states (5) or (6))\tabularnewline
+\raggedright \ref{defprop:axis} & \raggedright \path{Paper.paper_definition_proposition_7_2_parts_1_2}, \path{Paper.paper_definition_proposition_7_2_parts_3_6}, \path{Paper.paper_definition_proposition_7_2_part_5} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:intersection} & \raggedright \path{marked_rhombic_helicoid_intersection} (proposition \path{RhombicHelicoidIntersectionPrinciple}) & \raggedright proved in the Lean setting, without \cite[Theorem~2.5]{HW09}\tabularnewline
+\raggedright \ref{lem:intersection} & \raggedright \path{Paper.paper_lemma_7_3} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{prop:m01} & \raggedright \path{harmonic_integer_axis_parameter_by_equal_angle_contact} & \raggedright partial correspondence at \texttt{e5d5b1de} (takes the helicoid intersection property of Lemma~\ref{lem:intersection} as an explicit hypothesis); discharged unconditionally from Set-up~\ref{setup:normal} in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{prop:m01} & \raggedright \path{Paper.paper_proposition_7_4} & \raggedright corresponds\tabularnewline
 \hline
 \end{tabular}
 
@@ -3733,19 +3793,28 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defn:spin}, \ref{lem:spin-forms}, \ref{lem:spin-sections}, \ref{lem:torus-spin} & \raggedright \path{capAmbientSpinQuadratic}, \path{analytic_integer_spin_section_finrank} & \raggedright none (Lean does not formalize spin structures in the sense of \cite[Definition~1]{KS96} and uses the declarations in the middle column instead)\tabularnewline
+\raggedright \ref{defn:spin} & \raggedright \path{Paper.IsSurfaceSpinSquare}, \path{Paper.paper_definition_8_1_part_2}, \path{Paper.paper_definition_8_1_part_3}, \path{Paper.paper_definition_8_1_part_4_genus_one}, \path{Paper.paper_definition_8_1_part_4_general_surface_curve}, \path{Paper.genusOneSpinArf}, \path{Paper.paper_definition_8_1_part_6_exists}, \path{Paper.paper_definition_8_1_part_6_unique}, \path{Paper.cotangent_spin_lift_smooth_isomorphism} & \raggedright partial correspondence: (1)--(3) and (6) hold in general; (4)--(5) hold on curves in every genus and on homology for compact and punctured genus one, open subsets of compact genus-one surfaces, and planar domains; genus $g\ge2$ homology quadratic refinement and geometric Arf sum remain open\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:spinor} & \raggedright \path{thetaSpinor_period_two}, \path{thetaSpinor_multiplier_half}, \path{thetaSpinor_zero_iff} & \raggedright partial correspondence to (1): the listed declarations give the multipliers and zero set. A separate historical lemma gives simplicity. At \texttt{f78801ce} the bundle and regular-locus product formulas are available. The paired code \texttt{b68d5f63} also states the extended differential identity throughout the punctured torus\tabularnewline
+\raggedright \ref{lem:spin-forms} & \raggedright \path{Paper.paper_lemma_8_2_part_1_exists}, \path{Paper.paper_lemma_8_2_part_1_unique}, \path{Paper.paper_lemma_8_2_part_2_genus_one}, \path{Paper.paper_lemma_8_2_part_3_punctured_genus_one}, \path{Paper.paper_lemma_8_2_part_4_genus_one}, \path{Paper.paper_lemma_8_2_part_5_punctured_genus_one_intrinsic}, \path{Paper.paper_lemma_8_2_part_6_genus_one}, \path{Paper.paper_lemma_8_2_part_7} & \raggedright partial correspondence: (1) and (7) are proved; (2)--(6) hold on compact genus one, (2)--(5) on punctured genus one (with compact parity on the extension), (2)--(4) on general open genus-one subsets and planar domains, and (5) on supplied regular embedded representatives; unrestricted open-domain naturality and genus $g\ge2$ homology/parity remain open\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:cap} & \raggedright \path{HasHelicoidC1End.exists_compact_cap_fixing_core} & \raggedright partial correspondence (Lean does not claim that the image is smooth, and fixes a compact set instead of a ball)\tabularnewline
+\raggedright \ref{lem:spin-sections} & \raggedright \path{Paper.paper_lemma_8_3_part_1}, \path{Paper.paper_lemma_8_3_part_2}, \path{Paper.paper_lemma_8_3_part_3}, \path{Paper.paper_lemma_8_3_part_3_geometric}, \path{Paper.paper_lemma_8_3_part_4_general}, \path{Paper.paper_lemma_8_3_part_4_induced_geometric} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{prop:cap-parity} & \raggedright \path{actual_embedded_integer_branch_cap_arf}; quadratic form \path{capAmbientSpinQuadratic} & \raggedright formulated, with the Lean quadratic form, for an injective immersion of $\mathbb T_t\backslash\{0\}$ with Gauss map $g_m$ (Definition-Proposition~\ref{defprop:gm}) and $dh=ic(\wp_t(z)-\wp_t(a))dz$ with $c\in\mathbb R\backslash\{0\}$; Lean contains no statement that the Lean quadratic form equals the quadratic form of \cite[Section~2]{KS96}; not a formalization of Proposition~\ref{prop:cap-parity}\tabularnewline
+\raggedright \ref{lem:torus-spin} & \raggedright \path{Paper.paper_lemma_8_4_genus_one}, \path{Paper.actualSpin_meromorphic_dz_odd}, \path{Paper.actualSpin_meromorphic_wp_even} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{thm:m1} & \raggedright \path{integer_branch_one_by_contact_and_spin} & \raggedright corresponds; for an injective two-axis harmonic conformal immersion of the punctured torus with the specified height and Gauss data, Lean derives closed embeddedness and a $C^1$ graph end without an additional end hypothesis\tabularnewline
+\raggedright \ref{defprop:spinor} & \raggedright \path{thetaSpinor}, \path{paper_spinor_zero_divisor}, \path{Paper.paper_defprop_8_5_part_2}, \path{Paper.paper_defprop_8_5_part_2_global}, \path{Paper.paper_defprop_8_5_part_3_induced_iso}, \path{Paper.paper_defprop_8_5_part_4_genus_one} & \raggedright corresponds (in (2), \path{Paper.paper_defprop_8_5_part_2_global} proves holomorphicity and equality with the scaled spinor square throughout $\mathbb T_t\backslash\{0\}$, including $\pm a$, agreeing with the stereographic product off $\pm a$)\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{lem:cap} & \raggedright \path{Paper.classC_smooth_compact_cap}, \path{Paper.classC_has_smooth_compact_cap_parametrization} & \raggedright corresponds (proved using the class-$\mathcal C$ classification in a different dependency order from the paper)\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{prop:cap-parity} & \raggedright \path{Paper.paper_proposition_8_7}, \path{Paper.classC_biholomorphic_to_model}, \path{Paper.model_paperX0_inducedSpin_isomorphic_multiplier} & \raggedright corresponds (proved using the class-$\mathcal C$ classification in a different dependency order from the paper)\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{thm:m1} & \raggedright \path{Paper.paper_theorem_8_8}, \path{Paper.paper_geometric_normal_form_rigidity} & \raggedright corresponds (under Set-up~\ref{setup:normal} for an injective two-axis harmonic conformal immersion, derives $m=1$, closed embeddedness, and a $C^1$ graph end)\tabularnewline
 \hline
 \end{tabular}
 
@@ -3756,28 +3825,28 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:F} & \raggedright \path{ellipticFReal_positive_coefficient_series}, \path{halfPeriodPositiveCoefficient_bounds} & \raggedright partial correspondence at \texttt{e5d5b1de}: (1) and the second formula of (2) (using an equivalent parity-based coefficient definition); equality with the signed divisor-sum coefficients and all clauses (1)--(3) completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{deflem:F} & \raggedright \path{paperHalfPeriodCoefficient}, \path{ellipticFReal_final_paper_lambert}, \path{ellipticFReal_final_paper_divisor_series}, \path{Paper.paper_deflem_9_1_part_3} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:F-zero} & \raggedright \path{ellipticFReal_strictMono_of_pos}, \path{existsUnique_ellipticFReal_root}, \path{ellipticFReal_neg_iff}, \path{ellipticFReal_pos_iff} & \raggedright partial correspondence: the listed declarations give monotonicity, the root, and the signs. Other declarations at \texttt{e5d5b1de} give both endpoint limits and the derivative series with parity-based coefficients; \texttt{f78801ce} identifies these coefficients with the displayed divisor sums\tabularnewline
+\raggedright \ref{defprop:F-zero} & \raggedright \path{ellipticFReal_positive_fourier_display}, \path{existsUnique_ellipticFReal_root}, \path{ellipticFReal_neg_iff}, \path{ellipticFReal_pos_iff} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:inversion} & \raggedright \path{rhombic_reciprocal_mem_iff}, \path{rhombic_weierstrassP_reciprocal}, \path{thetaZeta_reciprocal}, \path{thetaSigma_reciprocal}, \path{thetaEtaExpression_reciprocal}, \path{thetaG_one_reciprocal_real} & \raggedright corresponds: \path{rhombic_reciprocal_mem_iff} to (1); \path{rhombic_weierstrassP_reciprocal}, \path{thetaZeta_reciprocal}, and \path{thetaSigma_reciprocal} to (2), with the variable $z=itw$; \path{thetaEtaExpression_reciprocal} states the first formula of (3) divided by $t$; \path{thetaG_one_reciprocal_real} states the second formula of (3)\tabularnewline
+\raggedright \ref{lem:inversion} & \raggedright \path{rhombic_reciprocal_mem_iff}, \path{rhombic_weierstrassP_reciprocal}, \path{thetaZeta_reciprocal}, \path{thetaSigma_reciprocal}, \path{thetaEtaExpression_reciprocal}, \path{thetaG_one_reciprocal_real} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:root} & \raggedright \path{existsUnique_thetaG_zero_full_domain}, \path{verticalA_spec}, \path{verticalA_unique} & \raggedright partial correspondence: the listed declarations give the unique-root domain and branch. Other declarations at \texttt{e5d5b1de} give the endpoint test, the derivative identity and its sign, and branch analyticity; \texttt{f78801ce} also gives the two-sided sign-bracket implication in (3)\tabularnewline
+\raggedright \ref{defprop:root} & \raggedright \path{existsUnique_thetaG_zero_full_domain}, \path{verticalA_spec}, \path{verticalA_unique}, \path{Paper.vertical_derivative_negative}, \path{Paper.vertical_sign_bracket}, \path{verticalA_analyticOnNhd} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:kernel} & \raggedright \path{thetaSigmaKernel} (definition), \path{thetaSigmaKernel_eq_thetaA_of_pos}, \path{thetaA_periodic}, \path{thetaA_complex_period}, \path{thetaA_zero_iff_shift_lattice}, \path{thetaA_analyticAt_off_lattice}, \path{thetaA_conj} & \raggedright partial correspondence ((1) has a counterpart, the order $2$ of the zeros has none; the other clauses have no single declaration)\tabularnewline
+\raggedright \ref{defprop:kernel} & \raggedright \path{paper_kernel_zero_divisor}, \path{thetaA_periodic}, \path{thetaA_conj}, \path{paperKernelPrimitive}, \path{Paper.paper_defprop_9_5_singular_homology}, \path{paper_proposition_9_5_joint_analytic} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:kernel-gauss} & \raggedright \path{thetaGauss_height_sigma_of_pos}, \path{thetaGauss_height_kernel_of_pos}, \path{coordinateData_eq_original} & \raggedright partial correspondence (Lean formulates it only for $z,z\pm a\notin\Lambda_t$; the second formula has no separate declaration and is \path{coordinateData_eq_original} combined with the first)\tabularnewline
+\raggedright \ref{lem:kernel-gauss} & \raggedright \path{paperGaussHeightOneForm}, \path{paper_gauss_height_meromorphic}, \path{paper_gauss_height_extension_unique}, \path{paper_lemma_9_6} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:period} & \raggedright \path{originalSigmaPeriod_re_eq_horizontal}, \path{horizontal_period_centered} & \raggedright partial correspondence: the listed declarations give the two real-period equalities. Analyticity along the root branch was also proved at \texttt{e5d5b1de}. At \texttt{f78801ce} the integral homology class $1-it$, the period identity $P(t,a)=\mathfrak p_{t,a}(1-it)$, and joint real-analyticity for independent $(t,a)$ are also proved\tabularnewline
+\raggedright \ref{defprop:period} & \raggedright \path{Paper.paperOriginalTorusLoop}, \path{Paper.paper_defprop_9_7_singular_homology}, \path{Paper.paper_proposition_9_7_integral_homology}, \path{paper_proposition_9_7_analytic}, \path{horizontal_period_centered} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{prop:period-reduction} & \raggedright \path{torus_horizontal_periods_iff}, \path{original_one_period_on_punctured_torus} & \raggedright partial correspondence at \texttt{e5d5b1de} (restricts to finite chains of $C^1$ arcs and only the two horizontal coordinates $j\neq 2$, omitting the third coordinate and holomorphic primitives of all three components on $\mathbb C\backslash\Lambda_t$); all three coordinates and continuous closed curves completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{prop:period-reduction} & \raggedright \path{AllContinuousCoordinatePeriodsVanish}, \path{all_continuous_coordinate_periods_iff}, \path{paper_proposition_9_8_continuous} & \raggedright corresponds\tabularnewline
 \hline
 \end{tabular}
 
@@ -3788,40 +3857,43 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:dual} & \raggedright \path{leftNome}, \path{leftKappa_eq_kappa0_sub_epsilon}, \path{leftBeta_mul_rootR} & \raggedright partial correspondence: the listed parameter identities specialize to $a=a(t)$. Other definitions at \texttt{e5d5b1de} allow independent $t,a$ for $\varrho,\kappa$ and complex arguments for the paired series. The full parameter identities and the complex bilateral series, with its convergence and symmetries, are proved at \texttt{f78801ce}\tabularnewline
+\raggedright \ref{defprop:dual} & \raggedright \path{paper_proposition_10_1_parameters}, \path{paperComplexFraction}, \path{paperComplexJacobiSum}, \path{paperComplexJacobiSum_absolutely_summable}, \path{paperComplexJacobiSum_inv}, \path{paperComplexJacobiSum_eq_pair} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:dual-exp} & \raggedright \path{jacobiNome_eq_neg_exp} & \raggedright partial correspondence (only the identity $e^{i\pi(1+i/t)}=Q$)\tabularnewline
+\raggedright \ref{lem:dual-exp} & \raggedright \path{paper_dual_nome_literal}, \path{paper_jacobiExp_not_multiplicative_lattice}, \path{paper_lemma_10_2_abscissa} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:G-dual} & \raggedright \path{thetaG_eq_jacobiRealE} & \raggedright partial correspondence at \texttt{e5d5b1de} (states the series identity, omitting $\varrho\notin\{Q^n:n\in\mathbb Z\}$); full statement completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{lem:G-dual} & \raggedright \path{paper_dual_rho_not_multiplicative_lattice}, \path{paper_lemma_10_3_bilateral} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:root-half} & \raggedright \path{jacobiRealE_at_q_pos}, \path{thetaG_re_half_pos} & \raggedright partial correspondence (\path{jacobiRealE_at_q_pos} contains only the positivity in (1), not the series identity)\tabularnewline
+\raggedright \ref{lem:root-half} & \raggedright \path{paper_lemma_10_4_series}, \path{jacobiRealE_at_q_pos}, \path{thetaG_re_half_pos} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:root-upper} & \raggedright \path{leftNome_lt_one_hundredth}, \path{thetaG_re_smallVerticalUpper_neg}, \path{jacobiRealE_half_q_lt_neg_q}, \path{small_height_mem_vertical_domain}, \path{verticalA_small_bounds}, \path{leftRootR_bounds} & \raggedright partial correspondence at \texttt{e5d5b1de} (omits the test-point interval membership $\tfrac12+\tfrac t\pi\log 2\in(\tfrac12,1)$ in (2)); all clauses (1)--(4) completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{lem:root-upper} & \raggedright \path{leftNome_lt_one_hundredth}, \path{Paper.paper_lemma_10_5_part_2_full}, \path{verticalA_small_bounds}, \path{leftRootR_bounds} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:root-balance} & \raggedright \path{leftEpsilon_bounds}, \path{leftBeta_bounds} & \raggedright corresponds; difference: \path{leftBeta_bounds} has $q\leq\beta$ in place of $q<\beta$\tabularnewline
+\raggedright \ref{lem:root-balance} & \raggedright \path{paper_lemma_10_6}, \path{leftBeta_strict_bounds} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:small-parameters} & \raggedright \path{leftKappa_bounds}, \path{leftKappa0_gt}, \path{leftNome_lt_ten_neg_five}, \path{leftKappa_gt}, \path{leftKappa_mul_nome_lt} & \raggedright partial correspondence: the listed declarations omit $\varrho\leq q\leq\beta=e^{-\kappa}\leq 2q$. Its comparisons are proved in other declarations at \texttt{e5d5b1de}; the full chain is preserved at \texttt{f78801ce}\tabularnewline
+\raggedright \ref{lem:small-parameters} & \raggedright \path{leftKappa_bounds}, \path{leftKappa0_gt}, \path{leftNome_lt_ten_neg_five}, \path{leftKappa_gt}, \path{leftKappa_mul_nome_lt}, \path{leftBeta_bounds}, \path{leftRootR_bounds}, \path{exp_neg_leftKappa} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:period-dual} & \raggedright \path{horizontal_period_dual}, \path{actualPeriodAlong_eq_dual} & \raggedright partial correspondence: the listed declarations give the dual integral. The full midline avoidance follows by rescaling the real parameter in another declaration at \texttt{e5d5b1de}. At \texttt{f78801ce}, avoidance and the displayed integral are stated together for independent $t,a$; the differential identity follows from $z=itw$ and $\mathcal A(w)=itA_{t,a}(itw)$\tabularnewline
+\raggedright \ref{deflem:period-dual} & \raggedright \path{Paper.paper_deflem_10_8}, \path{horizontal_period_dual}, \path{actualPeriodAlong_eq_dual}, \path{dual_midline_not_mem_lattice} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:product} & \raggedright \path{dualThetaA_eq_product}, \path{actual_dual_comparison_factorization}, \path{dualProductIntegrand_factor} & \raggedright partial correspondence at \texttt{e5d5b1de} (proves the factorization on an annulus, omitting absolute local-uniform convergence, holomorphicity and inversion of $\Pi$, positivity of $\Pi_0$, $\Pi(\varrho)$, $C_0$, and $\xi\neq 1$, $\Pi(\xi)\neq 0$); full statement completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{defprop:product} & \raggedright \path{paper_jacobi_pair_product_literal}, \path{paper_proposition_10_9_products}, \path{paper_proposition_10_9_normalization}, \path{paper_proposition_10_9_global} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:small-factors} & \raggedright \path{jacobiProductError_factor}, \path{jacobiSmallCorrection_bound} & \raggedright partial correspondence at \texttt{e5d5b1de} (states the factorization and $\lvert\mathcal V(x)-1\rvert\leq 40\kappa q$, omitting $\Pi(x)\neq 0$); full statement completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{setup:small} & \raggedright \path{Paper.manuscript_small_parameter_domain}, \path{Paper.manuscript_small_remainder_product}, \path{Paper.manuscript_small_linear_factor}, \path{Paper.manuscript_small_correction}, \path{Paper.manuscript_small_B} & \raggedright setup\tabularnewline
+\end{tabular}\par\nointerlineskip
+\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
+\raggedright \ref{lem:small-factors} & \raggedright \path{Paper.paper_lemma_10_11}, \path{jacobiProductError_factor}, \path{jacobiSmallCorrection_bound} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
 \raggedright \ref{lem:relative-error} & \raggedright \path{left_product_error_bound}, \path{left_product_literal_error_on_annulus}, \path{product_linear_factor_imaginary} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defprop:chord} & \raggedright \path{leftComparisonPeriod_eq_chord} & \raggedright partial correspondence at \texttt{e5d5b1de} (states the chord integral formula only at $a=a(t)$, omitting continuity of $y\mapsto\mathcal A_0(\tfrac12+iy)$ on $\mathbb R$ and general $a\in(0,1)$); full statement completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{defprop:chord} & \raggedright \path{paperComparisonFunction_literal}, \path{paper_proposition_10_13}, \path{paperComparisonFunction_path_continuous}, \path{paperComparisonPeriod_on_root} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
 \raggedright \ref{lem:comparison-lower} & \raggedright \path{leftComparisonPeriod_gt_seventy} & \raggedright corresponds\tabularnewline
@@ -3830,7 +3902,7 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \raggedright \ref{lem:period-error} & \raggedright \path{leftPeriod_error_lt} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{prop:small-t} & \raggedright \path{actualPeriodAlong_left_lower_bound}, \path{actualPeriodAlong_positive_left} & \raggedright corresponds\tabularnewline
+\raggedright \ref{prop:small-t} & \raggedright \path{actualPeriodAlong_left_lower_bound}, \path{actualPeriodAlong_positive_left}, \path{originalPeriodAlong_eq_actual} & \raggedright corresponds\tabularnewline
 \hline
 \end{tabular}
 
@@ -3841,34 +3913,34 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:theta} & \raggedright \path{manuscript_sigma_zeta_normalizations}, \path{thetaZeta_one}, \path{thetaLogSecond_eq_weierstrassP_add_eta_of_pos}, \path{thetaG_eq_weierstrassP_of_pos}, \path{thetaSigma_zero_iff_lattice_of_pos}, \path{thetaSigmaKernel_eq_thetaA_of_pos}, \path{ellipticF_eq_ellipticFReal} & \raggedright partial correspondence at \texttt{e5d5b1de} (omits local uniform convergence of the $j$-th termwise-differentiated series for arbitrary $j\in\mathbb N$); full statement completed in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{deflem:theta} & \raggedright \path{Paper.paperThetaSeries}, \path{Paper.paperThetaSeries_eq_thetaJet}, \path{Paper.thetaJet_locally_uniform}, \path{Paper.paperThetaSeries_iteratedDeriv}, \path{Paper.paperThetaSeries_analytic}, \path{Paper.manuscript_theta_all_denominators} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:dictionary} & \raggedright definitions \path{actualPeriodAlong}, \path{thetaHorizontalPeriod}, \path{verticalA}, \path{ellipticVerticalUpper}, \path{originalPeriodAlong}; theorem \path{originalPeriodAlong_eq_actual} & \raggedright correspondence of objects\tabularnewline
+\raggedright \ref{lem:dictionary} & \raggedright \path{ellipticF_eq_ellipticFReal}, \path{thetaG_eq_weierstrassP_of_pos}, \path{thetaSigmaKernel_eq_thetaA_of_pos}, \path{ellipticCriticalT}, \path{ellipticVerticalUpper}, \path{verticalA_spec}, \path{originalPeriodAlong_eq_actual} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:Tstar} & \raggedright \path{manuscript_ellipticF_endpoint_enclosures} & \raggedright cited as the proof\tabularnewline
+\raggedright \ref{lem:Tstar} & \raggedright \path{manuscript_ellipticF_endpoint_enclosures}, \path{ellipticVerticalUpper_location}, \path{Paper.paper_lemma_11_3_literal} & \raggedright cited as the proof\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:positive} & \raggedright \path{actualPeriodAlong_positive_compact}; the first conjunct of \path{CertificateSemantics.actual_period_on_original_rows}; the field \path{positive} of \path{original_sigma_period_five_regions} & \raggedright cited as the proof\tabularnewline
+\raggedright \ref{lem:positive} & \raggedright \path{actualPeriodAlong_positive_compact}, \path{original_sigma_strict_bounds_from_chord} & \raggedright cited as the proof\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:negative} & \raggedright \path{actualPeriodAlong_negative_compact}; the second conjunct of \path{CertificateSemantics.actual_period_on_original_rows}; the field \path{negative} of \path{original_sigma_period_five_regions} & \raggedright cited as the proof\tabularnewline
+\raggedright \ref{lem:negative} & \raggedright \path{actualPeriodAlong_negative_compact}, \path{original_sigma_strict_bounds_from_chord} & \raggedright cited as the proof\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:derivative} & \raggedright \path{actualPeriodAlong_deriv_lt_neg_one_middle}, \path{actualPeriodAlong_strictAntiOn_middle}; the third conjunct of \path{CertificateSemantics.actual_period_on_original_rows}; the field \path{derivative} of \path{original_sigma_period_five_regions} & \raggedright cited as the proof\tabularnewline
+\raggedright \ref{lem:derivative} & \raggedright \path{actualPeriodAlong_deriv_lt_neg_one_middle}, \path{actualPeriodAlong_strictAntiOn_middle}, \path{original_sigma_period_five_regions} & \raggedright cited as the proof\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
 \raggedright \ref{lem:right-boxes} & \raggedright \path{right_vertical_boundary_gt_one_twentieth}, \path{right_rectangle_horizontal_period_lt} & \raggedright cited as the proof (the Lean version of (2) includes $a=1$)\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defthm:zero} & \raggedright \path{existsUnique_originalPeriodAlong_zero_full_domain}, \path{originalPeriodAlong_zero_global_simple}; for $t\in[7/5,T_*)$: \path{actual_right_parameters_in_rectangle}, \path{actualPeriodAlong_right_certificate} & \raggedright partial correspondence at \texttt{e5d5b1de} (states global uniqueness, simplicity, and the right-interval estimate, omitting the root location $17/20<t_0<9/10$, which is proved in the same module of \texttt{e5d5b1de}); all clauses (uniqueness, root location, and derivative bound) are already proved across declarations in that module of \texttt{e5d5b1de} and preserved in snapshot \texttt{f78801ce}\tabularnewline
+\raggedright \ref{defthm:zero} & \raggedright \path{existsUnique_originalPeriodAlong_zero_full_domain}, \path{originalPeriodAlong_zero_global_simple}, \path{actualPeriodAlong_zero_global_location} & \raggedright corresponds\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{deflem:zero-t} & \raggedright \path{manuscript_root_endpoint_period_enclosures} (constants \path{rootTLower}, \path{rootTUpper}) & \raggedright cited as the proof\tabularnewline
+\raggedright \ref{deflem:zero-t} & \raggedright \path{manuscript_root_endpoint_period_enclosures}, \path{rootTLower}, \path{rootTUpper}, \path{Paper.paper_lemma_11_9_full} & \raggedright cited as the proof\tabularnewline
 \end{tabular}\par\nointerlineskip
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{lem:zero-a} & \raggedright \path{manuscript_exact_root_abscissa} & \raggedright cited as the proof\tabularnewline
+\raggedright \ref{lem:zero-a} & \raggedright \path{manuscript_exact_root_abscissa}, \path{Paper.paper_lemma_11_10_full} & \raggedright cited as the proof\tabularnewline
 \hline
 \end{tabular}
 
@@ -3879,24 +3951,7 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 \hline
 \end{tabular}\par\nointerlineskip\nopagebreak
 \noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{defthm:model} & \raggedright \path{existsUnique_actual_common_period_full_domain}, \path{periodic_actual_primitive_period_equations}, \path{spin_cap_parameters_and_gauss_divisor}, \path{ClosedPeriodParameters}, \path{certifiedTorusImmersion} & \raggedright related; no single declaration for (2); the last declaration is the model immersion of Lean (Section~\ref{sec:introduction})\tabularnewline
-\hline
-\end{tabular}
-
-\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\multicolumn{3}{l}{Section~\ref{sec:introduction}}\tabularnewline
-\hline
-\raggedright Statement & \raggedright Lean declarations & \raggedright Relation\tabularnewline
-\hline
-\end{tabular}\par\nointerlineskip\nopagebreak
-\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{thm:two-lines} & \raggedright \path{original_one_one_from_published_finite_end}, \path{original_one_one_from_published_curvature}, \path{positional_one_one_from_disk_curvature} & \raggedright related, see the introduction\tabularnewline
-\end{tabular}\par\nointerlineskip
-\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{cor:whw} & \raggedright \path{positional_one_one_from_disk_curvature} & \raggedright related, under the weakest reading of ``asymptotic to the helicoid'', see the introduction\tabularnewline
-\end{tabular}\par\nointerlineskip
-\noindent\begin{tabular}{p{0.12\textwidth}p{0.52\textwidth}p{0.28\textwidth}}
-\raggedright \ref{thm:class} & \raggedright \path{manuscript_theorem_one_one}, \path{placed_manuscript_theorem_one_one} & \raggedright corresponds, without published theorems as hypotheses; two differences, see the introduction; the second declaration states the conclusions of the first for surfaces in any position in $\mathbb R^3$, not only with the axis on the $x_3$-axis\tabularnewline
+\raggedright \ref{defthm:model} & \raggedright \path{Paper.paperPhi0}, \path{Paper.paper_defthm_12_1_part_1_continuous}, \path{Paper.paper_model_integral_formula}, \path{Paper.standard_eq_scaled_model}, \path{Paper.paper_geometric_normal_form_rigidity} & \raggedright corresponds\tabularnewline
 \hline
 \end{tabular}
 
@@ -3946,7 +4001,7 @@ The two left columns retain the historical citations at \texttt{e5d5b1de}. Descr
 
 \bibitem[TMC20]{TMC20} The mathlib Community, \textit{The Lean mathematical library}, Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), ACM, New York, 2020, pp.~367--381.
 
-\bibitem[TAH26]{TAH26} {\itshape two-axis-helicoid-uniqueness}, Lean~4 formalization,\newline \url{https://github.com/intern233/two-axis-helicoid-uniqueness}, historical commit \texttt{e5d5b1de}; submission branch \path{arxiv-submission_2026.12.03}, earlier verification \texttt{f78801ce}, paired Lean code \texttt{b68d5f63}.
+\bibitem[TAH26]{TAH26} {\itshape two-axis-helicoid-uniqueness}, Lean~4 formalization,\newline \url{https://github.com/intern233/two-axis-helicoid-uniqueness}, branch \path{arxiv-submission_2026.12.03}, verified Lean code commit \texttt{b68d5f63}.
 
 \bibitem[Web02]{Web02} M.~Weber, \textit{Period quotient maps of meromorphic 1-forms and minimal surfaces on tori}, J. Geom. Anal. \textbf{12} (2002), no.~2, 325--354.
 

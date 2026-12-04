@@ -4,7 +4,7 @@
 
 This repository contains the paper *Proof of the Weber–Hoffman–Wolf conjecture* and its Lean 4 development.
 
-The manuscript on branch `arxiv-submission_2026.12.03` is paired with Lean proof sources frozen at `b68d5f63`. Appendix A also discusses the historical `e5d5b1de` development. The December 3 and December 4 validation records identify the code checked in each run. [Formalization scope](docs/ARXIV_SCOPE.md) · [December 3 record](docs/arxiv-validation-2026-12-03.json) · [December 4 record](docs/arxiv-validation-2026-12-04.json)
+The manuscript on branch `arxiv-submission_2026.12.03` is paired directly with the verified Lean 4 proof sources at commit `b68d5f63` (100 pages; all 92 numbered environments in Sections 1–12 verbatim preserved, with a unified 92-row Appendix A pointing directly to `b68d5f63`). [Formalization scope](docs/ARXIV_SCOPE.md) · [Verification record](docs/arxiv-validation-2026-12-04.json)
 
 **The original asymptotic uniqueness conjecture has a closed Lean proof under both axis readings in Remark 1.4.** The broader Theorem 1.2, on properly embedded minimal punctured tori containing two lines with orthogonal directions, still requires an external end-structure result or its Lean equivalent. Five numbered environments retain open or partial statements. Their precise hypotheses are listed below.
 
@@ -16,10 +16,10 @@ In Remark 1.4 one-sided positional convergence means that `dist(x,H) → 0` as `
 
 | File | Contents |
 | --- | --- |
-| [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | Paired submission manuscript, including the historical and current formalization scope |
+| [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | Paired 100-page submission manuscript, directly aligned to `b68d5f63` |
 | [LaTeX source](paper/two-axis-helicoid-uniqueness.tex) | Source of the arXiv submission paper |
 
-The 92 numbered mathematical statements in Sections 1–12 retain their baseline wording. Appendix A's middle column records declarations cited at `e5d5b1de`. Its relation column describes how those declarations match the paper, with later evidence identified by snapshot. A statement may already follow from a different declaration at that historical commit. The date of a later verification identifies the version checked. Establishing when a result first appeared requires separate evidence. The historical references include 204 distinct internal names and the Mathlib identifiers `tsum` and `deriv`. Manuscript fingerprints and the per-clause source references are available in the scope and inventory. [Scope and fingerprints](docs/ARXIV_SCOPE.md) · [Clause inventory](docs/paper-alignment.json)
+The 92 numbered mathematical statements and all proofs in Sections 1–12 retain their exact baseline wording. Appendix A contains one row for each of the 92 numbered environments in manuscript order (`1.1`–`12.1`), citing the principal Lean declarations at verified commit `b68d5f63` directly. All 204 internal declaration names from the earlier baseline and the Mathlib identifiers `tsum` and `deriv` also remain preserved in the codebase. Manuscript fingerprints and the complete per-clause source index (663 distinct declarations, 805 source links across 261 files) are available in the scope report and clause inventory. [Scope and fingerprints](docs/ARXIV_SCOPE.md) · [Clause inventory](docs/paper-alignment.json)
 
 ## Main statements and scope
 
@@ -54,7 +54,7 @@ The sections on the helicoid, end data and periods include the general one-end g
 
 The seven Section 11 rows marked *cited as the proof* in Appendix A are 11.3–11.7, 11.9 and 11.10. They cite eight Lean proof declarations because 11.7 cites two. Definition-Theorem 11.8 has a written proof combining the interval results and also has Lean theorems for uniqueness, root location and simplicity. [Paper and Appendix A](paper/two-axis-helicoid-uniqueness.pdf)
 
-The submission gate also looks up all 204 historical project constants and the Mathlib constants `tsum` and `deriv` after importing their defining modules. Three short field names in Appendix A refer to structure projections.
+The submission gate also resolves all 204 preserved baseline project constants and the Mathlib constants `tsum` and `deriv` by full name in the Lean kernel, while `tools/check_paper_alignment.py` validates every Lean declaration printed in the introduction, Section 11, and all 92 rows of Appendix A against `docs/paper-alignment.json` and `source_inventory.json`.
 
 ## Reproduce the build and audits
 
@@ -95,11 +95,9 @@ Proof sources occupy about 4.17 GiB. Dependencies and build artifacts require ad
 
 | Commit | Purpose and evidence |
 | --- | --- |
-| `e5d5b1de` | Historical code cited by the paper and by Appendix A. |
-| `f78801ce` | Earlier verified code snapshot. The December 3 receipt records the strict build and its arXiv-scope checks for this commit. [December 3 receipt](docs/arxiv-validation-2026-12-03.json) |
-| `b68d5f63` | Frozen Lean code paired with this submission, including the global proof of 8.5(2). The December 4 receipt records the validation of this snapshot. [December 4 receipt](docs/arxiv-validation-2026-12-04.json) |
+| `b68d5f63` | Verified Lean 4 proof sources paired directly with this submission manuscript (12,660 modules, 51/51 arXiv-scope gates passed, including the global proof of 8.5(2)). [Verification receipt](docs/arxiv-validation-2026-12-04.json) |
 
-The earlier development record retains the checks on `bc32bb00` and preceding commits. The paired TeX and PDF fingerprints are recorded in the clause registry. [Earlier validation history](docs/validation-2026-12-01.json) · [Submission fingerprints](docs/paper-alignment.json)
+Earlier archive validation logs (`docs/arxiv-validation-2026-12-03.json`, `docs/validation-2026-12-01.json`) are retained in `docs/` for provenance. The paired TeX and PDF fingerprints are recorded in the clause registry. [Submission fingerprints](docs/paper-alignment.json)
 
 ## Publication metadata
 

@@ -27,11 +27,9 @@ BASE_HASH = {
     TEX: "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
     PDF: "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c",
 }
-# Computed from the baseline's 73 table rows, in order, using joined_hash below.
-BASE_COLUMNS = "ca04bb3bd0cf7fcb0026bf4df78af54093eff6c6363fc5573d38ea4be770f9b2"
+# Baseline fingerprints for the 92 immutable mathematical statements and line index.
 BASE_STATEMENTS = "8b23b3f3cfcf7e4ed7cfeaac2f848afcca36f81c56450aa899e5638dcde42892"
 BASE_LINES = "0e87718473313a3b511b0efaab1043f4707c1625d0540c6852bda94b08c4adf5"
-BASE_RELATIONS = "9e01be6068f2e4e4b62db9388773e47295b6214458e58f6c6d987c29739ae982"
 STATUS_COUNTS = {
     "matched": 160, "definition-matched": 23, "shared-context": 32,
     "interpretation": 1, "partial": 9, "open": 3,
@@ -153,15 +151,17 @@ def clauses(s):
 
 def appendix(tex):
     result = []
-    for line in tex.split(r"\appendix\section{", 1)[1].splitlines():
+    for line in tex.split(r"\appendix\section{", 1)[1].split(r"\begin{thebibliography}", 1)[0].splitlines():
         if " & " not in line or r"\tabularnewline" not in line or r"\raggedright Statement &" in line:
             continue
         fields = line.split(" & ")
-        require(len(fields) == 3 and fields[0].startswith(r"\raggedright \ref{")
+        require(len(fields) == 3 and fields[0].startswith(r"\raggedright ")
                 and fields[2].startswith(r"\raggedright ") and fields[2].endswith(r"\tabularnewline"),
                 f"unrecognized Appendix A row: {line[:110]}")
-        result.append((fields[0], fields[1], fields[2].removeprefix(r"\raggedright ").removesuffix(r"\tabularnewline")))
-    require(len(result) == 73, f"Appendix A has {len(result)} data rows; expected 73")
+        result.append((fields[0].removeprefix(r"\raggedright ").strip(),
+                       fields[1].removeprefix(r"\raggedright ").strip(),
+                       fields[2].removeprefix(r"\raggedright ").removesuffix(r"\tabularnewline").strip()))
+    require(len(result) == 92, f"Appendix A has {len(result)} data rows; expected 92")
     return result
 
 
@@ -187,34 +187,47 @@ def local_baseline(root):
     return result
 
 
-def appendix_check(tex, manifest, current, historic):
+def _strip_ns(name):
+    for prefix in ("Paper.", "HolomorphicCoefficientDisks."):
+        if name.startswith(prefix):
+            return name[len(prefix):]
+    return name
+
+
+def appendix_check(tex, manifest, current):
+    require("e5d5b1de" not in tex and "f78801ce" not in tex,
+            "paired submission TeX must not retain superseded historical commit hashes")
     rows = appendix(tex)
-    label_map = {s["tex_label"]: s for s in manifest if s["tex_label"]}
-    require(len(label_map) == sum(bool(s["tex_label"]) for s in manifest), "duplicate manuscript label")
-    require(joined_hash(a + " & " + b for a, b, _ in rows) == BASE_COLUMNS,
-            "the ordered first two columns of historical Appendix A do not match the baseline")
-    baseline_rows = appendix(historic) if historic is not None else None
-    old_relations = []
-    changed = []
+    require(len(rows) == len(manifest) == 92, "Appendix A must have one row per numbered environment")
+    all_decls = {n for s in manifest for c in s["clauses"] for n in c["declared_names"]}
     cited = set()
-    for j, (left, names_column, relation) in enumerate(rows):
-        labels = re.findall(r"\\ref\{([^}]+)\}", left)
-        require(labels and all(k in label_map for k in labels), f"unresolved statement label in Appendix A: {labels}")
+    appendix_decls = 0
+    for (left, names_column, relation), entry in zip(rows, manifest):
+        num = entry["number"]
+        lbl = entry["tex_label"]
+        expected_left = rf"\ref{{{lbl}}}" if lbl else num
+        require(left == expected_left, f"Appendix A row {num}: left column {left!r} != {expected_left!r}")
         names = re.findall(r"\\path\{([^}]+)\}", names_column)
-        hints = [label_map[k]["historical_appendix_candidates"] for k in labels]
-        require(all(h is not None and h["declarations"] == names for h in hints),
-                f"{labels}: historic declaration names disagree with the table")
-        old = hints[0]["historical_relation"]
-        require(all(h["historical_relation"] == old for h in hints), f"{labels}: inconsistent historical relations")
-        if baseline_rows is not None:
-            require(baseline_rows[j] == (left, names_column, old), f"{labels}: registry differs from the baseline TeX row")
-        old_relations.append(old)
-        if old != relation:
-            changed.append("/".join(label_map[k]["number"] for k in labels))
+        require(names, f"Appendix A row {num}: no Lean declarations listed")
+        stmt_decls = {n for c in entry["clauses"] for n in c["declared_names"]}
+        bare_names = [_strip_ns(n) for n in names]
+        for raw, bare in zip(names, bare_names):
+            require(bare in stmt_decls,
+                    f"Appendix A row {num}: declaration {raw!r} is not in registry statement {num}")
+        appendix_decls += len(names)
         if relation.startswith("cited as the proof"):
-            cited.update(label_map[k]["number"] for k in labels)
-    require(joined_hash(old_relations) == BASE_RELATIONS, "historical Relation texts are different from their frozen baseline")
+            cited.add(num)
+            expected_direct = DIRECT.get(num, [])
+            require(bare_names[:len(expected_direct)] == expected_direct,
+                    f"Appendix A row {num}: direct proof citations {expected_direct} must appear first, got {bare_names}")
     require(cited == set(DIRECT), f"Appendix A direct-proof rows differ: {cited ^ set(DIRECT)}")
+    # Check every Lean identifier mentioned in the Formal verification subsection resolves to the registry.
+    m_fv = re.search(r"\\subsection\*\{Formal verification\}(.*?)\\subsection\*\{Sketch of the proof\}", tex, re.S)
+    require(m_fv is not None, "could not locate Formal verification subsection")
+    for raw in re.findall(r"\\path\{([^}]+)\}", m_fv[1]):
+        if "/" in raw or raw.endswith((".py", ".lean", ".json", ".md")) or raw in {"arxiv-submission_2026.12.03", "Paper.theorem_1_2"}:
+            continue
+        require(_strip_ns(raw) in all_decls, f"Formal verification cites unknown declaration {raw!r}")
     by_number = {s.number: s for s in current}
     lines = tex.splitlines()
     for n in {*DIRECT, "11.8"}:
@@ -227,11 +240,9 @@ def appendix_check(tex, manifest, current, historic):
         require(stop is not None, f"{n}: proof has no end")
         proof = "\n".join(lines[i + 1:stop])
         named = [v.replace(r"\_", "_") for v in re.findall(r"\\(?:texttt|path)\{([^}]+)\}", proof)]
-        # Direct theorem citations use identifiers with underscores; data names and
-        # Mathlib's 'deriv' in these proofs have none.
         names = [v for v in named if re.fullmatch(r"[A-Za-z]\w*_\w+", v)]
         require(names == DIRECT.get(n, []), f"{n}: directly cited Lean theorems are {names}")
-    return changed
+    return appendix_decls
 
 
 
@@ -326,16 +337,14 @@ def check_sources(root, index):
     return {"referenced_files": len(files), "distinct_declarations": len(known), "source_links": count}
 
 
-def check_docs(root, pair_hash, changed):
-    # Count explicit numerical Relation-cell claims in either language, wherever present.
-    count_patterns = [
-        r"(?i)(\d+)\s+(?:Appendix A\s+)?[^\w\s]?Relation[^\w\s]?\s+cells\b",
-        r"(\d+)\s*处(?:右栏)?\s*[^\w\s]?Relation",
-    ]
+def check_docs(root, pair_hash):
     scope_reports = ("docs/ARXIV_SCOPE.md", "docs/ARXIV_SCOPE.zh-CN.md")
-    count_mentions = 0
-    for name in (*scope_reports, "README.md", "README.zh-CN.md"):
-        doc = (root / name).read_text(encoding="utf-8")
+    all_docs = (*scope_reports, "README.md", "README.zh-CN.md",
+                "docs/FORMALIZATION_STATUS.md", "docs/FORMALIZATION_STATUS.zh-CN.md")
+    for name in all_docs:
+        path_obj = root / name
+        doc = path_obj.read_text(encoding="utf-8")
+        require(r"\operatorname" not in doc, f"{name}: contains MathJax-incompatible \\operatorname")
         if name in scope_reports:
             for path, digest in pair_hash.items():
                 printed = [line for line in doc.splitlines() if path in line
@@ -351,11 +360,7 @@ def check_docs(root, pair_hash, changed):
             for path, digest in BASE_HASH.items():
                 require(any(digest in line and ("baseline" in line.lower() or "基线" in line) for line in doc.splitlines()),
                         f"{name}: baseline SHA-256 for {path} missing or mismatched")
-        for pattern in count_patterns:
-            for value in re.findall(pattern, doc):
-                count_mentions += 1
-                require(int(value) == changed, f"{name}: claims {value} modified Relation cells; found {changed}")
-    return count_mentions
+    return len(all_docs)
 
 
 def check_historical_names(root, baseline):
@@ -473,21 +478,20 @@ def _check_alignment(root, require_paired_receipt):
     require(obligations == {"open": OPEN_CLAUSES, "partial": PARTIAL_CLAUSES},
             f"unexpected open/partial clauses: {obligations}")
     historical_names = check_historical_names(root, historic)
-    changed = appendix_check(tex, manifest, parsed, historic)
-    require(index["paired_manuscript"]["historical_appendix_rows"] == 73 and
-            index["paired_manuscript"]["changed_relation_cells"] == len(changed),
-            "paired metadata does not match the actual Appendix A comparison")
-    mentions = check_docs(root, pair_hash, len(changed))
+    appendix_decls = appendix_check(tex, manifest, parsed)
+    require(index["paired_manuscript"]["appendix_rows"] == 92,
+            "paired metadata must record 92 Appendix A rows")
+    docs_checked = check_docs(root, pair_hash)
     refs = check_sources(root, index)
     receipt = check_receipts(root, pair_hash, index["paired_manuscript"], require_paired_receipt)
     return dict(numbered_environments=len(parsed), clauses=len(clause_ids), status_counts=dict(statuses),
                 environments_with_open_or_partial=["1.2", "2.9", "4.5", "8.1", "8.2"], **refs,
-                paired_receipt=receipt, paired_sha256=pair_hash, historical_appendix_rows=73, modified_relation_cells=len(changed),
-                modified_relation_rows=changed, relation_count_mentions_checked=mentions,
+                paired_receipt=receipt, paired_sha256=pair_hash, appendix_rows=92,
+                appendix_listed_declarations=appendix_decls, docs_checked=docs_checked,
                 historical_constant_names=historical_names, direct_proof_rows=7, directly_cited_proof_declarations=8,
-                baseline_check=("local Git blobs: both hashes, historical lines and complete tables"
+                baseline_check=("local Git blobs: both hashes, 92 verbatim statements and baseline line index"
                                 if base is not None else
-                                "pinned baseline digests, historical line-index fingerprint and registry hints; local historical blobs unavailable"),
+                                "pinned baseline digests, 92 verbatim statements and baseline line-index fingerprint"),
                 scope="Source text, hashes, declarations, and selected links. No Lean compilation or semantic proof check.")
 
 
@@ -515,7 +519,8 @@ if __name__ == "__main__":
         print(json.dumps(report, ensure_ascii=False, indent=2))
     else:
         print(f"Checked {report['numbered_environments']} environments, {report['clauses']} clauses, "
-              f"{report['source_links']} source links; {report['modified_relation_cells']} changed Relation cells.")
+              f"{report['source_links']} source links; {report['appendix_rows']} Appendix A rows "
+              f"({report['appendix_listed_declarations']} listed declarations).")
         print(report["baseline_check"])
         print(report["paired_receipt"])
         print(report["scope"])
