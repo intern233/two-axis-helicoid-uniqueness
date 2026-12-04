@@ -1,3 +1,2 @@
-import TwoAxisHelicoid.PaperCompactBoundedPoleJetSpan
-import TwoAxisHelicoid.PaperOnePointSpinJets
+import TwoAxisHelicoid.PaperFiniteBoundedSpinPoleSpace
 import TwoAxisHelicoid.PaperSpinJetFamilyParity
