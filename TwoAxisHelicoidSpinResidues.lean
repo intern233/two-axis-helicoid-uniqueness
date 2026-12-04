@@ -1,1 +1,1 @@
-import TwoAxisHelicoid.PaperSpinJetPlaneIncidence
+import TwoAxisHelicoid.PaperHyperellipticDivisorSections
