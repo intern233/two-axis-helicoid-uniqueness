@@ -27,8 +27,8 @@
   "paired_arxiv_manuscript": {
     "note": "Subsequent manuscript-only and documentation revisions published on branch `arxiv-submission_2026.12.03` paired with verified Lean code commit `f78801ce00b93cae6f07c1b9ba3ad9e93ea16692`. All `.lean` sources, Lean toolchain (`v4.35.0`), dependencies (`lakefile.toml`, `lake-manifest.json`), and verification scripts remain byte-identical to `f78801ce`; all 92 numbered mathematical statements in Sections 1-12 remain verbatim identical to the baseline manuscript.",
     "verified_lean_code_commit": "f78801ce00b93cae6f07c1b9ba3ad9e93ea16692",
-    "tex_sha256": "aad6521c4a3540c1641e23ae542142657a2233e01780615f2178f37c6700c5e0",
-    "pdf_sha256": "302403cf47235aad0f65e58b5a2e210bdecd3bcaf6dd44293e6bfe3a81945389",
+    "tex_sha256": "9e61971fde32ead6ed4b68d5021d52cb4b1073c6cafea94d61f08e72aac858b4",
+    "pdf_sha256": "7edca1cd462f0221badd0b4d830e43fad41bcd1844a447c0e20cb9fe94819548",
     "pdf_pages": 103
   },
   "allowed_axioms": [
@@ -40,7 +40,7 @@
     "Theorem 1.2 (environment 1.2: unconditional Paper.Theorem12 without asymptotic-end premise; conditional theorem_1_2_of_bernstein_breiner under [BB11a] is proved)",
     "Construction-Theorem 2.9(2)-(3) and partial 2.9(4) (environment 2.9: 2.9(1) and (2)+(3) => 2.9(4) are unconditionally proved; raw-PDE (2)-(3) remain open)",
     "Unconditional Proposition 4.5 (environment 4.5: implication 2.9(4) => 4.5 is unconditionally proved without [MP19])",
-    "Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) (environments 8.1 and 8.2: homology-level biholomorphic naturality 8.2(5) on non-curve classes of general non-punctured genus-1 open subsets and planar open domains, plus higher-genus g >= 2 homology-level quadratic refinement/Arf, remain open; full homology level closed for compact genus-1 surfaces and punctured genus-1 surfaces; homology-level 8.1(4) and 8.2(2)-(4) plus regular-curve 8.2(5) closed for general non-punctured genus-1 open subsets and planar open domains; regular-curve 8.1(4) and 8.2(3)-(5) closed for arbitrary genus; Proposition 8.7 and Theorem 8.8 closed)"
+    "Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) (environments 8.1 and 8.2: higher-genus g >= 2 homology-level quadratic refinement/Arf and full homology-level biholomorphic naturality 8.2(5) for arbitrary classes without a supplied regular embedded closed-curve representative on general non-punctured genus-1 open subsets and planar open domains remain open; compact genus-1 closes 8.1(4)-(5) and 8.2(2)-(6); once-punctured genus-1 closes 8.1(4), 8.2(2)-(5), and 8.2(1) extension with Arf/parity applying to the compact extension; general non-punctured genus-1 open subsets and planar open domains close homology-level 8.1(4) and 8.2(2)-(4) plus 8.2(5) on classes with a supplied regular embedded closed-curve representative; arbitrary genus closes curve-level 8.1(4) and 8.2(3)-(5); Proposition 8.7 and Theorem 8.8 closed)"
   ],
   "checks": [
     {
