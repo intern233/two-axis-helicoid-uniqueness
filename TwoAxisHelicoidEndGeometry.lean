@@ -1,3 +1,3 @@
-import TwoAxisHelicoid.PaperHigherGaussPoleExclusion
 import TwoAxisHelicoid.PaperMixedHeightGaussSecondDerivative
+import TwoAxisHelicoid.PaperQualitativeEndCompactModel
 import TwoAxisHelicoid.PaperRawUnmarkedLocalGaussGeometry

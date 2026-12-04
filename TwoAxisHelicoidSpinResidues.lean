@@ -1,2 +1,2 @@
-import TwoAxisHelicoid.PaperOnePoleSpinMittagLeffler
+import TwoAxisHelicoid.PaperSpinDbarChartLaw
 import TwoAxisHelicoid.PaperSpinJetFamilyParity

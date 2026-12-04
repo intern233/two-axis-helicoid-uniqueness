@@ -1,2 +1,2 @@
+import TwoAxisHelicoid.PaperSpinExtremumLocalParity
 import TwoAxisHelicoid.PaperSpinPlanarBoundaryGluing
-import TwoAxisHelicoid.PaperSpinSimpleMorseDefiner

@@ -1,2 +1,5 @@
+import TwoAxisHelicoid.PaperIsolatedAxialSpiral
+import TwoAxisHelicoid.PaperIsolatedAxialThirdAxisTube
 import TwoAxisHelicoid.PaperIsolatedRotatedLeafPair
+import TwoAxisHelicoid.PaperLeafProjectedLogHeight
 import TwoAxisHelicoid.PaperThirdAxisForcesDoubleSheets
