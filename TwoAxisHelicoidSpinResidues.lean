@@ -1,2 +1,2 @@
-import TwoAxisHelicoid.PaperRealBranchAffineRetraction
-import TwoAxisHelicoid.PaperSpinPlanarCurveHomotopy
+import TwoAxisHelicoid.PaperRealHyperellipticAtiyahParity
+import TwoAxisHelicoid.PaperSpinBeltramiPlaneHomeomorphism

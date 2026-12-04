@@ -1,2 +1,2 @@
+import TwoAxisHelicoid.PaperRawCanonicalSingularGerm
 import TwoAxisHelicoid.PaperRawRegularSliceFilling
-import TwoAxisHelicoid.PaperRawUniqueRemovableSingularLeaf
