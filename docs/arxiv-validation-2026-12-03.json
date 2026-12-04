@@ -22,18 +22,18 @@
   "lakefile_toml_sha256": "4c2f09d4d8d816b060d10ac5f9c7ae8b7fc630f5425bfbb4d23afeeb6a7dc988",
   "arxiv_checker_sha256": "4967e35eb173c9cac464c5b4df176da2e55003ecc175afe7708d8164bf7028a6",
   "arxiv_verifier_sha256": "329d2cc8f2b41b6fbc6ecfceb27a51e04791ea8d522715e6cdaed5b76feff5a9",
-  "manuscript_tex_sha256": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
-  "manuscript_pdf_sha256": "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c",
+  "manuscript_tex_sha256": "a88945f8b68a7754462b4dd34cce9df4dfe6f68d04d53746dfdbf902f156b957",
+  "manuscript_pdf_sha256": "a27b75bfedccba4bcfab47c6da81ac5cec3f71acf1993b13333d3fb6fae50de7",
   "allowed_axioms": [
     "propext",
     "Classical.choice",
     "Quot.sound"
   ],
   "explicitly_disclosed_not_formalized": [
-    "Theorem 1.2 (unconditional Paper.Theorem12 without asymptotic-end premise; conditional theorem_1_2_of_bernstein_breiner under [BB11a] is proved)",
-    "Construction-Theorem 2.9(2)-(3) from raw geometry (2.9(1) and (2)+(3) => 2.9(4) are unconditionally proved)",
-    "Unconditional Proposition 4.5 (implication 2.9(4) => 4.5 is unconditionally proved without [MP19])",
-    "Higher-genus g >= 2 homology-level Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) (complete for all genus-1 surfaces, open subsets of genus-1 surfaces, open plane domains, curve-level arbitrary genus, and Proposition 8.7)"
+    "Theorem 1.2 (environment 1.2: unconditional Paper.Theorem12 without asymptotic-end premise; conditional theorem_1_2_of_bernstein_breiner under [BB11a] is proved)",
+    "Construction-Theorem 2.9(2)-(3) and partial 2.9(4) (environment 2.9: 2.9(1) and (2)+(3) => 2.9(4) are unconditionally proved; raw-PDE (2)-(3) remain open)",
+    "Unconditional Proposition 4.5 (environment 4.5: implication 2.9(4) => 4.5 is unconditionally proved without [MP19])",
+    "Definition 8.1(4)-(5) and Lemma 8.2(2)-(6) (environments 8.1 and 8.2: homology-level biholomorphic naturality 8.2(5) on non-curve classes of general non-punctured genus-1 open subsets and higher-genus g >= 2 homology-level quadratic refinement/Arf remain open; closed for compact genus-1 surfaces, punctured genus-1 surfaces, open plane domains, regular-curve level arbitrary genus, and Proposition 8.7)"
   ],
   "checks": [
     {
@@ -399,5 +399,7 @@
       "finished_utc": "2026-12-03T12:46:45.944369+00:00",
       "log_sha256": "f23e41f7c0f032d5939c7c4bb0195732c1e36d6855aad49ff4f97b7cd78b4e04"
     }
-  ]
+  ],
+  "original_unamended_manuscript_tex_sha256": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
+  "original_unamended_manuscript_pdf_sha256": "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c"
 }
