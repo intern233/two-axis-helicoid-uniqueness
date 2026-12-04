@@ -18,7 +18,7 @@
   "primary_open_obligations": [
     "Theorem 1.2 (open) and Proposition 4.5 (partial): from raw properly embedded minimal once-punctured-torus geometry with two orthogonal lines to existence of an asymptotic helicoid. Unconditional application-form Colding-Minicozzi IV one-sided curvature estimate (OneSidedDiskCurvatureUnconditional.paper_unconditional_one_sided_disk_estimate, quantifying over disk patches inside globally closed-embedded minimal surfaces with the boundary conditions verified here, rather than the broader local-disk statement of [CM04, Theorem 0.2]) and application-form two-sheet curvature estimate (TwoAxisUnconditionalCM4.paper_unconditional_two_near_sheets_estimate / TwoNearSheetsCurvatureEstimate, concerning distinct local ball components of one globally closed-embedded minimal surface with the stated global path-connection and TransverseDiskCutAt hypotheses and bounding curvature at the specified near-center point, rather than the broader disjoint-surfaces statement of [CM04, Corollary 0.4]) are proved without TraceData; Track A2/Branch 1-2 establishes global continuous unit normal (TwoAxisGlobalNormalAndThirdAxis.paper_surface_exists_continuous_unit_normal), third-axis blowdown regularity (paper_blowdown_third_axis_regular), two-plane slab exterior regularity and min/max flat planes (TwoAxisSlabExteriorRegularity, TwoAxisSlabExteriorAndFlatClosure, TwoAxisBranch2HalfspaceRigidity), regular-closure leaf saturation and halfspace flat-plane extraction (TwoAxisRegularClosureAndSlab), unconditional conical regularity wedges around nonzero singularities (TwoAxisSingularConicalWedge), quadratic-decay vs nonzero-singularity dichotomy (TwoAxisQuadraticDecayDichotomy), punctured-disk exponential-cover stability (TwoAxisPuncturedDiskCoverStability), global half-turn normal antisymmetry & single-sheet loop exclusion (TwoAxisHalfTurnNormalAntisymmetry), angular-defect bounds (PaperNonflatDoubleAngularDefect), intrinsic smooth universal cover, oriented double cover, Perron-Green parabolic/hyperbolic dichotomy, hyperbolic uniformization pullback, and parabolic Liouville theory (PaperSmoothUniversalCover..PaperParabolicLiouville), UNCONDITIONAL halfspace/origin-plane double-leaf barriers (PaperUnconditionalHalfspaceDoubleLeafBarrier), UNCONDITIONAL Osserman/Bernstein Gauss-cap omission planarity (PaperUnconditionalGaussCapPlanarity, with zero ExactOrderedAreaJacobiComparison, cm, completeness, or halfspace assumptions), negative-Jacobi-disk single-sheet forcing (PaperNegativeHarmonicDiskForcesSingleSheet), and raw isolated-origin nonflat-leaf existence (PaperOriginalIsolatedBlowdownNonflatLeaf). Track B establishes compact-disk-absorption uniformization (PaperUniformizationFromDiskAbsorption), two-axis vertical blowdown profile dichotomy (PaperVerticalProfileDichotomy), and complete reductions to Theorem12 from CompactDoublePoleModel (PaperB1MainReduction), framed vertical-axis & twisting-cone data (PaperTwistingConeReductionToTheorem12), framed two-graph-pair & polar-bound data (PaperTwoGraphReductionToTheorem12), and Construction29Parts23Model (PaperConstruction29Part4Bridge), while PaperProposition45 proves 2.9(4) => 4.5 unconditionally. Closing the remaining minimal raw-PDE blowdown bridges (general single-accumulation double-leaf planarity without Gauss-cap/halfspace/origin-plane barriers and local-to-global single-sheet / nonzero-singularity foliation extension) remains open.",
     "Construction-Theorem 2.9(2)-(3) (open) and 2.9(4) (partial): PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 unconditionally proves 2.9(2)+(3) => 2.9(4) for every raw PaperSurface without straight-line, symmetry, or peripheral-flux assumptions; PaperUniformizationFromDiskAbsorption proves simply-connectedness and plane/disk conformal uniformization from compact disk absorption, PaperTwistingConeReductionToTheorem12 constructs CompactDoublePoleModel from a vertical axis and physical twisting cone, and PaperTwoGraphReductionToTheorem12 constructs an asymptotic helicoid directly from a framed twisting graph pair with polar curvature bound. Deriving conformal compactification (2.9(2)) and meromorphic end data (2.9(3)) unconditionally from raw once-punctured-torus geometry remains open.",
-    "Section 8: the geometric quadratic refinement, its polar intersection form, open restriction, spin-isomorphism invariance and biholomorphic naturality hold on all mod-two singular classes of every connected spin Riemann surface (8.1(4), 8.2(2)\u2013(5)). General compact-surface normalization of the geometric Gauss sum in 8.1(5) and its equality to the parity of the original holomorphic section space in 8.2(6) are still open; the genus zero and genus one results remain available. For the literal single-curve wording of 8.1(4), existence of a single smooth embedded representative of every prescribed class is under separate review."
+    "Section 8: geometric winding descends on all singular classes in every genus, and 8.2(2)\u2013(5) and compact normalization 8.1(5) are proved. For the literal phrasing of 8.1(4), every class has an embedded multicurve representative and all single embedded representatives give the same value; the construction of one embedded circle for every class is being verified. The original H0 dimension has been computed for reduced divisors on odd-degree hyperelliptic curves. The general analytic parity equality in 8.2(6) still requires comparison to the geometric Arf form and passage to all compact spin curves."
   ],
   "statements": [
     {
@@ -6652,15 +6652,16 @@
           "clause": "8.1(5)",
           "part": "item (5)",
           "tex": "For $Y$ compact,\n$$\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=\\big(\\#\\mathrm H_1(Y;\\mathbb Z/2)\\big)^{-1/2}\\sum_{\\mathfrak c\\in \\mathrm H_1(Y;\\mathbb Z/2)}(-1)^{\\mathfrak q_{\\mathcal S}(\\mathfrak c)}\\in\\{1,-1\\},$$\nand $\\mathcal S$ is \\emph{even} if $\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=1$ and \\emph{odd} if $\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=-1$.",
-          "semantic_status": "partial",
-          "alignment_note": "The arbitrary-dimension finite quadratic Gauss-sum theorem Arf(q) = (#V)^{-1/2} sum (-1)^{q(v)} in {+1, -1} is proved for every finite-dimensional F2-vector space with nondegenerate alternating bilinear form (PaperFiniteQuadraticGaussSum.finite_quadratic_normalized_gauss_sum_sign), and the literal geometric normalized Gauss sum over genuine singular H1(Y; Z/2) is constructed, proved uniformization-independent, and proved to take values in {1, -1} on EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.genusOneSpinArf, PaperSection8SpinWeierstrass.genusOneSpinArf_eq_one_or_neg_one). Arbitrary compact higher-genus (g >= 2) geometric spin Arf invariants remain separate.",
+          "semantic_status": "matched",
+          "alignment_note": "On each compact connected spin Riemann surface the normalized real Gauss sum is defined using the geometric quadratic refinement on singular homology. Nondegeneracy of its actual intersection pairing is proved, so the sum is either +1 or -1. These are the even and odd signs in the paper.",
           "declared_names": [
             "finite_quadratic_gauss_sum_square",
             "finite_quadratic_normalized_gauss_sum_sign",
             "genusOneSpinArf",
             "genusOneSpinArf_eq_of_uniformization",
             "torusHomologySpinArf",
-            "genusOneSpinArf_eq_one_or_neg_one"
+            "genusOneSpinArf_eq_one_or_neg_one",
+            "paper_definition_8_1_part_5_all_compact_surfaces"
           ],
           "source_references": [
             {
@@ -6726,6 +6727,13 @@
                 "sec8-weierstrass-v4-light-20261201T182058"
               ],
               "source_sha256": "f438dfd28cb13957f3ae560f2de267883feb21340c3d4a33a395819154562b51"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualCompactGeometricArf.lean",
+              "kind": "theorem",
+              "name": "paper_definition_8_1_part_5_all_compact_surfaces",
+              "line": 42,
+              "source_sha256": "9bcf67acbe89d5f0b2df265ff7596f058f54e1ec863b47a95e03b000132a42cf"
             }
           ]
         },
@@ -12276,5 +12284,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "a5cf4cf30d55a27ee551b6b7557cd750296a443c049e836f4082b65ba261d9f4"
+  "publication_source_inventory_sha256": "089db149f4a4044202c6f872597152f530ac50e8ad25eb9783433e4741421653"
 }

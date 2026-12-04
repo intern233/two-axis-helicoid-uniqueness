@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-04T16:29:18.324477+00:00",
-  "source_inventory_sha256": "a5cf4cf30d55a27ee551b6b7557cd750296a443c049e836f4082b65ba261d9f4",
-  "covered_module_count": 13367,
+  "generated_utc": "2026-12-04T16:45:29.241293+00:00",
+  "source_inventory_sha256": "089db149f4a4044202c6f872597152f530ac50e8ad25eb9783433e4741421653",
+  "covered_module_count": 13396,
   "all_source_modules_covered": true,
   "audits": {
     "Audit.lean": {
@@ -171170,7 +171170,7 @@
     },
     "EndGeometryAudit.lean": {
       "root": "TwoAxisHelicoidEndGeometry",
-      "module_count": 10600,
+      "module_count": 10605,
       "modules": [
         "TwoAxisHelicoid.AbelianIntegralBoundaryDegree",
         "TwoAxisHelicoid.AbelianIntegralDevelopment",
@@ -174653,6 +174653,9 @@
         "TwoAxisHelicoid.PaperActualRegularPatchCrossingHeightInterval",
         "TwoAxisHelicoid.PaperActualWeierstrassCoefficients",
         "TwoAxisHelicoid.PaperAffineAxisCircles",
+        "TwoAxisHelicoid.PaperAllHeightComponentsOpen",
+        "TwoAxisHelicoid.PaperAllHeightPowerCharts",
+        "TwoAxisHelicoid.PaperAllPlaneCompactComponentCount",
         "TwoAxisHelicoid.PaperAngularLevelContinuity",
         "TwoAxisHelicoid.PaperAngularNonconstancy",
         "TwoAxisHelicoid.PaperAnnularBoundaryGrowth",
@@ -174693,6 +174696,7 @@
         "TwoAxisHelicoid.PaperClassTheorem",
         "TwoAxisHelicoid.PaperClosedMinimalHalfspace",
         "TwoAxisHelicoid.PaperClosedRoundHeightTail",
+        "TwoAxisHelicoid.PaperCompactComponentOpenNeighborhood",
         "TwoAxisHelicoid.PaperCompactDoublePoleBridge",
         "TwoAxisHelicoid.PaperCompactSliceComponentFrontier",
         "TwoAxisHelicoid.PaperCompactSurfaceSingleSheetNeighborhoods",
@@ -174713,6 +174717,7 @@
         "TwoAxisHelicoid.PaperEndTopology",
         "TwoAxisHelicoid.PaperEnergyRectangleOscillation",
         "TwoAxisHelicoid.PaperEscapingHeightModulus",
+        "TwoAxisHelicoid.PaperEveryPlaneNoncompactComponent",
         "TwoAxisHelicoid.PaperExplicitComplexMarking",
         "TwoAxisHelicoid.PaperExplicitModelMarking",
         "TwoAxisHelicoid.PaperExteriorBallDomains",
@@ -181773,7 +181778,7 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidEndGeometry"
       ],
-      "audit_sha256": "49a1c3026a9d48187763fa11e8a3f316d540ebd317801c1f23e98d61fc466eb8"
+      "audit_sha256": "325ea867514bcb5619e41f8cce855c725c78daea604091a2a7281a01d57a7c03"
     },
     "OpenSpinNaturalityAudit.lean": {
       "root": "TwoAxisHelicoidOpenSpinNaturality",
@@ -183326,7 +183331,7 @@
     },
     "SpinResiduesAudit.lean": {
       "root": "TwoAxisHelicoidSpinResidues",
-      "module_count": 1553,
+      "module_count": 1564,
       "modules": [
         "TwoAxisHelicoid.AbstractPuncturedConformalFilling",
         "TwoAxisHelicoid.ActualAreaVariationIndex",
@@ -183986,6 +183991,8 @@
         "TwoAxisHelicoid.PaperHolomorphicMapCotangentPullback",
         "TwoAxisHelicoid.PaperHolomorphicSectionDivisorJets",
         "TwoAxisHelicoid.PaperHyperellipticDivisorSections",
+        "TwoAxisHelicoid.PaperHyperellipticOriginalDimension",
+        "TwoAxisHelicoid.PaperHyperellipticSpinRoot",
         "TwoAxisHelicoid.PaperImmersionSpinorPair",
         "TwoAxisHelicoid.PaperInducedSpinBiholomorphicNaturality",
         "TwoAxisHelicoid.PaperInducedSpinExistence",
@@ -184095,8 +184102,10 @@
         "TwoAxisHelicoid.PaperSpinBranchDoubleCover",
         "TwoAxisHelicoid.PaperSpinBranchInfinityChart",
         "TwoAxisHelicoid.PaperSpinBranchInfinityGrowth",
+        "TwoAxisHelicoid.PaperSpinBranchScalarGerms",
         "TwoAxisHelicoid.PaperSpinBranchTrace",
         "TwoAxisHelicoid.PaperSpinBranchTraceExtension",
+        "TwoAxisHelicoid.PaperSpinBranchVelocityIndex",
         "TwoAxisHelicoid.PaperSpinBundlePatchPush",
         "TwoAxisHelicoid.PaperSpinCauchyApproximateIdentity",
         "TwoAxisHelicoid.PaperSpinCauchyDensityMass",
@@ -184118,7 +184127,10 @@
         "TwoAxisHelicoid.PaperSpinDbarPatchExtension",
         "TwoAxisHelicoid.PaperSpinDbarRegularizedCauchy",
         "TwoAxisHelicoid.PaperSpinDecodePoleSection",
+        "TwoAxisHelicoid.PaperSpinDivisorAtlasSections",
         "TwoAxisHelicoid.PaperSpinDivisorNeighborhoods",
+        "TwoAxisHelicoid.PaperSpinDivisorScalarGerms",
+        "TwoAxisHelicoid.PaperSpinDivisorScalarReconstruction",
         "TwoAxisHelicoid.PaperSpinDualPairingOnOverlap",
         "TwoAxisHelicoid.PaperSpinDualProbeKernels",
         "TwoAxisHelicoid.PaperSpinDualTransitionTests",
@@ -184126,6 +184138,7 @@
         "TwoAxisHelicoid.PaperSpinEntireBranchTraces",
         "TwoAxisHelicoid.PaperSpinEvenDifferentialRoot",
         "TwoAxisHelicoid.PaperSpinFamilyJetPlane",
+        "TwoAxisHelicoid.PaperSpinFrameVelocityWinding",
         "TwoAxisHelicoid.PaperSpinFredholmSolvability",
         "TwoAxisHelicoid.PaperSpinHolomorphicSections",
         "TwoAxisHelicoid.PaperSpinHomologyTurning",
@@ -184138,6 +184151,9 @@
         "TwoAxisHelicoid.PaperSpinLiftUniqueness",
         "TwoAxisHelicoid.PaperSpinLocalLifting",
         "TwoAxisHelicoid.PaperSpinLocalQuadratic",
+        "TwoAxisHelicoid.PaperSpinMarkedBranchModel",
+        "TwoAxisHelicoid.PaperSpinMarkedEvenDivisor",
+        "TwoAxisHelicoid.PaperSpinMarkedRegularDifferential",
         "TwoAxisHelicoid.PaperSpinMeromorphicSections",
         "TwoAxisHelicoid.PaperSpinMovingJetFrames",
         "TwoAxisHelicoid.PaperSpinOriginalHolomorphicSections",
@@ -184882,11 +184898,11 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidSpinResidues"
       ],
-      "audit_sha256": "294bbb1b2c0a903358ac8a4fa7e948d2bba19bbf78667b88294f83ea416e58db"
+      "audit_sha256": "f60137f0e524543810022ef4eaa07f4cb17eeb71f129e1035c402bb4f9bd3e7f"
     },
     "SingleLeafTopologyAudit.lean": {
       "root": "TwoAxisHelicoidSingleLeafTopology",
-      "module_count": 10951,
+      "module_count": 10957,
       "modules": [
         "TwoAxisHelicoid.AbelianIntegralBoundaryDegree",
         "TwoAxisHelicoid.AbelianIntegralDevelopment",
@@ -188408,6 +188424,7 @@
         "TwoAxisHelicoid.PaperAngularGraphBaseChange",
         "TwoAxisHelicoid.PaperArbitrarilyLowPathLift",
         "TwoAxisHelicoid.PaperArbitrarySingleShellFiniteEnergy",
+        "TwoAxisHelicoid.PaperArbitraryTwoDiskMorreyWindow",
         "TwoAxisHelicoid.PaperAxesPlaneBlowdownCenterTangency",
         "TwoAxisHelicoid.PaperAxesPlaneProjectionOpenChart",
         "TwoAxisHelicoid.PaperAxialHalfturnArcs",
@@ -188454,6 +188471,7 @@
         "TwoAxisHelicoid.PaperChartNormalPullbackSign",
         "TwoAxisHelicoid.PaperClassStatements",
         "TwoAxisHelicoid.PaperClassTheorem",
+        "TwoAxisHelicoid.PaperClopenLeavesMorreyExhaustion",
         "TwoAxisHelicoid.PaperClosedDoubleOrSingularRadii",
         "TwoAxisHelicoid.PaperClosestSheetStableSeparator",
         "TwoAxisHelicoid.PaperCommonSupportPlaneSeparation",
@@ -188462,6 +188480,7 @@
         "TwoAxisHelicoid.PaperCompactCoreChartWeight",
         "TwoAxisHelicoid.PaperCompactCoreTiltDomain",
         "TwoAxisHelicoid.PaperCompactDiskNormalFoot",
+        "TwoAxisHelicoid.PaperCompactDistinctRawComponents",
         "TwoAxisHelicoid.PaperCompactGraphHessianStabilityLimit",
         "TwoAxisHelicoid.PaperCompactHalfspaceBall",
         "TwoAxisHelicoid.PaperCompactInNormalRayBall",
@@ -188659,6 +188678,7 @@
         "TwoAxisHelicoid.PaperIsolatedOriginCoordinatePlaneFiniteCollars",
         "TwoAxisHelicoid.PaperIsolatedOriginExcludesParallelBlowdownPlanes",
         "TwoAxisHelicoid.PaperIsolatedPlaneContact",
+        "TwoAxisHelicoid.PaperIsolatedRawNormalAxisLeaf",
         "TwoAxisHelicoid.PaperIsolatedRotatedLeafPair",
         "TwoAxisHelicoid.PaperIsolatedSameFilterHeightDisks",
         "TwoAxisHelicoid.PaperIsolatedSimplyConnectedFullPlane",
@@ -188783,6 +188803,7 @@
         "TwoAxisHelicoid.PaperPositiveDiskBoundary",
         "TwoAxisHelicoid.PaperPositiveHalfspaceExhaustion",
         "TwoAxisHelicoid.PaperPositiveMassForcesRadialTangency",
+        "TwoAxisHelicoid.PaperPositiveNormalRaySingleLeaf",
         "TwoAxisHelicoid.PaperPositiveTrappingRadialComplete",
         "TwoAxisHelicoid.PaperProjectionMatchedPlaque",
         "TwoAxisHelicoid.PaperProlongPhysicalTwoJets",
@@ -188835,6 +188856,7 @@
         "TwoAxisHelicoid.PaperRawIsolatedPlaneBlowdownImpossible",
         "TwoAxisHelicoid.PaperRawLargeThirdAxisCylinderObstruction",
         "TwoAxisHelicoid.PaperRawNoFarClosedSectionOverAxesPlane",
+        "TwoAxisHelicoid.PaperRawNormalAxisUniquePositiveLeaf",
         "TwoAxisHelicoid.PaperRawNormalWithHarmonicAreaCharts",
         "TwoAxisHelicoid.PaperRawParameterTransversality",
         "TwoAxisHelicoid.PaperRawPhysicalLimitRadialCompleteness",
@@ -195840,11 +195862,11 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidSingleLeafTopology"
       ],
-      "audit_sha256": "f43f68f29db6bfdfb8c7d9a8472eb73290c951dc00e5bbf20b6b33fb6f3524a8"
+      "audit_sha256": "5555bc0c40f310c2235d7b6e4052a199f363fff38dca757c81a7acd0bd5bdbf5"
     },
     "SpinBoundaryGeometryAudit.lean": {
       "root": "TwoAxisHelicoidSpinBoundaryGeometry",
-      "module_count": 1714,
+      "module_count": 1722,
       "modules": [
         "TwoAxisHelicoid.AbelianIntegralDevelopment",
         "TwoAxisHelicoid.AbstractPuncturedConformalFilling",
@@ -196460,6 +196482,7 @@
         "TwoAxisHelicoid.OrthogonalAreaVariation",
         "TwoAxisHelicoid.OrthogonalExteriorMorseIndex",
         "TwoAxisHelicoid.OrthonormalFrameCover",
+        "TwoAxisHelicoid.PaperActualCompactGeometricArf",
         "TwoAxisHelicoid.PaperActualCurveSpinLocality",
         "TwoAxisHelicoid.PaperActualCurveSpinWinding",
         "TwoAxisHelicoid.PaperActualSelfCrossingSpinCorrection",
@@ -196485,9 +196508,15 @@
         "TwoAxisHelicoid.PaperCollarChartNormalVelocity",
         "TwoAxisHelicoid.PaperCollarPlaneDifferential",
         "TwoAxisHelicoid.PaperCollaredCurveSingularIntersection",
+        "TwoAxisHelicoid.PaperCompactBoundaryClasses",
+        "TwoAxisHelicoid.PaperCompactBoundaryMorseSweep",
+        "TwoAxisHelicoid.PaperCompactBoundarySaddle",
+        "TwoAxisHelicoid.PaperCompactBoundaryTransport",
         "TwoAxisHelicoid.PaperCompactEmbeddedCurveCollar",
         "TwoAxisHelicoid.PaperCompactMultipleCurveResolution",
+        "TwoAxisHelicoid.PaperCompactSaddleHomology",
         "TwoAxisHelicoid.PaperCompactSingularChainSupport",
+        "TwoAxisHelicoid.PaperCompactSurfaceSingularH1Finite",
         "TwoAxisHelicoid.PaperCompactSurgeryUnchangedTrace",
         "TwoAxisHelicoid.PaperComplexLinePairContinuity",
         "TwoAxisHelicoid.PaperComplexLinePairSmooth",
@@ -196764,6 +196793,7 @@
         "TwoAxisHelicoid.PaperSpinPrescribedHeightTransport",
         "TwoAxisHelicoid.PaperSpinPullbackPreservesSquare",
         "TwoAxisHelicoid.PaperSpinQuadraticTransport",
+        "TwoAxisHelicoid.PaperSpinRadicalRegularLevel",
         "TwoAxisHelicoid.PaperSpinRealChartOrientation",
         "TwoAxisHelicoid.PaperSpinRealizedComponents",
         "TwoAxisHelicoid.PaperSpinRealizedSaddleCycles",
@@ -197561,7 +197591,7 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidSpinBoundaryGeometry"
       ],
-      "audit_sha256": "7f491e8d4c08f1616943b566d6ce7f34e6be162c0a01591c5785663e38816b6f"
+      "audit_sha256": "de6ebda9b30da520a22d9c936822dce890fb5ad8903bbf7d2e8d05151cae5426"
     },
     "SingularSetGeometryAudit.lean": {
       "root": "TwoAxisHelicoidSingularSetGeometry",

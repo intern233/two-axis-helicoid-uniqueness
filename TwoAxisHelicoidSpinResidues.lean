@@ -1,1 +1,2 @@
-import TwoAxisHelicoid.PaperSpinEvenDifferentialRoot
+import TwoAxisHelicoid.PaperHyperellipticOriginalDimension
+import TwoAxisHelicoid.PaperSpinBranchVelocityIndex

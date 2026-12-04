@@ -1,3 +1,3 @@
-import TwoAxisHelicoid.PaperGeneralSpinHomologyClauses
+import TwoAxisHelicoid.PaperActualCompactGeometricArf
 import TwoAxisHelicoid.PaperSpinPlanarBoundaryGluing
 import TwoAxisHelicoid.PaperSpinSaddleExteriorGluing
