@@ -1,2 +1,2 @@
-import TwoAxisHelicoid.PaperRealHyperellipticAtiyahParity
-import TwoAxisHelicoid.PaperSpinBeltramiPlaneHomeomorphism
+import TwoAxisHelicoid.PaperRealHyperellipticAllSpinParity
+import TwoAxisHelicoid.PaperSpinGeneralParametricBeltrami

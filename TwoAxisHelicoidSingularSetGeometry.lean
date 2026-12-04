@@ -1,2 +1,3 @@
-import TwoAxisHelicoid.PaperRawCanonicalSingularGerm
+import TwoAxisHelicoid.PaperFilledLeafCountability
 import TwoAxisHelicoid.PaperRawRegularSliceFilling
+import TwoAxisHelicoid.PaperRawSingularStableDisk
