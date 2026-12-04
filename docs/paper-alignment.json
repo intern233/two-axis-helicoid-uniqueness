@@ -7895,14 +7895,14 @@
             },
             {
               "file": "TwoAxisHelicoid/PaperSection8IntegerSpinBridge.lean",
-              "line": 87,
+              "line": 88,
               "kind": "theorem",
               "name": "paper_defprop_8_5_part_2",
               "prepublication_work_source_sha256": "a391daee62177de95ea2cf4ca70beece4561ce780496e2c27f561468b4b743d2",
               "prepublication_work_namespace_runs": [
                 "sec8-intspin-v4-20261201T182231"
               ],
-              "source_sha256": "28ed3969910ceed30a3c0fe45020c8cd647691bc1dfef1d291c70af99e2c116d"
+              "source_sha256": "19645a3b1b9f4be01e9e2660a485ec7e210fac5a8af03b41396aaf7cf71e723a"
             }
           ]
         },
@@ -8048,14 +8048,14 @@
             },
             {
               "file": "TwoAxisHelicoid/PaperSection8IntegerSpinBridge.lean",
-              "line": 147,
+              "line": 148,
               "kind": "theorem",
               "name": "paper_defprop_8_5_part_3_induced_iso",
               "prepublication_work_source_sha256": "a391daee62177de95ea2cf4ca70beece4561ce780496e2c27f561468b4b743d2",
               "prepublication_work_namespace_runs": [
                 "sec8-intspin-v4-20261201T182231"
               ],
-              "source_sha256": "28ed3969910ceed30a3c0fe45020c8cd647691bc1dfef1d291c70af99e2c116d"
+              "source_sha256": "19645a3b1b9f4be01e9e2660a485ec7e210fac5a8af03b41396aaf7cf71e723a"
             },
             {
               "file": "TwoAxisHelicoid/PaperMultiplierSpinStructure.lean",
@@ -12236,5 +12236,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "ddc49e2cc980567d31e625e580bdafd8ed1f9791f14dc6930ea9f3b045ba71ea"
+  "publication_source_inventory_sha256": "fbf284233b9b3e57859ed63d676e7635e963de7cc1806b367f4ce8284617204e"
 }
