@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-03T10:35:53.329856+00:00",
-  "source_inventory_sha256": "ddc49e2cc980567d31e625e580bdafd8ed1f9791f14dc6930ea9f3b045ba71ea",
+  "generated_utc": "2026-12-04T08:48:21.680754+00:00",
+  "source_inventory_sha256": "ad7c6f2d51a5bba36b7d3d23e6e95df4795dab8e6aae87b13014238720e6f911",
   "covered_module_count": 12660,
   "all_source_modules_covered": true,
   "audits": {

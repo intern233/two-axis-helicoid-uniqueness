@@ -3,7 +3,7 @@
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
   "module_count": 12660,
-  "total_source_bytes": 4473605211,
+  "total_source_bytes": 4473605387,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -47306,8 +47306,8 @@
     },
     "TwoAxisHelicoid/PaperSection8IntegerSpinBridge.lean": {
       "module": "TwoAxisHelicoid.PaperSection8IntegerSpinBridge",
-      "bytes": 23876,
-      "sha256": "28ed3969910ceed30a3c0fe45020c8cd647691bc1dfef1d291c70af99e2c116d",
+      "bytes": 24049,
+      "sha256": "9f9c6c207f445c5125290759366e595d8ed4c9ee5bad7de530e3c53b28bee5cf",
       "project_imports": [
         "TwoAxisHelicoid.PaperGeometricIntegerSpin",
         "TwoAxisHelicoid.PaperLemma83",
@@ -48122,8 +48122,8 @@
     },
     "TwoAxisHelicoid/PaperStatements.lean": {
       "module": "TwoAxisHelicoid.PaperStatements",
-      "bytes": 8199,
-      "sha256": "c1ef7f47f2f0c579c3e7b3cab10ad1540d9c405941435579c41aa132515fb3a9",
+      "bytes": 8202,
+      "sha256": "3be9c54d31514b6abf46a0a5d27d8b13107b8e949fc36f91369bfca4b3d58066",
       "project_imports": [
         "TwoAxisHelicoid.GeometricHelicoidHypotheses"
       ]
@@ -117791,7 +117791,7 @@
     "TwoAxisHelicoidFinalAlignmentSupplement20",
     "TwoAxisHelicoidFinalAlignmentSupplement21"
   ],
-  "updated_utc": "2026-12-03T02:23:51.223824+00:00",
+  "updated_utc": "2026-12-04T08:48:21.390393+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
