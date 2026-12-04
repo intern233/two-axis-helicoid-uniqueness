@@ -1,1 +1,1 @@
-import TwoAxisHelicoid.PaperHyperellipticDivisorSections
+import TwoAxisHelicoid.PaperSpinEvenDifferentialRoot

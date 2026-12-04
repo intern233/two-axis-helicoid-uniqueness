@@ -18,7 +18,7 @@
   "primary_open_obligations": [
     "Theorem 1.2 (open) and Proposition 4.5 (partial): from raw properly embedded minimal once-punctured-torus geometry with two orthogonal lines to existence of an asymptotic helicoid. Unconditional application-form Colding-Minicozzi IV one-sided curvature estimate (OneSidedDiskCurvatureUnconditional.paper_unconditional_one_sided_disk_estimate, quantifying over disk patches inside globally closed-embedded minimal surfaces with the boundary conditions verified here, rather than the broader local-disk statement of [CM04, Theorem 0.2]) and application-form two-sheet curvature estimate (TwoAxisUnconditionalCM4.paper_unconditional_two_near_sheets_estimate / TwoNearSheetsCurvatureEstimate, concerning distinct local ball components of one globally closed-embedded minimal surface with the stated global path-connection and TransverseDiskCutAt hypotheses and bounding curvature at the specified near-center point, rather than the broader disjoint-surfaces statement of [CM04, Corollary 0.4]) are proved without TraceData; Track A2/Branch 1-2 establishes global continuous unit normal (TwoAxisGlobalNormalAndThirdAxis.paper_surface_exists_continuous_unit_normal), third-axis blowdown regularity (paper_blowdown_third_axis_regular), two-plane slab exterior regularity and min/max flat planes (TwoAxisSlabExteriorRegularity, TwoAxisSlabExteriorAndFlatClosure, TwoAxisBranch2HalfspaceRigidity), regular-closure leaf saturation and halfspace flat-plane extraction (TwoAxisRegularClosureAndSlab), unconditional conical regularity wedges around nonzero singularities (TwoAxisSingularConicalWedge), quadratic-decay vs nonzero-singularity dichotomy (TwoAxisQuadraticDecayDichotomy), punctured-disk exponential-cover stability (TwoAxisPuncturedDiskCoverStability), global half-turn normal antisymmetry & single-sheet loop exclusion (TwoAxisHalfTurnNormalAntisymmetry), angular-defect bounds (PaperNonflatDoubleAngularDefect), intrinsic smooth universal cover, oriented double cover, Perron-Green parabolic/hyperbolic dichotomy, hyperbolic uniformization pullback, and parabolic Liouville theory (PaperSmoothUniversalCover..PaperParabolicLiouville), UNCONDITIONAL halfspace/origin-plane double-leaf barriers (PaperUnconditionalHalfspaceDoubleLeafBarrier), UNCONDITIONAL Osserman/Bernstein Gauss-cap omission planarity (PaperUnconditionalGaussCapPlanarity, with zero ExactOrderedAreaJacobiComparison, cm, completeness, or halfspace assumptions), negative-Jacobi-disk single-sheet forcing (PaperNegativeHarmonicDiskForcesSingleSheet), and raw isolated-origin nonflat-leaf existence (PaperOriginalIsolatedBlowdownNonflatLeaf). Track B establishes compact-disk-absorption uniformization (PaperUniformizationFromDiskAbsorption), two-axis vertical blowdown profile dichotomy (PaperVerticalProfileDichotomy), and complete reductions to Theorem12 from CompactDoublePoleModel (PaperB1MainReduction), framed vertical-axis & twisting-cone data (PaperTwistingConeReductionToTheorem12), framed two-graph-pair & polar-bound data (PaperTwoGraphReductionToTheorem12), and Construction29Parts23Model (PaperConstruction29Part4Bridge), while PaperProposition45 proves 2.9(4) => 4.5 unconditionally. Closing the remaining minimal raw-PDE blowdown bridges (general single-accumulation double-leaf planarity without Gauss-cap/halfspace/origin-plane barriers and local-to-global single-sheet / nonzero-singularity foliation extension) remains open.",
     "Construction-Theorem 2.9(2)-(3) (open) and 2.9(4) (partial): PaperConstruction29Part4Bridge.paper_construction_2_9_part_4_of_parts_2_3 unconditionally proves 2.9(2)+(3) => 2.9(4) for every raw PaperSurface without straight-line, symmetry, or peripheral-flux assumptions; PaperUniformizationFromDiskAbsorption proves simply-connectedness and plane/disk conformal uniformization from compact disk absorption, PaperTwistingConeReductionToTheorem12 constructs CompactDoublePoleModel from a vertical axis and physical twisting cone, and PaperTwoGraphReductionToTheorem12 constructs an asymptotic helicoid directly from a framed twisting graph pair with polar curvature bound. Deriving conformal compactification (2.9(2)) and meromorphic end data (2.9(3)) unconditionally from raw once-punctured-torus geometry remains open.",
-    "Section 8 (higher-genus g >= 2 homology-level theory and general open-domain 8.2(5)): Definition 8.1(1)-(3), 8.1(6), Lemma 8.2(1), 8.2(7), Lemma 8.3(1)-(4), Lemma 8.4 (abstract IsSurfaceSpinSquare + canonical 8.1(3) holomorphic atlas interface), Definition-Proposition 8.5(1)-(4), Proposition 8.7, and Theorem 8.8 are completely matched. On ARBITRARY Riemann surfaces Y of ANY genus, curve-level 8.1(4) and 8.2(3)-(5), the canonical H^1(Y; Z/2) spin-difference character (represented in Lean by a homomorphism H_1(Y; Z/2) -> Z/2), and smooth closed spin-field lifts on the quotient circle are proved (PaperGeneralSurfaceSpinWinding, PaperGeneralSurfaceSpinTorsor, PaperSmoothClosedSpinField), and Supplement21 adds 49 all-genus spin modules proving biholomorphic/spin-isomorphic H0 invariance and normalized Gauss-sum homeomorphism invariance (PaperAllGenusSpinInvariance), finite-dimensional H_1(Y; Z/2) and finite transverse curve bases for compact surfaces (PaperCompactSurfaceSingularH1Finite, PaperEverySurfaceFiniteTransverseCurves), and general-position multicurve crossing-pair finiteness and shift/reindexing invariance (PaperAllGenusMulticurveShiftAndCount, PaperActualCompactSpinGaussTwist). At the full homology level: on every compact genus-1 surface Y, 8.1(4)-(5) and 8.2(2)-(6) are proved; on every once-punctured compact genus-1 surface Y \\ {y0}, 8.1(4) and 8.2(2)-(5) (plus the 8.2(1) extension) are proved, while the compact-surface Arf and parity statements apply to the compact extension; on every open subset of a compact genus-one surface and on every open subset of the plane, homology-level 8.1(4) and 8.2(2)-(5) hold for all classes. PaperB1AllOpenNaturality establishes pullback naturality for arbitrary open domains, including disconnected domains. The homology-level quadratic refinement, its naturality, and the analytic Arf parity comparison in higher genus remain open."
+    "Section 8: the geometric quadratic refinement, its polar intersection form, open restriction, spin-isomorphism invariance and biholomorphic naturality hold on all mod-two singular classes of every connected spin Riemann surface (8.1(4), 8.2(2)\u2013(5)). General compact-surface normalization of the geometric Gauss sum in 8.1(5) and its equality to the parity of the original holomorphic section space in 8.2(6) are still open; the genus zero and genus one results remain available. For the literal single-curve wording of 8.1(4), existence of a single smooth embedded representative of every prescribed class is under separate review."
   ],
   "statements": [
     {
@@ -6512,7 +6512,7 @@
           "part": "item (4)",
           "tex": "Let $\\gamma$ be a smooth embedded closed curve in $Y$. A nowhere-zero smooth vector field $v$ along $\\gamma$ \\emph{lifts to $\\mathcal S$ along $\\gamma$} if there exists a smooth section $\\varsigma$ of $\\mathcal S$ along $\\gamma$ with $\\mu(\\varsigma)(v)\\in\\mathbb R_{>0}$ at each point of $\\gamma$. The quadratic form of \\cite[Section~2]{KS96} is\n$$\\mathfrak q_{\\mathcal S}:\\mathrm H_1(Y;\\mathbb Z/2)\\rightarrow\\mathbb Z/2,\\qquad\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\operatorname{wind}(\\gamma,v)+1,$$\nwhere $\\gamma$ is a smooth embedded closed curve representing $\\mathfrak c$, $v$ is a nowhere-zero smooth vector field along $\\gamma$ that lifts to $\\mathcal S$ along $\\gamma$, and $\\operatorname{wind}(\\gamma,v)\\in\\mathbb Z/2$ is the total turning number mod $2$ of $\\gamma'$ against $v$. The right side does not depend on the choices of $\\gamma$ and $v$ \\cite[Section~2, Theorem~1]{KS96}.",
           "semantic_status": "partial",
-          "alignment_note": "Partial (arbitrary-genus curve-level & smooth closed spin-lift theory plus full genus-1 / open-genus-1 / open-plane homology theory closed; higher-genus g >= 2 homology-level factorization remains separate). On arbitrary Riemann surfaces Y of any genus, PaperGeneralSurfaceSpinWinding proves curve-level Definition 8.1(4), PaperGeneralSurfaceSpinTorsor proves the H^1(Y; Z/2) spin-difference character formula (represented in Lean by a homomorphism H_1(Y; Z/2) -> Z/2), and PaperSmoothClosedSpinField proves smooth closed spin-lift existence (paper_definition_8_1_part_4_smooth_closed_lift), exact smooth/continuous lifting equivalence (paper_definition_8_1_part_4_smooth_lift_iff), and literal smooth-field winding parity (paper_definition_8_1_part_4_smooth_winding). Homology-level 8.1(4) is proved on every abstract compact genus-1 surface Y, every open subset U subset Y of a compact genus-1 surface, and every open planar domain U subset C.",
+          "alignment_note": "On every connected Riemann surface with a smooth spin square, the quadratic form is defined on actual mod-two singular homology. Its value on an embedded smooth circle equals one plus the winding for each smooth nowhere-zero tangent field with a positive spin lift. Such a field exists. The uniquely descended form therefore makes the value independent of the choices. Every class has an embedded multicurve representative. A construction of a single smooth embedded circle for each prescribed class is being checked separately for the literal single-curve wording.",
           "declared_names": [
             "paper_definition_8_1_part_4_genus_one",
             "actualSpinQuadratic_original_curve_winding",
@@ -6525,7 +6525,8 @@
             "paper_definition_8_1_part_4_open_genus_one",
             "paper_definition_8_1_part_4_smooth_closed_lift",
             "paper_definition_8_1_part_4_smooth_lift_iff",
-            "paper_definition_8_1_part_4_smooth_winding"
+            "paper_definition_8_1_part_4_smooth_winding",
+            "paper_definition_8_1_part_4_all_surfaces"
           ],
           "source_references": [
             {
@@ -6637,6 +6638,13 @@
               "line": 516,
               "kind": "theorem",
               "source_sha256": "2700da3613bc8a7502d66dcb234fc2bd0b472a59af1b7b5c8819d79becfa4ce0"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean",
+              "kind": "theorem",
+              "name": "paper_definition_8_1_part_4_all_surfaces",
+              "line": 32,
+              "source_sha256": "e5640b74bc18245d5496e6a42fe55b44c2e5bf0ab97201ad268bbff0b8f17089"
             }
           ]
         },
@@ -6890,8 +6898,8 @@
           "clause": "8.2(2)",
           "part": "item (2)",
           "tex": "For $\\mathfrak c_1,\\mathfrak c_2\\in \\mathrm H_1(Y;\\mathbb Z/2)$, with $\\cdot$ the intersection number mod $2$,\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c_1+\\mathfrak c_2)=\\mathfrak q_{\\mathcal S}(\\mathfrak c_1)+\\mathfrak q_{\\mathcal S}(\\mathfrak c_2)+\\mathfrak c_1\\cdot\\mathfrak c_2.$$",
-          "semantic_status": "partial",
-          "alignment_note": "Proved for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_2_genus_one), EVERY open subset U subset Y of a compact genus-1 Riemann surface (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_2_open_genus_one, generalizing Y \\ {y0}), and EVERY open planar domain U subset C (PaperOpenPlaneSpin.paper_lemma_8_2_part_2_open_plane, where the intersection form vanishes identically), plus the universal H^1(Y; Z/2) spin-difference character formula (represented in Lean by a homomorphism H_1(Y; Z/2) -> Z/2) on arbitrary Riemann surfaces (PaperGeneralSurfaceSpinTorsor.surfaceCurveSpinValue_add_difference). Arbitrary higher-genus (g >= 2) homology-level quadratic refinement against the mod-2 intersection pairing remains separate.",
+          "semantic_status": "matched",
+          "alignment_note": "On every connected spin Riemann surface the formula polarizes the descended quadratic form on all pairs of singular classes. The polar form realizes the mod-two transverse intersection count. Its geometric uniqueness is proved in PaperUniqueGeometricIntersectionForm.",
           "declared_names": [
             "paper_lemma_8_2_part_2_genus_one",
             "genusOneIntersection",
@@ -6900,7 +6908,8 @@
             "puncturedGenusOneIntersection",
             "paper_lemma_8_2_part_2_open_plane",
             "paper_lemma_8_2_part_2_open_genus_one",
-            "surfaceCurveSpinValue_add_difference"
+            "surfaceCurveSpinValue_add_difference",
+            "paper_lemma_8_2_part_2_all_surfaces"
           ],
           "source_references": [
             {
@@ -6982,6 +6991,13 @@
               "prepublication_work_source_sha256": "689f5b2c7c14b2fa2aec8cf9b0b297a3ffc6fad7e856acfae85a7c2709eb2fc4",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "6b3dbd4846791836f12c14fb47b2eb45f0dd4c36fb19b9bdf748a16c78de3166"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean",
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_2_all_surfaces",
+              "line": 57,
+              "source_sha256": "e5640b74bc18245d5496e6a42fe55b44c2e5bf0ab97201ad268bbff0b8f17089"
             }
           ]
         },
@@ -6989,8 +7005,8 @@
           "clause": "8.2(3)",
           "part": "item (3)",
           "tex": "If $\\mathfrak c\\in \\mathrm H_1(Y;\\mathbb Z/2)$ is represented by a smooth embedded closed curve $\\gamma$ in a connected open set $Y'\\subset Y$, and $[\\gamma]_{Y'}\\in \\mathrm H_1(Y';\\mathbb Z/2)$ is the class of $\\gamma$, then\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\mathfrak q_{\\mathcal S|_{Y'}}([\\gamma]_{Y'}).$$",
-          "semantic_status": "partial",
-          "alignment_note": "Proved on EVERY open subset U subset Y of EVERY abstract compact genus-1 Riemann surface Y at the full singular-H1 level, both for U subset Y (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_3_open_genus_one) and for arbitrary nested open subsets V subset U subset Y (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_3_nested_open_genus_one), matching puncturedGenusOneSpinQuadratic on Y \\ {y0}. Curve-level restriction compatibility holds on EVERY open subset U subset Y of an ARBITRARY Riemann surface Y of any genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_3_general_surface_curve). Homology-level restriction on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate. Homology-level nested restriction V <= U on arbitrary open planar domains U : Opens C is also proved in PaperGeometricSpinRefinements.paper_lemma_8_2_part_3_open_plane.",
+          "semantic_status": "matched",
+          "alignment_note": "Restriction to each connected open subset preserves the value on every mod-two singular class under the inclusion-induced map. In particular the equality holds for each embedded curve in the statement.",
           "declared_names": [
             "paper_lemma_8_2_part_3_punctured_genus_one",
             "paper_lemma_8_2_part_3_4_open_subset_genus_one",
@@ -6999,7 +7015,8 @@
             "paper_lemma_8_2_part_3_general_surface_curve",
             "paper_lemma_8_2_part_3_open_genus_one",
             "paper_lemma_8_2_part_3_nested_open_genus_one",
-            "paper_lemma_8_2_part_3_open_plane"
+            "paper_lemma_8_2_part_3_open_plane",
+            "paper_lemma_8_2_part_3_all_surfaces"
           ],
           "source_references": [
             {
@@ -7079,6 +7096,13 @@
               "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean",
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_3_all_surfaces",
+              "line": 64,
+              "source_sha256": "e5640b74bc18245d5496e6a42fe55b44c2e5bf0ab97201ad268bbff0b8f17089"
             }
           ]
         },
@@ -7086,15 +7110,16 @@
           "clause": "8.2(4)",
           "part": "item (4)",
           "tex": "If $Y'\\subset Y$ is a connected open set, $\\gamma$ is a smooth embedded closed curve in $Y'$, and $\\mathcal S'$, $\\mathcal S''$ are spin structures on $Y'$ with $\\mathcal S'\\cong\\mathcal S''$, then\n$$\\mathfrak q_{\\mathcal S'}([\\gamma]_{Y'})=\\mathfrak q_{\\mathcal S''}([\\gamma]_{Y'}).$$",
-          "semantic_status": "partial",
-          "alignment_note": "Proved at the full singular-H1 level for EVERY abstract compact genus-1 Riemann surface Y (PaperGenusOneSpin.paper_lemma_8_2_part_4_genus_one) and EVERY open subset U subset Y of a compact genus-1 Riemann surface (PaperSection8GeneralSurfaceSpin.paper_lemma_8_2_part_4_open_genus_one), and at the regular-C1 curve level on ARBITRARY Riemann surfaces Y of ANY genus (PaperGeneralSurfaceSpinWinding.paper_lemma_8_2_part_4_general_surface_curve). Homology-level isomorphism invariance on arbitrary higher-genus (g >= 2) Riemann surfaces remains separate. Homology-level spin-isomorphism invariance on arbitrary open planar domains U : Opens C is also proved in PaperGeometricSpinRefinements.paper_lemma_8_2_part_4_open_plane.",
+          "semantic_status": "matched",
+          "alignment_note": "Isomorphic spin structures on every connected Riemann surface have equal quadratic forms on its entire mod-two singular homology. Applying the theorem to the connected open subset yields the asserted value on each curve.",
           "declared_names": [
             "paper_lemma_8_2_part_4_genus_one",
             "paper_lemma_8_2_part_4_punctured_genus_one",
             "paper_lemma_8_2_part_3_4_open_subset_genus_one",
             "paper_lemma_8_2_part_4_general_surface_curve",
             "paper_lemma_8_2_part_4_open_genus_one",
-            "paper_lemma_8_2_part_4_open_plane"
+            "paper_lemma_8_2_part_4_open_plane",
+            "paper_lemma_8_2_part_4_all_surfaces"
           ],
           "source_references": [
             {
@@ -7156,6 +7181,13 @@
               "prepublication_work_source_sha256": "5f8bc2f3c63eeca329db3cee8fd00da5eb5bbec8e6cbf68cdf44215167b11216",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "9e8d44f449cb9a185e9ea1fb62dbd37bd381cd8813ec96f1356460f1ddaab172"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean",
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_4_all_surfaces",
+              "line": 81,
+              "source_sha256": "e5640b74bc18245d5496e6a42fe55b44c2e5bf0ab97201ad268bbff0b8f17089"
             }
           ]
         },
@@ -7163,8 +7195,8 @@
           "clause": "8.2(5)",
           "part": "item (5)",
           "tex": "For a Riemann surface $Y_1$ and a biholomorphism $F_0:Y_1\\rightarrow Y$,\n$$\\mathfrak q_{F_0^*\\mathcal S}=\\mathfrak q_{\\mathcal S}\\circ(F_0)_*.$$",
-          "semantic_status": "partial",
-          "alignment_note": "Full singular-H1 pullback naturality holds for period tori, compact genus-one surfaces, and once-punctured compact genus-one surfaces. It also holds on all singular classes for every biholomorphism between open subsets of compact genus-one surfaces, and between open subsets of the plane, including disconnected and empty domains. The proof uses a finite disjoint multicurve representative constructed for each class. The curve-level pullback formula holds for arbitrary Riemann surfaces. Full homology-level naturality in higher genus remains open.",
+          "semantic_status": "matched",
+          "alignment_note": "For every biholomorphism between connected Riemann surfaces the quadratic form of the actual pullback spin bundle equals the original quadratic form composed with the induced homology map, as functions on all mod-two singular classes.",
           "declared_names": [
             "paper_lemma_8_2_part_5_genus_one",
             "paper_lemma_8_2_part_5_punctured_genus_one",
@@ -7174,7 +7206,8 @@
             "paper_lemma_8_2_part_5_general_surface_curve",
             "paper_lemma_8_2_part_5_open_genus_one_curves",
             "paper_lemma_8_2_part_5_open_plane",
-            "paper_lemma_8_2_part_5_open_genus_one"
+            "paper_lemma_8_2_part_5_open_genus_one",
+            "paper_lemma_8_2_part_5_all_surfaces"
           ],
           "source_references": [
             {
@@ -7263,6 +7296,13 @@
               "kind": "theorem",
               "name": "paper_lemma_8_2_part_5_open_genus_one",
               "source_sha256": "ff785ca2e804402bbc64f25f31aa5b46ab90e40abd548c65edda28e8df566fd6"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean",
+              "kind": "theorem",
+              "name": "paper_lemma_8_2_part_5_all_surfaces",
+              "line": 91,
+              "source_sha256": "e5640b74bc18245d5496e6a42fe55b44c2e5bf0ab97201ad268bbff0b8f17089"
             }
           ]
         },
@@ -12236,5 +12276,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "e14abbb1e47cd5ffeb90b2855e6d75ead953c1dd2922d3322f52acf4221ceb31"
+  "publication_source_inventory_sha256": "a5cf4cf30d55a27ee551b6b7557cd750296a443c049e836f4082b65ba261d9f4"
 }

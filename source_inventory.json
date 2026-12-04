@@ -2,8 +2,8 @@
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
-  "module_count": 13304,
-  "total_source_bytes": 4476181606,
+  "module_count": 13367,
+  "total_source_bytes": 4476433747,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -40536,6 +40536,16 @@
         "TwoAxisHelicoid.PaperNonflatDoubleOmitsSingularCenter"
       ]
     },
+    "TwoAxisHelicoid/PaperActualExponentialCoordinateJets.lean": {
+      "module": "TwoAxisHelicoid.PaperActualExponentialCoordinateJets",
+      "bytes": 5555,
+      "sha256": "6be4b62ddb03ff1348356a43a4c5b57f2cb4b49fe3de2f0c766cfb0f5bf8cabe",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperUniformPhysicalGaussFields",
+        "TwoAxisHelicoid.PaperRadialPhysicalPhase",
+        "TwoAxisHelicoid.PaperPointedPhysicalDiskCompactness"
+      ]
+    },
     "TwoAxisHelicoid/PaperActualFiniteCollarMass.lean": {
       "module": "TwoAxisHelicoid.PaperActualFiniteCollarMass",
       "bytes": 3793,
@@ -40900,6 +40910,16 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperPhysicalWeierstrassRealJets",
         "TwoAxisHelicoid.PaperUniformBoundedGaussBilipschitz"
+      ]
+    },
+    "TwoAxisHelicoid/PaperActualPhysicalMetricJetLimit.lean": {
+      "module": "TwoAxisHelicoid.PaperActualPhysicalMetricJetLimit",
+      "bytes": 3375,
+      "sha256": "6e5522539b5b6b54457ae1556495ffae4bfd9907e20efad82d2ff8aaa12fbb9d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperCompactPostcomposedTwoJets",
+        "TwoAxisHelicoid.PaperCompactJacobiMetricJetLimit",
+        "TwoAxisHelicoid.PaperPhysicalFirstFundamentalForm"
       ]
     },
     "TwoAxisHelicoid/PaperActualPlaneLimitCollision.lean": {
@@ -41389,6 +41409,15 @@
       "sha256": "9740bdbd0ab5b9c45fc4903ddcf602260b8e5c045fb30546c0f735e17046b86b",
       "project_imports": [
         "TwoAxisHelicoid.PaperRawThirdAxisPairedDisks"
+      ]
+    },
+    "TwoAxisHelicoid/PaperAxialSupportComplexProjection.lean": {
+      "module": "TwoAxisHelicoid.PaperAxialSupportComplexProjection",
+      "bytes": 1300,
+      "sha256": "e60e73ef1a96040d75395a100a30e01745592b751bd4a3033d58926bdf3d38fe",
+      "project_imports": [
+        "TwoAxisHelicoid.TwoAxisHalfspaceLamination",
+        "TwoAxisHelicoid.RegularGraphCoordinates"
       ]
     },
     "TwoAxisHelicoid/PaperAxisCompactification.lean": {
@@ -42476,6 +42505,16 @@
         "TwoAxisHelicoid.PaperStatements"
       ]
     },
+    "TwoAxisHelicoid/PaperCompactJacobiMetricJetLimit.lean": {
+      "module": "TwoAxisHelicoid.PaperCompactJacobiMetricJetLimit",
+      "bytes": 5655,
+      "sha256": "cd84e7c764754e599171f3da8dfefe9c514f8e5e20f97d9f9bcbc342d13e76ba",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperCompactUniformTestIntegrals",
+        "TwoAxisHelicoid.PaperUniformJetPostcomposition",
+        "TwoAxisHelicoid.CoefficientCurvatureContinuity"
+      ]
+    },
     "TwoAxisHelicoid/PaperCompactLeafPhysicalHeightSlope.lean": {
       "module": "TwoAxisHelicoid.PaperCompactLeafPhysicalHeightSlope",
       "bytes": 2551,
@@ -42571,6 +42610,16 @@
       "sha256": "d5cc3733ca348eec91fc297a18e85123210ac25650680adfd9ec77c9af755eee",
       "project_imports": []
     },
+    "TwoAxisHelicoid/PaperCompactPostcomposedTwoJets.lean": {
+      "module": "TwoAxisHelicoid.PaperCompactPostcomposedTwoJets",
+      "bytes": 1909,
+      "sha256": "1ea00a5768cf30462addabb7e7d3b5bbf71916c261a4c46ea556e595a9caf988",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperProlongPhysicalTwoJets",
+        "TwoAxisHelicoid.PaperUniformJetPostcomposition",
+        "TwoAxisHelicoid.PaperConvertUniformPhysicalJets"
+      ]
+    },
     "TwoAxisHelicoid/PaperCompactSeedWindows.lean": {
       "module": "TwoAxisHelicoid.PaperCompactSeedWindows",
       "bytes": 2286,
@@ -42649,6 +42698,22 @@
       "sha256": "0d2ca867ee7f4c9de424c6bf96d7b3fcbe10661715e0dd8a2efb8734e2701613",
       "project_imports": [
         "TwoAxisHelicoid.CompactParameterLevelGraph"
+      ]
+    },
+    "TwoAxisHelicoid/PaperCompactUniformTestIntegrals.lean": {
+      "module": "TwoAxisHelicoid.PaperCompactUniformTestIntegrals",
+      "bytes": 3265,
+      "sha256": "f7828d79c9521aeeed360ee65e95f2420b978b0aad8c9c44b90263308fc543d0",
+      "project_imports": []
+    },
+    "TwoAxisHelicoid/PaperCompactWiseRadialDistanceComparison.lean": {
+      "module": "TwoAxisHelicoid.PaperCompactWiseRadialDistanceComparison",
+      "bytes": 3550,
+      "sha256": "9f9c293b44e144a1f4340724761473d99d2cee38b6de30e0c4c856520c4ea6f7",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRadialDistancePhysicalPaths",
+        "TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CurveSpeedCalculus",
+        "TwoAxisHelicoid.FiniteExponentialDistance"
       ]
     },
     "TwoAxisHelicoid/PaperCompactifiedSchwarz.lean": {
@@ -42839,6 +42904,15 @@
         "TwoAxisHelicoid.PlaneBilinearLaplacian"
       ]
     },
+    "TwoAxisHelicoid/PaperConformalChartSprayJets.lean": {
+      "module": "TwoAxisHelicoid.PaperConformalChartSprayJets",
+      "bytes": 4277,
+      "sha256": "dc5180de77aacef85f96144e778d4353cae313a36be9639b01a737cbb6282624",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPhysicalSprayCoordinates",
+        "TwoAxisHelicoid.Vendor.Plateau.Geometry.Geodesic.Equation.MetricSpray"
+      ]
+    },
     "TwoAxisHelicoid/PaperConformalCurvatureOnOpens.lean": {
       "module": "TwoAxisHelicoid.PaperConformalCurvatureOnOpens",
       "bytes": 7359,
@@ -43018,6 +43092,15 @@
       "sha256": "77e9068e7a27484afcc8f155be7eb6f1234745b6348b6ed1957b3e076ff85561",
       "project_imports": [
         "TwoAxisHelicoid.PaperActualSelfCrossingSpinCorrection"
+      ]
+    },
+    "TwoAxisHelicoid/PaperConvertUniformPhysicalJets.lean": {
+      "module": "TwoAxisHelicoid.PaperConvertUniformPhysicalJets",
+      "bytes": 2877,
+      "sha256": "f0ae6e78ee338f7b8772a7be9c1120564d9e076270f92cce86143d0f1c448223",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperUniformJetPostcomposition",
+        "TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.TimeJet.Evolution"
       ]
     },
     "TwoAxisHelicoid/PaperCoordinateOffPlaneSingleGeometry.lean": {
@@ -43671,6 +43754,16 @@
         "TwoAxisHelicoid.PaperStandardAxesFrame"
       ]
     },
+    "TwoAxisHelicoid/PaperExhaustingBoundedHeightGeometry.lean": {
+      "module": "TwoAxisHelicoid.PaperExhaustingBoundedHeightGeometry",
+      "bytes": 4445,
+      "sha256": "8b1a97d0ab50d747f36018dc76b7a57cf1d86be0eea9fcecbf636e967a23387d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperExhaustingDisksUniformGaussCoordinates",
+        "TwoAxisHelicoid.PaperUniformPhysicalGaussJetExpressions",
+        "TwoAxisHelicoid.PaperPhysicalGaussHeightMetric"
+      ]
+    },
     "TwoAxisHelicoid/PaperExhaustingClosedHeightBalls.lean": {
       "module": "TwoAxisHelicoid.PaperExhaustingClosedHeightBalls",
       "bytes": 2143,
@@ -43706,6 +43799,17 @@
         "TwoAxisHelicoid.PaperActualHeightDiskGaussianLower"
       ]
     },
+    "TwoAxisHelicoid/PaperExhaustingPhysicalExponentialBounds.lean": {
+      "module": "TwoAxisHelicoid.PaperExhaustingPhysicalExponentialBounds",
+      "bytes": 3987,
+      "sha256": "637aa573b605d7d7c83eadc835d811ef05d5615eb261e29e0fdc06623605d0e9",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperActualExponentialCoordinateJets",
+        "TwoAxisHelicoid.PaperExhaustingClosedHeightBalls",
+        "TwoAxisHelicoid.PaperExhaustingHeightBallGaussianLower",
+        "TwoAxisHelicoid.PaperSmoothPointedJetLimit"
+      ]
+    },
     "TwoAxisHelicoid/PaperExhaustingPhysicalJacobiStability.lean": {
       "module": "TwoAxisHelicoid.PaperExhaustingPhysicalJacobiStability",
       "bytes": 3504,
@@ -43716,6 +43820,24 @@
         "TwoAxisHelicoid.LocalParametrizationIntrinsicStability",
         "TwoAxisHelicoid.FiniteExponentialMetric",
         "TwoAxisHelicoid.FiniteExponentialDistance"
+      ]
+    },
+    "TwoAxisHelicoid/PaperExhaustingPhysicalLimitMinimality.lean": {
+      "module": "TwoAxisHelicoid.PaperExhaustingPhysicalLimitMinimality",
+      "bytes": 2375,
+      "sha256": "fb3d695a52bd0882ef5a87cf53f4c7074a35a164537434f85b6c6248d7db3d9a",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSmoothLimitMeanCurvature",
+        "TwoAxisHelicoid.PaperPlaneParameterSeparatorObstruction"
+      ]
+    },
+    "TwoAxisHelicoid/PaperExhaustingSmoothStableImmersion.lean": {
+      "module": "TwoAxisHelicoid.PaperExhaustingSmoothStableImmersion",
+      "bytes": 4822,
+      "sha256": "794bf8658914d77f6abe5901fcef61745de2fa58baf10148f89f01ecf0cc6703",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperExhaustingPhysicalExponentialBounds",
+        "TwoAxisHelicoid.PaperStableSmoothPhysicalLimit"
       ]
     },
     "TwoAxisHelicoid/PaperExplicitComplexMarking.lean": {
@@ -44399,6 +44521,16 @@
         "TwoAxisHelicoid.PaperHalfspaceCenteredChart"
       ]
     },
+    "TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean": {
+      "module": "TwoAxisHelicoid.PaperGeneralSpinHomologyClauses",
+      "bytes": 7330,
+      "sha256": "e5640b74bc18245d5496e6a42fe55b44c2e5bf0ab97201ad268bbff0b8f17089",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinAllSurfacesQuadratic",
+        "TwoAxisHelicoid.PaperUniqueGeometricIntersectionForm",
+        "TwoAxisHelicoid.PaperSmoothClosedSpinField"
+      ]
+    },
     "TwoAxisHelicoid/PaperGeneralSpinorHolomorphic.lean": {
       "module": "TwoAxisHelicoid.PaperGeneralSpinorHolomorphic",
       "bytes": 4879,
@@ -44479,6 +44611,17 @@
         "TwoAxisHelicoid.PaperFiniteQuadraticGaussSum",
         "TwoAxisHelicoid.GenusOneFromAnnularUniformization",
         "TwoAxisHelicoid.ProvedPlaneUniformization"
+      ]
+    },
+    "TwoAxisHelicoid/PaperGeodesicPhaseTransition.lean": {
+      "module": "TwoAxisHelicoid.PaperGeodesicPhaseTransition",
+      "bytes": 4901,
+      "sha256": "3c2578d165499a60bc33b243e371c0dde8106c94e7a16918eef6faacd83fe47f",
+      "project_imports": [
+        "TwoAxisHelicoid.ConformalDomainChristoffel",
+        "TwoAxisHelicoid.PaperPhysicalSprayCoordinates",
+        "TwoAxisHelicoid.Vendor.Plateau.Geometry.Geodesic.FiniteMetric.SmoothSpray",
+        "TwoAxisHelicoid.Vendor.Plateau.Geometry.Geodesic.Naturality.MetricSpray"
       ]
     },
     "TwoAxisHelicoid/PaperGeometricCoverImage.lean": {
@@ -47566,6 +47709,17 @@
         "TwoAxisHelicoid.PaperEverySmoothEmbeddedCircleCollar"
       ]
     },
+    "TwoAxisHelicoid/PaperOpenPlaneConformalGeodesic.lean": {
+      "module": "TwoAxisHelicoid.PaperOpenPlaneConformalGeodesic",
+      "bytes": 4427,
+      "sha256": "0bfdb558c7d9b83f8923e3310be78a160bd6c4fd6d1557da00e7d588f5761b32",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperConformalChartSprayJets",
+        "TwoAxisHelicoid.PaperGeodesicPhaseTransition",
+        "TwoAxisHelicoid.Vendor.Plateau.Topology.Manifold.LocalDiffeomorph.Open",
+        "TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Pullback.Chart"
+      ]
+    },
     "TwoAxisHelicoid/PaperOpenPlaneSpin.lean": {
       "module": "TwoAxisHelicoid.PaperOpenPlaneSpin",
       "bytes": 21209,
@@ -48017,6 +48171,24 @@
         "TwoAxisHelicoid.WeierstrassLogGauss"
       ]
     },
+    "TwoAxisHelicoid/PaperPhysicalChartGeodesicField.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalChartGeodesicField",
+      "bytes": 4282,
+      "sha256": "4e137dfae498ca54c05b6fd1ed24001f6365d8c58f639fbbc7b007c14c146470",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperOpenPlaneConformalGeodesic",
+        "TwoAxisHelicoid.PaperPushedPhysicalGeodesic",
+        "TwoAxisHelicoid.PaperPhysicalChartInverseFamily"
+      ]
+    },
+    "TwoAxisHelicoid/PaperPhysicalChartInverseFamily.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalChartInverseFamily",
+      "bytes": 4416,
+      "sha256": "a2740ef4232f32aae99237b34a4e46d65d0d03f21cc91da67e3c3d5c5d44a051",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPhysicalNormalThickening"
+      ]
+    },
     "TwoAxisHelicoid/PaperPhysicalChartTransition.lean": {
       "module": "TwoAxisHelicoid.PaperPhysicalChartTransition",
       "bytes": 2952,
@@ -48089,6 +48261,16 @@
         "TwoAxisHelicoid.FiniteExponentialMassDomination"
       ]
     },
+    "TwoAxisHelicoid/PaperPhysicalFirstFundamentalForm.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalFirstFundamentalForm",
+      "bytes": 2641,
+      "sha256": "63f82116db9d5c106077c11872127c79dd54d0f8d991dea85439287d432f4cdb",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPhysicalDiskInteriorCurvature",
+        "TwoAxisHelicoid.FiniteExponentialMetric",
+        "TwoAxisHelicoid.PlanarCoefficientMetric"
+      ]
+    },
     "TwoAxisHelicoid/PaperPhysicalFrameJacobiDensity.lean": {
       "module": "TwoAxisHelicoid.PaperPhysicalFrameJacobiDensity",
       "bytes": 3833,
@@ -48154,6 +48336,14 @@
         "TwoAxisHelicoid.PaperHorizontalGaussFibers"
       ]
     },
+    "TwoAxisHelicoid/PaperPhysicalLimitHeightSpeed.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalLimitHeightSpeed",
+      "bytes": 2692,
+      "sha256": "adabedd229f04ef616c75521eb234b60b6c4f90d4193bc8db4ad55e92945b1b2",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperExhaustingSmoothStableImmersion"
+      ]
+    },
     "TwoAxisHelicoid/PaperPhysicalLogHalfplane.lean": {
       "module": "TwoAxisHelicoid.PaperPhysicalLogHalfplane",
       "bytes": 2722,
@@ -48216,12 +48406,39 @@
         "TwoAxisHelicoid.TwoAxisLeafDoubleSheet"
       ]
     },
+    "TwoAxisHelicoid/PaperPhysicalRadialBallCompleteness.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalRadialBallCompleteness",
+      "bytes": 5154,
+      "sha256": "1591020c1ab084faffb62dc5c0b4add7fe7218556e835b507bebcfc214f1a80e",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperCompactWiseRadialDistanceComparison",
+        "TwoAxisHelicoid.PaperActualLeafRadialMetric"
+      ]
+    },
+    "TwoAxisHelicoid/PaperPhysicalRadialBallLimitTransfer.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalRadialBallLimitTransfer",
+      "bytes": 3803,
+      "sha256": "92680230935ab43908380103628db706a177f97f890d8248b61ae6238361d082",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPhysicalRadialSpeedComparison",
+        "TwoAxisHelicoid.PaperCompactWiseRadialDistanceComparison",
+        "TwoAxisHelicoid.PaperPhysicalSeparatorRadialMetric"
+      ]
+    },
     "TwoAxisHelicoid/PaperPhysicalRadialCutoffFlux.lean": {
       "module": "TwoAxisHelicoid.PaperPhysicalRadialCutoffFlux",
       "bytes": 4316,
       "sha256": "5e19cdb1172349c2dc8c14b88091d2087239ddf3ccb0c64d65a35c25a58c4de5",
       "project_imports": [
         "TwoAxisHelicoid.PaperRadialLogTiltIdentity"
+      ]
+    },
+    "TwoAxisHelicoid/PaperPhysicalRadialSpeedComparison.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalRadialSpeedComparison",
+      "bytes": 2634,
+      "sha256": "b0c2e3976a248ec0bbf7ea35294a89f282e94b427bb1947c9086ee3b22b0a348",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperActualPhysicalMetricJetLimit"
       ]
     },
     "TwoAxisHelicoid/PaperPhysicalReflectionCircle.lean": {
@@ -48242,6 +48459,15 @@
         "TwoAxisHelicoid.PaperSmallPhysicalJetHessian",
         "TwoAxisHelicoid.PaperNormalJetSegmentEstimates",
         "TwoAxisHelicoid.PaperWeakGraphHessianFullStability"
+      ]
+    },
+    "TwoAxisHelicoid/PaperPhysicalSeparatorRadialMetric.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalSeparatorRadialMetric",
+      "bytes": 2846,
+      "sha256": "eaeb9204d464493d4ca64e5309d7d58c3f047fe2f74f8211d11d34925d0ee7bf",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPhysicalDiskInteriorCurvature",
+        "TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Conformal.OfContDiff"
       ]
     },
     "TwoAxisHelicoid/PaperPhysicalSlabRadius.lean": {
@@ -48381,6 +48607,15 @@
       "sha256": "9751980ef77ed299f9a8c482e7931c7bf5c6f0dab4b816273ab61163e9b81130",
       "project_imports": [
         "TwoAxisHelicoid.PaperTransverseCurveCoordinates"
+      ]
+    },
+    "TwoAxisHelicoid/PaperPlaneParameterSeparatorObstruction.lean": {
+      "module": "TwoAxisHelicoid.PaperPlaneParameterSeparatorObstruction",
+      "bytes": 3814,
+      "sha256": "166e45c0d0641487ccea0e9a60c61943ac0d70dea3903402949238e8244ef77f",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperStableSeparatorLimitObstruction",
+        "TwoAxisHelicoid.PaperPhysicalLimitHeightSpeed"
       ]
     },
     "TwoAxisHelicoid/PaperPlaneSingularHomology.lean": {
@@ -48524,6 +48759,15 @@
         "TwoAxisHelicoid.PaperPositiveDiskBoundary"
       ]
     },
+    "TwoAxisHelicoid/PaperPositiveTrappingRadialComplete.lean": {
+      "module": "TwoAxisHelicoid.PaperPositiveTrappingRadialComplete",
+      "bytes": 2702,
+      "sha256": "f22e248045a5ad5cee4a9e1b613c31e4a7151d0f5c90f62888ace3e4aecf216c",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPhysicalRadialBallLimitTransfer",
+        "TwoAxisHelicoid.PaperPhysicalRadialBallCompleteness"
+      ]
+    },
     "TwoAxisHelicoid/PaperPowerFiberHeightCollision.lean": {
       "module": "TwoAxisHelicoid.PaperPowerFiberHeightCollision",
       "bytes": 2275,
@@ -48593,6 +48837,15 @@
       "project_imports": [
         "TwoAxisHelicoid.UniformMinimalTangentGraph",
         "TwoAxisHelicoid.PaperStatements"
+      ]
+    },
+    "TwoAxisHelicoid/PaperProlongPhysicalTwoJets.lean": {
+      "module": "TwoAxisHelicoid.PaperProlongPhysicalTwoJets",
+      "bytes": 5295,
+      "sha256": "61fde53a6e38b50769123790a78a51b4537a29f8dfd9d1f1de5bd90a75d67f2b",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperUniformJetPostcomposition",
+        "TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.TimeJet.Evolution"
       ]
     },
     "TwoAxisHelicoid/PaperProlongedSprayJets.lean": {
@@ -48983,6 +49236,15 @@
         "TwoAxisHelicoid.AntiholomorphicPunctureGerm"
       ]
     },
+    "TwoAxisHelicoid/PaperPushedPhysicalGeodesic.lean": {
+      "module": "TwoAxisHelicoid.PaperPushedPhysicalGeodesic",
+      "bytes": 3899,
+      "sha256": "44f50f680e7f4a03f1cc294e933ed8853ef881c6752b3195383e3cd63dc4b84a",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperGeodesicPhaseTransition",
+        "TwoAxisHelicoid.PaperConformalChartSprayJets"
+      ]
+    },
     "TwoAxisHelicoid/PaperQuadraticBundleMaps.lean": {
       "module": "TwoAxisHelicoid.PaperQuadraticBundleMaps",
       "bytes": 4555,
@@ -49283,6 +49545,16 @@
         "TwoAxisHelicoid.IntrinsicSurfaceMetric"
       ]
     },
+    "TwoAxisHelicoid/PaperRadialPhysicalPhase.lean": {
+      "module": "TwoAxisHelicoid.PaperRadialPhysicalPhase",
+      "bytes": 3422,
+      "sha256": "6bd13de10c49be68ae616b635329ba3cfeddbf7fad417111d658e4a060034801",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperLocalSprayAllOrderBounds",
+        "TwoAxisHelicoid.PaperPhysicalChartInverseFamily",
+        "TwoAxisHelicoid.PaperGeodesicPhaseTransition"
+      ]
+    },
     "TwoAxisHelicoid/PaperRadialPhysicalTubes.lean": {
       "module": "TwoAxisHelicoid.PaperRadialPhysicalTubes",
       "bytes": 3323,
@@ -49340,6 +49612,15 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperActualPatchApproximantImmersion",
         "TwoAxisHelicoid.HarmonicChartWeingartenFrame"
+      ]
+    },
+    "TwoAxisHelicoid/PaperRawAllHeightFrontiers.lean": {
+      "module": "TwoAxisHelicoid.PaperRawAllHeightFrontiers",
+      "bytes": 3580,
+      "sha256": "820bcad7a5b719310b59b2526080642bb62294c7be43dd8ae74dfc45a177efd5",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRawGenericHeightCompactFrontier",
+        "TwoAxisHelicoid.PaperHeightLevelDomains"
       ]
     },
     "TwoAxisHelicoid/PaperRawAllHeightLevels.lean": {
@@ -49518,6 +49799,15 @@
         "TwoAxisHelicoid.PaperRawSingleSheetActualTangentCoverage"
       ]
     },
+    "TwoAxisHelicoid/PaperRawEveryBlowdownHeightComponent.lean": {
+      "module": "TwoAxisHelicoid.PaperRawEveryBlowdownHeightComponent",
+      "bytes": 4739,
+      "sha256": "9c823347f0f99f428d4fbc21de16693032c97a5c4b44089a7285ebac9d5e2cf3",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRawAllHeightFrontiers",
+        "TwoAxisHelicoid.PaperRawBlowdownHeightComponentUnbounded"
+      ]
+    },
     "TwoAxisHelicoid/PaperRawFiniteGaussLimit.lean": {
       "module": "TwoAxisHelicoid.PaperRawFiniteGaussLimit",
       "bytes": 4098,
@@ -49604,6 +49894,16 @@
       "project_imports": [
         "TwoAxisHelicoid.PuncturedMinimalUnitNormal",
         "TwoAxisHelicoid.PaperGeometricInducedAtlas"
+      ]
+    },
+    "TwoAxisHelicoid/PaperRawIsolatedAxesPlaneContradiction.lean": {
+      "module": "TwoAxisHelicoid.PaperRawIsolatedAxesPlaneContradiction",
+      "bytes": 4161,
+      "sha256": "07837f22a4a0a115ca841a3670b8142690c37649dff91f4ee7fe4f95aefebe63",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperExhaustingPhysicalLimitMinimality",
+        "TwoAxisHelicoid.PaperRawPhysicalLimitRadialCompleteness",
+        "TwoAxisHelicoid.PaperRawAxialAllHeightsExhaustingPhysicalDisks"
       ]
     },
     "TwoAxisHelicoid/PaperRawIsolatedPlaneBlowdownImpossible.lean": {
@@ -49704,6 +50004,18 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperUniformRawNormal",
         "TwoAxisHelicoid.PaperPlaqueNormalAngle"
+      ]
+    },
+    "TwoAxisHelicoid/PaperRawPhysicalLimitRadialCompleteness.lean": {
+      "module": "TwoAxisHelicoid.PaperRawPhysicalLimitRadialCompleteness",
+      "bytes": 6707,
+      "sha256": "7af7637a9017b8e0a6d3b8a897ade64ea437a88f8978071f6eabc2c5161c629a",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPositiveTrappingRadialComplete",
+        "TwoAxisHelicoid.PaperAxialSupportComplexProjection",
+        "TwoAxisHelicoid.PaperRawRadialBallPhysicalTrapping",
+        "TwoAxisHelicoid.PaperExhaustingClosedHeightBalls",
+        "TwoAxisHelicoid.FiniteExponentialMetric"
       ]
     },
     "TwoAxisHelicoid/PaperRawPlanarSquareObstruction.lean": {
@@ -51182,6 +51494,15 @@
         "TwoAxisHelicoid.PaperSurfaceTransverseCurveResolution"
       ]
     },
+    "TwoAxisHelicoid/PaperSmoothLimitMeanCurvature.lean": {
+      "module": "TwoAxisHelicoid.PaperSmoothLimitMeanCurvature",
+      "bytes": 5662,
+      "sha256": "00f2050bded3096beb1d0dd1fc5fcfe87122949052f3f705cc9342f8f9dc4f32",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperExhaustingSmoothStableImmersion",
+        "TwoAxisHelicoid.MinimalSurfaceReparametrization"
+      ]
+    },
     "TwoAxisHelicoid/PaperSmoothLogSheetProjection.lean": {
       "module": "TwoAxisHelicoid.PaperSmoothLogSheetProjection",
       "bytes": 3138,
@@ -51431,6 +51752,40 @@
         "TwoAxisHelicoid.PaperSpinCutMulticurveExterior"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinAffineInfinityInverse.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinAffineInfinityInverse",
+      "bytes": 4468,
+      "sha256": "445903b2083ef95a13548ef998faf83b52193a6430c7382141fce05c1ab50cf7",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinAffineRamifiedAtlas"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinAffineRamifiedAtlas.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinAffineRamifiedAtlas",
+      "bytes": 4909,
+      "sha256": "b8ed07a9579b83224dae0b36b8f59df9457b7a3d57782080ea72280b7f593341",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinAffineRegularAtlas"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinAffineRegularAtlas.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinAffineRegularAtlas",
+      "bytes": 4482,
+      "sha256": "5aab58b5f35795bd230a3bd5480cf8488e6afbec428c114674f582f76f8d2792",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperHyperellipticDivisorSections",
+        "TwoAxisHelicoid.ComplexEndCompactification"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinAllSurfacesQuadratic.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinAllSurfacesQuadratic",
+      "bytes": 4402,
+      "sha256": "5ea7b020a26e047b5ee0d4ca449302bde814917c1daaf8d98860906f6b01f6e8",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinCompactFillingExterior",
+        "TwoAxisHelicoid.PaperSpinRefinementBiholomorphism"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinAnalyticJetIncidence.lean": {
       "module": "TwoAxisHelicoid.PaperSpinAnalyticJetIncidence",
       "bytes": 5104,
@@ -51482,6 +51837,22 @@
       "sha256": "e92f664701e653b28ffe99f0be5116043a12ab4135b48cf131ebb130450188a1",
       "project_imports": [
         "TwoAxisHelicoid.PaperCutoffCauchyParametrix"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinBranchCanonicalDifferential.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinBranchCanonicalDifferential",
+      "bytes": 5527,
+      "sha256": "4c3f2dd0041650576f0d63f9c8318bbb550275fa3ee76595d1745021915d5e7e",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinBranchCurveConnected"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinBranchCurveConnected.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinBranchCurveConnected",
+      "bytes": 4805,
+      "sha256": "a0a498c3030eb602599db11746111cddac997b5472951308e5870b9c5c2907c8",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinCompactBranchCurve"
       ]
     },
     "TwoAxisHelicoid/PaperSpinBranchDoubleCover.lean": {
@@ -51573,6 +51944,14 @@
         "TwoAxisHelicoid.PaperSurfaceChartRegularCircles"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinChartCotangentDifferential.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinChartCotangentDifferential",
+      "bytes": 3776,
+      "sha256": "a1fcd36bfad4addf9a70fa7c0870efcc884cdbdfda8d3fe0a763f597b975c928",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinDivisorNeighborhoods"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinChartNormalization.lean": {
       "module": "TwoAxisHelicoid.PaperSpinChartNormalization",
       "bytes": 3569,
@@ -51607,6 +51986,23 @@
         "TwoAxisHelicoid.PaperHomologyLoopGeneration"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinCompactBranchCurve.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinCompactBranchCurve",
+      "bytes": 4467,
+      "sha256": "f92bdc5e12b56ad1864684eb9ec5c7c51073f83c9e30c574b235d3399f58d7be",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinPuncturedInfinityAtlas"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinCompactFillingExterior.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinCompactFillingExterior",
+      "bytes": 4294,
+      "sha256": "475d4fac635bdd15f60ee12d477424f2643fc9f702c521626dfd2a1823115a83",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinSlitCrossingSign",
+        "TwoAxisHelicoid.PaperRegularLevelForCurveProjection"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinCompactIntegralKernel.lean": {
       "module": "TwoAxisHelicoid.PaperSpinCompactIntegralKernel",
       "bytes": 3681,
@@ -51632,12 +52028,28 @@
         "TwoAxisHelicoid.PaperSpinAnyMorseSlabParity"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinCompactPlanarRotation.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinCompactPlanarRotation",
+      "bytes": 3362,
+      "sha256": "7504c22cd78645bebef7b37701f205ddc0fcc95e0a799295020d27c287fedbc1",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinCompactRegularSublevel"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinCompactRegularMotion.lean": {
       "module": "TwoAxisHelicoid.PaperSpinCompactRegularMotion",
       "bytes": 3901,
       "sha256": "6556f166fb4d58bb8bf4da2a34e6685bc9a8b806cef8d1d4898c9c2459049aa6",
       "project_imports": [
         "TwoAxisHelicoid.PaperSpinLevelShiftDerivative"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinCompactRegularSublevel.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinCompactRegularSublevel",
+      "bytes": 4225,
+      "sha256": "b0eb1de91a7ae06b192edf4e405a54bd83e5fd577f8aababa3e47a4bb4e48166",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinCompactSurfaceQuadratic"
       ]
     },
     "TwoAxisHelicoid/PaperSpinCompactSmoothCutoff.lean": {
@@ -51878,6 +52290,15 @@
         "TwoAxisHelicoid.PaperGeneralSurfaceSpinTorsor"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinDipoleCutCoordinate.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinDipoleCutCoordinate",
+      "bytes": 4653,
+      "sha256": "2cea22e15fe5e4e27663309ea094c25f7127f89ff3bd1ffafe9ffc2ed7bbf8b6",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinNormalizedDipoleChart",
+        "TwoAxisHelicoid.PaperAnnularCollarIntersectionCut"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinDiskAntipodalTangent.lean": {
       "module": "TwoAxisHelicoid.PaperSpinDiskAntipodalTangent",
       "bytes": 1429,
@@ -51908,6 +52329,14 @@
       "sha256": "82fcfc66283164953bc99ea78eda0141eee5589b40ea9092b7dfdc9d562d900c",
       "project_imports": [
         "TwoAxisHelicoid.PaperSpinMorseGermTranslation"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinDivisorNeighborhoods.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinDivisorNeighborhoods",
+      "bytes": 4182,
+      "sha256": "6023f5c741203fc88c435d38db0df2eaa1885fb4706607825bec209202b423c9",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinTwoChartCanonicalSquare"
       ]
     },
     "TwoAxisHelicoid/PaperSpinDualPairingOnOverlap.lean": {
@@ -51965,6 +52394,14 @@
       "sha256": "20e3b71ffe88f0fa71c97e4006cd25f993e168c6f61fe2a8aa4d1b0a6b7b6e1d",
       "project_imports": [
         "TwoAxisHelicoid.PaperSpinBranchTraceExtension"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinEvenDifferentialRoot.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinEvenDifferentialRoot",
+      "bytes": 4413,
+      "sha256": "ecc199160775079668068f606263c8e944ff4fc3ea9127761ba2db763b93389d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinChartCotangentDifferential"
       ]
     },
     "TwoAxisHelicoid/PaperSpinExteriorArcInterpolation.lean": {
@@ -52226,6 +52663,14 @@
         "TwoAxisHelicoid.PaperSpinPositiveFieldExistence"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinLocalTwoPointAction.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinLocalTwoPointAction",
+      "bytes": 2214,
+      "sha256": "06d62fbc0fbb0be4bd2297108f75d063377ce083d2279141fb8d1c3983984665",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinSurfaceChartMotion"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinLocalizedHeightGerm.lean": {
       "module": "TwoAxisHelicoid.PaperSpinLocalizedHeightGerm",
       "bytes": 3729,
@@ -52327,6 +52772,14 @@
         "TwoAxisHelicoid.PaperSpinFiniteComponentH1"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinNormalizedDipoleChart.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinNormalizedDipoleChart",
+      "bytes": 1941,
+      "sha256": "dabb87e6de5f033cff52c5ff59b875e693ce6bae27327212c31d9469bf8636cb",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinTwoPointSmoothDisk"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinNullMorseLevel.lean": {
       "module": "TwoAxisHelicoid.PaperSpinNullMorseLevel",
       "bytes": 1893,
@@ -52402,6 +52855,14 @@
       "sha256": "4f52401534df8e0370628911016e9696a8cdfb2cbf30f26c7d472204fc93ebc2",
       "project_imports": [
         "TwoAxisHelicoid.PaperSpinMeasuredCircleCuts"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinPhysicalDipoleCut.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinPhysicalDipoleCut",
+      "bytes": 3007,
+      "sha256": "8d1e44566d65617cf1def4cdfa8408c339b7da4af262665f2cfe727ba42d4681",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinDipoleCutCoordinate"
       ]
     },
     "TwoAxisHelicoid/PaperSpinPlanarBoundaryGluing.lean": {
@@ -52511,6 +52972,14 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperSmoothSpinSquarePullback",
         "TwoAxisHelicoid.ComplexLineBundleScalarCompatibility"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinPuncturedInfinityAtlas.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinPuncturedInfinityAtlas",
+      "bytes": 5872,
+      "sha256": "6bbede220d92e942c8f0b03800a42c79728ad515a188f13c26efdc27940be5b0",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinAffineInfinityInverse"
       ]
     },
     "TwoAxisHelicoid/PaperSpinQuadraticTransport.lean": {
@@ -52898,6 +53367,40 @@
         "TwoAxisHelicoid.PaperSpinSmoothChartGluing"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinSlitCrossingSign.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinSlitCrossingSign",
+      "bytes": 4266,
+      "sha256": "7a43a5c27aadb30cbbc9717f8a7f28c59add329ff3da11300b8762ab8fce1a5f",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinSlitTransverseDerivative",
+        "TwoAxisHelicoid.PaperSimpleZeroSpinParity"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinSlitFiberCounting.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinSlitFiberCounting",
+      "bytes": 3387,
+      "sha256": "e14a15056278bd9c01b94afeb4be70c1e43e6c0b77c64a026441e0dce173d156",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinSlitRegularPullback"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinSlitRegularPullback.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinSlitRegularPullback",
+      "bytes": 2221,
+      "sha256": "4ca01b22d920921def8a0fc4af00ef8d40db96946ff9013345402cc877a9f9cd",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinPhysicalDipoleCut",
+        "TwoAxisHelicoid.PaperRegularFiberSingularIntersection"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinSlitTransverseDerivative.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinSlitTransverseDerivative",
+      "bytes": 3420,
+      "sha256": "43b924dcb3dc76eabce08b798f3d3aed34559419564fd8aaef41ada922c7f3c3",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinSlitFiberCounting"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinSmoothChartGluing.lean": {
       "module": "TwoAxisHelicoid.PaperSpinSmoothChartGluing",
       "bytes": 3673,
@@ -53021,6 +53524,14 @@
         "TwoAxisHelicoid.PaperMarkedFamilyJoin"
       ]
     },
+    "TwoAxisHelicoid/PaperSpinSurfaceChartMotion.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinSurfaceChartMotion",
+      "bytes": 2866,
+      "sha256": "d6eca0bc162d91548a7ce5bbb18d957c7cdfd6c498ebb6b1f58409bfd489be84",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinCompactPlanarRotation"
+      ]
+    },
     "TwoAxisHelicoid/PaperSpinSurfaceRegularStability.lean": {
       "module": "TwoAxisHelicoid.PaperSpinSurfaceRegularStability",
       "bytes": 2615,
@@ -53069,6 +53580,31 @@
       "sha256": "e7f40995ca5431c3f52c987c524f62827e2d7e6d5cac564fbbaaff162bdcdb12",
       "project_imports": [
         "TwoAxisHelicoid.PaperSpinCompactRegularMotion"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinTwoChartCanonicalSquare.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinTwoChartCanonicalSquare",
+      "bytes": 4923,
+      "sha256": "ca4a2d365a18af8d6086626a6b650a45686026f6dab79066f84297142018c5ce",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinTwoChartDivisorLine"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinTwoChartDivisorLine.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinTwoChartDivisorLine",
+      "bytes": 4063,
+      "sha256": "6150b64961f6f627de9d1cd106f60b54816116d808d3969fc0c8f74868242c9e",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinBranchCanonicalDifferential",
+        "TwoAxisHelicoid.PaperInducedSpinExistence"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSpinTwoPointSmoothDisk.lean": {
+      "module": "TwoAxisHelicoid.PaperSpinTwoPointSmoothDisk",
+      "bytes": 2765,
+      "sha256": "7059c2d7a2be5fe8eb6752f8bdbb8645db9251999839b57bc1788d79502d00ca",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSpinLocalTwoPointAction"
       ]
     },
     "TwoAxisHelicoid/PaperSpinUnparametrizedCircle.lean": {
@@ -53188,6 +53724,17 @@
         "TwoAxisHelicoid.PaperActualPlaneLimitCollision",
         "TwoAxisHelicoid.PaperPhysicalStableSeparatorFullPlane",
         "TwoAxisHelicoid.TwoAxisHalfspaceLamination"
+      ]
+    },
+    "TwoAxisHelicoid/PaperStableSmoothPhysicalLimit.lean": {
+      "module": "TwoAxisHelicoid.PaperStableSmoothPhysicalLimit",
+      "bytes": 6518,
+      "sha256": "bd4d8f3c61b9e9b07c763921d99a38ab485cc0c7f2ad72376eef899e6257d9b9",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperActualPhysicalMetricJetLimit",
+        "TwoAxisHelicoid.PaperExhaustingPhysicalJacobiStability",
+        "TwoAxisHelicoid.CoefficientCurvatureGerm",
+        "TwoAxisHelicoid.FiniteExponentialMetricMass"
       ]
     },
     "TwoAxisHelicoid/PaperStandardAxesFrame.lean": {
@@ -54317,6 +54864,12 @@
       "sha256": "5469908b77bfd28d804a1e7ff54d640075cb7e19973d3694c7f9f76b49cf42e7",
       "project_imports": []
     },
+    "TwoAxisHelicoid/PaperUniformJetPostcomposition.lean": {
+      "module": "TwoAxisHelicoid.PaperUniformJetPostcomposition",
+      "bytes": 1685,
+      "sha256": "ca4e8d353bcf788070d2b2a4b9169aa3600088d867648d619f1bc4a115baa8da",
+      "project_imports": []
+    },
     "TwoAxisHelicoid/PaperUniformLeafGaussDisks.lean": {
       "module": "TwoAxisHelicoid.PaperUniformLeafGaussDisks",
       "bytes": 4825,
@@ -54350,6 +54903,15 @@
       "sha256": "ebc3d8d1feaf5185760fcbf93ebeb15589a1328504de040bc4e843a976523ac8",
       "project_imports": [
         "TwoAxisHelicoid.PaperAntistokesMixedProfile"
+      ]
+    },
+    "TwoAxisHelicoid/PaperUniformPhysicalGaussFields.lean": {
+      "module": "TwoAxisHelicoid.PaperUniformPhysicalGaussFields",
+      "bytes": 4986,
+      "sha256": "ae67276f74ca083522d24713c96ed269be86be1ed90cc43b0ad11be4a08b66ae",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPhysicalChartGeodesicField",
+        "TwoAxisHelicoid.PaperExhaustingBoundedHeightGeometry"
       ]
     },
     "TwoAxisHelicoid/PaperUniformPhysicalGaussJetExpressions.lean": {
@@ -122792,11 +123354,12 @@
     },
     "TwoAxisHelicoidEndGeometry.lean": {
       "module": "TwoAxisHelicoidEndGeometry",
-      "bytes": 222,
-      "sha256": "70674e6c64c8fcaacadb71d270bd95f12bb6461cc3289661e8ca505d6026e17f",
+      "bytes": 282,
+      "sha256": "532d3b2a03b1cc6d73ba4819f3a3a9f184140a25816ffb3b0273080cdb4ccda1",
       "project_imports": [
         "TwoAxisHelicoid.PaperMixedHeightGaussSecondDerivative",
         "TwoAxisHelicoid.PaperRawCofinalPlaneSections",
+        "TwoAxisHelicoid.PaperRawEveryBlowdownHeightComponent",
         "TwoAxisHelicoid.PaperRawSparseHorizontalEnd",
         "TwoAxisHelicoid.PaperRawUnmarkedLocalGaussGeometry"
       ]
@@ -123282,12 +123845,10 @@
     },
     "TwoAxisHelicoidSingleLeafTopology.lean": {
       "module": "TwoAxisHelicoidSingleLeafTopology",
-      "bytes": 1339,
-      "sha256": "581fe861075a19488424bbbd6e7b188e681b56b0893585ec264332c97891edfd",
+      "bytes": 828,
+      "sha256": "f2d26f880bf54c45277bddb0d27c2e102172563f7aacbfcbae1580aa1c30ca4c",
       "project_imports": [
         "TwoAxisHelicoid.PaperCommonSupportPlaneSeparation",
-        "TwoAxisHelicoid.PaperExhaustingDisksUniformGaussCoordinates",
-        "TwoAxisHelicoid.PaperExhaustingPhysicalJacobiStability",
         "TwoAxisHelicoid.PaperIsolatedAnchoredSeparatorSequence",
         "TwoAxisHelicoid.PaperIsolatedAxialSpiral",
         "TwoAxisHelicoid.PaperIsolatedAxialThirdAxisTube",
@@ -123296,19 +123857,12 @@
         "TwoAxisHelicoid.PaperIsolatedRotatedLeafPair",
         "TwoAxisHelicoid.PaperIsolatedSameFilterHeightDisks",
         "TwoAxisHelicoid.PaperLeafProjectedLogHeight",
-        "TwoAxisHelicoid.PaperLocalSprayAllOrderBounds",
         "TwoAxisHelicoid.PaperNormalLeafChamberBarrier",
-        "TwoAxisHelicoid.PaperPhysicalGaussHeightMetric",
-        "TwoAxisHelicoid.PaperPhysicalNormalThickening",
-        "TwoAxisHelicoid.PaperPhysicalSprayCoordinates",
         "TwoAxisHelicoid.PaperRadialChamberCompleteness",
+        "TwoAxisHelicoid.PaperRawIsolatedAxesPlaneContradiction",
         "TwoAxisHelicoid.PaperRawPositivePointedSeparatorLimit",
-        "TwoAxisHelicoid.PaperRawRadialBallPhysicalTrapping",
-        "TwoAxisHelicoid.PaperSmoothPointedJetLimit",
-        "TwoAxisHelicoid.PaperStableSeparatorLimitObstruction",
         "TwoAxisHelicoid.PaperSupportPlaneLateCrossings",
-        "TwoAxisHelicoid.PaperThirdAxisForcesDoubleSheets",
-        "TwoAxisHelicoid.PaperUniformPhysicalGaussJetExpressions"
+        "TwoAxisHelicoid.PaperThirdAxisForcesDoubleSheets"
       ]
     },
     "TwoAxisHelicoidSingularSetGeometry.lean": {
@@ -123321,20 +123875,20 @@
     },
     "TwoAxisHelicoidSpinBoundaryGeometry.lean": {
       "module": "TwoAxisHelicoidSpinBoundaryGeometry",
-      "bytes": 163,
-      "sha256": "e1231760d633b7577cdaba86c585549a15dc043b7a5b6d414341e9ed0fce6198",
+      "bytes": 161,
+      "sha256": "156b47668f01a5ba649a2686be85bb598a7ee57037661f3bb295fd4272149c14",
       "project_imports": [
+        "TwoAxisHelicoid.PaperGeneralSpinHomologyClauses",
         "TwoAxisHelicoid.PaperSpinPlanarBoundaryGluing",
-        "TwoAxisHelicoid.PaperSpinRefinementBiholomorphism",
         "TwoAxisHelicoid.PaperSpinSaddleExteriorGluing"
       ]
     },
     "TwoAxisHelicoidSpinResidues.lean": {
       "module": "TwoAxisHelicoidSpinResidues",
-      "bytes": 57,
-      "sha256": "285c42a8b7296d10a1bc2c36df669a79415d278f1c3328a3f316f8352a0a2329",
+      "bytes": 53,
+      "sha256": "0f74bd9e62d37ca81d6e2be4ef7a1ac6f04bab148d356a7be5a8600a6716605b",
       "project_imports": [
-        "TwoAxisHelicoid.PaperHyperellipticDivisorSections"
+        "TwoAxisHelicoid.PaperSpinEvenDifferentialRoot"
       ]
     }
   },
@@ -123371,7 +123925,7 @@
     "TwoAxisHelicoidSpinBoundaryGeometry",
     "TwoAxisHelicoidSingularSetGeometry"
   ],
-  "updated_utc": "2026-12-04T15:51:10.300041+00:00",
+  "updated_utc": "2026-12-04T16:29:18.324477+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
