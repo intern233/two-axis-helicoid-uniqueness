@@ -1,2 +1,2 @@
-import TwoAxisHelicoid.PaperSpinDbarChartLaw
+import TwoAxisHelicoid.PaperOriginalSpinDolbeaultRange
 import TwoAxisHelicoid.PaperSpinJetFamilyParity

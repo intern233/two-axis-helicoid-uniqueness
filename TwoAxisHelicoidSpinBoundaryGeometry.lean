@@ -1,2 +1,4 @@
-import TwoAxisHelicoid.PaperSpinExtremumLocalParity
+import TwoAxisHelicoid.PaperSpinCriticalFiberLocalization
+import TwoAxisHelicoid.PaperSpinExtremumSlabParity
 import TwoAxisHelicoid.PaperSpinPlanarBoundaryGluing
+import TwoAxisHelicoid.PaperSpinSaddleBumpProfile
