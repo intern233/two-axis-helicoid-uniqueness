@@ -2,8 +2,8 @@
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
-  "module_count": 15756,
-  "total_source_bytes": 4485639460,
+  "module_count": 15763,
+  "total_source_bytes": 4485675698,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -48964,6 +48964,15 @@
         "TwoAxisHelicoid.PaperAllSheetsInAnyMultipleOfTheSelectedOriginalCurvatureLengthAdmitShortPaths"
       ]
     },
+    "TwoAxisHelicoid/PaperEveryDeepOriginalMaterialCircleHasArbitrarilyManyDistinctCrossingsOfEveryPrescribedPhysicalHeightPlaneAtHighConjugateValues.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryDeepOriginalMaterialCircleHasArbitrarilyManyDistinctCrossingsOfEveryPrescribedPhysicalHeightPlaneAtHighConjugateValues",
+      "bytes": 5772,
+      "sha256": "2a31b57a4737b58bf243d9abcc8652b5fb254d3e57b68f512ea5911ad3fbf9b1",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryFixedPhysicalHeightPlaneHasResidualConormalCentersWithDivergingSignedTurningOnEveryDeepOriginalCollarCircle",
+        "TwoAxisHelicoid.PaperLargeNegativeLogarithmicTurningForcesManyDistinctPositiveRayCrossingsOnTheSameCircle"
+      ]
+    },
     "TwoAxisHelicoid/PaperEveryDeletedNeighborhoodAtAnEssentialSingularityHitsEachSpecifiedComplexSegment.lean": {
       "module": "TwoAxisHelicoid.PaperEveryDeletedNeighborhoodAtAnEssentialSingularityHitsEachSpecifiedComplexSegment",
       "bytes": 1875,
@@ -49104,6 +49113,15 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperTheHolomorphicReciprocalRootOnAPositiveHalfPlaneTendsToThePunctureInEveryDirectionAtInfinity",
         "TwoAxisHelicoid.ComplexEndOnePointCharts"
+      ]
+    },
+    "TwoAxisHelicoid/PaperEveryFixedPhysicalHeightPlaneHasResidualConormalCentersWithDivergingSignedTurningOnEveryDeepOriginalCollarCircle.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryFixedPhysicalHeightPlaneHasResidualConormalCentersWithDivergingSignedTurningOnEveryDeepOriginalCollarCircle",
+      "bytes": 4013,
+      "sha256": "30f2b225904439ac01bb13a33e726872fd4218967457bdd7f8713cece1fec3d0",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheSignedTurningOfAHolomorphicHeightDivergesAroundEveryCofinalRegularValueOfTheOpenAnnulus",
+        "TwoAxisHelicoid.PaperAtEachPrescribedPhysicalHeightPlaneResidualExactConjugatesOccurEverywhereOnTheIdealCircle"
       ]
     },
     "TwoAxisHelicoid/PaperEveryFixedPhysicalPathInARegularFlatLevelHasUniformActualSeededNormalLifts.lean": {
@@ -49555,6 +49573,15 @@
         "TwoAxisHelicoid.PaperAtANonzeroTrueAxialSingularityAllOriginalConjugateHeightsVanish",
         "TwoAxisHelicoid.PaperEverySingularHeightGapHasOnlySingleLeaves",
         "TwoAxisHelicoid.PaperSingleLeafPhysicalConjugateLipschitz"
+      ]
+    },
+    "TwoAxisHelicoid/PaperEveryOriginalPairOfOrthogonalContainedLinesGivesTheHelicoidAndAllConclusionsOfProposition45.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryOriginalPairOfOrthogonalContainedLinesGivesTheHelicoidAndAllConclusionsOfProposition45",
+      "bytes": 3267,
+      "sha256": "b7525fc6297cd5d098e12e0f71b7b2bdbaa26d508c62723f8df624bad7dee43d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction",
+        "TwoAxisHelicoid.PaperProposition45"
       ]
     },
     "TwoAxisHelicoid/PaperEveryOriginalPlanarSheetCarriesTheOrientedQuarterTurnOfItsActualAxisVectorTrace.lean": {
@@ -54972,6 +54999,12 @@
         "TwoAxisHelicoid.CM4ThmII22",
         "TwoAxisHelicoid.CM1PropIII11"
       ]
+    },
+    "TwoAxisHelicoid/PaperLargeNegativeLogarithmicTurningForcesManyDistinctPositiveRayCrossingsOnTheSameCircle.lean": {
+      "module": "TwoAxisHelicoid.PaperLargeNegativeLogarithmicTurningForcesManyDistinctPositiveRayCrossingsOnTheSameCircle",
+      "bytes": 5699,
+      "sha256": "7e2d8b97b70203b3a6ed56816dc7881a84d5d683a8dcdf1d09e1bf1e14d65ff4",
+      "project_imports": []
     },
     "TwoAxisHelicoid/PaperLargeOriginalCurvatureTrapsEverySheetMeetingItsScaledBall.lean": {
       "module": "TwoAxisHelicoid.PaperLargeOriginalCurvatureTrapsEverySheetMeetingItsScaledBall",
@@ -74020,6 +74053,12 @@
         "TwoAxisHelicoid.PaperActualPhysicalHalfPlaneSheetsObeyAnAffineHeightBarrierAtInfinity"
       ]
     },
+    "TwoAxisHelicoid/PaperTheSignedLogarithmicFluxAcrossAnAnnulusCountsEverySimpleMaterialFiberWithItsOrientation.lean": {
+      "module": "TwoAxisHelicoid.PaperTheSignedLogarithmicFluxAcrossAnAnnulusCountsEverySimpleMaterialFiberWithItsOrientation",
+      "bytes": 5596,
+      "sha256": "6c2567cf77e4e216a1a97a91e51dfbe8bc562403dfa5a60beb70a8da7064156e",
+      "project_imports": []
+    },
     "TwoAxisHelicoid/PaperTheSignedPlanarCompanionCorrectionVanishesOverTheTrueAxis.lean": {
       "module": "TwoAxisHelicoid.PaperTheSignedPlanarCompanionCorrectionVanishesOverTheTrueAxis",
       "bytes": 3969,
@@ -74043,6 +74082,15 @@
       "sha256": "457d9c92f006ff863e8eff7a3de49cb9223f182757b99bea2bf13297f9cdb385",
       "project_imports": [
         "TwoAxisHelicoid.PaperContinuityAndTransverseMaterialProjectionForceTheGenuineRadialGraphToBeDifferentiable"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTheSignedTurningOfAHolomorphicHeightDivergesAroundEveryCofinalRegularValueOfTheOpenAnnulus.lean": {
+      "module": "TwoAxisHelicoid.PaperTheSignedTurningOfAHolomorphicHeightDivergesAroundEveryCofinalRegularValueOfTheOpenAnnulus",
+      "bytes": 6619,
+      "sha256": "58db158eafa0ab778229e7bd1264638f3a90b12c70c72b73c91f1c4b50bc57d6",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheSignedLogarithmicFluxAcrossAnAnnulusCountsEverySimpleMaterialFiberWithItsOrientation",
+        "TwoAxisHelicoid.PaperRegularRealHeightComponentsSeparateEveryExactComplexFiberOnTheActualAnnulus"
       ]
     },
     "TwoAxisHelicoid/PaperTheSpecifiedOnePointConformalFillingFollowsFromDivergenceOfTheOriginalShellResistanceSeries.lean": {
@@ -76733,6 +76781,16 @@
         "TwoAxisHelicoid.PuncturedCompactJordanSide",
         "TwoAxisHelicoid.PrescribedPlanarSchoenflies",
         "TwoAxisHelicoid.PlaneCircleWinding"
+      ]
+    },
+    "TwoAxisHelicoid/PaperWithoutAnyAxesEveryNonfillableOriginalEndHasUnboundedTwoSidedConormalPlaneSectionsOnEverySufficientlyDeepCircle.lean": {
+      "module": "TwoAxisHelicoid.PaperWithoutAnyAxesEveryNonfillableOriginalEndHasUnboundedTwoSidedConormalPlaneSectionsOnEverySufficientlyDeepCircle",
+      "bytes": 5094,
+      "sha256": "4f80161b1468fdf75a3f3b6755afa528ab82cdde70ecb68735b462e2335ddd02",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryDeepOriginalMaterialCircleHasArbitrarilyManyDistinctCrossingsOfEveryPrescribedPhysicalHeightPlaneAtHighConjugateValues",
+        "TwoAxisHelicoid.PaperPrescribedNoFillRoundCollar",
+        "TwoAxisHelicoid.PaperHalfspacePhysicalCoordinates"
       ]
     },
     "TwoAxisHelicoid/PaperZeroDoubleChargeTangents.lean": {
@@ -145307,10 +145365,10 @@
     },
     "TwoAxisHelicoidPaper.lean": {
       "module": "TwoAxisHelicoidPaper",
-      "bytes": 833,
-      "sha256": "c00bb55890dcd36f2cae736ea4beec5ea8f10eec046ef24a9eaeb8a919ecd055",
+      "bytes": 852,
+      "sha256": "650a42827599592f26d3a48ea16685a0bc2d6261dc23dc10325a6c236bfc94ec",
       "project_imports": [
-        "TwoAxisHelicoid.PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction",
+        "TwoAxisHelicoid.PaperEveryOriginalPairOfOrthogonalContainedLinesGivesTheHelicoidAndAllConclusionsOfProposition45",
         "TwoAxisHelicoid.PaperMainTheorems",
         "TwoAxisHelicoid.PaperTheorem15",
         "TwoAxisHelicoid.PaperStandardPosition",
@@ -145396,8 +145454,8 @@
     },
     "TwoAxisHelicoidSingularSetGeometry.lean": {
       "module": "TwoAxisHelicoidSingularSetGeometry",
-      "bytes": 3771,
-      "sha256": "23a1e160785f4b118ddefdec9a113886ec669c0a464ca5842915aa73b7a348f0",
+      "bytes": 3930,
+      "sha256": "eb0a4652b80da091ca88105da2f0b27b0451105147b808d6f7cce0b81dce7f58",
       "project_imports": [
         "TwoAxisHelicoid.PaperAFiniteSignedLevelCoverOfTheTrueGaussNormForcesTheActualGaussLogarithmicDoublePole",
         "TwoAxisHelicoid.PaperARegularRawBlowdownLeafMeetingEitherRayOfTheThirdAxisContainsThatEntireOpenRay",
@@ -145414,6 +145472,7 @@
         "TwoAxisHelicoid.PaperEveryNonzeroOriginalBlowdownSingularityOnATrueFlatLeafHasAnActualDoubleConeForTheEntireSingularSet",
         "TwoAxisHelicoid.PaperEveryNonzeroPointOfAnyGenuineOriginalBlowdownSingularSetHasALocalDoubleConeWithoutAnyPriorLeafClassification",
         "TwoAxisHelicoid.PaperEveryNonzeroRawBlowdownSingularityForcesAMacroscopicFailureOfAnySpatialLipschitzBoundForTheTrueConjugate",
+        "TwoAxisHelicoid.PaperEveryOriginalPairOfOrthogonalContainedLinesGivesTheHelicoidAndAllConclusionsOfProposition45",
         "TwoAxisHelicoid.PaperEveryOriginalSampleNearANonzeroSingularityHasOneMacroscopicOppositePairCapturingEveryPointAtEightInnerRadii",
         "TwoAxisHelicoid.PaperEverySmallOriginalScaleAdmitsAWholeTwoAxisProjectionAnnulusWithUniformTrueCurvatureAndWidth",
         "TwoAxisHelicoid.PaperFilledGraphCompactness",
@@ -145431,9 +145490,9 @@
         "TwoAxisHelicoid.PaperRawTwoAxisSurfaceHasAnActualMeromorphicHeightOrProperAxisPlaneProjectionOrEquatorialFlattening",
         "TwoAxisHelicoid.PaperTheOriginalOrthogonalLinesImplyTheLiteralConformallyPuncturedTorusPredicate",
         "TwoAxisHelicoid.PaperTheOriginalTwoAxisSurfaceHasAGenuineGlobalHarmonicConformalMarkedCover",
-        "TwoAxisHelicoid.PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction",
         "TwoAxisHelicoid.PaperTheTrueNormalOfEveryOriginalTwoAxisSurfaceBecomesPerpendicularToTheEntireThirdAxisInShrinkingCones",
         "TwoAxisHelicoid.PaperTheTwoTrueRadialSheetsCanBothBeReachedFromTheirCommonCurvatureCoreWithLinearPhysicalCost",
+        "TwoAxisHelicoid.PaperWithoutAnyAxesEveryNonfillableOriginalEndHasUnboundedTwoSidedConormalPlaneSectionsOnEverySufficientlyDeepCircle",
         "TwoAxisHelicoid.TwoAxisSingularDiskPlane"
       ]
     },
@@ -145492,7 +145551,7 @@
     "TwoAxisHelicoidSpinBoundaryGeometry",
     "TwoAxisHelicoidSingularSetGeometry"
   ],
-  "updated_utc": "2026-12-05T09:15:02.278275+00:00",
+  "updated_utc": "2026-12-05T09:21:29.420385+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
