@@ -1,0 +1,59 @@
+import TwoAxisHelicoid.PaperEveryPositiveHarmonicSpatialDiskWithUniformLowerChordsHasAnActualContinuousHorizontalInverseThroughItsLowCenterWithMultiplicativeTwoSidedHeightControl
+import TwoAxisHelicoid.PaperRawRegularUniformLeafDisks
+import TwoAxisHelicoid.PaperEachLowExteriorPointOfAnyPositiveFirstMergerLeafEvenWithUnboundedHeightStartsAProportionalProjectionSectionWhoseHeightIsControlledByTheSeedAlone
+noncomputable section
+namespace TwoAxisHelicoid.Paper
+open Set Filter Function Metric Topology InnerProductSpace
+open scoped RealInnerProductSpace Topology
+/-- The graph is inDisk the seed's own genuine leaf. All sufficiently low positive sheets near a regular face point share the same fixed horizontal radius. -/
+theorem FirstMergerRawBlowdown.near_each_regular_central_face_point_every_sufficiently_low_positive_primary_leaf_seed_extends_to_a_uniform_horizontal_graph_with_two_sided_multiplicative_height_control
+    {s:PaperSurface}{core:s.carrier}{a:ℕ→ℝ}(D:FirstMergerRawBlowdown s core a)
+    {n:E3}(flat:IsFlatBlowdownPlane D.atlas n 0){w:E3}(regular:w∉D.P):
+    let P:=concentrationPlaneProjection flat.1
+    let H:=fun z:E3=>inner ℝ n z
+    ∃η ρ δ:ℝ,0<η ∧ 0<ρ ∧ 0<δ ∧ ∀y∈D.L\D.P,dist y w<η→0<H y→H y<δ→
+      ∃G:C(ball (P y) ρ,E3),(∀z,P y=z.val→G z=y) ∧
+        ∀z,G z∈D.atlas.leaf y ∧ P (G z)=z.val ∧ H y/2≤H (G z) ∧ H (G z)≤2*H y:=by
+  intro P H
+  obtain ⟨η,R,m,B,ep,rp,rsmall,mp,_,charts⟩:=raw_regular_leaves_have_uniform_embedded_closed_disks D.finer D.atlas regular (D.regular w regular) D.hits D.outside
+  let ρ:=m*(R/256)/2
+  let δ:=m*R/128
+  have posρ:0<ρ:=by dsimp [ρ];positivity
+  have posδ:0<δ:=by dsimp [δ];positivity
+  refine ⟨η,ρ,δ,ep,posρ,posδ,?_⟩
+  intro y yr near hp low
+  obtain ⟨Q,_,leaf,chords,_⟩:=charts y yr.1 near
+  let X:=fun u:ℂ=>coordinateToEuclidean (Q.position u)
+  have x0:X 0=y:=Q.center
+  have positive:∀v∈D.atlas.leaf y,0<H v:=by
+    have yp:0 < inner ℝ y n:=(real_inner_comm n y) ▸ hp
+    have all:=(a_genuine_flat_plane_preserves_every_strict_height_order_on_an_actual_leaf s D.finer D.marks.shrinks D.atlas D.singular D.regular D.hits D.outside flat yr yp.ne').resolve_right (fun bad=>yp.asymm (bad y (D.atlas.mem_leaf_self _)))
+    intro v hv
+    change 0 < inner ℝ n v
+    rw [real_inner_comm]
+    exact all _ hv
+  have dom:closedBall (0:ℂ) R⊆ball 0 (1/4096):=closedBall_subset_ball rsmall
+  have ct:ContinuousOn X (closedBall 0 R):=(coordinateToEuclidean.continuous.comp_continuousOn Q.analytic.continuousOn).mono dom
+  have harmonic:HarmonicOnNhd (fun u=>H (X u)) (ball 0 R):=fun z hz=>(Q.harmonic z (dom (ball_subset_closedBall hz))).comp_CLM ((innerSL ℝ n).comp coordinateToEuclidean)
+  have small:64*H (X 0)/R≤ m/2:=by
+    rw [x0]
+    apply (div_le_iff₀ rp).mpr
+    change H y< m*R/128 at low
+    linarith only [low]
+  obtain ⟨T,t0,properties⟩:=a_uniformly_chord_bounded_minimal_disk_admits_a_horizontal_inverse_section_through_its_low_positive_center_with_height_comparable_to_that_center X flat.1 rp mp ct (fun u hu v hv=>(chords u hu v hv).1) harmonic (fun u hu=>positive _ (leaf u (ball_subset_closedBall hu))) small
+  let V:=ball (P y) ρ
+  let k(z:V):ball (P (X 0)) ρ:=⟨z.val,by rw [x0];exact z.property⟩
+  have kc:Continuous k:=Continuous.subtype_mk continuous_subtype_val _
+  have sub:closedBall (0:ℂ) (R/256)⊆closedBall 0 R:=closedBall_subset_closedBall (by linarith)
+  let G:C(V,E3):=⟨fun z=>X (T (k z)),ct.comp_continuous (T.continuous.comp kc) (fun z=>sub (properties (k z)).1)⟩
+  refine ⟨G,?_,?_⟩
+  · intro z eq
+    have ke:k z=⟨P (X 0),mem_ball_self posρ⟩:=Subtype.ext (eq.symm.trans (congrArg P x0.symm))
+    change X (T (k z))=y
+    rw [ke,t0,x0]
+  · intro z
+    obtain ⟨inDisk,inj,lo,hi⟩:=properties (k z)
+    exact ⟨leaf _ (sub inDisk),inj,(congrArg (fun v=>H v/2) x0.symm).le.trans lo,hi.trans_eq (congrArg (fun v=>2*H v) x0)⟩
+end TwoAxisHelicoid.Paper
+#print axioms TwoAxisHelicoid.Paper.FirstMergerRawBlowdown.near_each_regular_central_face_point_every_sufficiently_low_positive_primary_leaf_seed_extends_to_a_uniform_horizontal_graph_with_two_sided_multiplicative_height_control
+
