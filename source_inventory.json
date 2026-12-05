@@ -2,8 +2,8 @@
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
-  "module_count": 15754,
-  "total_source_bytes": 4485628854,
+  "module_count": 15756,
+  "total_source_bytes": 4485639460,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -49720,6 +49720,19 @@
         "TwoAxisHelicoid.PaperAProperHarmonicConformalEuclideanWindowCannotOmitAnAffineHalfspace"
       ]
     },
+    "TwoAxisHelicoid/PaperEveryRegularBasedPetalInOneHalfplaneHasAnActualClosedLiftInArbitrarilyThinMiddleHeightSlabs.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryRegularBasedPetalInOneHalfplaneHasAnActualClosedLiftInArbitrarilyThinMiddleHeightSlabs",
+      "bytes": 7193,
+      "sha256": "a724d72444cbb3543219091f0d6a3ed3e2dbaa56ab47de14e1cac5c9d852f9c8",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryBasedRegularProjectedLoopOnAnActualFlatPlaneHasTwoOppositeMaterialReturns",
+        "TwoAxisHelicoid.PaperEitherSignedCartesianTransverseCoordinateIsAnActualSurfaceChartOnTheRegularAxisPlane",
+        "TwoAxisHelicoid.PaperEveryNonzeroCoplanarSingularityHasAnActualRegularTangentPetalOnOneSignedOriginalAxis",
+        "TwoAxisHelicoid.PaperOppositeReflectedReturnsOfTwoActualMaterialPathsInOneOpenHalfplaneMustLandOnTheStartingAxis",
+        "TwoAxisHelicoid.PaperEveryActualLiftOfAnOffOriginProjectionCircleEventuallyAvoidsEachCompactMaterialCore",
+        "TwoAxisHelicoid.PaperEachPointOfEitherActualAxisHasAReflectionSymmetricMaterialHeightFiberAtEveryScale"
+      ]
+    },
     "TwoAxisHelicoid/PaperEveryRegularSingleLeafSliceIsAProperLineOffSingularHeights.lean": {
       "module": "TwoAxisHelicoid.PaperEveryRegularSingleLeafSliceIsAProperLineOffSingularHeights",
       "bytes": 5099,
@@ -73852,6 +73865,16 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperTwoActualStraightAxesSupplyTheOriginalPunctureAndTheFullRhombicMarkingWithoutEndAssumptions",
         "TwoAxisHelicoid.PaperGivenRhombicCoordinates"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction.lean": {
+      "module": "TwoAxisHelicoid.PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction",
+      "bytes": 4073,
+      "sha256": "3eed262bc3f78cbab2fbea20df7e2c0d3aaf88dc7a5f96df60a150cae2077431",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperARegularTangentPetalAroundAnActualNonzeroCentralSingularityMustFailToCloseInSomeThinSlab",
+        "TwoAxisHelicoid.PaperEveryRegularBasedPetalInOneHalfplaneHasAnActualClosedLiftInArbitrarilyThinMiddleHeightSlabs",
+        "TwoAxisHelicoid.PaperTheExactOriginalUniquenessTheoremReducesToExcludingOneNonzeroSingularityOfThePerpendicularBlowdown"
       ]
     },
     "TwoAxisHelicoid/PaperThePhysicalCirclePhaseLiftsToAMaterialLevelFunctionWithExactLocalSignedNormalCoordinates.lean": {
@@ -145284,9 +145307,10 @@
     },
     "TwoAxisHelicoidPaper.lean": {
       "module": "TwoAxisHelicoidPaper",
-      "bytes": 788,
-      "sha256": "854577807864666093b0053194d13653892d25ecb4d8f9675025d0c17d5560e0",
+      "bytes": 833,
+      "sha256": "c00bb55890dcd36f2cae736ea4beec5ea8f10eec046ef24a9eaeb8a919ecd055",
       "project_imports": [
+        "TwoAxisHelicoid.PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction",
         "TwoAxisHelicoid.PaperMainTheorems",
         "TwoAxisHelicoid.PaperTheorem15",
         "TwoAxisHelicoid.PaperStandardPosition",
@@ -145372,12 +145396,11 @@
     },
     "TwoAxisHelicoidSingularSetGeometry.lean": {
       "module": "TwoAxisHelicoidSingularSetGeometry",
-      "bytes": 4476,
-      "sha256": "639ba72d7b1f725319338b928edcd20131f4177397116014cab0528ed77d244b",
+      "bytes": 3771,
+      "sha256": "23a1e160785f4b118ddefdec9a113886ec669c0a464ca5842915aa73b7a348f0",
       "project_imports": [
         "TwoAxisHelicoid.PaperAFiniteSignedLevelCoverOfTheTrueGaussNormForcesTheActualGaussLogarithmicDoublePole",
         "TwoAxisHelicoid.PaperARegularRawBlowdownLeafMeetingEitherRayOfTheThirdAxisContainsThatEntireOpenRay",
-        "TwoAxisHelicoid.PaperARegularTangentPetalAroundAnActualNonzeroCentralSingularityMustFailToCloseInSomeThinSlab",
         "TwoAxisHelicoid.PaperASingleConnectedGenericHighSectionOfTheActualRawSurfaceForcesTheHeightDoublePole",
         "TwoAxisHelicoid.PaperAllButLocallyFinitelyManyOriginalProjectionCylindersHaveASingleTrueSectionCircleThroughAllFourGivenRays",
         "TwoAxisHelicoid.PaperAllEssentialGenericPlaneSectionsHaveTwoSidedUnitSphereContactsWithTrueMeridianNormalLimits",
@@ -145386,12 +145409,8 @@
         "TwoAxisHelicoid.PaperAnyEvenOrderPoleOfAnOriginalTwoAxisDirectionalHeightMustBeAlongOneOfTheTwoGivenPhysicalAxes",
         "TwoAxisHelicoid.PaperAtEveryTrueNonzeroBlowdownSingularityAllOriginalSamplesReachTwoInterleavingMacroscopicMaterialSheets",
         "TwoAxisHelicoid.PaperBothPhysicalPolarHalfPlanesHaveGenuineStrictWallsAtOneAndTheSameCutoff",
-        "TwoAxisHelicoid.PaperEachPointOfEitherActualAxisHasAReflectionSymmetricMaterialHeightFiberAtEveryScale",
         "TwoAxisHelicoid.PaperEachRealUnboundedAxialCoordinateOfTheMarkedTorusHasOddPoleDegreeOrResidualExactFibers",
-        "TwoAxisHelicoid.PaperEitherSignedCartesianTransverseCoordinateIsAnActualSurfaceChartOnTheRegularAxisPlane",
-        "TwoAxisHelicoid.PaperEveryActualLiftOfAnOffOriginProjectionCircleEventuallyAvoidsEachCompactMaterialCore",
         "TwoAxisHelicoid.PaperEveryActualTwoAxisSurfaceHasAnAxialHeightDoublePoleOrAPersistentAxisPlaneWithProperProjection",
-        "TwoAxisHelicoid.PaperEveryBasedRegularProjectedLoopOnAnActualFlatPlaneHasTwoOppositeMaterialReturns",
         "TwoAxisHelicoid.PaperEveryNonzeroOriginalBlowdownSingularityOnATrueFlatLeafHasAnActualDoubleConeForTheEntireSingularSet",
         "TwoAxisHelicoid.PaperEveryNonzeroPointOfAnyGenuineOriginalBlowdownSingularSetHasALocalDoubleConeWithoutAnyPriorLeafClassification",
         "TwoAxisHelicoid.PaperEveryNonzeroRawBlowdownSingularityForcesAMacroscopicFailureOfAnySpatialLipschitzBoundForTheTrueConjugate",
@@ -145402,7 +145421,6 @@
         "TwoAxisHelicoid.PaperLocalUniformContinuityOfTheTrueConjugateInPhysicalSpaceForcesFullRawCurvatureRegularity",
         "TwoAxisHelicoid.PaperNoLargeFlatProjectedMaterialDiskOnTheActualTwoAxisEndCanMeetBothAxesInItsCenter",
         "TwoAxisHelicoid.PaperOneGenericGaussLatitudeWithFinitelyManyActualEndComponentsForcesTheLogarithmicDoublePole",
-        "TwoAxisHelicoid.PaperOppositeReflectedReturnsOfTwoActualMaterialPathsInOneOpenHalfplaneMustLandOnTheStartingAxis",
         "TwoAxisHelicoid.PaperOriginalMaterialCoresOnArbitraryFlatSingularLevelsHaveGloballyAlignedGraphsAndTrueHorizontalShortPaths",
         "TwoAxisHelicoid.PaperOriginalMaterialPathsWithExactProjectionExistNearEveryRegularPhysicalEquatorInEveryLargeAnnulus",
         "TwoAxisHelicoid.PaperPersistentTrueAxialPlanesForceUniformSublinearGrowthForAllPhysicalCompanions",
@@ -145411,9 +145429,9 @@
         "TwoAxisHelicoid.PaperRawSingularStableDisk",
         "TwoAxisHelicoid.PaperRawSingularTangentContinuity",
         "TwoAxisHelicoid.PaperRawTwoAxisSurfaceHasAnActualMeromorphicHeightOrProperAxisPlaneProjectionOrEquatorialFlattening",
-        "TwoAxisHelicoid.PaperTheExactOriginalUniquenessTheoremReducesToExcludingOneNonzeroSingularityOfThePerpendicularBlowdown",
         "TwoAxisHelicoid.PaperTheOriginalOrthogonalLinesImplyTheLiteralConformallyPuncturedTorusPredicate",
         "TwoAxisHelicoid.PaperTheOriginalTwoAxisSurfaceHasAGenuineGlobalHarmonicConformalMarkedCover",
+        "TwoAxisHelicoid.PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction",
         "TwoAxisHelicoid.PaperTheTrueNormalOfEveryOriginalTwoAxisSurfaceBecomesPerpendicularToTheEntireThirdAxisInShrinkingCones",
         "TwoAxisHelicoid.PaperTheTwoTrueRadialSheetsCanBothBeReachedFromTheirCommonCurvatureCoreWithLinearPhysicalCost",
         "TwoAxisHelicoid.TwoAxisSingularDiskPlane"
@@ -145474,7 +145492,7 @@
     "TwoAxisHelicoidSpinBoundaryGeometry",
     "TwoAxisHelicoidSingularSetGeometry"
   ],
-  "updated_utc": "2026-12-05T09:12:18.094333+00:00",
+  "updated_utc": "2026-12-05T09:15:02.278275+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
