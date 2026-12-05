@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T01:38:28.392762+00:00",
-  "source_inventory_sha256": "f1644834fb80c142195776907e86b747028690da1f2358c2d2969cb2490578fa",
-  "covered_module_count": 14847,
+  "generated_utc": "2026-12-05T01:45:34.671271+00:00",
+  "source_inventory_sha256": "36155eccf6e65eb60e93029fe850035af4163fc70643733da53d3c5a2463b7b6",
+  "covered_module_count": 14854,
   "all_source_modules_covered": true,
   "audits": {
     "Audit.lean": {
@@ -187620,7 +187620,7 @@
     },
     "SingleLeafTopologyAudit.lean": {
       "root": "TwoAxisHelicoidSingleLeafTopology",
-      "module_count": 11732,
+      "module_count": 11739,
       "modules": [
         "TwoAxisHelicoid.AbelianIntegralBoundaryDegree",
         "TwoAxisHelicoid.AbelianIntegralDevelopment",
@@ -191255,6 +191255,7 @@
         "TwoAxisHelicoid.PaperClassTheorem",
         "TwoAxisHelicoid.PaperClassicalSingularPlaqueLimit",
         "TwoAxisHelicoid.PaperClopenLeavesMorreyExhaustion",
+        "TwoAxisHelicoid.PaperClosedDirectionsQuadraticCurvatureDichotomy",
         "TwoAxisHelicoid.PaperClosedDoubleOrSingularRadii",
         "TwoAxisHelicoid.PaperClosedParallelConcentrationPlanes",
         "TwoAxisHelicoid.PaperClosedPlanarPartOfMarkedSupport",
@@ -191451,7 +191452,9 @@
         "TwoAxisHelicoid.PaperEscapingMarksForceSecondarySingularity",
         "TwoAxisHelicoid.PaperEscapingRescaledBallMass",
         "TwoAxisHelicoid.PaperEveryAngularPatchShellDensity",
+        "TwoAxisHelicoid.PaperEveryDoubleSheetHeightIsGenuinelyFlat",
         "TwoAxisHelicoid.PaperEveryIdealAngleSeesGivenFlatCentralPlane",
+        "TwoAxisHelicoid.PaperEverySingularHeightGapHasOnlySingleLeaves",
         "TwoAxisHelicoid.PaperExactNormalPlaque",
         "TwoAxisHelicoid.PaperExactNormalProjectionCoordinate",
         "TwoAxisHelicoid.PaperExactOrderedAreaComparison",
@@ -191865,6 +191868,7 @@
         "TwoAxisHelicoid.PaperOneSidedLeafPlaneAccumulation",
         "TwoAxisHelicoid.PaperOneSidedSlabBarrier",
         "TwoAxisHelicoid.PaperOneSidedTangentCrossingObstruction",
+        "TwoAxisHelicoid.PaperOneTrueAxisForAllRawSingularities",
         "TwoAxisHelicoid.PaperOpenHalfspaceCompactSlices",
         "TwoAxisHelicoid.PaperOpenHalfspaceLeafHeightRange",
         "TwoAxisHelicoid.PaperOpenHarmonicImmersionCharts",
@@ -191950,6 +191954,7 @@
         "TwoAxisHelicoid.PaperPhysicalComponentMeetsNormalLine",
         "TwoAxisHelicoid.PaperPhysicalConformalDerivativeIdentities",
         "TwoAxisHelicoid.PaperPhysicalCriticalTiltParameters",
+        "TwoAxisHelicoid.PaperPhysicalCurvatureOutsideOneTrueAxisCone",
         "TwoAxisHelicoid.PaperPhysicalCurvedDiskFromCompactBall",
         "TwoAxisHelicoid.PaperPhysicalDiskComponentPaths",
         "TwoAxisHelicoid.PaperPhysicalDiskInteriorCurvature",
@@ -192231,6 +192236,7 @@
         "TwoAxisHelicoid.PaperRawSingleSingularProjection",
         "TwoAxisHelicoid.PaperRawSingularCenteredGraphs",
         "TwoAxisHelicoid.PaperRawSingularDiskGerm",
+        "TwoAxisHelicoid.PaperRawSingularHeightsExactlyFlatLevels",
         "TwoAxisHelicoid.PaperRawSingularOrTiltedContact",
         "TwoAxisHelicoid.PaperRawSingularSetCannotSupportTwoPlaneMaximumPrinciple",
         "TwoAxisHelicoid.PaperRawSingularStableDisk",
@@ -192454,6 +192460,7 @@
         "TwoAxisHelicoid.PaperTwoPhysicalAxesFourIdealEndpoints",
         "TwoAxisHelicoid.PaperTwoSheetsFlatComplementGraph",
         "TwoAxisHelicoid.PaperUltrafilterBoundedGaussPatch",
+        "TwoAxisHelicoid.PaperUnconditionalOriginalTwoAxisEquatorialEstimates",
         "TwoAxisHelicoid.PaperUnconditionalThinSlab",
         "TwoAxisHelicoid.PaperUndoPatchDilation",
         "TwoAxisHelicoid.PaperUniformBoundedActualGaussPatch",
@@ -199355,7 +199362,7 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidSingleLeafTopology"
       ],
-      "audit_sha256": "2526b48dad8086daf468d3d98b9bf058eb6763eff31dea4054391802cc15bd30"
+      "audit_sha256": "5330287e0558b03f585a355255d8d2a8d2d64a9976d6f60c618617cb7aacd60e"
     },
     "SpinBoundaryGeometryAudit.lean": {
       "root": "TwoAxisHelicoidSpinBoundaryGeometry",
