@@ -2,8 +2,8 @@
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
-  "module_count": 15922,
-  "total_source_bytes": 4486451374,
+  "module_count": 15945,
+  "total_source_bytes": 4486567402,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -41004,6 +41004,25 @@
         "TwoAxisHelicoid.PaperAnyActualRawLimitWithAFlatPlaneNormalToTheCommonPerpendicularMissesItsEntirePuncturedThirdAxis"
       ]
     },
+    "TwoAxisHelicoid/PaperAUniformNorthCapOmissionAlongAllShortActualMaterialPathsBoundsOriginalCurvatureAtTheirCommonSeed.lean": {
+      "module": "TwoAxisHelicoid.PaperAUniformNorthCapOmissionAlongAllShortActualMaterialPathsBoundsOriginalCurvatureAtTheirCommonSeed",
+      "bytes": 6122,
+      "sha256": "f014a05eea7d5b7db421f68c4428b4f53a9205759dac26239f91c47f839ca8f7",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAnOmittedNorthNormalCapOnAGenuinelyShortPathBallGivesANormalizedGaussDiskAtItsOriginalPhysicalCenter",
+        "TwoAxisHelicoid.PaperNormalizedGaussCurvatureRatio",
+        "TwoAxisHelicoid.HolomorphicDerivativeNoncollapse"
+      ]
+    },
+    "TwoAxisHelicoid/PaperAUniformPhysicalSpeedBoundOnLocalInverseDisksAllowsRadialContinuationTestingOnlyGenuinelyShortOriginalPaths.lean": {
+      "module": "TwoAxisHelicoid.PaperAUniformPhysicalSpeedBoundOnLocalInverseDisksAllowsRadialContinuationTestingOnlyGenuinelyShortOriginalPaths",
+      "bytes": 6142,
+      "sha256": "2823fad2efda63020a32bd4c7e876afe94632d44a352fc9fa2606ade8cce294d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperFinitePhysicalRayContinuation",
+        "TwoAxisHelicoid.PaperNormalizedIntrinsicPath"
+      ]
+    },
     "TwoAxisHelicoid/PaperAUniformTimeSubdivisionGluesLocalHeightControlledLiftsForArbitraryIndexedPhysicalPaths.lean": {
       "module": "TwoAxisHelicoid.PaperAUniformTimeSubdivisionGluesLocalHeightControlledLiftsForArbitraryIndexedPhysicalPaths",
       "bytes": 4445,
@@ -43412,6 +43431,26 @@
         "TwoAxisHelicoid.RegularGraphCoordinates"
       ]
     },
+    "TwoAxisHelicoid/PaperAnInverseDiskOnTheOriginalPhysicalScaleOnlyNeedsNormalControlOnTheClosureOfAShortMaterialPathBall.lean": {
+      "module": "TwoAxisHelicoid.PaperAnInverseDiskOnTheOriginalPhysicalScaleOnlyNeedsNormalControlOnTheClosureOfAShortMaterialPathBall",
+      "bytes": 3564,
+      "sha256": "68abab7158d3491d782b3ddbfbc50b7d4d00274b16df5bfbcd224661a17de2a0",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAUniformPhysicalSpeedBoundOnLocalInverseDisksAllowsRadialContinuationTestingOnlyGenuinelyShortOriginalPaths",
+        "TwoAxisHelicoid.PaperDyadicPhysicalPathConcatenation"
+      ]
+    },
+    "TwoAxisHelicoid/PaperAnOmittedNorthNormalCapOnAGenuinelyShortPathBallGivesANormalizedGaussDiskAtItsOriginalPhysicalCenter.lean": {
+      "module": "TwoAxisHelicoid.PaperAnOmittedNorthNormalCapOnAGenuinelyShortPathBallGivesANormalizedGaussDiskAtItsOriginalPhysicalCenter",
+      "bytes": 7121,
+      "sha256": "4af5628b10c7a9a8bf0d6a1bb98603f694307804f2ea78e2f8e373523785a328",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAnInverseDiskOnTheOriginalPhysicalScaleOnlyNeedsNormalControlOnTheClosureOfAShortMaterialPathBall",
+        "TwoAxisHelicoid.PaperSeparatedOriginalSamplesYieldTwoDisjointControlledIntrinsicBlowupCores",
+        "TwoAxisHelicoid.PaperAUniformlyExpandingEndPrimitiveHasLocalInverseChartsWithControlledOriginalPhysicalSpeed",
+        "TwoAxisHelicoid.PaperAContinuousMaterialInverseOfTheTrueHorizontalMinusPrimitiveIsAGenuineNormalizedFiniteGaussChart"
+      ]
+    },
     "TwoAxisHelicoid/PaperAnOmittedPhysicalConeOfAnUnmarkedOriginalSurfaceOrientsAllTrueBlowdownPlanesAndExcludesPositiveSingularOrDoubleLevels.lean": {
       "module": "TwoAxisHelicoid.PaperAnOmittedPhysicalConeOfAnUnmarkedOriginalSurfaceOrientsAllTrueBlowdownPlanesAndExcludesPositiveSingularOrDoubleLevels",
       "bytes": 7256,
@@ -44066,6 +44105,15 @@
       "sha256": "5f2b1f14a5b78056238d874eb76464e4e80e0a70adbdf02abd476e0240b2ff7f",
       "project_imports": [
         "TwoAxisHelicoid.PaperBothOpenMaterialSidesReachEachTrueFirstMergerMark"
+      ]
+    },
+    "TwoAxisHelicoid/PaperArbitrarilyThinOriginalProportionalShellsEvenWithMovingAffinePlanesForceThePrescribedConformalFilling.lean": {
+      "module": "TwoAxisHelicoid.PaperArbitrarilyThinOriginalProportionalShellsEvenWithMovingAffinePlanesForceThePrescribedConformalFilling",
+      "bytes": 2486,
+      "sha256": "0e28ec19d0c4c7181cd1a2d17bdee607870e4a7de55972918ecac5b6ac5d6436",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperShrinkingWidthInMovingOriginalAffineSlabsForcesZeroOffsetsAndACentralPlanarShellInEachGenuineBlowdown",
+        "TwoAxisHelicoid.PaperOneLocallyPlanarPhysicalShellOfASingleUnmarkedBlowdownForcesTheOriginalPrescribedConformalFilling"
       ]
     },
     "TwoAxisHelicoid/PaperArbitrarilyWideLogDisksOnAnyDistantLowMaterialSheetAreEmbeddedChartsOfTheActualComplexPuncture.lean": {
@@ -44948,6 +44996,16 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperRegularSupportingContactAlsoAtCentralOrigin",
         "TwoAxisHelicoid.PaperBoundedVaryingLeafReachesBothSidesOfOpenSlab"
+      ]
+    },
+    "TwoAxisHelicoid/PaperBothBoundaryPlanesOfEveryBoundedNonflatLeafOfAnArbitraryOriginalBlowdownContainGenuineCurvatureSingularities.lean": {
+      "module": "TwoAxisHelicoid.PaperBothBoundaryPlanesOfEveryBoundedNonflatLeafOfAnArbitraryOriginalBlowdownContainGenuineCurvatureSingularities",
+      "bytes": 7606,
+      "sha256": "c79939a4f206427720b9945c1f73c26b2e8ad595f389db00da7aaafa2c2931d0",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheTwoInfiniteTurnDirectionsOfEveryBoundedNonflatSingleLeafLocateBothTrueBoundaryPlanesOfItsFullHeightGap",
+        "TwoAxisHelicoid.PaperEveryAffineBoundaryFaceApproachedByAStrictlyTurningSingleLeafInAnActualBlowdownContainsAGenuineSingularity",
+        "TwoAxisHelicoid.PaperTrueSingleLeafSlicesEscapingArbitrarySingularHeights"
       ]
     },
     "TwoAxisHelicoid/PaperBothFirstMergerTracesSpanEveryCentralPlane.lean": {
@@ -49265,6 +49323,16 @@
         "TwoAxisHelicoid.PaperAPersistentCentralPlaneNormalToATrueContainedAxisForcesTheExactPhysicalHeightDoublePoleInEveryActualComplexPuncture"
       ]
     },
+    "TwoAxisHelicoid/PaperEveryAffineBoundaryFaceApproachedByAStrictlyTurningSingleLeafInAnActualBlowdownContainsAGenuineSingularity.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryAffineBoundaryFaceApproachedByAStrictlyTurningSingleLeafInAnActualBlowdownContainsAGenuineSingularity",
+      "bytes": 7039,
+      "sha256": "8b8b1cf6e1f0c983cfaa26fcc1e2d990df0d0c6f2031d41119dfc1955cbc55c0",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryCompactRegularSetHasUniformTransverseGraphSectionsForAnyOneSidedAffineLeafHeight",
+        "TwoAxisHelicoid.PaperUniformLowSectionsAcrossAFullCompactProjectedDiskForceAClosingTurnOnAnyLogarithmicSheetApproachingItsFace",
+        "TwoAxisHelicoid.PaperSingleLeafPuncturedProperness"
+      ]
+    },
     "TwoAxisHelicoid/PaperEveryAffinePlaneCrossesEachResidualOriginalMaterialRadiusAtArbitraryDepth.lean": {
       "module": "TwoAxisHelicoid.PaperEveryAffinePlaneCrossesEachResidualOriginalMaterialRadiusAtArbitraryDepth",
       "bytes": 5036,
@@ -49281,6 +49349,15 @@
       "sha256": "25e1982b9023888a2d61df20d99c4b851cea133e6a5765aaa2be950efcb32f74",
       "project_imports": [
         "TwoAxisHelicoid.PaperAProperHarmonicConformalEuclideanWindowCannotOmitAnAffineHalfspace"
+      ]
+    },
+    "TwoAxisHelicoid/PaperEveryAffineSlabContainingAnExactMaterialSphereContainsTheEntireSmallerOriginalMaterialBall.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryAffineSlabContainingAnExactMaterialSphereContainsTheEntireSmallerOriginalMaterialBall",
+      "bytes": 3372,
+      "sha256": "fb6a009abcbd172f594bc041637e5452b11515e849e9116c9bb707d455ad925f",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAnyLinearPhysicalHeightObeysTheMinimumPrincipleOnActualCompactPieces",
+        "TwoAxisHelicoid.PaperExteriorBallDomains"
       ]
     },
     "TwoAxisHelicoid/PaperEveryAngularPatchShellDensity.lean": {
@@ -49430,6 +49507,14 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperSmoothPhysicalTestsHaveTheirIntrinsicLaplacianGivenByTheConformalParameterLaplacianOnTheEntireSurface",
         "TwoAxisHelicoid.PaperPhysicalThinEnergyBallBound"
+      ]
+    },
+    "TwoAxisHelicoid/PaperEveryCompactRegularSetHasUniformTransverseGraphSectionsForAnyOneSidedAffineLeafHeight.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryCompactRegularSetHasUniformTransverseGraphSectionsForAnyOneSidedAffineLeafHeight",
+      "bytes": 9830,
+      "sha256": "17a1d4d676c296c348d5c89587482ae2322d049e0628d67016e538ad331f6672",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperLowLeafUniformPlanarSections"
       ]
     },
     "TwoAxisHelicoid/PaperEveryComponentOfATransverseOriginalCylinderAvoidingItsLidsIsOneGlobalMaterialGraph.lean": {
@@ -49893,6 +49978,15 @@
         "TwoAxisHelicoid.PaperOriginalSignedOpenArcsControlActualPositiveHeight"
       ]
     },
+    "TwoAxisHelicoid/PaperEveryInfiniteDistinctFiberOfAFarBoundedHeightLeafAccumulatesAtATrueParallelFlatLevel.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryInfiniteDistinctFiberOfAFarBoundedHeightLeafAccumulatesAtATrueParallelFlatLevel",
+      "bytes": 7043,
+      "sha256": "0ed49b758d53190d0f242a51f80bdaf4edffc132ef32f7e8a5d7d9109586fb16",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryExteriorLogarithmicSheetOfANonflatBoundedHeightLeafInAnyActualBlowdownHasStrictFullTurnOrder",
+        "TwoAxisHelicoid.PaperSingleSheetLeafIsOpenInSupport"
+      ]
+    },
     "TwoAxisHelicoid/PaperEveryIsometricComplexProjectionIsLocallyInjectiveOnTheTransverseOriginalSurface.lean": {
       "module": "TwoAxisHelicoid.PaperEveryIsometricComplexProjectionIsLocallyInjectiveOnTheTransverseOriginalSurface",
       "bytes": 1917,
@@ -49985,6 +50079,15 @@
         "TwoAxisHelicoid.PaperIsolatedRawNormalAxisLeaf"
       ]
     },
+    "TwoAxisHelicoid/PaperEveryMaterialSeedNearANonzeroSelectedSingularityAdmitsAContinuousShortLatitudeSweepThroughOneArbitrarilyHighCurvaturePoint.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryMaterialSeedNearANonzeroSelectedSingularityAdmitsAContinuousShortLatitudeSweepThroughOneArbitrarilyHighCurvaturePoint",
+      "bytes": 4917,
+      "sha256": "d782d229f4d307c2d0ee451c2e6c0f49d667e61036e204c16e10d0e572383619",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryNearSingularMaterialSeedReachesOneHighCurvatureCoreAndEveryOrientedNormalCapByShortOriginalPathsAtTheChosenScale",
+        "TwoAxisHelicoid.PaperTwoShortMeasuredMaterialPathsFromOneSeedAdmitASingleLipschitzConcatenationRunningThroughThatSeed"
+      ]
+    },
     "TwoAxisHelicoid/PaperEveryMaterialSheetInAnArbitraryFixedBlowupWindowHasUniformShortPaths.lean": {
       "module": "TwoAxisHelicoid.PaperEveryMaterialSheetInAnArbitraryFixedBlowupWindowHasUniformShortPaths",
       "bytes": 4851,
@@ -50031,6 +50134,15 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperAllGenuineBlowdownSingularitiesOfAnArbitraryPuncturedTorusHaveOneCommonHeightWithSinglePointNonzeroFibers",
         "TwoAxisHelicoid.PaperEveryNonzeroOriginalBlowdownSingularityOnATrueFlatLeafHasAnActualDoubleConeForTheEntireSingularSet"
+      ]
+    },
+    "TwoAxisHelicoid/PaperEveryNearSingularMaterialSeedReachesOneHighCurvatureCoreAndEveryOrientedNormalCapByShortOriginalPathsAtTheChosenScale.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryNearSingularMaterialSeedReachesOneHighCurvatureCoreAndEveryOrientedNormalCapByShortOriginalPathsAtTheChosenScale",
+      "bytes": 4608,
+      "sha256": "fbd263df74fffe5efb0de18c172c0f1b3639bf32d77b41a71fa81c50775eb748",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEverySufficientlyLargeOriginalCurvatureRadiusProductAllowsShortMaterialPathsToAllOrientedNormalCapsSimultaneously",
+        "TwoAxisHelicoid.PaperNonzeroRawSingularityForcesCurvatureNearEverySampleInIntrinsicPhysicalLength"
       ]
     },
     "TwoAxisHelicoid/PaperEveryNearbyMaterialSampleAtEveryNonzeroRawSingularityReachesOppositelyOrientedMacroscopicSheetsOnTheSameOriginalBlowupPair.lean": {
@@ -50435,6 +50547,14 @@
         "TwoAxisHelicoid.PaperRegularAtlasGivenNormalPlane"
       ]
     },
+    "TwoAxisHelicoid/PaperEveryPositiveSphereOfEveryBlowdownOfANonfillableOriginalEndHasUniformThreeDimensionalAffineWidth.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryPositiveSphereOfEveryBlowdownOfANonfillableOriginalEndHasUniformThreeDimensionalAffineWidth",
+      "bytes": 4110,
+      "sha256": "4933614bb5ee6ceaecf08cc60aa486db8f2759f4ba7b222d051a7478ebd8e223",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheFailureOfPrescribedFillingForcesUniformThreeDimensionalWidthOnEveryLargeExactOriginalSphere"
+      ]
+    },
     "TwoAxisHelicoid/PaperEveryPossibleMeromorphicHeightAxisHasAPoleOfOrderAtLeastTwoInEveryUnmarkedEndChart.lean": {
       "module": "TwoAxisHelicoid.PaperEveryPossibleMeromorphicHeightAxisHasAPoleOfOrderAtLeastTwoInEveryUnmarkedEndChart",
       "bytes": 3991,
@@ -50702,6 +50822,14 @@
         "TwoAxisHelicoid.PaperPrescribedNoFillRoundCollar"
       ]
     },
+    "TwoAxisHelicoid/PaperEverySufficientlyLargeOriginalCurvatureRadiusProductAllowsShortMaterialPathsToAllOrientedNormalCapsSimultaneously.lean": {
+      "module": "TwoAxisHelicoid.PaperEverySufficientlyLargeOriginalCurvatureRadiusProductAllowsShortMaterialPathsToAllOrientedNormalCapsSimultaneously",
+      "bytes": 2618,
+      "sha256": "7d205566d7c29494d82e6b58a6cc6054c578fb2ed293ef27b9768d0c72bce29d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperHighOriginalCurvatureForcesEveryFixedOrientedNormalCapAlongAShortMaterialPathAtTheSameCurvatureScale"
+      ]
+    },
     "TwoAxisHelicoid/PaperEverySufficientlySmallPhysicalEllipsoidForbidsAnyDoubleMidpointWithArmsJoiningOnBothSides.lean": {
       "module": "TwoAxisHelicoid.PaperEverySufficientlySmallPhysicalEllipsoidForbidsAnyDoubleMidpointWithArmsJoiningOnBothSides",
       "bytes": 5044,
@@ -50844,6 +50972,15 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperEveryProperConformalHarmonicPhysicalWindowHasDenseTrueComplexHeight",
         "TwoAxisHelicoid.PaperEveryTrueIdealAngleHasOriginalSamplesOnEachExactAffinePlane"
+      ]
+    },
+    "TwoAxisHelicoid/PaperEveryTrueTransverseDiskAtANonzeroCurvatureSingularityCanRealizeAllInteriorNormalLatitudesOnOneMaterialComponent.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryTrueTransverseDiskAtANonzeroCurvatureSingularityCanRealizeAllInteriorNormalLatitudesOnOneMaterialComponent",
+      "bytes": 4292,
+      "sha256": "21c70b7dba9b714c718b33b8a3eaa74ac2a4d9855b5640ed6a652eae3baf88bf",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEverySelectedOriginalBlowdownCanTrackArbitraryVaryingUnitNormalsAtOneGenuineCurvatureSingularityWithoutRefinement",
+        "TwoAxisHelicoid.PaperOriginalSingularDiskComponent"
       ]
     },
     "TwoAxisHelicoid/PaperEveryTrueVectorCompanionNearAnAxialSingularityTracksTheExactOriginalAxisTrace.lean": {
@@ -51417,6 +51554,14 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperEverySufficientlyHighProperLevelOnAFiniteModulusOriginalCollarHasOneConnectedMaterialContinuumSpanningAntipodalAngles",
         "TwoAxisHelicoid.PaperOriginalBoundedLengthPathsRetainIdealAngle"
+      ]
+    },
+    "TwoAxisHelicoid/PaperFailureOfPrescribedFillingForcesEveryLargeOriginalProportionalRingToHaveUniformWidthAgainstEveryMovingAffinePlane.lean": {
+      "module": "TwoAxisHelicoid.PaperFailureOfPrescribedFillingForcesEveryLargeOriginalProportionalRingToHaveUniformWidthAgainstEveryMovingAffinePlane",
+      "bytes": 2253,
+      "sha256": "55ec4f6eefdf900e9b5eb1cb82ad391722d9583ebc59c9ba9d2b3815c81611ab",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperArbitrarilyThinOriginalProportionalShellsEvenWithMovingAffinePlanesForceThePrescribedConformalFilling"
       ]
     },
     "TwoAxisHelicoid/PaperFaithfulNormalForm.lean": {
@@ -54272,6 +54417,17 @@
       "sha256": "4eba644e71e71ca70ca3257dc1d2c1c6716ce3db74696dd5060869792cfe59ff",
       "project_imports": [
         "TwoAxisHelicoid.PaperRawPolarMarksCurvatureDoubling"
+      ]
+    },
+    "TwoAxisHelicoid/PaperHighOriginalCurvatureForcesEveryFixedOrientedNormalCapAlongAShortMaterialPathAtTheSameCurvatureScale.lean": {
+      "module": "TwoAxisHelicoid.PaperHighOriginalCurvatureForcesEveryFixedOrientedNormalCapAlongAShortMaterialPathAtTheSameCurvatureScale",
+      "bytes": 5488,
+      "sha256": "5516dbe040752b0e91ad54a8b571be2c192d9fc75d5a43fdf708e2b24e95f107",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAUniformNorthCapOmissionAlongAllShortActualMaterialPathsBoundsOriginalCurvatureAtTheirCommonSeed",
+        "TwoAxisHelicoid.PaperTheActualNormalsOfEveryProperlyEmbeddedUnmarkedMinimalPuncturedTorusApproachEveryPointOfTheUnitSphere",
+        "TwoAxisHelicoid.PaperRawEuclideanInducedMetric",
+        "TwoAxisHelicoid.MinimalNonpositiveCurvature"
       ]
     },
     "TwoAxisHelicoid/PaperHigherGaussPoleExclusion.lean": {
@@ -59093,6 +59249,14 @@
       "sha256": "9361291117f7bb43694ef6f176209a91101de99c5461bbf81f24c334d0aa8ae7",
       "project_imports": [
         "TwoAxisHelicoid.ExteriorHeightEscape"
+      ]
+    },
+    "TwoAxisHelicoid/PaperOneExactCoplanarSphereOfAnyUpperOriginalBlowdownSupportAlreadyFillsThePrescribedComplexStructure.lean": {
+      "module": "TwoAxisHelicoid.PaperOneExactCoplanarSphereOfAnyUpperOriginalBlowdownSupportAlreadyFillsThePrescribedComplexStructure",
+      "bytes": 3005,
+      "sha256": "bbbf4c2fc14dc574116a61f1a908b7aed42d5c0cdc25b8e861651f246f8d650f",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryPositiveSphereOfEveryBlowdownOfANonfillableOriginalEndHasUniformThreeDimensionalAffineWidth"
       ]
     },
     "TwoAxisHelicoid/PaperOneFinitelyPartitionedRegularLevelOfAPuncturedHolomorphicHeightGivesMeromorphicExtension.lean": {
@@ -67459,6 +67623,14 @@
         "TwoAxisHelicoid.PaperPhysicalLipschitzPathFlux"
       ]
     },
+    "TwoAxisHelicoid/PaperShrinkingWidthInMovingOriginalAffineSlabsForcesZeroOffsetsAndACentralPlanarShellInEachGenuineBlowdown.lean": {
+      "module": "TwoAxisHelicoid.PaperShrinkingWidthInMovingOriginalAffineSlabsForcesZeroOffsetsAndACentralPlanarShellInEachGenuineBlowdown",
+      "bytes": 4236,
+      "sha256": "7c12bc7034956c7a3237d6accb783493ef50907ddb3798441c1439e47a67a53d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheCentralPlaneAndEveryPhysicalConcentrationLevelOfEveryUnmarkedBlowdownHaveUnboundedGenuineMaterialMultiplicity"
+      ]
+    },
     "TwoAxisHelicoid/PaperSigmaLatticeQuasiperiod.lean": {
       "module": "TwoAxisHelicoid.PaperSigmaLatticeQuasiperiod",
       "bytes": 8586,
@@ -75011,6 +75183,15 @@
         "TwoAxisHelicoid.PaperQualitativeEndCompactModel"
       ]
     },
+    "TwoAxisHelicoid/PaperTheFailureOfPrescribedFillingForcesUniformThreeDimensionalWidthOnEveryLargeExactOriginalSphere.lean": {
+      "module": "TwoAxisHelicoid.PaperTheFailureOfPrescribedFillingForcesUniformThreeDimensionalWidthOnEveryLargeExactOriginalSphere",
+      "bytes": 2040,
+      "sha256": "438c790d65bcfe006b29f5d25000529c41cd503086fed3c3cbee85438356e694",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryAffineSlabContainingAnExactMaterialSphereContainsTheEntireSmallerOriginalMaterialBall",
+        "TwoAxisHelicoid.PaperFailureOfPrescribedFillingForcesEveryLargeOriginalProportionalRingToHaveUniformWidthAgainstEveryMovingAffinePlane"
+      ]
+    },
     "TwoAxisHelicoid/PaperTheFiniteSignedPolarCoverOfTheActualCentralPlaneHasFiniteNodalDomainsOnEveryInteriorSheet.lean": {
       "module": "TwoAxisHelicoid.PaperTheFiniteSignedPolarCoverOfTheActualCentralPlaneHasFiniteNodalDomainsOnEveryInteriorSheet",
       "bytes": 4724,
@@ -75571,6 +75752,14 @@
         "TwoAxisHelicoid.PaperEveryTrueOppositeMacroscopicSheetPairHasCommonPhysicalRadialSectionsWithUniformPrimaryNormalBound",
         "TwoAxisHelicoid.PaperTheTrueInterleavedOriginalMacroscopicSheetsHaveSharpSmallVerticalSeparationOnEachCompleteTurn",
         "TwoAxisHelicoid.PaperOrientedTangentComplex"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTheTwoInfiniteTurnDirectionsOfEveryBoundedNonflatSingleLeafLocateBothTrueBoundaryPlanesOfItsFullHeightGap.lean": {
+      "module": "TwoAxisHelicoid.PaperTheTwoInfiniteTurnDirectionsOfEveryBoundedNonflatSingleLeafLocateBothTrueBoundaryPlanesOfItsFullHeightGap",
+      "bytes": 7067,
+      "sha256": "3ae4cb1a61c86a4190b9050040037ca40bf912ab0f1493a561a7501629a618bd",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryInfiniteDistinctFiberOfAFarBoundedHeightLeafAccumulatesAtATrueParallelFlatLevel"
       ]
     },
     "TwoAxisHelicoid/PaperTheTwoPolesOfEveryPossibleMeromorphicHeightAxisAreEventuallyOmittedByTheTrueOrientedNormal.lean": {
@@ -77159,6 +77348,14 @@
         "TwoAxisHelicoid.PaperFiniteGraphsHeightDoublePole"
       ]
     },
+    "TwoAxisHelicoid/PaperTwoShortMeasuredMaterialPathsFromOneSeedAdmitASingleLipschitzConcatenationRunningThroughThatSeed.lean": {
+      "module": "TwoAxisHelicoid.PaperTwoShortMeasuredMaterialPathsFromOneSeedAdmitASingleLipschitzConcatenationRunningThroughThatSeed",
+      "bytes": 3847,
+      "sha256": "ba195b293e0491798f637f89f2e95b793de19a66897bc6afb0f1a4b6f6876d7f",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSeparatedOriginalSamplesYieldTwoDisjointControlledIntrinsicBlowupCores"
+      ]
+    },
     "TwoAxisHelicoid/PaperTwoSuccessivePairsOfSameHandedLiftedPetalsCannotOccurInOneTruePlanarSheet.lean": {
       "module": "TwoAxisHelicoid.PaperTwoSuccessivePairsOfSameHandedLiftedPetalsCannotOccurInOneTruePlanarSheet",
       "bytes": 4607,
@@ -77510,6 +77707,15 @@
       "sha256": "bb789f44fb325c5163f244997147abfa19b48751acb971c49d19302464ac0533",
       "project_imports": [
         "TwoAxisHelicoid.PaperRawNormalAxisOutwardSheets"
+      ]
+    },
+    "TwoAxisHelicoid/PaperUniformLowSectionsAcrossAFullCompactProjectedDiskForceAClosingTurnOnAnyLogarithmicSheetApproachingItsFace.lean": {
+      "module": "TwoAxisHelicoid.PaperUniformLowSectionsAcrossAFullCompactProjectedDiskForceAClosingTurnOnAnyLogarithmicSheetApproachingItsFace",
+      "bytes": 7063,
+      "sha256": "a88fb6a0cd60c16025fcd435beb41e9716dd75b60c284ede3751e5fe339385e5",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryWholeExteriorLogarithmicSingleLeafSheetHasAUniformStrictTurnOrderOrIsExactlyPeriodic",
+        "TwoAxisHelicoid.PaperCompactFamilyLowLifts"
       ]
     },
     "TwoAxisHelicoid/PaperUniformMixedHeightVelocity.lean": {
@@ -146921,8 +147127,8 @@
     },
     "TwoAxisHelicoidSingularSetGeometry.lean": {
       "module": "TwoAxisHelicoidSingularSetGeometry",
-      "bytes": 6037,
-      "sha256": "990c2613925ed45e0133f5134f1b6c51147a29f630c88d540323ccb21196dff3",
+      "bytes": 6196,
+      "sha256": "c5bba35346eb7576ce5b08ad1bc28190fac3cbbe388a1eba30c9abe893ceb740",
       "project_imports": [
         "TwoAxisHelicoid.PaperAFiniteSignedLevelCoverOfTheTrueGaussNormForcesTheActualGaussLogarithmicDoublePole",
         "TwoAxisHelicoid.PaperARegularRawBlowdownLeafMeetingEitherRayOfTheThirdAxisContainsThatEntireOpenRay",
@@ -146933,22 +147139,23 @@
         "TwoAxisHelicoid.PaperAnyEvenOrderPoleOfAnOriginalTwoAxisDirectionalHeightMustBeAlongOneOfTheTwoGivenPhysicalAxes",
         "TwoAxisHelicoid.PaperAtArbitrarilyLargePhysicalRadiiTheSameRingOfEveryUnmarkedOriginalSurfaceEscapesEveryTranslatedPlanarSlabOfProportionalWidth",
         "TwoAxisHelicoid.PaperAtEveryTrueNonzeroBlowdownSingularityAllOriginalSamplesReachTwoInterleavingMacroscopicMaterialSheets",
+        "TwoAxisHelicoid.PaperBothBoundaryPlanesOfEveryBoundedNonflatLeafOfAnArbitraryOriginalBlowdownContainGenuineCurvatureSingularities",
         "TwoAxisHelicoid.PaperBothPhysicalPolarHalfPlanesHaveGenuineStrictWallsAtOneAndTheSameCutoff",
         "TwoAxisHelicoid.PaperCentralCurvatureOnTheOriginalMaterialScaleForcesAnyOrientedNormalCapInTheSameConnectedPhysicalBallComponent",
         "TwoAxisHelicoid.PaperEachRealUnboundedAxialCoordinateOfTheMarkedTorusHasOddPoleDegreeOrResidualExactFibers",
         "TwoAxisHelicoid.PaperEveryActualTwoAxisSurfaceHasAnAxialHeightDoublePoleOrAPersistentAxisPlaneWithProperProjection",
         "TwoAxisHelicoid.PaperEveryConnectedIntervalOfFlatHeightsOnOneSideOfTheCoreExtendsAnyNonzeroOriginalSingularityAcrossItsEntireLength",
-        "TwoAxisHelicoid.PaperEveryExteriorLogarithmicSheetOfANonflatBoundedHeightLeafInAnyActualBlowdownHasStrictFullTurnOrder",
         "TwoAxisHelicoid.PaperEveryLeafAboveAHighestCentralFlatPlaneOfAnyUnmarkedBlowdownIsProperSimplyConnectedAndAccumulatesOnTheEntirePlane",
+        "TwoAxisHelicoid.PaperEveryMaterialSeedNearANonzeroSelectedSingularityAdmitsAContinuousShortLatitudeSweepThroughOneArbitrarilyHighCurvaturePoint",
         "TwoAxisHelicoid.PaperEveryNonzeroPointOfAnyGenuineOriginalBlowdownSingularSetHasALocalDoubleConeWithoutAnyPriorLeafClassification",
         "TwoAxisHelicoid.PaperEveryNonzeroRawBlowdownSingularityForcesAMacroscopicFailureOfAnySpatialLipschitzBoundForTheTrueConjugate",
         "TwoAxisHelicoid.PaperEveryOriginalSampleNearANonzeroSingularityHasOneMacroscopicOppositePairCapturingEveryPointAtEightInnerRadii",
         "TwoAxisHelicoid.PaperEveryPrescribedPhysicalBlowdownSimultaneouslySeesBothPolesOfAnyMeromorphicHeightAxisOnItsExactUnitSpheres",
         "TwoAxisHelicoid.PaperEveryRegularDiskInEveryPhysicalConcentrationPlaneOfAnUnmarkedBlowdownCarriesArbitrarilyManyOrderedEmbeddedMaterialGraphs",
-        "TwoAxisHelicoid.PaperEverySelectedOriginalBlowdownCanTrackArbitraryVaryingUnitNormalsAtOneGenuineCurvatureSingularityWithoutRefinement",
         "TwoAxisHelicoid.PaperEverySmallOriginalScaleAdmitsAWholeTwoAxisProjectionAnnulusWithUniformTrueCurvatureAndWidth",
         "TwoAxisHelicoid.PaperEveryStrictNormalLatitudeIsRealizedExactlyAndFailureOfTheLogarithmicDoublePoleForcesCurvatureBlowupOnEach",
         "TwoAxisHelicoid.PaperEveryStrictSignedNormalLatitudeOccursExactlyArbitrarilyFarOutOnAnyUnmarkedOriginalMinimalPuncturedTorus",
+        "TwoAxisHelicoid.PaperEveryTrueTransverseDiskAtANonzeroCurvatureSingularityCanRealizeAllInteriorNormalLatitudesOnOneMaterialComponent",
         "TwoAxisHelicoid.PaperEveryUnmarkedEmbeddedMinimalPuncturedTorusHasUniformlyPositiveConicalWidthInEveryPhysicalDirectionArbitrarilyFarOut",
         "TwoAxisHelicoid.PaperEveryUnmarkedOriginalSurfaceHasInfiniteTrueRadialTiltEnergyEvenOnOriginalMaterialMakingAFixedPositiveRadialNormalAngle",
         "TwoAxisHelicoid.PaperFilledGraphCompactness",
@@ -146956,8 +147163,8 @@
         "TwoAxisHelicoid.PaperLocalUniformContinuityOfTheTrueConjugateInPhysicalSpaceForcesFullRawCurvatureRegularity",
         "TwoAxisHelicoid.PaperNoLargeFlatProjectedMaterialDiskOnTheActualTwoAxisEndCanMeetBothAxesInItsCenter",
         "TwoAxisHelicoid.PaperOnEveryOriginalSurfaceTheLiteralPrescribedGenusOneFillingAndProperlyRotatedEndFormsAreEquivalentToPositionalHelicoidExistence",
+        "TwoAxisHelicoid.PaperOneExactCoplanarSphereOfAnyUpperOriginalBlowdownSupportAlreadyFillsThePrescribedComplexStructure",
         "TwoAxisHelicoid.PaperOneGenericGaussLatitudeWithFinitelyManyActualEndComponentsForcesTheLogarithmicDoublePole",
-        "TwoAxisHelicoid.PaperOneLocallyPlanarPhysicalShellOfASingleUnmarkedBlowdownForcesTheOriginalPrescribedConformalFilling",
         "TwoAxisHelicoid.PaperOnePhysicalPlaneTransverseOutsideACompactSetWithSparseExactSphereCountsFillsTheSpecifiedOriginalEnd",
         "TwoAxisHelicoid.PaperOriginalMaterialCoresOnArbitraryFlatSingularLevelsHaveGloballyAlignedGraphsAndTrueHorizontalShortPaths",
         "TwoAxisHelicoid.PaperOriginalMaterialPathsWithExactProjectionExistNearEveryRegularPhysicalEquatorInEveryLargeAnnulus",
@@ -147033,7 +147240,7 @@
     "TwoAxisHelicoidSpinBoundaryGeometry",
     "TwoAxisHelicoidSingularSetGeometry"
   ],
-  "updated_utc": "2026-12-05T10:55:32.249938+00:00",
+  "updated_utc": "2026-12-05T11:06:21.285367+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
