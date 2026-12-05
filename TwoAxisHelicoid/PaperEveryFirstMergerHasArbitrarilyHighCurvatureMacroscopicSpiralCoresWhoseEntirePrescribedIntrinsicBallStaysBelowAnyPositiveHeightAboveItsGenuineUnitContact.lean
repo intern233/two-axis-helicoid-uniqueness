@@ -1,0 +1,89 @@
+import TwoAxisHelicoid.PaperEveryCompactSetOfNonflatNoncentralHeightsInOneActualBlowdownHasAUniformFinitePackingBoundForAllItsTrueOriginalCompanionValues
+import TwoAxisHelicoid.PaperTheScaledScalarEndCompanionOfAnyUnmarkedSurfaceCostsAtMostTheTruePhysicalPathBudgetPlusAVanishingErrorUniformlyForAllExteriorEndpointPairs
+import TwoAxisHelicoid.PaperManyEquallySpacedCompanionLabelsWithSmallErrorsCannotAllMoveABoundedCompanionDistanceIntoOneRegionOfSmallerPackingNumber
+import TwoAxisHelicoid.PaperOneArbitrarilySmallSpatialWindowAtACoincidentCompanionSingularityCarriesHighCurvatureMacroscopicSpiralCoresAtEveryPrescribedRelativeCompanionHeight
+import TwoAxisHelicoid.PaperTheGenuineAxialHalfTurnSwapsMaterialSidesPreservesCurvatureAndShortPaths
+noncomputable section
+namespace TwoAxisHelicoid.Paper
+open Set Function Filter Metric Topology InnerProductSpace Matrix
+open scoped Topology RealInnerProductSpace ContDiff Manifold NNReal
+
+/-- At one end of the singular graph there are actual large-curvature
+spiral cores arbitrarily close to the same spatial point whose entire
+material ball of any prescribed intrinsic size lies on one side of an
+arbitrarily close affine plane. The short paths may cross the genus core. -/
+theorem every_first_merger_has_high_curvature_macroscopic_spiral_cores_arbitrarily_near_its_unit_contact_whose_entire_prescribed_intrinsic_ball_stays_below_every_fixed_positive_height
+    {s:PaperSurface}{core:s.carrier}{a:ℕ→ℝ}(D:FirstMergerRawBlowdown s core a)
+    {m:E3}(flat:IsFlatBlowdownPlane D.atlas m 0){ν:E3→E3}(normal:IsGeometricUnitNormalField s.image ν):
+    let X:=fun i (p:s.carrier)=>a i • coordinateToEuclidean (s.position p)
+    let κ:=fun i=>surfaceCurvatureScale (fun p=>a i • s.position p)
+    ∃n:E3,(n=m ∨ n= -m) ∧ IsFlatBlowdownPlane D.atlas n 0 ∧
+      ∃w∈D.P,inner ℝ w n=0 ∧ ‖w‖=1 ∧
+      ∀{M:ℕ},24≤M→∀slope>0,∃σ L C:ℝ,0<σ ∧ σ≤ slope ∧ 0<L ∧ 1≤C ∧
+      ∀B>0,∀ε>0,∀ρ>0,∀H:ℝ,∀ᶠ i in (D.l:Filter ℕ),∃p:s.carrier,
+        X i p∈ball w ρ ∧ H<κ i p ∧ 0<κ i p ∧
+        Nonempty (OppositelyOrientedOriginalInterleavingSheets s ν (a i) p (C/κ i p) L M σ) ∧
+        ∀q:s.carrier,HasShortPhysicalPath (X i) p q B→inner ℝ (X i q) n<ε := by
+  intro X κ
+  obtain ⟨n,sign,cn,w,ws,wl,wu,G,gp,gap,_,_⟩:=every_first_merger_has_a_one_sided_gap_with_regular_nonflat_leaf_points_at_every_small_positive_height_arbitrarily_near_its_unique_unit_contact D flat
+  obtain ⟨K,Y,R,kc,_,_,_,law,pairs⟩:=on_every_central_plane_of_every_actual_first_merger_all_original_companion_height_differences_are_realized_at_every_prescribed_pair_of_spatial_points D cn
+  let Q:=fun i (p:s.carrier)=>a i • coordinateToEuclidean (Y p)
+  have wn:w≠0:=norm_ne_zero_iff.mp (by rw [wu];norm_num)
+  refine ⟨n,sign,cn,w,ws,wl,wu,?_⟩
+  intro M count slope sp
+  obtain ⟨σ,L,C,_,pos,small,lp,cb,_,all⟩:=one_tiny_spatial_window_contains_simultaneously_all_prescribed_companion_heights_to_arbitrary_accuracy_on_high_curvature_cores_of_genuine_macroscopic_opposite_spirals s cn.1 normal kc (Y:=Y) (fun p u off dx=>⟨(law p u off dx).1,fun v=>((law p u off dx).2 v).2.le⟩) D.marks.positive D.marks.shrinks D.finer wn (D.singular w ws) (pairs w wl w wl) count slope sp
+  refine ⟨σ,L,C,pos,small,lp,cb,?_⟩
+  intro B bp ε ep ρ rp H
+  let t:=min ε G/2
+  have tp:0<t:=half_pos (lt_min ep gp)
+  have tg:t<G:=by dsimp only [t];linarith only [min_le_right ε G,gp]
+  have te:t≤ε:=by dsimp only [t];linarith only [min_le_left ε G,ep]
+  let d:=min (1/4:ℝ) (min ρ (t/2))
+  have dp:0<d:=lt_min (by norm_num) (lt_min rp (half_pos tp))
+  have ds:d≤1/4:=min_le_left _ _
+  have dr:d≤ρ:=(min_le_right _ _).trans (min_le_left _ _)
+  have dt:d≤t/2:=(min_le_right _ _).trans (min_le_right _ _)
+  let E:=closedBall w (B+1) ∩ {v:E3|inner ℝ v n=t}
+  have ecomp:IsCompact E:=(isCompact_closedBall _ _).inter_right (isClosed_eq (continuous_id.inner continuous_const) continuous_const)
+  have free(v:E3)(ve:v∈E):inner ℝ v n≠0 ∧ ¬IsFlatBlowdownPlane D.atlas n (inner ℝ v n):=by
+    have h:inner ℝ v n=t:=ve.2
+    rw [h]
+    exact ⟨tp.ne',gap _ ⟨tp,tg⟩⟩
+  obtain ⟨N,packing⟩:=every_compact_physical_set_at_nonflat_noncentral_heights_in_a_genuine_blowdown_has_uniformly_finite_packing_number_for_its_true_original_companion_values D cn ecomp free kc law (by norm_num : 0<(1:ℝ))
+  let e:=min (1/2:ℝ) t
+  have epos:0<e:=lt_min (by norm_num) tp
+  have costs:=eventually_all_scaled_original_companion_height_chords_between_points_outside_a_fixed_scaled_ball_are_bounded_by_their_unrestricted_physical_path_cost_plus_any_positive_error s D.marks.positive D.marks.shrinks kc law epos (by norm_num : 0<(1:ℝ))
+  let T:=(N:ℝ)*(2*B+6)
+  let P:=fun k:Fin (N+1)=>((k.val:ℝ)*(2*B+6))
+  have Pmem(k:Fin (N+1)):P k∈Icc (0:ℝ) T:=by
+    have nk:k.val≤N:=Nat.le_of_lt_succ k.isLt
+    exact ⟨mul_nonneg (Nat.cast_nonneg _) (by linarith),mul_le_mul_of_nonneg_right (by exact_mod_cast nk) (by linarith)⟩
+  filter_upwards [all d dp H T,packing,costs.filter_mono D.finer] with i ⟨u,v,_,data⟩ pack cost
+  let F:=fun k:Fin (N+1)=>v ⟨P k,Pmem k⟩
+  have info(k:Fin (N+1)):=data ⟨P k,Pmem k⟩
+  have close(k:Fin (N+1)):dist (X i (F k)) w<d:=(info k).1
+  have source(k:Fin (N+1)):e≤‖X i (F k)‖:=by
+    have tri:=dist_triangle w (X i (F k)) 0
+    rw [dist_zero_right,dist_zero_right,wu,dist_comm w] at tri
+    linarith only [tri,close k,ds,min_le_left (1/2:ℝ) t]
+  have target(q:s.carrier)(qe:X i q∈E):e≤‖X i q‖:=by
+    have bound:=real_inner_le_norm (X i q) n
+    rw [cn.1,mul_one,show inner ℝ (X i q) n=t from qe.2] at bound
+    exact (min_le_right _ _).trans bound
+  have labels(k:Fin (N+1)):|inner ℝ (Q i (F k)-Q i u) n-P k|<1:=(info k).2.2.2.1.trans_le (by linarith only [ds])
+  obtain ⟨k,deny⟩:=one_of_many_widely_spaced_scalar_companion_samples_cannot_be_joined_with_bounded_cost_to_a_set_of_smaller_companion_packing_number cn.1 (Q i) F u ((X i) ⁻¹' E) (fun p q=>HasShortPhysicalPath (X i) p q B) bp.le labels (fun k q qe h=>cost n cn.1 _ _ (source k) (target q qe) B h) pack
+  refine ⟨F k,ball_subset_ball dr (info k).1,(info k).2.1,(info k).2.2.1,(info k).2.2.2.2.1,?_⟩
+  rintro q ⟨γ,k₀,cap,lip⟩
+  by_contra! high
+  have hbase:inner ℝ (X i (F k)) n<t:=by
+    have est:=real_inner_le_norm (X i (F k)-w) n
+    rw [inner_sub_left,wl,sub_zero,cn.1,mul_one,←dist_eq_norm] at est
+    linarith only [est,close k,dt,tp]
+  let h:=fun z:s.carrier=>inner ℝ (X i z) n
+  have hc:Continuous h:=((coordinateToEuclidean.continuous.comp s.closedEmbedding.continuous).const_smul (a i)).inner continuous_const
+  obtain ⟨j,jval⟩:=intermediate_value_univ (f:=h ∘ γ) 0 1 (hc.comp γ.continuous) (show t∈Icc ((h ∘ γ) 0) ((h ∘ γ) 1) from ⟨by simpa [h] using hbase.le,by simpa [h] using te.trans high⟩)
+  have path:=short_original_physical_path_has_a_short_prefix γ k₀ cap lip j
+  apply deny (γ j) ⟨mem_closedBall.mpr ?_,jval⟩ path
+  exact (dist_triangle _ (X i (F k)) _).trans (by linarith only [path.dist_le,close k,ds])
+end TwoAxisHelicoid.Paper
+#print axioms TwoAxisHelicoid.Paper.every_first_merger_has_high_curvature_macroscopic_spiral_cores_arbitrarily_near_its_unit_contact_whose_entire_prescribed_intrinsic_ball_stays_below_every_fixed_positive_height
