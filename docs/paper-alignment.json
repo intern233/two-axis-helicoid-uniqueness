@@ -12643,8 +12643,8 @@
   "publication_source_inventory_sha256": "a5b733cb928b2cfe773adf2ba1fe9c6546a4cfc4104ccb5fb8f8b7366138f6f3",
   "paired_manuscript": {
     "verified_lean_code_commit": "b68d5f638b81aad49ec9e004559e6704af8a4810",
-    "tex_sha256": "6192bf9dd4a4689f22dcd6032697c19023cc9b5b92eeb5aeaac2f16642c67e31",
-    "pdf_sha256": "89604573b069030dd2f06785e50ebc3758b483b29a2195a9d196befebac7045d",
+    "tex_sha256": "bad9328f13d504d1503cc164b1197f9cd0b6c370674b2bd6760df3494cd0d976",
+    "pdf_sha256": "c8c15e5bc9c43bc85f90f90abbe7e8bc794bce7e6a6250d08f5f99da4ccc93ab",
     "pdf_pages": 101,
     "appendix_rows": 92
   }
