@@ -116,13 +116,13 @@
     "positive_scope_confirms_declaration_absent": true
   },
   "paired_manuscript": {
-    "tex_sha256": "bad9328f13d504d1503cc164b1197f9cd0b6c370674b2bd6760df3494cd0d976",
-    "pdf_sha256": "c8c15e5bc9c43bc85f90f90abbe7e8bc794bce7e6a6250d08f5f99da4ccc93ab",
+    "tex_sha256": "4112212f272169fd89479b48916e0e62e245adff97205bcaa98c3b12c7e9b6be",
+    "pdf_sha256": "2b969152ae7732071bc69be62289399b600d18d74e45c9403fa1f82e4be99f7b",
     "pdf_pages": 101,
     "pdf_pages_source": "publication registry",
     "verified_lean_code_commit": "b68d5f638b81aad49ec9e004559e6704af8a4810"
   },
-  "alignment_registry_sha256": "f3ae8427604ee8cccd5ce88508b95b8548fab3570b2070446ddde7b0ccfb1bb7",
+  "alignment_registry_sha256": "c836d6ee86283e393a6af66d3524a2b2b28da2a1d122b92d1f4d250a25c1c705",
   "baseline_manuscript_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
     "paper/two-axis-helicoid-uniqueness.pdf": "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c"
