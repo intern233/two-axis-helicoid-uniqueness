@@ -70,9 +70,9 @@ The verified Lean code paired directly with this submission is commit `b68d5f63`
 
 In Proposition 4.6 the manuscript uses Richards’ classification to identify an orientable, one-ended surface of genus one with a punctured torus. The Lean surface predicate takes this homeomorphism as its topological input. The checked classification quantifies over that predicate.
 
-Paired submission `paper/two-axis-helicoid-uniqueness.tex` SHA-256 — `999c8dbe44c204734576b4100f4eafef50b097e2a9b5011d65a12fb140cf2417`
+Paired submission `paper/two-axis-helicoid-uniqueness.tex` SHA-256 — `6192bf9dd4a4689f22dcd6032697c19023cc9b5b92eeb5aeaac2f16642c67e31`
 
-Paired submission `paper/two-axis-helicoid-uniqueness.pdf` SHA-256 (101 pages) — `5db70ad29bd404367e4478e170a89aa310c7da1f21e5aec66af2337336355d6f`
+Paired submission `paper/two-axis-helicoid-uniqueness.pdf` SHA-256 (101 pages) — `89604573b069030dd2f06785e50ebc3758b483b29a2195a9d196befebac7045d`
 
 Baseline TeX SHA-256 — `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`
 
