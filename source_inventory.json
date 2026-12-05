@@ -2,8 +2,8 @@
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
-  "module_count": 14824,
-  "total_source_bytes": 4481734732,
+  "module_count": 14847,
+  "total_source_bytes": 4481824471,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -41753,6 +41753,14 @@
         "TwoAxisHelicoid.PaperTorusAllEndLoopPeriods"
       ]
     },
+    "TwoAxisHelicoid/PaperAlternatingPointsOnRoundIdealCircle.lean": {
+      "module": "TwoAxisHelicoid.PaperAlternatingPointsOnRoundIdealCircle",
+      "bytes": 3746,
+      "sha256": "d54b23be4f8a4447c2c5bd3d06d32f0257b1549b1b775e3686003ed7dc5d4bc3",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRoundBoundaryTwoPointCoordinate"
+      ]
+    },
     "TwoAxisHelicoid/PaperAnalyticInversePhysicalHeightPair.lean": {
       "module": "TwoAxisHelicoid.PaperAnalyticInversePhysicalHeightPair",
       "bytes": 3388,
@@ -41963,6 +41971,19 @@
         "TwoAxisHelicoid.PaperSingleSheetShellInducedArea",
         "TwoAxisHelicoid.PaperPhysicalThinEnergyBallBound",
         "TwoAxisHelicoid.PaperFiniteOriginalRadialEnergyTail"
+      ]
+    },
+    "TwoAxisHelicoid/PaperArbitrarySingularSetPhysicalGapLeafBoundary.lean": {
+      "module": "TwoAxisHelicoid.PaperArbitrarySingularSetPhysicalGapLeafBoundary",
+      "bytes": 8442,
+      "sha256": "fafe5ce3f5f745a9c713e62b796f11078165c313cd2465a73e64b90eb752bb1b",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPhysicalConcentrationPlanesHaveCountableSlices",
+        "TwoAxisHelicoid.PaperPhysicalAreaGapHasRegularSupportingContact",
+        "TwoAxisHelicoid.PaperSingleHalfspaceLeafOfNonconstantHeight",
+        "TwoAxisHelicoid.PaperSingleFlatLeafPlaneExtension",
+        "TwoAxisHelicoid.PaperPlanarLeafTangent",
+        "TwoAxisHelicoid.PaperConnectedPhysicalHeightGap"
       ]
     },
     "TwoAxisHelicoid/PaperArbitraryTwoDiskMorreyWindow.lean": {
@@ -44821,6 +44842,14 @@
         "TwoAxisHelicoid.PaperRawUniformForbiddenGraphBalls"
       ]
     },
+    "TwoAxisHelicoid/PaperCountableSupportingContactGivesRegularPoint.lean": {
+      "module": "TwoAxisHelicoid.PaperCountableSupportingContactGivesRegularPoint",
+      "bytes": 3111,
+      "sha256": "3f45d7d561590912b9e5a6ee39ea43c35f4e00581af91be08f13117faa62b132",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRemovableIsolatedOneSidedLeafContact"
+      ]
+    },
     "TwoAxisHelicoid/PaperCoverChartNormalAtCenter.lean": {
       "module": "TwoAxisHelicoid.PaperCoverChartNormalAtCenter",
       "bytes": 3011,
@@ -45592,6 +45621,14 @@
       "sha256": "b89919bac3aec5026f4e8a72834509cb32caad24a800524554cd595ee6cb54a6",
       "project_imports": [
         "TwoAxisHelicoid.PaperRawBoundaryScalarSublinear"
+      ]
+    },
+    "TwoAxisHelicoid/PaperEitherActualAxisSeparatesIdealWindows.lean": {
+      "module": "TwoAxisHelicoid.PaperEitherActualAxisSeparatesIdealWindows",
+      "bytes": 3243,
+      "sha256": "c1fbea0908c140b65dd573555be55d2a8e27855fc545a8e869653377cb1fe293",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTwoDistinctEndsOfOneLineSeparateRoundWindows"
       ]
     },
     "TwoAxisHelicoid/PaperEllipticDiskOscillation.lean": {
@@ -47238,6 +47275,15 @@
         "TwoAxisHelicoid.OneSidedDiskCurvature",
         "TwoAxisHelicoid.MinimalDiskShapeNorm",
         "TwoAxisHelicoid.MinimalSurfaceCurvatureScale"
+      ]
+    },
+    "TwoAxisHelicoid/PaperFlatnessOfEntireBoundedNoncorePathComponents.lean": {
+      "module": "TwoAxisHelicoid.PaperFlatnessOfEntireBoundedNoncorePathComponents",
+      "bytes": 2997,
+      "sha256": "284529ee636ad844bb28f3bceb654e81591bb51860a1274e7d52fb1e4583796d",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperMaterialPathsTrappedByTheirTangentSections",
+        "TwoAxisHelicoid.PaperTrueProjectionOfScaledNoncoreDisk"
       ]
     },
     "TwoAxisHelicoid/PaperFlexibleEmbeddedCurveCollars.lean": {
@@ -50079,6 +50125,14 @@
         "TwoAxisHelicoid.JacobiProductAnalytic"
       ]
     },
+    "TwoAxisHelicoid/PaperJoinActualAxisTailsInsideRoundDisk.lean": {
+      "module": "TwoAxisHelicoid.PaperJoinActualAxisTailsInsideRoundDisk",
+      "bytes": 3549,
+      "sha256": "df2fc9819537f936ef62372f00e605e80f45b4cfe233e73481cad861faeb0c2b",
+      "project_imports": [
+        "TwoAxisHelicoid.RectangleIntermediateValue"
+      ]
+    },
     "TwoAxisHelicoid/PaperJoinWithUnchangedTrace.lean": {
       "module": "TwoAxisHelicoid.PaperJoinWithUnchangedTrace",
       "bytes": 6039,
@@ -51312,6 +51366,15 @@
         "TwoAxisHelicoid.PaperInfiniteSheetPathTransport"
       ]
     },
+    "TwoAxisHelicoid/PaperMaterialPathsTrappedByTheirTangentSections.lean": {
+      "module": "TwoAxisHelicoid.PaperMaterialPathsTrappedByTheirTangentSections",
+      "bytes": 4840,
+      "sha256": "1f23fa93c3d3c5f4d0f471fa0fa2e23d0c5ba5450321aec91e2e4199af9715bb",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperOriginalTransverseProjectionProper",
+        "TwoAxisHelicoid.MinimalCurvatureProjectionSection"
+      ]
+    },
     "TwoAxisHelicoid/PaperMaterialPlaneJetBound.lean": {
       "module": "TwoAxisHelicoid.PaperMaterialPlaneJetBound",
       "bytes": 1756,
@@ -52232,6 +52295,16 @@
         "TwoAxisHelicoid.PaperDistinguishedSphereLinkReadsEveryIdealAngle"
       ]
     },
+    "TwoAxisHelicoid/PaperNonfillableOriginalEndForcesFullGapBoundaryPlanes.lean": {
+      "module": "TwoAxisHelicoid.PaperNonfillableOriginalEndForcesFullGapBoundaryPlanes",
+      "bytes": 4129,
+      "sha256": "83dc8616903f8cbb9c243d5cad817cfff426888a343cf7e4b7d889a0f44db661",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperArbitrarySingularSetPhysicalGapLeafBoundary",
+        "TwoAxisHelicoid.PaperPrescribedNoFillRoundCollar",
+        "TwoAxisHelicoid.PaperPrescribedCollarEveryIdealSphere"
+      ]
+    },
     "TwoAxisHelicoid/PaperNonfillableOriginalSingularOrigin.lean": {
       "module": "TwoAxisHelicoid.PaperNonfillableOriginalSingularOrigin",
       "bytes": 4136,
@@ -53143,6 +53216,16 @@
         "TwoAxisHelicoid.PaperCompactBlowdownLiftsAtInfinity"
       ]
     },
+    "TwoAxisHelicoid/PaperOriginalEquatorialConeNormalAndCurvature.lean": {
+      "module": "TwoAxisHelicoid.PaperOriginalEquatorialConeNormalAndCurvature",
+      "bytes": 4736,
+      "sha256": "faa35114a027ee453d0e0091c3d21a73b8cbfb0d9f2233b9c297c11be1513836",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperOriginalScalesShareRegularPuncturedEquator",
+        "TwoAxisHelicoid.PaperPuncturedEquatorRegularityQuantitativeCurvature",
+        "TwoAxisHelicoid.PaperEquatorOriginalNormalWitness"
+      ]
+    },
     "TwoAxisHelicoid/PaperOriginalEveryLevelHasEscapingComponent.lean": {
       "module": "TwoAxisHelicoid.PaperOriginalEveryLevelHasEscapingComponent",
       "bytes": 5299,
@@ -53326,6 +53409,15 @@
         "TwoAxisHelicoid.PaperHarmonicChartAreaRatioComparison",
         "TwoAxisHelicoid.PaperScaledCollarConformalPair",
         "TwoAxisHelicoid.PaperRawPhysicalCollarHarmonicity"
+      ]
+    },
+    "TwoAxisHelicoid/PaperOriginalScalesShareRegularPuncturedEquator.lean": {
+      "module": "TwoAxisHelicoid.PaperOriginalScalesShareRegularPuncturedEquator",
+      "bytes": 3401,
+      "sha256": "8136ff07df2470b23bee34d2d051435da6ac70ce3e6eba83196dffa5c4447860",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSeparatedTrueAxesRegularizePuncturedCentralPlane",
+        "TwoAxisHelicoid.PaperOneCoordinatePlaneForEveryTwoAxisBlowdown"
       ]
     },
     "TwoAxisHelicoid/PaperOriginalSeparatingJetDimension.lean": {
@@ -53875,6 +53967,19 @@
         "TwoAxisHelicoid.PaperFlatPlaneSecondaryScaleDiagonal"
       ]
     },
+    "TwoAxisHelicoid/PaperPhysicalAreaGapHasRegularSupportingContact.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalAreaGapHasRegularSupportingContact",
+      "bytes": 4139,
+      "sha256": "1aa608bfa10cd2185249e006d36f096d40a1fae1076ca6530e8700718bddcec6",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperCountableSupportingContactGivesRegularPoint",
+        "TwoAxisHelicoid.PaperBoundedAreaIsolatesActualLeaves",
+        "TwoAxisHelicoid.PaperEveryNonzeroSingularityForcesPhysicalAreaConcentration",
+        "TwoAxisHelicoid.PaperRegularPointsDenseInEveryPhysicalPlane",
+        "TwoAxisHelicoid.PaperRawSingularSetCannotSupportTwoPlaneMaximumPrinciple",
+        "TwoAxisHelicoid.PaperOneSidedLeafPlaneAccumulation"
+      ]
+    },
     "TwoAxisHelicoid/PaperPhysicalAssociateLevelVelocity.lean": {
       "module": "TwoAxisHelicoid.PaperPhysicalAssociateLevelVelocity",
       "bytes": 3199,
@@ -53957,6 +54062,17 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperCompactAwayFromIdealAngularConcentration",
         "TwoAxisHelicoid.PaperBlowdownUniformCollarLocalization"
+      ]
+    },
+    "TwoAxisHelicoid/PaperPhysicalConcentrationPlanesHaveCountableSlices.lean": {
+      "module": "TwoAxisHelicoid.PaperPhysicalConcentrationPlanesHaveCountableSlices",
+      "bytes": 5552,
+      "sha256": "9d80b858e1a0b5c470b29bc320b670bdfc1b4ce1db0cf4a1bf106bc4f3b31647",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperUnboundedPhysicalSheetsThroughEveryNonzeroSingularity",
+        "TwoAxisHelicoid.PaperRawPlanarConcentrationWithoutSingularResidual",
+        "TwoAxisHelicoid.PaperRegularPointsDenseInEveryPhysicalPlane",
+        "TwoAxisHelicoid.PaperDoublePlaneSingularSliceCountable"
       ]
     },
     "TwoAxisHelicoid/PaperPhysicalConeWeakHeightSign.lean": {
@@ -55113,6 +55229,17 @@
         "TwoAxisHelicoid.PaperActualConformalDiskCurvatureGeometry"
       ]
     },
+    "TwoAxisHelicoid/PaperPositiveLogTraceOnRegularMinimalPatches.lean": {
+      "module": "TwoAxisHelicoid.PaperPositiveLogTraceOnRegularMinimalPatches",
+      "bytes": 5111,
+      "sha256": "1a713092cd8af80ebe3362c0896bd68564fd8901e5939d352fa29f2f0be9d51b",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRadialLogTwoPlaneDensity",
+        "TwoAxisHelicoid.PaperSmoothSpatialTestLaplacian",
+        "TwoAxisHelicoid.PaperParabolicMaximumHessian",
+        "TwoAxisHelicoid.PaperActualLeafHeightGaussian"
+      ]
+    },
     "TwoAxisHelicoid/PaperPositiveMassForcesRadialTangency.lean": {
       "module": "TwoAxisHelicoid.PaperPositiveMassForcesRadialTangency",
       "bytes": 2128,
@@ -55451,6 +55578,14 @@
         "TwoAxisHelicoid.OrthogonalMeanCurvature"
       ]
     },
+    "TwoAxisHelicoid/PaperProperStripArcSeparatesVerticalWindows.lean": {
+      "module": "TwoAxisHelicoid.PaperProperStripArcSeparatesVerticalWindows",
+      "bytes": 4710,
+      "sha256": "79a490e916302747c49a221893b27bfd7ebda877eb2617152c02f58c95973780",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTwoEndedArcClosedInsideOpenStrip"
+      ]
+    },
     "TwoAxisHelicoid/PaperPropernessFromLogarithmicConjugateBound.lean": {
       "module": "TwoAxisHelicoid.PaperPropernessFromLogarithmicConjugateBound",
       "bytes": 2220,
@@ -55559,6 +55694,14 @@
       "sha256": "468cd95cd356af3d56dfb4ce9ae32b3daa511e2c697932d4786ddb16e4e77b0b",
       "project_imports": [
         "TwoAxisHelicoid.PaperPuncturedDoubleCoverCore"
+      ]
+    },
+    "TwoAxisHelicoid/PaperPuncturedEquatorRegularityQuantitativeCurvature.lean": {
+      "module": "TwoAxisHelicoid.PaperPuncturedEquatorRegularityQuantitativeCurvature",
+      "bytes": 2968,
+      "sha256": "851bf3366d3677ee296bfc9de26a1145d79b53cc5dcc722402c08553226b3683",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperSingleFlatDiskCurvature"
       ]
     },
     "TwoAxisHelicoid/PaperPuncturedGeneratorFibers.lean": {
@@ -55808,6 +55951,14 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperOppositeEdgePerimeterPrimitive",
         "TwoAxisHelicoid.SpinGeneratorCoreRetraction"
+      ]
+    },
+    "TwoAxisHelicoid/PaperPuncturedSupportingHeightLogBarrier.lean": {
+      "module": "TwoAxisHelicoid.PaperPuncturedSupportingHeightLogBarrier",
+      "bytes": 4305,
+      "sha256": "53ba48040160a88fb10ca09f0199c6d5daf3d5cc13b80935e2cc5e7c6f1f4cb5",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRadialLogTwoPlaneDensity"
       ]
     },
     "TwoAxisHelicoid/PaperPuncturedWinding.lean": {
@@ -59034,6 +59185,15 @@
         "TwoAxisHelicoid.PaperStandardPosition"
       ]
     },
+    "TwoAxisHelicoid/PaperRemovableIsolatedOneSidedLeafContact.lean": {
+      "module": "TwoAxisHelicoid.PaperRemovableIsolatedOneSidedLeafContact",
+      "bytes": 2031,
+      "sha256": "733c73dba892b0eabd51935295bf52c51092f6175826dfaddb8bf9e70d431b4b",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPositiveLogTraceOnRegularMinimalPatches",
+        "TwoAxisHelicoid.PaperPuncturedSupportingHeightLogBarrier"
+      ]
+    },
     "TwoAxisHelicoid/PaperRemovableLeafChartChanges.lean": {
       "module": "TwoAxisHelicoid.PaperRemovableLeafChartChanges",
       "bytes": 4074,
@@ -59207,6 +59367,14 @@
         "TwoAxisHelicoid.PaperAlignedRotation",
         "TwoAxisHelicoid.PaperFiniteGaussRotations",
         "TwoAxisHelicoid.PaperActualWeierstrassCoefficients"
+      ]
+    },
+    "TwoAxisHelicoid/PaperRoundBoundaryTwoPointCoordinate.lean": {
+      "module": "TwoAxisHelicoid.PaperRoundBoundaryTwoPointCoordinate",
+      "bytes": 4174,
+      "sha256": "4bace2609c59f47ceb502949cba6dcb2d7faa898fefea0e8bb117547200b801a",
+      "project_imports": [
+        "TwoAxisHelicoid.RectangleIntermediateValue"
       ]
     },
     "TwoAxisHelicoid/PaperRoundEndIdealReflectionNontrivial.lean": {
@@ -59911,6 +60079,15 @@
         "TwoAxisHelicoid.PaperNormalizedFlatLeafChartAffine",
         "TwoAxisHelicoid.PaperUniformScaleActualGaussPatch",
         "TwoAxisHelicoid.PaperParallelLeafClosure"
+      ]
+    },
+    "TwoAxisHelicoid/PaperSingleHalfspaceLeafOfNonconstantHeight.lean": {
+      "module": "TwoAxisHelicoid.PaperSingleHalfspaceLeafOfNonconstantHeight",
+      "bytes": 2296,
+      "sha256": "25d4fda916668400c0e04b36a86047a2b456b8ebdc30f64ed70e8c9b9939d3d5",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperPuncturedProperHalfspaceLeaf",
+        "TwoAxisHelicoid.PaperPlanarLeafTangent"
       ]
     },
     "TwoAxisHelicoid/PaperSingleHalfspaceNonzeroAccumulation.lean": {
@@ -67354,6 +67531,25 @@
         "TwoAxisHelicoid.PaperCompactSeedWindows"
       ]
     },
+    "TwoAxisHelicoid/PaperTwoDistinctEndsOfOneLineSeparateRoundWindows.lean": {
+      "module": "TwoAxisHelicoid.PaperTwoDistinctEndsOfOneLineSeparateRoundWindows",
+      "bytes": 4844,
+      "sha256": "3fd7b2028b7e9ef08a63c825ecb0458564e39bbd6070d67049dd7334079e64c6",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperRoundEndLineSeparatesAngularWindows",
+        "TwoAxisHelicoid.PaperWholeCollarMapsOutsideCompactConnector",
+        "TwoAxisHelicoid.PaperJoinActualAxisTailsInsideRoundDisk",
+        "TwoAxisHelicoid.PaperProperStripArcSeparatesVerticalWindows"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTwoEndedArcClosedInsideOpenStrip.lean": {
+      "module": "TwoAxisHelicoid.PaperTwoEndedArcClosedInsideOpenStrip",
+      "bytes": 1842,
+      "sha256": "674f39799033b06fae2dff1b0d23e0efe12c20171e3c1fda62a7acc6a99a1e96",
+      "project_imports": [
+        "TwoAxisHelicoid.RectangleIntermediateValue"
+      ]
+    },
     "TwoAxisHelicoid/PaperTwoFlatDisksForceSeparateComponents.lean": {
       "module": "TwoAxisHelicoid.PaperTwoFlatDisksForceSeparateComponents",
       "bytes": 2617,
@@ -68261,6 +68457,23 @@
       "bytes": 1556,
       "sha256": "5105463689d3e5ec2e651958ebed6dd0234a92b313c12fd1b45bb49cd1de485d",
       "project_imports": []
+    },
+    "TwoAxisHelicoid/PaperWholeCollarMapsOutsideCompactConnector.lean": {
+      "module": "TwoAxisHelicoid.PaperWholeCollarMapsOutsideCompactConnector",
+      "bytes": 1916,
+      "sha256": "79ae9a29a599ee5d9faee15637c1947af2aef9255b1a86d12c79a6365cbb9c7a",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAlternatingPointsOnRoundIdealCircle"
+      ]
+    },
+    "TwoAxisHelicoid/PaperWholeDeepNoncoreComponentsHaveInjectiveProjection.lean": {
+      "module": "TwoAxisHelicoid.PaperWholeDeepNoncoreComponentsHaveInjectiveProjection",
+      "bytes": 3651,
+      "sha256": "ce78e372b1a1bc97e48defcc7ab43d07337f9e990c6c732a6f87c09d749610da",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperMaterialPathsTrappedByTheirTangentSections",
+        "TwoAxisHelicoid.PaperTrueProjectionOfScaledNoncoreDisk"
+      ]
     },
     "TwoAxisHelicoid/PaperWholeDoublePlaneSeparatesLeaves.lean": {
       "module": "TwoAxisHelicoid.PaperWholeDoublePlaneSeparatesLeaves",
@@ -136314,8 +136527,8 @@
     },
     "TwoAxisHelicoidEndGeometry.lean": {
       "module": "TwoAxisHelicoidEndGeometry",
-      "bytes": 3614,
-      "sha256": "c3a9e1b57408c27fe1ae1ae9936944c0a51e39205381b9b4aae1065a5929ba79",
+      "bytes": 3632,
+      "sha256": "f772117fbff237dfba4e2a449e2aa8220238e64e3281786b5c89d91cc9bbaef3",
       "project_imports": [
         "TwoAxisHelicoid.PaperActualEveryGenericHeightHasArms",
         "TwoAxisHelicoid.PaperActualOneConnectedLevelHeightPole",
@@ -136326,12 +136539,12 @@
         "TwoAxisHelicoid.PaperDeepNoncoreSheetsHaveUnboundedOuterCrossingLength",
         "TwoAxisHelicoid.PaperDeepOffsetPlaneDeterminesSingularHeight",
         "TwoAxisHelicoid.PaperDoubleLeafBufferedSheets",
-        "TwoAxisHelicoid.PaperDoublePlaneSingularSliceCountable",
         "TwoAxisHelicoid.PaperEachIdealPointReachesEveryPhysicalEquator",
         "TwoAxisHelicoid.PaperEntireLocalizedMaterialComponents",
         "TwoAxisHelicoid.PaperEveryIdealAngleOverGeneralCentralPlane",
         "TwoAxisHelicoid.PaperFilledLeafCountableCauchyBoundary",
         "TwoAxisHelicoid.PaperFilledLeafPhysicalHeightComponents",
+        "TwoAxisHelicoid.PaperFlatnessOfEntireBoundedNoncorePathComponents",
         "TwoAxisHelicoid.PaperMixedHeightGaussSecondDerivative",
         "TwoAxisHelicoid.PaperNegativeFilledLeafCompactPlanarity",
         "TwoAxisHelicoid.PaperNegativeFilledLeafExactConormal",
@@ -136340,6 +136553,7 @@
         "TwoAxisHelicoid.PaperNoFillUncountableComplexDirections",
         "TwoAxisHelicoid.PaperNoncompactifiableUnboundedRegularSheets",
         "TwoAxisHelicoid.PaperNonfillableOriginalCentralLinkLength",
+        "TwoAxisHelicoid.PaperNonfillableOriginalEndForcesFullGapBoundaryPlanes",
         "TwoAxisHelicoid.PaperOriginalSphereSectionsHaveOneCirclePerPiece",
         "TwoAxisHelicoid.PaperPhysicalFilledHeightPairRegularCoordinates",
         "TwoAxisHelicoid.PaperPrescribedCollarLabelsOnTrueFlatLeaves",
@@ -136368,10 +136582,9 @@
         "TwoAxisHelicoid.PaperRawSparseHorizontalEnd",
         "TwoAxisHelicoid.PaperRawUnmarkedLocalGaussGeometry",
         "TwoAxisHelicoid.PaperRecenteredSingularDiskSequence",
-        "TwoAxisHelicoid.PaperRegularPointsDenseInEveryPhysicalPlane",
         "TwoAxisHelicoid.PaperSignedCoordinateNormalOfUnitVector",
         "TwoAxisHelicoid.PaperTwoAxisCoreUniformlyReachesEveryBall",
-        "TwoAxisHelicoid.PaperUnboundedPhysicalSheetsThroughEveryNonzeroSingularity",
+        "TwoAxisHelicoid.PaperWholeDeepNoncoreComponentsHaveInjectiveProjection",
         "TwoAxisHelicoid.PaperWholeDoublePlaneSeparatesLeaves",
         "TwoAxisHelicoid.PaperWholeIdealFiberAtActualSingularPoint"
       ]
@@ -136857,11 +137070,12 @@
     },
     "TwoAxisHelicoidSingleLeafTopology.lean": {
       "module": "TwoAxisHelicoidSingleLeafTopology",
-      "bytes": 2138,
-      "sha256": "71ed31e77613c749294494a16635d6b42859b66372e9016bccc117d22d1f14fb",
+      "bytes": 2126,
+      "sha256": "4d3eac718fc48e7f4000eb16640cf6211ab14b75fb6d8d6b5034b4e0a97b6ff9",
       "project_imports": [
         "TwoAxisHelicoid.PaperAxialSingularConfinementFromRegularCentralPlane",
         "TwoAxisHelicoid.PaperCommonSupportPlaneSeparation",
+        "TwoAxisHelicoid.PaperEitherActualAxisSeparatesIdealWindows",
         "TwoAxisHelicoid.PaperEllipticDiskOscillation",
         "TwoAxisHelicoid.PaperIsolatedAnchoredSeparatorSequence",
         "TwoAxisHelicoid.PaperIsolatedAxialSpiral",
@@ -136873,7 +137087,7 @@
         "TwoAxisHelicoid.PaperIsolatedSameFilterHeightDisks",
         "TwoAxisHelicoid.PaperLeafProjectedLogHeight",
         "TwoAxisHelicoid.PaperNormalLeafChamberBarrier",
-        "TwoAxisHelicoid.PaperOneCoordinatePlaneForEveryTwoAxisBlowdown",
+        "TwoAxisHelicoid.PaperOriginalEquatorialConeNormalAndCurvature",
         "TwoAxisHelicoid.PaperOriginalSingularSupportConnected",
         "TwoAxisHelicoid.PaperRadialChamberCompleteness",
         "TwoAxisHelicoid.PaperRawFiniteConeSpirals",
@@ -136891,7 +137105,6 @@
         "TwoAxisHelicoid.PaperRawSingularOrTiltedContact",
         "TwoAxisHelicoid.PaperRawTwoAxisNoQuadraticCurvatureDecay",
         "TwoAxisHelicoid.PaperRawTwoAxisUnboundedCurvature",
-        "TwoAxisHelicoid.PaperSeparatedTrueAxesRegularizePuncturedCentralPlane",
         "TwoAxisHelicoid.PaperSingleRawRegionMeetsOneAxialRay",
         "TwoAxisHelicoid.PaperSingularSideComponentHalfturn",
         "TwoAxisHelicoid.PaperSupportPlaneLateCrossings",
@@ -136967,7 +137180,7 @@
     "TwoAxisHelicoidSpinBoundaryGeometry",
     "TwoAxisHelicoidSingularSetGeometry"
   ],
-  "updated_utc": "2026-12-05T01:30:35.145842+00:00",
+  "updated_utc": "2026-12-05T01:38:28.392762+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
