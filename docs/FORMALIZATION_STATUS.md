@@ -6,7 +6,7 @@ The original asymptotic Annals conjecture has closed Lean proofs using the topol
 
 ## Reading the statements
 
-The registry contains the 92 numbered mathematical environments of Sections 1–12 and 228 clauses or contexts. `reference_sha256` and `tex_line` refer to the immutable baseline manuscript (whose 92 numbered statements are verbatim preserved). Use `paired_tex_line` for the corresponding location in the paired 100-page submission TeX. Source references identify each declaration, its source file and line, and the SHA-256 of that file at commit `b68d5f63`. [Clause registry](paper-alignment.json)
+The registry contains the 92 numbered mathematical environments of Sections 1–12 and 228 clauses or contexts. `reference_sha256` and `tex_line` refer to the immutable baseline manuscript (whose 92 numbered statements are verbatim preserved). Use `paired_tex_line` for the corresponding location in the paired 101-page submission TeX. Source references identify each declaration, its source file and line, and the SHA-256 of that file at commit `b68d5f63`. [Clause registry](paper-alignment.json)
 
 `matched` means the listed statement and its scope have been reviewed against the manuscript. `definition-matched` records an object or predicate, not a proof. `partial` identifies a narrower proved result and a remaining gap. `open` means a complete faithful proof is missing. `not-independently-audited` keeps a candidate correspondence unconfirmed. Shared context and interpretations are recorded separately.
 
@@ -46,4 +46,4 @@ Use the pinned setup and run `python3 tools/verify_arxiv_scope.py --jobs 2` for 
 
 The separate alignment roots and their ownership audits cover the exact union recorded in the inventories. They avoid a per-process Linux memory-map limit; no dependency is omitted. Full server validation of the final public commit is recorded separately from earlier work-tree and isolated checks.
 
-The verified Lean code paired directly with this submission is commit `b68d5f63` (including the global proof of 8.5(2) and its exact-type check). The server verification receipt records the verified source inventory, inputs, 12,660-module build, 51/51 gate results, and 100-page manuscript fingerprints. [Verification receipt](arxiv-validation-2026-12-04.json)
+The verified Lean code paired directly with this submission is commit `b68d5f63` (including the global proof of 8.5(2) and its exact-type check). The server verification receipt records the verified source inventory, inputs, 12,660-module build, 51/51 gate results, and 101-page manuscript fingerprints. [Verification receipt](arxiv-validation-2026-12-04.json)

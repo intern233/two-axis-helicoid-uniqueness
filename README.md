@@ -4,7 +4,7 @@
 
 This repository contains the paper *Proof of the Weber–Hoffman–Wolf conjecture* and its Lean 4 development.
 
-The manuscript on branch `arxiv-submission_2026.12.03` is paired directly with the verified Lean 4 proof sources at commit `b68d5f63` (100 pages; all 92 numbered environments in Sections 1–12 verbatim preserved, with a unified 92-row Appendix A pointing directly to `b68d5f63`). [Formalization scope](docs/ARXIV_SCOPE.md) · [Verification record](docs/arxiv-validation-2026-12-04.json)
+The manuscript on branch `arxiv-submission_2026.12.03` is paired directly with the verified Lean 4 proof sources at commit `b68d5f63` (101 pages; all 92 numbered environments in Sections 1–12 verbatim preserved, with a unified 92-row Appendix A pointing directly to `b68d5f63`). [Formalization scope](docs/ARXIV_SCOPE.md) · [Verification record](docs/arxiv-validation-2026-12-04.json)
 
 **The original asymptotic uniqueness conjecture has a closed Lean proof under both axis readings in Remark 1.4.** The broader Theorem 1.2, on properly embedded minimal punctured tori containing two lines with orthogonal directions, still requires an external end-structure result or its Lean equivalent. Five numbered environments retain open or partial statements. Their precise hypotheses are listed below.
 
@@ -16,7 +16,7 @@ In Remark 1.4 one-sided positional convergence means that `dist(x,H) → 0` as `
 
 | File | Contents |
 | --- | --- |
-| [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | Paired 100-page submission manuscript, directly aligned to `b68d5f63` |
+| [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | Paired 101-page submission manuscript, directly aligned to `b68d5f63` |
 | [LaTeX source](paper/two-axis-helicoid-uniqueness.tex) | Source of the arXiv submission paper |
 
 The 92 numbered mathematical statements and all proofs in Sections 1–12 retain their exact baseline wording. Appendix A contains one row for each of the 92 numbered environments in manuscript order (`1.1`–`12.1`), citing the principal Lean declarations at verified commit `b68d5f63` directly. All 204 internal declaration names from the earlier baseline and the Mathlib identifiers `tsum` and `deriv` also remain preserved in the codebase. Manuscript fingerprints and the complete per-clause source index (663 distinct declarations, 805 source links across 261 files) are available in the scope report and clause inventory. [Scope and fingerprints](docs/ARXIV_SCOPE.md) · [Clause inventory](docs/paper-alignment.json)

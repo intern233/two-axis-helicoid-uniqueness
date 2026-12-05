@@ -4,7 +4,7 @@
 
 本仓库包含论文 *Proof of the Weber–Hoffman–Wolf conjecture* 及配套 Lean 4 代码。
 
-`arxiv-submission_2026.12.03` 分支的投稿稿件直接与已验证的 Lean 4 证明源码 `b68d5f63` 配对（共 100 页；第 1–12 节全部 92 个编号环境原文不变，附录 A 按正文顺序逐一列出全部 92 行并直接指向 `b68d5f63`）。[形式化范围](docs/ARXIV_SCOPE.zh-CN.md) · [服务器验证回执](docs/arxiv-validation-2026-12-04.json)
+`arxiv-submission_2026.12.03` 分支的投稿稿件直接与已验证的 Lean 4 证明源码 `b68d5f63` 配对（共 101 页；第 1–12 节全部 92 个编号环境原文不变，附录 A 按正文顺序逐一列出全部 92 行并直接指向 `b68d5f63`）。[形式化范围](docs/ARXIV_SCOPE.zh-CN.md) · [服务器验证回执](docs/arxiv-validation-2026-12-04.json)
 
 **在注记 1.4 对轴的两种读法下，带渐近端条件的原始唯一性猜想已有闭合 Lean 证明。** 终稿定理 1.2 针对包含两条方向正交直线的适当嵌入极小穿孔环面，范围更广，其现有证明仍需一项外部端结构结论或相应的 Lean 证明。下文列出仍有开放或部分完成条款的五个编号环境。
 
@@ -16,7 +16,7 @@ Weber、Hoffman 与 Wolf 在 *Annals of Mathematics* **169** (2009), 347–448 �
 
 | 文件 | 内容 |
 | --- | --- |
-| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | 当前配对的 100 页投稿稿件，直接对齐 `b68d5f63` |
+| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | 当前配对的 101 页投稿稿件，直接对齐 `b68d5f63` |
 | [LaTeX 源码](paper/two-axis-helicoid-uniqueness.tex) | arXiv 投稿版排版源码 |
 
 第 1–12 节全部 92 个编号数学陈述与证明保留了基线稿原文。附录 A 按正文顺序（`1.1`–`12.1`）为全部 92 个编号环境各列一行，中栏直接给出冻结提交 `b68d5f63` 的主要 Lean 声明，右栏如实说明对应关系与剩余范围。此前基线稿引用的 204 个项目内部名称及 Mathlib 的 `tsum`、`deriv` 也继续完整保留在代码库中。稿件指纹和完整的逐条款源码索引（663 个声明、261 个文件、805 条源码引用）见范围文档与清单。[范围与指纹](docs/ARXIV_SCOPE.zh-CN.md) · [逐条清单](docs/paper-alignment.json)

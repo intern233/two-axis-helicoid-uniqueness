@@ -2,7 +2,7 @@
 
 **English** | [简体中文](ARXIV_SCOPE.zh-CN.md)
 
-This branch accompanies *Proof of the Weber–Hoffman–Wolf conjecture* (100-page submission manuscript paired directly with verified Lean code commit `b68d5f63`). All 92 numbered mathematical statements and all proofs in Sections 1–12 are verbatim identical to the baseline manuscript, while the Formal verification subsection and the 92-row Appendix A align directly with `b68d5f63`. [PDF](../paper/two-axis-helicoid-uniqueness.pdf) · [LaTeX](../paper/two-axis-helicoid-uniqueness.tex)
+This branch accompanies *Proof of the Weber–Hoffman–Wolf conjecture* (101-page submission manuscript paired directly with verified Lean code commit `b68d5f63`). All 92 numbered mathematical statements and all proofs in Sections 1–12 are verbatim identical to the baseline manuscript, while the Formal verification subsection and the 92-row Appendix A align directly with `b68d5f63`. [PDF](../paper/two-axis-helicoid-uniqueness.pdf) · [LaTeX](../paper/two-axis-helicoid-uniqueness.tex)
 
 ## Quick Verification
 
@@ -30,7 +30,7 @@ For the stricter unconditional-Theorem-1.2 acceptance run (which returns exit co
 
 ## Clause-level coverage
 
-The registry contains the 92 numbered mathematical environments of Sections 1–12 and 228 clauses or contexts. `reference_sha256` and `tex_line` refer to the immutable baseline manuscript (whose 92 numbered statements are verbatim preserved). Use `paired_tex_line` for the corresponding location in the paired 100-page submission TeX. Source references identify each declaration, its source file and line, and the SHA-256 of that file at commit `b68d5f63`. [Clause registry](paper-alignment.json)
+The registry contains the 92 numbered mathematical environments of Sections 1–12 and 228 clauses or contexts. `reference_sha256` and `tex_line` refer to the immutable baseline manuscript (whose 92 numbered statements are verbatim preserved). Use `paired_tex_line` for the corresponding location in the paired 101-page submission TeX. Source references identify each declaration, its source file and line, and the SHA-256 of that file at commit `b68d5f63`. [Clause registry](paper-alignment.json)
 
 - **Environments with no `open` or `partial` clauses (`87 / 92` numbered environments, containing `206` clauses/contexts); across all `92` environments, `216 / 228` clauses/contexts have no open or partial gap (including `10` non-open items inside the `5` partially completed environments):**
   - `160` clauses `matched`, `23` `definition-matched`, `32` `shared-context`, `1` `interpretation` (Conjecture 1.1).
@@ -66,13 +66,13 @@ The registry contains the 92 numbered mathematical environments of Sections 1–
 
 ## Manuscripts and build records
 
-The verified Lean code paired directly with this submission is commit `b68d5f63` (including the global proof of 8.5(2) and its exact-type check). The server verification receipt identifies the verified source inventory, inputs, 12,660-module build, 51/51 gate results, and 100-page manuscript fingerprints. [Verification receipt](arxiv-validation-2026-12-04.json) · [Clause registry](paper-alignment.json)
+The verified Lean code paired directly with this submission is commit `b68d5f63` (including the global proof of 8.5(2) and its exact-type check). The server verification receipt identifies the verified source inventory, inputs, 12,660-module build, 51/51 gate results, and 101-page manuscript fingerprints. [Verification receipt](arxiv-validation-2026-12-04.json) · [Clause registry](paper-alignment.json)
 
 In Proposition 4.6 the manuscript uses Richards’ classification to identify an orientable, one-ended surface of genus one with a punctured torus. The Lean surface predicate takes this homeomorphism as its topological input. The checked classification quantifies over that predicate.
 
-Paired submission `paper/two-axis-helicoid-uniqueness.tex` SHA-256 — `60c8633b0fe81ac2f8e985e04a3ced0c4bdca0d0aed158ce415071075bdfb7d7`
+Paired submission `paper/two-axis-helicoid-uniqueness.tex` SHA-256 — `4b2190067496caa466506f2ddc339f9a52bfbde4ba95f378f286c64e5617c898`
 
-Paired submission `paper/two-axis-helicoid-uniqueness.pdf` SHA-256 (100 pages) — `6db5fc4019c66f4d46d58b9876bddabc6fffc53caefe09a8b2e52d83556552fb`
+Paired submission `paper/two-axis-helicoid-uniqueness.pdf` SHA-256 (101 pages) — `92b14c7c1f5e8472040fcd2d74c096f570816db4f00982a3104893b77c6783ef`
 
 Baseline TeX SHA-256 — `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`
 

@@ -2,7 +2,7 @@
 
 [English](ARXIV_SCOPE.md) | **简体中文**
 
-本分支配套论文 *Proof of the Weber–Hoffman–Wolf conjecture*（100 页投稿稿件，直接与已验证的 Lean 代码提交 `b68d5f63` 配对）。第 1–12 节全部 92 个编号数学陈述与证明与基线稿逐字一致，引言的形式化说明与 92 行附录 A 直接对齐 `b68d5f63`。[PDF](../paper/two-axis-helicoid-uniqueness.pdf) · [LaTeX](../paper/two-axis-helicoid-uniqueness.tex)
+本分支配套论文 *Proof of the Weber–Hoffman–Wolf conjecture*（101 页投稿稿件，直接与已验证的 Lean 代码提交 `b68d5f63` 配对）。第 1–12 节全部 92 个编号数学陈述与证明与基线稿逐字一致，引言的形式化说明与 92 行附录 A 直接对齐 `b68d5f63`。[PDF](../paper/two-axis-helicoid-uniqueness.pdf) · [LaTeX](../paper/two-axis-helicoid-uniqueness.tex)
 
 ## 一键复现与完整跑通
 
@@ -30,7 +30,7 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 
 ## 逐条覆盖情况
 
-清单覆盖第 1–12 节全部 92 个编号数学环境，分成 228 个条款或上下文。`reference_sha256` 与 `tex_line` 对应不可变基线稿（全部 92 个编号陈述原文不变）；`paired_tex_line` 指向当前 100 页投稿 TeX 的实际位置。源码引用给出提交 `b68d5f63` 下的声明、文件、行号及该文件的 SHA-256。[逐条对应清单](paper-alignment.json)
+清单覆盖第 1–12 节全部 92 个编号数学环境，分成 228 个条款或上下文。`reference_sha256` 与 `tex_line` 对应不可变基线稿（全部 92 个编号陈述原文不变）；`paired_tex_line` 指向当前 101 页投稿 TeX 的实际位置。源码引用给出提交 `b68d5f63` 下的声明、文件、行号及该文件的 SHA-256。[逐条对应清单](paper-alignment.json)
 
 - **无 `open` 或 `partial` 子项的编号环境共 `87 / 92` 个（含 `206` 个子项及上下文）；全篇 92 个环境逐项合计 `216 / 228` 个子项及上下文无未闭合缺口（其中 `10` 个非开放项位于其余 `5` 个部分完成环境内）：**
   - 其中 `matched = 160`、`definition-matched = 23`、`shared-context = 32`、`interpretation = 1`（猜想 1.1）。
@@ -66,13 +66,13 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 
 ## 稿件与构建记录
 
-与本次投稿直接配对的已验证 Lean 代码提交为 `b68d5f63`（包含 8.5(2) 全域定理及其精确类型检查）。服务器验证回执完整记录了源码清单、输入哈希、12,660 模块构建、51/51 门禁结果以及 100 页投稿稿件指纹。[服务器验证回执](arxiv-validation-2026-12-04.json) · [逐条对应清单](paper-alignment.json)
+与本次投稿直接配对的已验证 Lean 代码提交为 `b68d5f63`（包含 8.5(2) 全域定理及其精确类型检查）。服务器验证回执完整记录了源码清单、输入哈希、12,660 模块构建、51/51 门禁结果以及 101 页投稿稿件指纹。[服务器验证回执](arxiv-validation-2026-12-04.json) · [逐条对应清单](paper-alignment.json)
 
 论文在命题 4.6 中援引 Richards 曲面分类定理，将亏格一、单端的可定向曲面识别为穿孔环面。Lean 的曲面谓词直接使用该同胚；已验证的分类定理量化于这个谓词。
 
-配套投稿 `paper/two-axis-helicoid-uniqueness.tex` SHA-256 — `60c8633b0fe81ac2f8e985e04a3ced0c4bdca0d0aed158ce415071075bdfb7d7`
+配套投稿 `paper/two-axis-helicoid-uniqueness.tex` SHA-256 — `4b2190067496caa466506f2ddc339f9a52bfbde4ba95f378f286c64e5617c898`
 
-配套投稿 `paper/two-axis-helicoid-uniqueness.pdf` SHA-256（100 页） — `6db5fc4019c66f4d46d58b9876bddabc6fffc53caefe09a8b2e52d83556552fb`
+配套投稿 `paper/two-axis-helicoid-uniqueness.pdf` SHA-256（101 页） — `92b14c7c1f5e8472040fcd2d74c096f570816db4f00982a3104893b77c6783ef`
 
 基线 TeX SHA-256 — `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`
 
