@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T05:16:55.952065+00:00",
+  "generated_utc": "2026-12-05T05:27:39.438634+00:00",
   "scope": "All 92 numbered environments in the baseline and paired submission manuscripts. The recorded statuses include top-level clauses, definitions, shared context, and the interpretation of Conjecture 1.1.",
   "reference_sha256": {
     "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
@@ -12643,8 +12643,8 @@
   "publication_source_inventory_sha256": "a5b733cb928b2cfe773adf2ba1fe9c6546a4cfc4104ccb5fb8f8b7366138f6f3",
   "paired_manuscript": {
     "verified_lean_code_commit": "b68d5f638b81aad49ec9e004559e6704af8a4810",
-    "tex_sha256": "2b6322fa02c426be107c4ecbbcd8103666f117188d1cbc259fcab5868905e60d",
-    "pdf_sha256": "8796095f27da53fb7b49b3a8978e0b6b93bfdd891eedec288ba5708ae9d116a9",
+    "tex_sha256": "60c8633b0fe81ac2f8e985e04a3ced0c4bdca0d0aed158ce415071075bdfb7d7",
+    "pdf_sha256": "6db5fc4019c66f4d46d58b9876bddabc6fffc53caefe09a8b2e52d83556552fb",
     "pdf_pages": 100,
     "appendix_rows": 92
   }
