@@ -16,6 +16,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners0 : Array Lean.Name := #[
   `TwoAxisHelicoid.ActualComplexHeightStraightLift,
   `TwoAxisHelicoid.ActualConverseImmersion,
   `TwoAxisHelicoid.ActualEmbeddedEnd,
+  `TwoAxisHelicoid.ActualEndCoefficientPullback,
   `TwoAxisHelicoid.ActualEndCompleteness,
   `TwoAxisHelicoid.ActualEuclideanManifoldImmersion,
   `TwoAxisHelicoid.ActualFiniteGaussCurvature,
@@ -166,6 +167,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners0 : Array Lean.Name := #[
   `TwoAxisHelicoid.AsymptoticAxisThinTube,
   `TwoAxisHelicoid.AsymptoticHorizontalRuling,
   `TwoAxisHelicoid.AttachedBranchCoordinates,
+  `TwoAxisHelicoid.AwayAxisGraphAngle,
   `TwoAxisHelicoid.AxisCoefficientPositive,
   `TwoAxisHelicoid.AxisCoordinateDifferentials,
   `TwoAxisHelicoid.AxisEndRegularity,
@@ -199,11 +201,11 @@ private def twoAxisHelicoidSingularSetGeometryOwners0 : Array Lean.Name := #[
   `TwoAxisHelicoid.BersRemovableSingularity,
   `TwoAxisHelicoid.BoundaryCayleyCoordinate,
   `TwoAxisHelicoid.BoundaryCutConvergence,
-  `TwoAxisHelicoid.BoundaryLensDiskCoordinate,
-  `TwoAxisHelicoid.BoundedCoreHeightDegeneration,
-  `TwoAxisHelicoid.BoundedDisplacementProper]
+  `TwoAxisHelicoid.BoundaryLensDiskCoordinate]
 
 private def twoAxisHelicoidSingularSetGeometryOwners1 : Array Lean.Name := #[
+  `TwoAxisHelicoid.BoundedCoreHeightDegeneration,
+  `TwoAxisHelicoid.BoundedDisplacementProper,
   `TwoAxisHelicoid.BoundedGlobalPlaneFlow,
   `TwoAxisHelicoid.BoundedHarmonicStripMinimum,
   `TwoAxisHelicoid.BoundedHolomorphicFamilyLimit,
@@ -341,6 +343,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners1 : Array Lean.Name := #[
   `TwoAxisHelicoid.CapOrthonormalSpin,
   `TwoAxisHelicoid.CappedLocalImmersion,
   `TwoAxisHelicoid.CappedSurfaceChartRadius,
+  `TwoAxisHelicoid.CartesianHelicoidRay,
   `TwoAxisHelicoid.CatenoidAffineLine,
   `TwoAxisHelicoid.CatenoidBranchTransport,
   `TwoAxisHelicoid.CatenoidCenterAtVerticalTangent,
@@ -400,12 +403,12 @@ private def twoAxisHelicoidSingularSetGeometryOwners1 : Array Lean.Name := #[
   `TwoAxisHelicoid.CentralFiberProjectedArcs,
   `TwoAxisHelicoid.CentralGaussRatioBottomCover,
   `TwoAxisHelicoid.CentralGaussRatioBottomGroup000,
-  `TwoAxisHelicoid.CentralGaussRatioLeftCover,
-  `TwoAxisHelicoid.CentralGaussRatioLeftGroup000,
-  `TwoAxisHelicoid.CentralGaussRatioLeftGroup001,
-  `TwoAxisHelicoid.CentralGaussRatioLeftGroup002]
+  `TwoAxisHelicoid.CentralGaussRatioLeftCover]
 
 private def twoAxisHelicoidSingularSetGeometryOwners2 : Array Lean.Name := #[
+  `TwoAxisHelicoid.CentralGaussRatioLeftGroup000,
+  `TwoAxisHelicoid.CentralGaussRatioLeftGroup001,
+  `TwoAxisHelicoid.CentralGaussRatioLeftGroup002,
   `TwoAxisHelicoid.CentralGaussRatioLeftGroup003,
   `TwoAxisHelicoid.CentralGaussRatioLeftGroup004,
   `TwoAxisHelicoid.CentralGaussRatioLeftGroup005,
@@ -602,12 +605,12 @@ private def twoAxisHelicoidSingularSetGeometryOwners2 : Array Lean.Name := #[
   `TwoAxisHelicoid.ComplexLineLocalFrame,
   `TwoAxisHelicoid.ComplexManifoldRealSmooth,
   `TwoAxisHelicoid.ComplexParametricIntegral,
-  `TwoAxisHelicoid.ComplexPunctureTail,
-  `TwoAxisHelicoid.ComplexRadialArms,
-  `TwoAxisHelicoid.ComplexThetaC1,
-  `TwoAxisHelicoid.ComplexThetaJoint]
+  `TwoAxisHelicoid.ComplexPunctureTail]
 
 private def twoAxisHelicoidSingularSetGeometryOwners3 : Array Lean.Name := #[
+  `TwoAxisHelicoid.ComplexRadialArms,
+  `TwoAxisHelicoid.ComplexThetaC1,
+  `TwoAxisHelicoid.ComplexThetaJoint,
   `TwoAxisHelicoid.ComplexThetaSeries,
   `TwoAxisHelicoid.ComplexVectorBundleRealGeneral,
   `TwoAxisHelicoid.ComplexVerticalFunction,
@@ -804,12 +807,12 @@ private def twoAxisHelicoidSingularSetGeometryOwners3 : Array Lean.Name := #[
   `TwoAxisHelicoid.EmbeddedTorusSingleSaddleReduction,
   `TwoAxisHelicoid.EmbeddingConnectedComponents,
   `TwoAxisHelicoid.EndCorrectionDecay,
-  `TwoAxisHelicoid.EntirePlaneAutomorphism,
-  `TwoAxisHelicoid.EntirePreSchwarzianRigidity,
-  `TwoAxisHelicoid.EqualAngleMinimalContact,
-  `TwoAxisHelicoid.EqualModulusHolomorphicGerms]
+  `TwoAxisHelicoid.EntirePlaneAutomorphism]
 
 private def twoAxisHelicoidSingularSetGeometryOwners4 : Array Lean.Name := #[
+  `TwoAxisHelicoid.EntirePreSchwarzianRigidity,
+  `TwoAxisHelicoid.EqualAngleMinimalContact,
+  `TwoAxisHelicoid.EqualModulusHolomorphicGerms,
   `TwoAxisHelicoid.EquivariantPuncturedTorusFlow,
   `TwoAxisHelicoid.EquivariantTorusFrame,
   `TwoAxisHelicoid.EssentialLevelCirclePeriod,
@@ -852,10 +855,12 @@ private def twoAxisHelicoidSingularSetGeometryOwners4 : Array Lean.Name := #[
   `TwoAxisHelicoid.ExponentialLocalStability,
   `TwoAxisHelicoid.ExponentialPolarArea,
   `TwoAxisHelicoid.ExponentialPolarLength,
+  `TwoAxisHelicoid.ExponentialPowerRay,
   `TwoAxisHelicoid.ExteriorChartTestFunctions,
   `TwoAxisHelicoid.ExteriorCirclePrimitive,
   `TwoAxisHelicoid.ExteriorComplexEnd,
   `TwoAxisHelicoid.ExteriorConormalPrimitives,
+  `TwoAxisHelicoid.ExteriorDifferentialOfMeasuredGauss,
   `TwoAxisHelicoid.ExteriorGaussRegularity,
   `TwoAxisHelicoid.ExteriorGraphCutoff,
   `TwoAxisHelicoid.ExteriorGraphRestriction,
@@ -1004,14 +1009,17 @@ private def twoAxisHelicoidSingularSetGeometryOwners4 : Array Lean.Name := #[
   `TwoAxisHelicoid.GenusOneUniformizationReduction,
   `TwoAxisHelicoid.GeometricAxisWinding,
   `TwoAxisHelicoid.GeometricEndFromCapDifferentials,
+  `TwoAxisHelicoid.GeometricExteriorAnyEndPoles]
+
+private def twoAxisHelicoidSingularSetGeometryOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.GeometricExteriorAreaIndex,
+  `TwoAxisHelicoid.GeometricExteriorPoleExpansions,
   `TwoAxisHelicoid.GeometricExteriorPullback,
   `TwoAxisHelicoid.GeometricExteriorSimilarity,
   `TwoAxisHelicoid.GeometricGraphCompactification,
+  `TwoAxisHelicoid.GeometricGraphEndProposition,
   `TwoAxisHelicoid.GeometricHelicoidHypotheses,
-  `TwoAxisHelicoid.GeometricHelicoidIntersection]
-
-private def twoAxisHelicoidSingularSetGeometryOwners5 : Array Lean.Name := #[
+  `TwoAxisHelicoid.GeometricHelicoidIntersection,
   `TwoAxisHelicoid.GlobalDataRigidity,
   `TwoAxisHelicoid.GlobalImmersionRigidity,
   `TwoAxisHelicoid.GlobalPeriodUniqueness,
@@ -1037,6 +1045,8 @@ private def twoAxisHelicoidSingularSetGeometryOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.GraphPhysicalGeometry,
   `TwoAxisHelicoid.GraphPointedConclusionFromExistence,
   `TwoAxisHelicoid.GraphTheoremByContactAndSpin,
+  `TwoAxisHelicoid.GrowingComplexRay,
+  `TwoAxisHelicoid.GrowingPrimitiveComparison,
   `TwoAxisHelicoid.HSConstants,
   `TwoAxisHelicoid.HSNestAux,
   `TwoAxisHelicoid.HSNestBig,
@@ -1201,7 +1211,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.HelicoidCapNormalization,
   `TwoAxisHelicoid.HelicoidCapSmoothAtlas,
   `TwoAxisHelicoid.HelicoidCompactCap,
-  `TwoAxisHelicoid.HelicoidConformalExteriorParameter,
+  `TwoAxisHelicoid.HelicoidConformalExteriorParameter]
+
+private def twoAxisHelicoidSingularSetGeometryOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.HelicoidConnectedUpperEnd,
   `TwoAxisHelicoid.HelicoidDistanceDifferential,
   `TwoAxisHelicoid.HelicoidDistanceTaylor,
@@ -1211,9 +1223,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners5 : Array Lean.Name := #[
   `TwoAxisHelicoid.HelicoidEndPotential,
   `TwoAxisHelicoid.HelicoidEndProperness,
   `TwoAxisHelicoid.HelicoidEndReparameterization,
-  `TwoAxisHelicoid.HelicoidEndStraightening]
-
-private def twoAxisHelicoidSingularSetGeometryOwners6 : Array Lean.Name := #[
+  `TwoAxisHelicoid.HelicoidEndStraightening,
   `TwoAxisHelicoid.HelicoidEuclideanTube,
   `TwoAxisHelicoid.HelicoidEvenSpinCompactification,
   `TwoAxisHelicoid.HelicoidEvenSpinFromSections,
@@ -1258,6 +1268,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.HelicoidRadialGraphDecay,
   `TwoAxisHelicoid.HelicoidRelativeHorizontal,
   `TwoAxisHelicoid.HelicoidScrewGraph,
+  `TwoAxisHelicoid.HelicoidSectorPhaseRigidity,
   `TwoAxisHelicoid.HelicoidSphereCap,
   `TwoAxisHelicoid.HelicoidSpinCoreRestriction,
   `TwoAxisHelicoid.HelicoidTangentBallSlabs,
@@ -1284,6 +1295,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.HolomorphicDiskCover,
   `TwoAxisHelicoid.HolomorphicDiskNormalFamily,
   `TwoAxisHelicoid.HolomorphicDiskSectionExtension,
+  `TwoAxisHelicoid.HolomorphicEndCoordinateGerm,
   `TwoAxisHelicoid.HolomorphicEndGeodesic,
   `TwoAxisHelicoid.HolomorphicHeightChart,
   `TwoAxisHelicoid.HolomorphicImmersionCoordinateChange,
@@ -1401,7 +1413,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.JacobiRootBalance,
   `TwoAxisHelicoid.JacobiSecondLogDerivative,
   `TwoAxisHelicoid.JacobiSmallRootBounds,
-  `TwoAxisHelicoid.JacobiThetaLogDerivative,
+  `TwoAxisHelicoid.JacobiThetaLogDerivative]
+
+private def twoAxisHelicoidSingularSetGeometryOwners7 : Array Lean.Name := #[
   `TwoAxisHelicoid.JacobiThetaSecondLogDerivative,
   `TwoAxisHelicoid.JacobiVerticalCertificate,
   `TwoAxisHelicoid.JacobiVerticalIdentity,
@@ -1413,9 +1427,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners6 : Array Lean.Name := #[
   `TwoAxisHelicoid.JordanMinimalPatchMaximum,
   `TwoAxisHelicoid.JordanPatchDisk,
   `TwoAxisHelicoid.LatticeAffineMaps,
-  `TwoAxisHelicoid.LatticePoleSets]
-
-private def twoAxisHelicoidSingularSetGeometryOwners7 : Array Lean.Name := #[
+  `TwoAxisHelicoid.LatticePoleSets,
   `TwoAxisHelicoid.LatticeSignCover,
   `TwoAxisHelicoid.LatticeSignDoubleCover,
   `TwoAxisHelicoid.LatticeSignMonodromy,
@@ -1603,7 +1615,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners7 : Array Lean.Name := #[
   `TwoAxisHelicoid.ManuscriptGraphRepresentedClasses,
   `TwoAxisHelicoid.ManuscriptSpinBasicBranch,
   `TwoAxisHelicoid.ManuscriptSpinClassification,
-  `TwoAxisHelicoid.ManuscriptTheoremOneOne,
+  `TwoAxisHelicoid.ManuscriptTheoremOneOne]
+
+private def twoAxisHelicoidSingularSetGeometryOwners8 : Array Lean.Name := #[
   `TwoAxisHelicoid.MarkedArbitraryGraphRigidity,
   `TwoAxisHelicoid.MarkedCoreCollapseMap,
   `TwoAxisHelicoid.MarkedCoreTubeHeightDecay,
@@ -1615,9 +1629,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners7 : Array Lean.Name := #[
   `TwoAxisHelicoid.MarkedExteriorComponent,
   `TwoAxisHelicoid.MarkedGraphCertifiedRigidity,
   `TwoAxisHelicoid.MarkedGraphIntrinsicOrders,
-  `TwoAxisHelicoid.MarkedGraphPhysicalPoles]
-
-private def twoAxisHelicoidSingularSetGeometryOwners8 : Array Lean.Name := #[
+  `TwoAxisHelicoid.MarkedGraphPhysicalPoles,
   `TwoAxisHelicoid.MarkedHarmonicImmersion,
   `TwoAxisHelicoid.MarkedHelicoidAxisPhase,
   `TwoAxisHelicoid.MarkedHelicoidGaussPole,
@@ -1636,10 +1648,13 @@ private def twoAxisHelicoidSingularSetGeometryOwners8 : Array Lean.Name := #[
   `TwoAxisHelicoid.MarkedTorusPunctureCoordinate,
   `TwoAxisHelicoid.MaximalHarmonicImmersionChart,
   `TwoAxisHelicoid.MeanCurvatureNumerator,
+  `TwoAxisHelicoid.MeasuredDoublePolePrimitives,
   `TwoAxisHelicoid.MeridianLiftMarkedTorus,
+  `TwoAxisHelicoid.MeromorphicHeightDirection,
   `TwoAxisHelicoid.MeromorphicHeightPowerCoordinate,
   `TwoAxisHelicoid.MeromorphicNullEndReduction,
   `TwoAxisHelicoid.MeromorphicRayOrder,
+  `TwoAxisHelicoid.MeromorphicReciprocalCombination,
   `TwoAxisHelicoid.MeromorphicSpatialOrientation,
   `TwoAxisHelicoid.MetricCurvaturePointPicking,
   `TwoAxisHelicoid.MetricSmallEnergyCutoffs,
@@ -1802,7 +1817,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners8 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox003Cell030,
   `TwoAxisHelicoid.MiddleDerivativeBox003Cell031,
   `TwoAxisHelicoid.MiddleDerivativeBox003Cell032,
-  `TwoAxisHelicoid.MiddleDerivativeBox003Cell033,
+  `TwoAxisHelicoid.MiddleDerivativeBox003Cell033]
+
+private def twoAxisHelicoidSingularSetGeometryOwners9 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox003Cell034,
   `TwoAxisHelicoid.MiddleDerivativeBox003Cell035,
   `TwoAxisHelicoid.MiddleDerivativeBox003Cell036,
@@ -1817,9 +1834,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners8 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox004Cell004,
   `TwoAxisHelicoid.MiddleDerivativeBox004Cell005,
   `TwoAxisHelicoid.MiddleDerivativeBox004Cell006,
-  `TwoAxisHelicoid.MiddleDerivativeBox004Cell007]
-
-private def twoAxisHelicoidSingularSetGeometryOwners9 : Array Lean.Name := #[
+  `TwoAxisHelicoid.MiddleDerivativeBox004Cell007,
   `TwoAxisHelicoid.MiddleDerivativeBox004Cell008,
   `TwoAxisHelicoid.MiddleDerivativeBox004Cell009,
   `TwoAxisHelicoid.MiddleDerivativeBox004Cell010,
@@ -2004,7 +2019,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners9 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox008Cell025,
   `TwoAxisHelicoid.MiddleDerivativeBox008Cell026,
   `TwoAxisHelicoid.MiddleDerivativeBox008Cell027,
-  `TwoAxisHelicoid.MiddleDerivativeBox008Cell028,
+  `TwoAxisHelicoid.MiddleDerivativeBox008Cell028]
+
+private def twoAxisHelicoidSingularSetGeometryOwners10 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox008Cell029,
   `TwoAxisHelicoid.MiddleDerivativeBox008Cell030,
   `TwoAxisHelicoid.MiddleDerivativeBox008Cell031,
@@ -2019,9 +2036,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners9 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox009,
   `TwoAxisHelicoid.MiddleDerivativeBox009Cell000,
   `TwoAxisHelicoid.MiddleDerivativeBox009Cell001,
-  `TwoAxisHelicoid.MiddleDerivativeBox009Cell002]
-
-private def twoAxisHelicoidSingularSetGeometryOwners10 : Array Lean.Name := #[
+  `TwoAxisHelicoid.MiddleDerivativeBox009Cell002,
   `TwoAxisHelicoid.MiddleDerivativeBox009Cell003,
   `TwoAxisHelicoid.MiddleDerivativeBox009Cell004,
   `TwoAxisHelicoid.MiddleDerivativeBox009Cell005,
@@ -2206,7 +2221,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners10 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell020,
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell021,
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell022,
-  `TwoAxisHelicoid.MiddleDerivativeBox013Cell023,
+  `TwoAxisHelicoid.MiddleDerivativeBox013Cell023]
+
+private def twoAxisHelicoidSingularSetGeometryOwners11 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell024,
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell025,
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell026,
@@ -2221,9 +2238,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners10 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell035,
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell036,
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell037,
-  `TwoAxisHelicoid.MiddleDerivativeBox013Cell038]
-
-private def twoAxisHelicoidSingularSetGeometryOwners11 : Array Lean.Name := #[
+  `TwoAxisHelicoid.MiddleDerivativeBox013Cell038,
   `TwoAxisHelicoid.MiddleDerivativeBox013Cell039,
   `TwoAxisHelicoid.MiddleDerivativeBox014,
   `TwoAxisHelicoid.MiddleDerivativeBox014Cell000,
@@ -2408,7 +2423,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners11 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell015,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell016,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell017,
-  `TwoAxisHelicoid.MiddleDerivativeBox018Cell018,
+  `TwoAxisHelicoid.MiddleDerivativeBox018Cell018]
+
+private def twoAxisHelicoidSingularSetGeometryOwners12 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell019,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell020,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell021,
@@ -2423,9 +2440,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners11 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell030,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell031,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell032,
-  `TwoAxisHelicoid.MiddleDerivativeBox018Cell033]
-
-private def twoAxisHelicoidSingularSetGeometryOwners12 : Array Lean.Name := #[
+  `TwoAxisHelicoid.MiddleDerivativeBox018Cell033,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell034,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell035,
   `TwoAxisHelicoid.MiddleDerivativeBox018Cell036,
@@ -2610,7 +2625,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners12 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell010,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell011,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell012,
-  `TwoAxisHelicoid.MiddleDerivativeBox023Cell013,
+  `TwoAxisHelicoid.MiddleDerivativeBox023Cell013]
+
+private def twoAxisHelicoidSingularSetGeometryOwners13 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell014,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell015,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell016,
@@ -2625,9 +2642,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners12 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell025,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell026,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell027,
-  `TwoAxisHelicoid.MiddleDerivativeBox023Cell028]
-
-private def twoAxisHelicoidSingularSetGeometryOwners13 : Array Lean.Name := #[
+  `TwoAxisHelicoid.MiddleDerivativeBox023Cell028,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell029,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell030,
   `TwoAxisHelicoid.MiddleDerivativeBox023Cell031,
@@ -2812,7 +2827,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners13 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell005,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell006,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell007,
-  `TwoAxisHelicoid.MiddleDerivativeBox028Cell008,
+  `TwoAxisHelicoid.MiddleDerivativeBox028Cell008]
+
+private def twoAxisHelicoidSingularSetGeometryOwners14 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell009,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell010,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell011,
@@ -2827,9 +2844,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners13 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell020,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell021,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell022,
-  `TwoAxisHelicoid.MiddleDerivativeBox028Cell023]
-
-private def twoAxisHelicoidSingularSetGeometryOwners14 : Array Lean.Name := #[
+  `TwoAxisHelicoid.MiddleDerivativeBox028Cell023,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell024,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell025,
   `TwoAxisHelicoid.MiddleDerivativeBox028Cell026,
@@ -3014,7 +3029,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners14 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeParameters020,
   `TwoAxisHelicoid.MiddleDerivativeParameters021,
   `TwoAxisHelicoid.MiddleDerivativeParameters022,
-  `TwoAxisHelicoid.MiddleDerivativeParameters023,
+  `TwoAxisHelicoid.MiddleDerivativeParameters023]
+
+private def twoAxisHelicoidSingularSetGeometryOwners15 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeParameters024,
   `TwoAxisHelicoid.MiddleDerivativeParameters025,
   `TwoAxisHelicoid.MiddleDerivativeParameters026,
@@ -3029,9 +3046,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners14 : Array Lean.Name := #[
   `TwoAxisHelicoid.MiddleDerivativeParameters035,
   `TwoAxisHelicoid.MiddleDerivativeParameters036,
   `TwoAxisHelicoid.MiddleDerivativeParameters037,
-  `TwoAxisHelicoid.MiddleDerivativeParameters038]
-
-private def twoAxisHelicoidSingularSetGeometryOwners15 : Array Lean.Name := #[
+  `TwoAxisHelicoid.MiddleDerivativeParameters038,
   `TwoAxisHelicoid.MiddleDerivativeParameters039,
   `TwoAxisHelicoid.MiddleDerivativeParameters040,
   `TwoAxisHelicoid.MiddleDerivativeParameters041,
@@ -3216,7 +3231,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners15 : Array Lean.Name := #[
   `TwoAxisHelicoid.NegativeChordBox1063,
   `TwoAxisHelicoid.NegativeChordBox1064,
   `TwoAxisHelicoid.NegativeChordBox1065,
-  `TwoAxisHelicoid.NegativeChordBox1066,
+  `TwoAxisHelicoid.NegativeChordBox1066]
+
+private def twoAxisHelicoidSingularSetGeometryOwners16 : Array Lean.Name := #[
   `TwoAxisHelicoid.NegativeChordBox1067,
   `TwoAxisHelicoid.NegativeChordBox1068,
   `TwoAxisHelicoid.NegativeChordBox1069,
@@ -3231,9 +3248,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners15 : Array Lean.Name := #[
   `TwoAxisHelicoid.NormalFiberDiffeomorph,
   `TwoAxisHelicoid.NormalFiberHomeomorph,
   `TwoAxisHelicoid.NormalFiberIsotopy,
-  `TwoAxisHelicoid.NormalFieldFrameCharts]
-
-private def twoAxisHelicoidSingularSetGeometryOwners16 : Array Lean.Name := #[
+  `TwoAxisHelicoid.NormalFieldFrameCharts,
   `TwoAxisHelicoid.NormalFieldSpinCover,
   `TwoAxisHelicoid.NormalFrameSpinBundle,
   `TwoAxisHelicoid.NormalFrameSpinExtensionUniqueness,
@@ -3418,7 +3433,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners16 : Array Lean.Name := #[
   `TwoAxisHelicoid.OriginalPointedModel,
   `TwoAxisHelicoid.OriginalPoleEndTorusReduction,
   `TwoAxisHelicoid.OriginalPositionalContactSpin,
-  `TwoAxisHelicoid.OriginalPositionalHelicoid,
+  `TwoAxisHelicoid.OriginalPositionalHelicoid]
+
+private def twoAxisHelicoidSingularSetGeometryOwners17 : Array Lean.Name := #[
   `TwoAxisHelicoid.OriginalPublishedEndAlternatives,
   `TwoAxisHelicoid.OriginalRealMorseIndex,
   `TwoAxisHelicoid.OriginalRegularBallPatches,
@@ -3433,9 +3450,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners16 : Array Lean.Name := #[
   `TwoAxisHelicoid.OriginalSurfaceCertifiedRigidity,
   `TwoAxisHelicoid.OriginalSurfaceMorseIndex,
   `TwoAxisHelicoid.OriginalSurfaceNonperiodicity,
-  `TwoAxisHelicoid.OriginalSurfaceSchwarz]
-
-private def twoAxisHelicoidSingularSetGeometryOwners17 : Array Lean.Name := #[
+  `TwoAxisHelicoid.OriginalSurfaceSchwarz,
   `TwoAxisHelicoid.OriginalThinBallDisks,
   `TwoAxisHelicoid.OriginalThinDiskVerticalFrame,
   `TwoAxisHelicoid.OriginalTorusSpinUniformization,
@@ -3519,6 +3534,8 @@ private def twoAxisHelicoidSingularSetGeometryOwners17 : Array Lean.Name := #[
   `TwoAxisHelicoid.PairedHeightPathDisplacement,
   `TwoAxisHelicoid.PaperAChosenTrueAxisWithLinearCompanionHasFullOriginalOffConeFlattening,
   `TwoAxisHelicoid.PaperAClosedMarkPropagatedOnEveryTrueLeafMustMeetThePhysicalAxis,
+  `TwoAxisHelicoid.PaperAClosestHorizontalLevelPointAlignsTheTrueTangentNormalWithItsRadialPlane,
+  `TwoAxisHelicoid.PaperAComplexPuncturedAnalyticFunctionWithMeromorphicSquareExtendsMeromorphically,
   `TwoAxisHelicoid.PaperAComponentMissingBothAngularEdgesHasAnArbitrarilySharpOuterHalfPlaneBarrier,
   `TwoAxisHelicoid.PaperAContinuousTrueHalfTurnHeightWithNoZeroHasOneStrictSignOnItsEntireUnboundedRay,
   `TwoAxisHelicoid.PaperAConvergingOriginalLabelCanVaryWithTheDilationIndex,
@@ -3534,11 +3551,14 @@ private def twoAxisHelicoidSingularSetGeometryOwners17 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperARealEndChartCanBeChosenToAvoidAnyPrescribedFinitePhysicalPoint,
   `TwoAxisHelicoid.PaperARealLinearAxialCompanionBoundForcesTheEntireRawFoliation,
   `TwoAxisHelicoid.PaperARealMaterialNodalComponentRetainsTheFullAngularLipschitzEstimateWhenClippedToZero,
+  `TwoAxisHelicoid.PaperARealPhysicalHeightUnboundedOnItsTrueAxisIsFrequentlyUnboundedInTheActualPuncture,
+  `TwoAxisHelicoid.PaperARegularHolomorphicProjectionParameterSuppliesUniformDistortionForThePhysicalInverse,
   `TwoAxisHelicoid.PaperASingleCompactMaterialBoundaryArcWithFinitelyManyZerosMeetsOnlyFinitelyManyNodalDomains,
   `TwoAxisHelicoid.PaperASingleConnectedGenericHighSectionOfTheActualRawSurfaceForcesTheHeightDoublePole,
   `TwoAxisHelicoid.PaperAStandardOrientedAngularCoordinateRecordsTheTrueHeightReversalAtTheTransverseAxis,
   `TwoAxisHelicoid.PaperATruePositiveModulusEndCannotSupportTheUniformTransverseGeometryOfAnOriginalTwoAxisSurface,
   `TwoAxisHelicoid.PaperAUnifiedInteriorHolomorphicCoordinateAtEverySlabFaceWindow,
+  `TwoAxisHelicoid.PaperAUnivalentOmittedValueBoundsRelativeMotionInTheInnerComplexDisk,
   `TwoAxisHelicoid.PaperAWholePhysicalSemicircularSheetInheritsTheExactSignedLowerBoundOfItsBoundary,
   `TwoAxisHelicoid.PaperAbelianDeckTensor,
   `TwoAxisHelicoid.PaperAccumulatingLimitFiberMultiplicity,
@@ -3549,6 +3569,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners17 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperActualAreaConcentrationComponents,
   `TwoAxisHelicoid.PaperActualAxialGapHasEmbeddedGlobalDiskCoordinate,
   `TwoAxisHelicoid.PaperActualBlowupPairsGiveLargeAnchoredMultigraphsAlongTheSameMaterialSheet,
+  `TwoAxisHelicoid.PaperActualCentralGaussBound,
+  `TwoAxisHelicoid.PaperActualCentralGaussCone,
+  `TwoAxisHelicoid.PaperActualCentralInverseChart,
   `TwoAxisHelicoid.PaperActualChartWeierstrass,
   `TwoAxisHelicoid.PaperActualCompactDiskRoutes,
   `TwoAxisHelicoid.PaperActualCompleteStableLeafCurvature,
@@ -3612,7 +3635,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners17 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperActualOriginalTracksSingleLeafLoops,
   `TwoAxisHelicoid.PaperActualOuterSlabNormalsPassToEveryRawBlowdown,
   `TwoAxisHelicoid.PaperActualPatchApproximantImmersion,
-  `TwoAxisHelicoid.PaperActualPhysicalConormalWithItsEntireOriginalEndTrace,
+  `TwoAxisHelicoid.PaperActualPhysicalConormalWithItsEntireOriginalEndTrace]
+
+private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperActualPhysicalGaussPatchJets,
   `TwoAxisHelicoid.PaperActualPhysicalHalfPlaneSheetsObeyAnAffineHeightBarrierAtInfinity,
   `TwoAxisHelicoid.PaperActualPhysicalMetricJetLimit,
@@ -3635,9 +3660,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners17 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperActualTranslatedPolePropernessInEveryFiniteConjugateWindow,
   `TwoAxisHelicoid.PaperActualTransverseSemicircularGraphsWithOneSignEdgesHaveFinitelyManyOpenAndClosedSignDomains,
   `TwoAxisHelicoid.PaperActualUniformSinglePlaque,
-  `TwoAxisHelicoid.PaperActualWeakMinimalGraphPair]
-
-private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperActualWeakMinimalGraphPair,
   `TwoAxisHelicoid.PaperActualWeierstrassCoefficients,
   `TwoAxisHelicoid.PaperAffineAxisCircles,
   `TwoAxisHelicoid.PaperAffineConcentrationLeafCoordinates,
@@ -3655,6 +3678,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperAllCenteredOriginalLogarithmicHalfStripsAgreeOnTheirEntireCommonPhysicalDomain,
   `TwoAxisHelicoid.PaperAllContinuousInjectiveCoordinatesOfTheTrueOpenPolarStripPreserveItsFiniteNodalCounts,
   `TwoAxisHelicoid.PaperAllEquatorialMaterialPointsCanBeContinuedArbitrarilyFarOutTheSameRadialRay,
+  `TwoAxisHelicoid.PaperAllEssentialGenericPlaneSectionsHaveTwoSidedUnitSphereContactsWithTrueMeridianNormalLimits,
   `TwoAxisHelicoid.PaperAllHeightComponentsOpen,
   `TwoAxisHelicoid.PaperAllHeightPowerCharts,
   `TwoAxisHelicoid.PaperAllHighRadiusMaterialLiftsOfAngularStripsAreInjectiveThroughoutEveryFiniteNumberOfTurns,
@@ -3680,6 +3704,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperAllTrueRawBlowdownsOfANonfillableTwoAxisSurfaceAreFullParallelPlaneFoliations,
   `TwoAxisHelicoid.PaperAlternatingPointsOnRoundIdealCircle,
   `TwoAxisHelicoid.PaperAnActualMaterialAxialConjugateHasABoundedOnCompactSetsGlobalCutoff,
+  `TwoAxisHelicoid.PaperAnActualOriginalDiskBlowupPairHasASecondMaterialPointInsideItsAdjacentTurnsWithoutAnySlabAssumption,
   `TwoAxisHelicoid.PaperAnAlignedAnchoredFrameControlsTheVerticalPartOfEveryNearbyOriginalPhysicalChord,
   `TwoAxisHelicoid.PaperAnAnchoredMultigraphExcludesEveryHighCurvatureCenterInItsIntermediateEquatorialCone,
   `TwoAxisHelicoid.PaperAnArbitraryContinuousInjectiveMaterialPlaneCoordinateIsAnOpenEmbedding,
@@ -3712,9 +3737,12 @@ private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperAnyCompatibleSystemOfTrueOriginalAngularWindowsCollapsesToItsSeed,
   `TwoAxisHelicoid.PaperAnyFiniteOriginalConjugateHeightOnARegularPlanePropagatesToItsEntireClosure,
   `TwoAxisHelicoid.PaperAnyFixedEquatorialProjectedPathLiftsFromEveryHighRadiusMaterialSheet,
+  `TwoAxisHelicoid.PaperAnyInjectivePlanarDiskAvoidingThePunctureHasAZeroCenteredRiemannCoordinate,
   `TwoAxisHelicoid.PaperAnyLinearPhysicalHeightObeysTheMinimumPrincipleOnActualCompactPieces,
   `TwoAxisHelicoid.PaperAnyNearlyHorizontalIntermediateChordInAnAnchoredGraphFrameHasControlledCurvature,
   `TwoAxisHelicoid.PaperAnyNontrivialProperClosedSymmetricSingularIntervalHasAPositiveHalflineFace,
+  `TwoAxisHelicoid.PaperAnyTwoGenuinelyMeromorphicHeightDirectionsOfAnOriginalTwoAxisSurfaceAreParallel,
+  `TwoAxisHelicoid.PaperAnyUnitDirectionEitherHasADetectableAxialComponentOrIsCloseToTheNormalToBothAxes,
   `TwoAxisHelicoid.PaperArbitrarilyLargeUnreferencedOriginalConjugateSpreadOnEitherFiniteGapFace,
   `TwoAxisHelicoid.PaperArbitrarilyLowPathLift,
   `TwoAxisHelicoid.PaperArbitraryFilledConormalOnSinglePhysicalLeaf,
@@ -3732,6 +3760,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperAtEachPrescribedPhysicalHeightPlaneResidualExactConjugatesOccurEverywhereOnTheIdealCircle,
   `TwoAxisHelicoid.PaperAtEachSingularityAllNearbyHorizontalHighCurvatureCopiesHaveShortPhysicalPaths,
   `TwoAxisHelicoid.PaperAtEveryTrueIdealMarkEveryGenuineComplexPhysicalHeightHitsEachSpecifiedNontrivialSegment,
+  `TwoAxisHelicoid.PaperAtMostOneOfTheThreeOriginalCartesianWeierstrassDifferentialsCanBeMeromorphicAtATwoAxisPuncture,
   `TwoAxisHelicoid.PaperAveragedQuarterRadialFlux,
   `TwoAxisHelicoid.PaperAwayFromTheOriginEveryScaledOriginalShortPathControlsConjugate,
   `TwoAxisHelicoid.PaperAxesPlaneBlowdownCenterTangency,
@@ -3774,10 +3803,12 @@ private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperBothRealAxisGapEndpointsAreTrueSingularHeights,
   `TwoAxisHelicoid.PaperBothSignedFamiliesOfGenuineExteriorSemicircularSheetsHaveExactProjectionTransversalityAndMiddlePlaneCoverage,
   `TwoAxisHelicoid.PaperBothStrictInitialHeightBarriersExistOverTheSameTrueSemicircleAtEverySufficientlyLargeRadius,
+  `TwoAxisHelicoid.PaperBothTailsOfAProperPhysicalLineReachEverySphereBeyondTheMarkedRadius,
   `TwoAxisHelicoid.PaperBoundaryCentersMetricCompleteness,
   `TwoAxisHelicoid.PaperBoundaryHalfspacePlaneCover,
   `TwoAxisHelicoid.PaperBoundaryLeafHarmonicDisk,
   `TwoAxisHelicoid.PaperBoundaryPointsAccessibleByArbitraryArcsCanBeJoinedInsideEveryConnectedPlanarNodalDomain,
+  `TwoAxisHelicoid.PaperBoundaryPunctureMaximum,
   `TwoAxisHelicoid.PaperBoundarySchwarz,
   `TwoAxisHelicoid.PaperBoundarySlopeOfPositiveDiskGap,
   `TwoAxisHelicoid.PaperBoundaryTangentComposition,
@@ -3806,7 +3837,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperCauchyRadialCoordinates,
   `TwoAxisHelicoid.PaperCauchyRegularPlaque,
   `TwoAxisHelicoid.PaperCauchyTailInSpatialComponent,
-  `TwoAxisHelicoid.PaperCenterUniformizedDomain,
+  `TwoAxisHelicoid.PaperCenterUniformizedDomain]
+
+private def twoAxisHelicoidSingularSetGeometryOwners19 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperCenteredBlowdownNormalTilt,
   `TwoAxisHelicoid.PaperCenteredEndDisks,
   `TwoAxisHelicoid.PaperCenteredGraphSideFunction,
@@ -3814,8 +3847,13 @@ private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperCenteredLimitPatchAlong,
   `TwoAxisHelicoid.PaperCenteredNormalizedPatchAlong,
   `TwoAxisHelicoid.PaperCenteredPlaqueSmoothGap,
+  `TwoAxisHelicoid.PaperCentralDiskBarrier,
+  `TwoAxisHelicoid.PaperCentralGaussBadLocus,
+  `TwoAxisHelicoid.PaperCentralHorizontalEnergyComparison,
   `TwoAxisHelicoid.PaperCentralOriginalBallDiskClassification,
+  `TwoAxisHelicoid.PaperCentralPhysicalLaplacian,
   `TwoAxisHelicoid.PaperCentralPlaqueProjectionBounds,
+  `TwoAxisHelicoid.PaperCentralSemilinearComparison,
   `TwoAxisHelicoid.PaperChartNormalPullbackSign,
   `TwoAxisHelicoid.PaperChartsInAnyFixedBoundedPhysicalCollarHaveSmallCentralLogarithmicOscillation,
   `TwoAxisHelicoid.PaperClassStatements,
@@ -3837,9 +3875,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners18 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperCoercivePrimitiveFillsOriginalAtlas,
   `TwoAxisHelicoid.PaperCoincidentPlaqueZeroSets,
   `TwoAxisHelicoid.PaperCommonSheetRank,
-  `TwoAxisHelicoid.PaperCompactAndOuterNormalBoundsGiveUniformFaceControl]
-
-private def twoAxisHelicoidSingularSetGeometryOwners19 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperCompactAndOuterNormalBoundsGiveUniformFaceControl,
   `TwoAxisHelicoid.PaperCompactAwayFromIdealAngularConcentration,
   `TwoAxisHelicoid.PaperCompactBaseBallCovering,
   `TwoAxisHelicoid.PaperCompactBlowdownLiftsAtInfinity,
@@ -4003,7 +4039,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners19 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperDescendingShellMultiplier,
   `TwoAxisHelicoid.PaperDetachedOffsetComponentBecomesAFullCentralMaterialPlane,
   `TwoAxisHelicoid.PaperDifferentiableCriticalTilt,
-  `TwoAxisHelicoid.PaperDifferentiableHeightCurveTraceContact,
+  `TwoAxisHelicoid.PaperDifferentiableHeightCurveTraceContact]
+
+private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperDilatedDiskCutWindow,
   `TwoAxisHelicoid.PaperDilationCenteredDisks,
   `TwoAxisHelicoid.PaperDilationGraphCompactness,
@@ -4039,12 +4077,12 @@ private def twoAxisHelicoidSingularSetGeometryOwners19 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperDyadicApertureScale,
   `TwoAxisHelicoid.PaperDyadicCentralDistortion,
   `TwoAxisHelicoid.PaperDyadicHarmonicHeightOscillation,
-  `TwoAxisHelicoid.PaperDyadicPhysicalPathConcatenation]
-
-private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperDyadicPhysicalPathConcatenation,
   `TwoAxisHelicoid.PaperEachComplexHeightWithExhaustedRealStripsHitsEveryNontrivialComplexSegment,
   `TwoAxisHelicoid.PaperEachFiniteConjugateWindowRevisitsACompactRegularPhysicalAnnulus,
   `TwoAxisHelicoid.PaperEachIntermediateHorizontalDirectionHasAFullMaterialLogWindow,
+  `TwoAxisHelicoid.PaperEachOfTheTwoTrueCoordinateAxesHasAUnitPhysicalNormalPerpendicularToTheLineItself,
+  `TwoAxisHelicoid.PaperEachRealUnboundedAxialCoordinateOfTheMarkedTorusHasOddPoleDegreeOrResidualExactFibers,
   `TwoAxisHelicoid.PaperEachRegularComplexHeightPreimageHasTwoActualOppositeSignNodalAccessArcs,
   `TwoAxisHelicoid.PaperEachRegularExactComplexHeightPreimageUsesADistinctPairOfSignedPlanarNodalDomains,
   `TwoAxisHelicoid.PaperEachWholeActualGenericHighPlaneComponentIsAClosedEmbeddedProperLineInThreeSpace,
@@ -4058,6 +4096,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperEndMeasurementZeroExtension,
   `TwoAxisHelicoid.PaperEndMultiGraphs,
   `TwoAxisHelicoid.PaperEndTopology,
+  `TwoAxisHelicoid.PaperEndWeierstrassPoles,
   `TwoAxisHelicoid.PaperEntireClosedComplexStripAtEveryActualBoundedAxialGap,
   `TwoAxisHelicoid.PaperEntireRegularOffsetPlaneFromDeepComponents,
   `TwoAxisHelicoid.PaperEqualDifferentialSpeedsControlAllSufficientlyShortMaterialChords,
@@ -4075,8 +4114,10 @@ private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperEscapingMarksForceSecondarySingularity,
   `TwoAxisHelicoid.PaperEscapingMaterialLimitFiber,
   `TwoAxisHelicoid.PaperEscapingRescaledBallMass,
+  `TwoAxisHelicoid.PaperEssentialTwoAxisHeightsForceCompleteDisjointReflectedLevelLinesWithEscapingNearestPoints,
   `TwoAxisHelicoid.PaperEssentialTwoAxisHeightsHaveInfinitelyManyExchangedProperPhysicalLinesInEachGenericHighPlane,
   `TwoAxisHelicoid.PaperEveryActualShortPhysicalPathControlsItsTrueEndConjugate,
+  `TwoAxisHelicoid.PaperEveryActualTwoAxisGaussImageAtEveryDistanceEscapesThePolesOfAnyPrescribedDirection,
   `TwoAxisHelicoid.PaperEveryAffinePlaneMeetsAProperConformalWindowAtAnActualPoint,
   `TwoAxisHelicoid.PaperEveryAngularPatchShellDensity,
   `TwoAxisHelicoid.PaperEveryBoundaryConjugateHeightOccursAtEachPhysicalFace,
@@ -4086,6 +4127,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperEveryContinuousOriginalMaterialGraphInAnEquatorialCylinderHasVanishingLocalSlope,
   `TwoAxisHelicoid.PaperEveryDeletedNeighborhoodAtAnEssentialSingularityHitsEachSpecifiedComplexSegment,
   `TwoAxisHelicoid.PaperEveryDoubleSheetHeightIsGenuinelyFlat,
+  `TwoAxisHelicoid.PaperEveryEssentialTruePunctureHeightRepeatsAResidualSetOfExactRealFiberValues,
   `TwoAxisHelicoid.PaperEveryFarComparableMaterialPointIsInTheTrueCollarAndItsNormalHasSmallTilt,
   `TwoAxisHelicoid.PaperEveryFiniteBoundaryConjugateIsReachedOnAProperPhysicalHalfspaceDisk,
   `TwoAxisHelicoid.PaperEveryFlatLevelWithASingleSingularityIsOneDensePuncturedLeaf,
@@ -4097,6 +4139,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperEveryLowOriginalMaterialArcContinuesRadiallyToOneContinuousUnboundedSheet,
   `TwoAxisHelicoid.PaperEveryMaterialLabelAboveAPlaneReachesTrueAxis,
   `TwoAxisHelicoid.PaperEveryMaterialSheetInAnArbitraryFixedBlowupWindowHasUniformShortPaths,
+  `TwoAxisHelicoid.PaperEveryMeromorphicHeightDirectionOfAnOriginalTwoAxisPunctureIsOneOfTheThreeCoordinateLines,
   `TwoAxisHelicoid.PaperEveryMissingHeightBetweenSingularObstructionsIsInABoundedGap,
   `TwoAxisHelicoid.PaperEveryNodalDomainOnTheClosedMaterialStripRestrictsToAtMostOneInteriorDomain,
   `TwoAxisHelicoid.PaperEveryNonzeroSingularAxialPlaneHasZeroOriginalConjugateSpread,
@@ -4146,7 +4189,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperExponentialProjectionDisk,
   `TwoAxisHelicoid.PaperExteriorBallDomains,
   `TwoAxisHelicoid.PaperExteriorCKMRPotentialOnTheEntireActualFiniteAxialSlab,
+  `TwoAxisHelicoid.PaperExteriorCentralGaussCone,
   `TwoAxisHelicoid.PaperExteriorDiskOmissionForcesPositiveHarmonicBoundaryMass,
+  `TwoAxisHelicoid.PaperExteriorGaussReparametrization,
   `TwoAxisHelicoid.PaperExteriorHeightPole,
   `TwoAxisHelicoid.PaperExteriorPolarDerivativeUnits,
   `TwoAxisHelicoid.PaperExteriorZeroWindingLog,
@@ -4196,7 +4241,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperFilledLogCoverStability,
   `TwoAxisHelicoid.PaperFilledMinimalLeafNoncompact,
   `TwoAxisHelicoid.PaperFilledOpenPointedConformalCollars,
-  `TwoAxisHelicoid.PaperFilledParameterTestReduction,
+  `TwoAxisHelicoid.PaperFilledParameterTestReduction]
+
+private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperFilledPlaneIntrinsicStability,
   `TwoAxisHelicoid.PaperFilledPlaneSectionSpatialEscape,
   `TwoAxisHelicoid.PaperFilledPlaqueCompactGerm,
@@ -4218,6 +4265,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperFiniteFCSExcessEnergy,
   `TwoAxisHelicoid.PaperFiniteFCSMetricCutoff,
   `TwoAxisHelicoid.PaperFiniteFCSPotentialMass,
+  `TwoAxisHelicoid.PaperFiniteGaussRotations,
   `TwoAxisHelicoid.PaperFiniteGaussUniformJets,
   `TwoAxisHelicoid.PaperFiniteGeodesicChordErrors,
   `TwoAxisHelicoid.PaperFiniteHalfplaneConjugateWindowsReturnToTrueRegularCompactAnnuli,
@@ -4241,9 +4289,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners20 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperFiniteSheetContinuation,
   `TwoAxisHelicoid.PaperFiniteSignedNodalDomainsBoundEveryExactHeightFiberIncludingEveryCriticalPoint,
   `TwoAxisHelicoid.PaperFiniteTranslatedWeights,
-  `TwoAxisHelicoid.PaperFiniteValenceOrFiniteSignedPlanarCoverageOnASingleLevelDetectsMeromorphicExtension]
-
-private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperFiniteValenceOrFiniteSignedPlanarCoverageOnASingleLevelDetectsMeromorphicExtension,
   `TwoAxisHelicoid.PaperFiniteVariationOfDifferentiablePhysicalArcs,
   `TwoAxisHelicoid.PaperFinitelyManyBoundaryComponentsControlAllNodalDomainsOfTheClosedMaterialParameterStrip,
   `TwoAxisHelicoid.PaperFirstSupportContactArc,
@@ -4253,6 +4299,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperFlatGraphSealsMaterialComponent,
   `TwoAxisHelicoid.PaperFlatMaterialDiskRecentering,
   `TwoAxisHelicoid.PaperFlatMaterialDisksControlAllCurvature,
+  `TwoAxisHelicoid.PaperFlatOriginalMaterialNormalsNearAPointReachItsPhysicalNormalAxisAtControlledDistance,
   `TwoAxisHelicoid.PaperFlatPlaneFromEquatorTangencies,
   `TwoAxisHelicoid.PaperFlatPlaneSecondaryScaleDiagonal,
   `TwoAxisHelicoid.PaperFlatProjectionCoversPuncturedPlane,
@@ -4277,6 +4324,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperGaussPatchProper,
   `TwoAxisHelicoid.PaperGaussPhaseOfPhysicalTangent,
   `TwoAxisHelicoid.PaperGaussSphere,
+  `TwoAxisHelicoid.PaperGaussSphereConjugation,
+  `TwoAxisHelicoid.PaperGaussSphereTransformations,
+  `TwoAxisHelicoid.PaperGaussTransformations,
   `TwoAxisHelicoid.PaperGaussianFrame,
   `TwoAxisHelicoid.PaperGeneralHalfstableSeparatorPlane,
   `TwoAxisHelicoid.PaperGeneralSeparatorHarmonicParameter,
@@ -4288,6 +4338,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperGenuineLogarithmicCollarPatch,
   `TwoAxisHelicoid.PaperGenuineMinimaOfEscapingDiskComponents,
   `TwoAxisHelicoid.PaperGenuinePositiveAndNegativeInitialSemicirclesOverExactlyTheSameOriginalProjection,
+  `TwoAxisHelicoid.PaperGenuineProjectedMaterialSectionsHaveUniformDistortionInTheActualInducedPuncture,
   `TwoAxisHelicoid.PaperGenuineSemicircularMaterialSectionsHaveOpenInteriorAtEveryInteriorPolarParameter,
   `TwoAxisHelicoid.PaperGenusOneCurveLocality,
   `TwoAxisHelicoid.PaperGenusOneIntersection,
@@ -4303,6 +4354,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperGeometricUnitNormalCore,
   `TwoAxisHelicoid.PaperGivenAsymptoteAxes,
   `TwoAxisHelicoid.PaperGivenAxialLeafSeparatorAnchors,
+  `TwoAxisHelicoid.PaperGivenNormalHalfTurns,
   `TwoAxisHelicoid.PaperGivenRhombicCoordinates,
   `TwoAxisHelicoid.PaperGlobalClosedConormalIntegral,
   `TwoAxisHelicoid.PaperGlobalRadialSheetFlow,
@@ -4314,6 +4366,8 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperGraphFluxCubicError,
   `TwoAxisHelicoid.PaperGraphHessianPicone,
   `TwoAxisHelicoid.PaperGrowingFlatDisksForcePhysicalConcentration,
+  `TwoAxisHelicoid.PaperHalfDiskSignPole,
+  `TwoAxisHelicoid.PaperHalfTurnWeierstrass,
   `TwoAxisHelicoid.PaperHalfplaneBoundaryDecay,
   `TwoAxisHelicoid.PaperHalfplanePole,
   `TwoAxisHelicoid.PaperHalfspaceAnchoredExhaustion,
@@ -4346,6 +4400,8 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperHarmonicMinorantsOnEmbeddedAxialSlabDisks,
   `TwoAxisHelicoid.PaperHarmonicNormalArbitraryParameters,
   `TwoAxisHelicoid.PaperHarmonicRegionGrowth,
+  `TwoAxisHelicoid.PaperHeightAxisReality,
+  `TwoAxisHelicoid.PaperHeightAxisSymmetry,
   `TwoAxisHelicoid.PaperHeightBallPhysicalTrapping,
   `TwoAxisHelicoid.PaperHeightConjugateBoundedOnBalls,
   `TwoAxisHelicoid.PaperHeightCriticalLocal,
@@ -4357,12 +4413,14 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperHeightLevelExterior,
   `TwoAxisHelicoid.PaperHeightPoleOfExteriorImage,
   `TwoAxisHelicoid.PaperHeightRankTranslation,
+  `TwoAxisHelicoid.PaperHeightSchwarzNormalization,
   `TwoAxisHelicoid.PaperHelicoidDifferential,
   `TwoAxisHelicoid.PaperHelicoidEmbedding,
   `TwoAxisHelicoid.PaperHelicoidGradient,
   `TwoAxisHelicoid.PaperHelicoidMetric,
   `TwoAxisHelicoid.PaperHelicoidRulings,
   `TwoAxisHelicoid.PaperHigherGaussPoleExclusion,
+  `TwoAxisHelicoid.PaperHolomorphicChangesOfTargetPreserveTheActualPlanarDistortionInequality,
   `TwoAxisHelicoid.PaperHolomorphicMapCotangentPullback,
   `TwoAxisHelicoid.PaperHolomorphicTangent,
   `TwoAxisHelicoid.PaperHolomorphicZeroBoundaryOnOpenEdges,
@@ -4385,7 +4443,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperIdealPointSpatialCompactness,
   `TwoAxisHelicoid.PaperImmersedConormalChainRule,
   `TwoAxisHelicoid.PaperImmersedGraphLimitRegularity,
-  `TwoAxisHelicoid.PaperImmersedParameterAreaLowerBound,
+  `TwoAxisHelicoid.PaperImmersedParameterAreaLowerBound]
+
+private def twoAxisHelicoidSingularSetGeometryOwners22 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperImmersedParameterTangentFactor,
   `TwoAxisHelicoid.PaperImmersedPlaneProjectionChart,
   `TwoAxisHelicoid.PaperImmersionComplexStructure,
@@ -4394,6 +4454,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperInducedAtlasHarmonic,
   `TwoAxisHelicoid.PaperInducedChartMetric,
   `TwoAxisHelicoid.PaperInducedCompleteHalfstableDisk,
+  `TwoAxisHelicoid.PaperInducedConformalEnd,
   `TwoAxisHelicoid.PaperInducedSchwarz,
   `TwoAxisHelicoid.PaperInducedSpinBiholomorphicNaturality,
   `TwoAxisHelicoid.PaperInducedSpinExistence,
@@ -4407,6 +4468,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperIntegerRankBox,
   `TwoAxisHelicoid.PaperIntegerRankCoupling,
   `TwoAxisHelicoid.PaperIntegerSheetShiftsOnAnEmbeddedOriginalAngularStripHaveOneStrictOrderAtEveryRadius,
+  `TwoAxisHelicoid.PaperInterleavingComponentsOfGenuineOriginalDiskBlowupGraphsExtendToAMacroscopicRadiusWithoutASlabBound,
   `TwoAxisHelicoid.PaperInterpolatedSheetAmplitudes,
   `TwoAxisHelicoid.PaperIntervalLocalFluxBound,
   `TwoAxisHelicoid.PaperIntrinsicAffineCurveVelocity,
@@ -4443,9 +4505,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners21 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperInwardFluxComparison,
   `TwoAxisHelicoid.PaperInwardLogDiskPhysicalPath,
   `TwoAxisHelicoid.PaperIsolatedAxesSecondarySingularCap,
-  `TwoAxisHelicoid.PaperIsolatedConjugateUnbounded]
-
-private def twoAxisHelicoidSingularSetGeometryOwners22 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperIsolatedConjugateUnbounded,
   `TwoAxisHelicoid.PaperIsolatedCoordinatePlaneSingleLeaf,
   `TwoAxisHelicoid.PaperIsolatedDyadicHeightOscillation,
   `TwoAxisHelicoid.PaperIsolatedEmbeddedOutwardQuadrants,
@@ -4472,6 +4532,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners22 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperJointSpatialSeedConvergence,
   `TwoAxisHelicoid.PaperJointlyVanishingDifferentialsMakeActualEndpointDifferencesVanish,
   `TwoAxisHelicoid.PaperLargeAreaManyComponents,
+  `TwoAxisHelicoid.PaperLargeBoundedDistortionDisksInTheTruePuncturedPlaneHaveUniformlySmallRelativeCentralOscillation,
   `TwoAxisHelicoid.PaperLargeComparableEquatorialCylindersContainOnlyTransversePointsOfTheMaterialProjection,
   `TwoAxisHelicoid.PaperLargeOriginalCurvatureTrapsEverySheetMeetingItsScaledBall,
   `TwoAxisHelicoid.PaperLargePlanarDisksAtEquatorialRows,
@@ -4584,7 +4645,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners22 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperMaterialPathsTrappedByTheirTangentSections,
   `TwoAxisHelicoid.PaperMaterialPlaneJetBound,
   `TwoAxisHelicoid.PaperMaterialSecantChartBound,
-  `TwoAxisHelicoid.PaperMaterialSeparationFlux,
+  `TwoAxisHelicoid.PaperMaterialSeparationFlux]
+
+private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperMaterialTraceCancellation,
   `TwoAxisHelicoid.PaperMaterialTransitionOnOverlap,
   `TwoAxisHelicoid.PaperMaterialTrialComponents,
@@ -4602,11 +4665,13 @@ private def twoAxisHelicoidSingularSetGeometryOwners22 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperMeromorphicBundleLocalIsomorphism,
   `TwoAxisHelicoid.PaperMeromorphicBundleSections,
   `TwoAxisHelicoid.PaperMeromorphicCotangentSpinIsomorphism,
+  `TwoAxisHelicoid.PaperMeromorphicDirections,
   `TwoAxisHelicoid.PaperMeromorphicLocalFrames,
   `TwoAxisHelicoid.PaperMeromorphicPrimitiveOrder,
   `TwoAxisHelicoid.PaperMeromorphicSpinGluing,
   `TwoAxisHelicoid.PaperMeromorphicSquareIsomorphismLocal,
   `TwoAxisHelicoid.PaperMeromorphicSquareParity,
+  `TwoAxisHelicoid.PaperMeromorphicityOfActualScalarDifferentialsIsPreservedByAnAntiholomorphicGermOfPhysicalReflection,
   `TwoAxisHelicoid.PaperMetricBallInSpatialComponent,
   `TwoAxisHelicoid.PaperMetricCoverCauchy,
   `TwoAxisHelicoid.PaperMetricDominationRadialCoordinates,
@@ -4645,9 +4710,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners22 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperNearbyLeafCentralTransverseHit,
   `TwoAxisHelicoid.PaperNearestComponentTangentDisksInMovingPlanes,
   `TwoAxisHelicoid.PaperNearestDiskPushOffSegment,
-  `TwoAxisHelicoid.PaperNearestDiskPushOffTransverse]
-
-private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperNearestDiskPushOffTransverse,
   `TwoAxisHelicoid.PaperNearlyHorizontalNearbyCopiesOfTheSameCurvatureCannotEscapeTheSelectedCore,
   `TwoAxisHelicoid.PaperNegativeFilledLeafHasNoCompactHeightComponents,
   `TwoAxisHelicoid.PaperNegativeHarmonicDiskForcesSingleSheet,
@@ -4656,6 +4719,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperNoFillAxialLevelsUniformlyFlattenExceptAtTheSingleAxialPoint,
   `TwoAxisHelicoid.PaperNoFiniteCollectionOfSignedNodalPlanarSheetsCanCoverAnyActualFixedDirectionIdealLevelWindow,
   `TwoAxisHelicoid.PaperNoFiniteSignedSheetCoverageForAnyGivenRealDirectionOnAnyOriginalFiniteRoundEnd,
+  `TwoAxisHelicoid.PaperNoLargeFlatProjectedMaterialDiskOnTheActualTwoAxisEndCanMeetBothAxesInItsCenter,
   `TwoAxisHelicoid.PaperNoNonzeroCentralSingularFromWholeComponentHeights,
   `TwoAxisHelicoid.PaperNoRadialGrowthRecordCanSurviveAnyTrueAxialBlowdown,
   `TwoAxisHelicoid.PaperNoncompactPotentialCutoffGreen,
@@ -4707,6 +4771,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperOffOriginBallDiskComponents,
   `TwoAxisHelicoid.PaperOffOriginPhysicalEllipsoidDiskComponents,
   `TwoAxisHelicoid.PaperOmittedRealSegment,
+  `TwoAxisHelicoid.PaperOnAnySufficientlyLargePunctureAvoidingMaterialDiskTheCentralImageCannotMeetBothAxialDiameters,
   `TwoAxisHelicoid.PaperOnEveryComplexLineAResidualSetHasInfiniteValenceAtAnyIsolatedEssentialSingularity,
   `TwoAxisHelicoid.PaperOneConnectedGenericHighPhysicalLevelForcesBothMeromorphicOrdersInTheActualFilledChart,
   `TwoAxisHelicoid.PaperOneCoordinatePlaneForEveryTwoAxisBlowdown,
@@ -4714,6 +4779,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperOneDirectionControlsAllOriginalCompanionGrowthAndOffAxisCurvature,
   `TwoAxisHelicoid.PaperOneEmbeddedOriginalMaterialSheetCrossesTheTrueAxisOnEveryCenteredLogarithmicHalfStrip,
   `TwoAxisHelicoid.PaperOneFinitelyPartitionedRegularLevelOfAPuncturedHolomorphicHeightGivesMeromorphicExtension,
+  `TwoAxisHelicoid.PaperOneGenericGaussLatitudeWithFinitelyManyActualEndComponentsForcesTheLogarithmicDoublePole,
   `TwoAxisHelicoid.PaperOneGenuineIdealHeightWindowIsCoveredByTheInteriorsOfAnyExhaustiveSignedPolarSheetSystem,
   `TwoAxisHelicoid.PaperOneMaterialLabelPersistsOnOriginalSubdisk,
   `TwoAxisHelicoid.PaperOneOriginalCoreSimultaneouslyCarriesAnAnchoredMacroscopicGraphAndAllNearbySheets,
@@ -4757,8 +4823,10 @@ private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperOriginalAxialConjugateGrowsUniformlySublinearlyAtAllSpatialInfinity,
   `TwoAxisHelicoid.PaperOriginalAxialConjugatesCoverEveryWindowAtAnUnboundedGapFace,
   `TwoAxisHelicoid.PaperOriginalAxisEmbeddedConformalDisk,
+  `TwoAxisHelicoid.PaperOriginalBoundedHeightSign,
   `TwoAxisHelicoid.PaperOriginalBoundedLengthPathsRetainIdealAngle,
   `TwoAxisHelicoid.PaperOriginalCenteredEndDisksCarryTheirIntrinsicBlowupGraphsAtFixedOuterRadius,
+  `TwoAxisHelicoid.PaperOriginalConeWeakGaussSide,
   `TwoAxisHelicoid.PaperOriginalConjugateBoundsForceFullSingularAxisOrTheOrigin,
   `TwoAxisHelicoid.PaperOriginalConjugateHeightsPropagateAcrossTheCentralPuncturedPlane,
   `TwoAxisHelicoid.PaperOriginalCoreOrOneSidedCentralBlowdown,
@@ -4771,6 +4839,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperOriginalEndPlanarCoordinates,
   `TwoAxisHelicoid.PaperOriginalEquatorialConeNormalAndCurvature,
   `TwoAxisHelicoid.PaperOriginalEquatorialPathLiftsAreJointlyContinuousInTheirInitialRadius,
+  `TwoAxisHelicoid.PaperOriginalGaussHeightSign,
   `TwoAxisHelicoid.PaperOriginalHighCurvaturePathToCore,
   `TwoAxisHelicoid.PaperOriginalIdealAngleWeightedStationarity,
   `TwoAxisHelicoid.PaperOriginalIdealAngularMaximumPrinciple,
@@ -4778,7 +4847,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperOriginalIsolatedSingularityNoCommonPlane,
   `TwoAxisHelicoid.PaperOriginalLinearCompanionGrowthForcesZeroScaledValuesAtTheCore,
   `TwoAxisHelicoid.PaperOriginalLogRadiusSmooth,
-  `TwoAxisHelicoid.PaperOriginalMaterialCoresOnArbitraryFlatSingularLevelsHaveGloballyAlignedGraphsAndTrueHorizontalShortPaths,
+  `TwoAxisHelicoid.PaperOriginalMaterialCoresOnArbitraryFlatSingularLevelsHaveGloballyAlignedGraphsAndTrueHorizontalShortPaths]
+
+private def twoAxisHelicoidSingularSetGeometryOwners24 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperOriginalNormalsFlattenUniformlyOnEachCompactPortionOfARegularFlatLevel,
   `TwoAxisHelicoid.PaperOriginalPatchNormalLimitAtEveryParameter,
   `TwoAxisHelicoid.PaperOriginalPhysicalRadiusCutoff,
@@ -4847,10 +4918,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners23 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperPhysicalClosedSubslabEscapesOnEveryActualDisk,
   `TwoAxisHelicoid.PaperPhysicalCompactTestInIdealParameter,
   `TwoAxisHelicoid.PaperPhysicalComponentMeetsNormalLine,
-  `TwoAxisHelicoid.PaperPhysicalConcentrationHasIdealAngularLabel]
-
-private def twoAxisHelicoidSingularSetGeometryOwners24 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperPhysicalConcentrationHasIdealAngularLabel,
   `TwoAxisHelicoid.PaperPhysicalConcentrationPlanesHaveCountableSlices,
+  `TwoAxisHelicoid.PaperPhysicalConeWeakHeightSign,
   `TwoAxisHelicoid.PaperPhysicalConjugateGlobalOnLevelComponent,
   `TwoAxisHelicoid.PaperPhysicalCriticalTiltParameters,
   `TwoAxisHelicoid.PaperPhysicalCurvedDiskFromCompactBall,
@@ -4922,6 +4992,10 @@ private def twoAxisHelicoidSingularSetGeometryOwners24 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperPhysicalTangentVelocityFrames,
   `TwoAxisHelicoid.PaperPhysicalThinEnergyBallBound,
   `TwoAxisHelicoid.PaperPhysicalWeierstrassRealJets,
+  `TwoAxisHelicoid.PaperPickMeromorphic,
+  `TwoAxisHelicoid.PaperPickRealRays,
+  `TwoAxisHelicoid.PaperPickSimplePole,
+  `TwoAxisHelicoid.PaperPickVerticalGrowth,
   `TwoAxisHelicoid.PaperPlanarCentralBallComponentsOutsideCore,
   `TwoAxisHelicoid.PaperPlanarChartContainsSquare,
   `TwoAxisHelicoid.PaperPlanarDiskFamilyRescaling,
@@ -4975,16 +5049,20 @@ private def twoAxisHelicoidSingularSetGeometryOwners24 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperProlongedSprayJets,
   `TwoAxisHelicoid.PaperProperBoundaryHeight,
   `TwoAxisHelicoid.PaperProperClosedSubslabsHaveNoCommonHarmonicMinorant,
-  `TwoAxisHelicoid.PaperProperConformalHarmonicPhysicalWindowsHitEveryComplexAffineHeightSegment,
+  `TwoAxisHelicoid.PaperProperConformalHarmonicPhysicalWindowsHitEveryComplexAffineHeightSegment]
+
+private def twoAxisHelicoidSingularSetGeometryOwners25 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperProperEmbeddedHeightGaussOrder,
   `TwoAxisHelicoid.PaperProperExhaustionMinimum,
   `TwoAxisHelicoid.PaperProperLaplacianShellEnergy,
   `TwoAxisHelicoid.PaperProperOpenHalfspaceSlab,
   `TwoAxisHelicoid.PaperProperProjectionFromEndInverseDisks,
   `TwoAxisHelicoid.PaperProperQuadraticInverseRays,
+  `TwoAxisHelicoid.PaperProperRotation,
   `TwoAxisHelicoid.PaperProperStripArcSeparatesVerticalWindows,
   `TwoAxisHelicoid.PaperPropernessOfInteriorSubstripsAfterTheTrueReflectionNormalization,
   `TwoAxisHelicoid.PaperPullbackEndIntegrability,
+  `TwoAxisHelicoid.PaperPunctureDoublePoleModel,
   `TwoAxisHelicoid.PaperPuncturedConormalDiskFilling,
   `TwoAxisHelicoid.PaperPuncturedDiskReciprocalDensity,
   `TwoAxisHelicoid.PaperPuncturedDoubleCoverClassification,
@@ -5049,9 +5127,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners24 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperQuarterMeanFluxConstraint,
   `TwoAxisHelicoid.PaperRadialArcUniformLimit,
   `TwoAxisHelicoid.PaperRadialBallsInsidePuncturedComponents,
-  `TwoAxisHelicoid.PaperRadialBarrierPhysicalHessian]
-
-private def twoAxisHelicoidSingularSetGeometryOwners25 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperRadialBarrierPhysicalHessian,
   `TwoAxisHelicoid.PaperRadialCompactIntrinsicBalls,
   `TwoAxisHelicoid.PaperRadialCoordinatesDifferential,
   `TwoAxisHelicoid.PaperRadialCoverNegativeJacobiTest,
@@ -5126,6 +5202,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners25 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperRawGenericHeightCompactFrontier,
   `TwoAxisHelicoid.PaperRawGlobalIsometricConjugateEnd,
   `TwoAxisHelicoid.PaperRawGlobalLinearHeightFlux,
+  `TwoAxisHelicoid.PaperRawHalfHeightNormalCone,
   `TwoAxisHelicoid.PaperRawHeightCompactification,
   `TwoAxisHelicoid.PaperRawHeightExteriorMeasurement,
   `TwoAxisHelicoid.PaperRawHeightPoleDegree,
@@ -5174,7 +5251,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners25 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperRawRadialBallPhysicalTrapping,
   `TwoAxisHelicoid.PaperRawRegularSliceFilling,
   `TwoAxisHelicoid.PaperRawRegularUniformLeafDisks,
-  `TwoAxisHelicoid.PaperRawRemovableDoubleLeaf,
+  `TwoAxisHelicoid.PaperRawRemovableDoubleLeaf]
+
+private def twoAxisHelicoidSingularSetGeometryOwners26 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperRawRemovableLeafManifold,
   `TwoAxisHelicoid.PaperRawRemovableLeafMetric,
   `TwoAxisHelicoid.PaperRawRemovableMinimalGerm,
@@ -5213,18 +5292,23 @@ private def twoAxisHelicoidSingularSetGeometryOwners25 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperRawUniformPolarFlux,
   `TwoAxisHelicoid.PaperRawUniformSingularPlaques,
   `TwoAxisHelicoid.PaperRawUniqueRemovableSingularLeaf,
+  `TwoAxisHelicoid.PaperRawWeakHeightSign,
   `TwoAxisHelicoid.PaperReachableRankAmplitudes,
   `TwoAxisHelicoid.PaperRealConjugateCauchyRiemann,
+  `TwoAxisHelicoid.PaperRealDiameterMono,
   `TwoAxisHelicoid.PaperRealIntervalInverseBranches,
   `TwoAxisHelicoid.PaperRealRadialSubpathsOnOriginalLimitPlaques,
+  `TwoAxisHelicoid.PaperRealRayPole,
   `TwoAxisHelicoid.PaperRealSurfaceDomainMotion,
   `TwoAxisHelicoid.PaperRealUnitPoleCoordinate,
   `TwoAxisHelicoid.PaperRealizedHolomorphicHeightPair,
   `TwoAxisHelicoid.PaperRecentredNormalHit,
   `TwoAxisHelicoid.PaperReciprocalHeightInverse,
+  `TwoAxisHelicoid.PaperReciprocalHeightParameter,
   `TwoAxisHelicoid.PaperRectifiableMaterialPathsHaveConstantOuterClippedHeight,
   `TwoAxisHelicoid.PaperRectifiableOriginalMaterialPath,
   `TwoAxisHelicoid.PaperReflectedComponentPropagation,
+  `TwoAxisHelicoid.PaperReflectedNonremovablePunctureHeightsHaveOddPoleOrderOrCofinalExactFibers,
   `TwoAxisHelicoid.PaperReflectedProperMaterialRayIdealEndpoint,
   `TwoAxisHelicoid.PaperReflectionGaussLog,
   `TwoAxisHelicoid.PaperRegularAtlasGivenNormalPlane,
@@ -5251,9 +5335,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners25 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperRegularSignedHeightCoordinates,
   `TwoAxisHelicoid.PaperRegularSupportingContactAlsoAtCentralOrigin,
   `TwoAxisHelicoid.PaperRegularSurfaceCurveCollar,
-  `TwoAxisHelicoid.PaperRegularTruncationOfActualLeaf]
-
-private def twoAxisHelicoidSingularSetGeometryOwners26 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperRegularTruncationOfActualLeaf,
   `TwoAxisHelicoid.PaperRelativeOscillationGradient,
   `TwoAxisHelicoid.PaperRemovableIsolatedOneSidedLeafContact,
   `TwoAxisHelicoid.PaperRemovableLeafChartChanges,
@@ -5313,6 +5395,8 @@ private def twoAxisHelicoidSingularSetGeometryOwners26 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSignedCoordinateNormalOfUnitVector,
   `TwoAxisHelicoid.PaperSignedHalfspaceGeometricSubstripEscapeOnTheActualReparametrizedDisk,
   `TwoAxisHelicoid.PaperSignedHeightCriticalFiberCountability,
+  `TwoAxisHelicoid.PaperSignedLogPole,
+  `TwoAxisHelicoid.PaperSignedOrderingAndInnerHeightBoundsDoNotRequireTheWholeOriginalDiskToLieInAThinSlab,
   `TwoAxisHelicoid.PaperSignedRiemannianChartIntegral,
   `TwoAxisHelicoid.PaperSimplePoleProperInverse,
   `TwoAxisHelicoid.PaperSimplyConnectedCoverEquivalence,
@@ -5339,6 +5423,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners26 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSingleLeafPhysicalConjugateLipschitz,
   `TwoAxisHelicoid.PaperSingleLeafPuncturedProperness,
   `TwoAxisHelicoid.PaperSingleLeavesAreSimplyConnectedInArbitraryAreaGaps,
+  `TwoAxisHelicoid.PaperSingleNormalCap,
   `TwoAxisHelicoid.PaperSinglePlanarLeafFillsPlane,
   `TwoAxisHelicoid.PaperSinglePlaqueSupportAngle,
   `TwoAxisHelicoid.PaperSingleProperProjectionEnd,
@@ -5368,7 +5453,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners26 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSingularPairNormalDistance,
   `TwoAxisHelicoid.PaperSingularPairSecantLimit,
   `TwoAxisHelicoid.PaperSingularPathComparison,
-  `TwoAxisHelicoid.PaperSingularPlaqueHeightCone,
+  `TwoAxisHelicoid.PaperSingularPlaqueHeightCone]
+
+private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSingularPlaqueLimitGerm,
   `TwoAxisHelicoid.PaperSingularPlaqueSeparatingCoordinates,
   `TwoAxisHelicoid.PaperSingularPlaqueTangentEquation,
@@ -5441,6 +5528,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners26 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperStandardPosition,
   `TwoAxisHelicoid.PaperStandardStatements,
   `TwoAxisHelicoid.PaperStatements,
+  `TwoAxisHelicoid.PaperStereoGaussConeSign,
   `TwoAxisHelicoid.PaperStereographicGauss,
   `TwoAxisHelicoid.PaperStraightenedLeafWinding,
   `TwoAxisHelicoid.PaperStrictAngularSheetOrdering,
@@ -5453,9 +5541,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners26 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperSummedMaterialEnergy,
   `TwoAxisHelicoid.PaperSuperlinearAngularCost,
   `TwoAxisHelicoid.PaperSuperlinearAngularLifts,
-  `TwoAxisHelicoid.PaperSupportProjectionFillsNeighborhood]
-
-private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PaperSupportProjectionFillsNeighborhood,
   `TwoAxisHelicoid.PaperSupportingPlaneRegularHarmonicDisk,
   `TwoAxisHelicoid.PaperSurfaceChartBumpContinuity,
   `TwoAxisHelicoid.PaperSurfaceChartRegularCircles,
@@ -5470,11 +5556,14 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTangentWedgeSecants,
   `TwoAxisHelicoid.PaperTheActualGaussNormalHasUniformSmallHorizontalPartInEachMultigraphFrame,
   `TwoAxisHelicoid.PaperTheActualHeightOnAnyTrueTransverseCompactSemicircleHasFiniteZerosOrIsIdenticallyZero,
+  `TwoAxisHelicoid.PaperTheActualHorizontalAndVerticalLinesAreOrthogonalDiametersInOneHolomorphicEndChart,
   `TwoAxisHelicoid.PaperTheActualHorizontalProjectionIsALocalChartOnEveryTransverseMaterialSheet,
   `TwoAxisHelicoid.PaperTheActualOuterRingLiesInAFixedPhysicalAnnulus,
   `TwoAxisHelicoid.PaperTheActualTransverseRayGeneratesInjectiveAngularStripsAvoidingZeroAtEveryNonzeroHalfTurn,
   `TwoAxisHelicoid.PaperTheActualTransverseRayHasCompatibleGenuineMaterialLiftsOnAllFiniteAngularWindows,
+  `TwoAxisHelicoid.PaperTheActualUnitNormalAtAHorizontallyClosestPointLiesExactlyInItsVerticalRadialPlane,
   `TwoAxisHelicoid.PaperTheActualUnnormalizedTwoAxisEndFillsForEveryPrescribedInducedComplexStructure,
+  `TwoAxisHelicoid.PaperTheAffineMarkedTorusCoordinateIsAnActualHolomorphicPunctureOnTheOriginalSurface,
   `TwoAxisHelicoid.PaperTheAxialHalfTurnPreservesMaterialHeightAndNegatesEveryTransverseCoordinate,
   `TwoAxisHelicoid.PaperTheCKMRComparisonIsLocalToEachPhysicalHeightWindow,
   `TwoAxisHelicoid.PaperTheComplementOfAClosedSegmentHasABoundedNonzeroInverseJoukowskiCoordinate,
@@ -5483,11 +5572,13 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTheFiniteSignedPolarCoverOfTheActualCentralPlaneHasFiniteNodalDomainsOnEveryInteriorSheet,
   `TwoAxisHelicoid.PaperTheGenuineAxialHalfTurnSwapsMaterialSidesPreservesCurvatureAndShortPaths,
   `TwoAxisHelicoid.PaperTheGenuineSignedHeightOnATransverseRadialLiftStaysPositiveFromItsInitialPoint,
+  `TwoAxisHelicoid.PaperTheGenuineSphereValuedGaussMapOfAnyTwoAxisSurfaceCannotExtendAcrossItsTruePuncture,
   `TwoAxisHelicoid.PaperTheInducedComplexAtlasIsTransportedByTheActualRigidSpatialIsometry,
   `TwoAxisHelicoid.PaperTheOpenMaterialHalfStripIsAPlaneAndCarriesTheSameFiniteNodalComponents,
   `TwoAxisHelicoid.PaperTheOriginalOrthogonalLinesImplyTheLiteralConformallyPuncturedTorusPredicate,
   `TwoAxisHelicoid.PaperTheOriginalSurfaceFlattensOutsideEveryAxisConeAndEveryGenuineCompanionIsSublinear,
   `TwoAxisHelicoid.PaperTheOriginalTwoAxisSurfaceHasAGenuineGlobalHarmonicConformalMarkedCover,
+  `TwoAxisHelicoid.PaperThePhysicalProjectionOntoThePlaneOfTheAxesUsesTheFirstAndThirdCoordinates,
   `TwoAxisHelicoid.PaperThePhysicalSeedOfEveryGenuineAngularSheetIsOneOfTheFourMarkedOriginalAxisRays,
   `TwoAxisHelicoid.PaperTheProjectedSemicircleControlsHeightErrorsAtBothEdges,
   `TwoAxisHelicoid.PaperTheSameExteriorCKMRPotentialControlsEveryBoundedSubstripOfAnyTrueAxialLeaf,
@@ -5500,6 +5591,8 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTheTwoGenuineExteriorHalfPlaneWallsTrapTheEntireMiddleHorizontalPlaneOfTheOriginalSurface,
   `TwoAxisHelicoid.PaperTheTwoGenuineOppositeAngularSheetsConvergeToDifferentPrescribedIdealMarks,
   `TwoAxisHelicoid.PaperTheTwoStandardSignedTransverseRaysBothCarryCompatibleGenuineLogarithmicSheets,
+  `TwoAxisHelicoid.PaperTheTwoTrueReflectionLociInTheAffineRhombicPunctureAreExactlyTheOrthogonalDiameters,
+  `TwoAxisHelicoid.PaperTheUnconditionalTrueGaussQuotientOfATwoAxisOriginalIsNotMeromorphicAtAnyConformalFilling,
   `TwoAxisHelicoid.PaperTheWholeOriginalConjugateVectorHasACompactCutoffPreservingItsExactPhysicalEndLaw,
   `TwoAxisHelicoid.PaperTheorem15,
   `TwoAxisHelicoid.PaperThinAnnularImageDiameter,
@@ -5534,6 +5627,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTrackedSquaresBarUniformArcs,
   `TwoAxisHelicoid.PaperTrackingPhysicalGeodesicSteps,
   `TwoAxisHelicoid.PaperTranslatedHarmonicJacobi,
+  `TwoAxisHelicoid.PaperTranslatedHeightInverse,
   `TwoAxisHelicoid.PaperTranslatedLogRadiusIsSubharmonicInTheTrueAxialDisk,
   `TwoAxisHelicoid.PaperTranslatedSpatialLogIsRealAnalyticOffItsPole,
   `TwoAxisHelicoid.PaperTransportedHolomorphicAtlas,
@@ -5561,6 +5655,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTrueSingleLeafConormalRemembersEveryPairOfOriginalMaterialSamples,
   `TwoAxisHelicoid.PaperTrueSingleLeafSlicesEscapingArbitrarySingularHeights,
   `TwoAxisHelicoid.PaperTrueTiltCrossesBarrierPlane,
+  `TwoAxisHelicoid.PaperTrueTwoAxisOriginalSurfacesHaveUniformlyLargeGaussTiltFromThePlaneOfTheirAxesArbitrarilyFarOut]
+
+private def twoAxisHelicoidSingularSetGeometryOwners28 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTruncatedHalfspaceMinimum,
   `TwoAxisHelicoid.PaperTruncatedPolarHalfPlaneParameterRectanglesAreCompactAndOmitLargerRadii,
   `TwoAxisHelicoid.PaperTubeEuclideanCoordinates,
@@ -5580,6 +5677,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperTwoExteriorBarriersAreOnlyNeededLocallyAtTheFiniteHalfplaneFace,
   `TwoAxisHelicoid.PaperTwoFixedPointsNormalizeDiskConjugation,
   `TwoAxisHelicoid.PaperTwoFlatDisksForceSeparateComponents,
+  `TwoAxisHelicoid.PaperTwoIndependentRealMeromorphicProjectionsForceAllCoefficientsOfAPuncturedNullCurveToBeMeromorphic,
   `TwoAxisHelicoid.PaperTwoLinesGeometry,
   `TwoAxisHelicoid.PaperTwoLinesMeet,
   `TwoAxisHelicoid.PaperTwoLocalSheetsStableSeparator,
@@ -5635,6 +5733,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperUnregularizedRadialTiltLaplacian,
   `TwoAxisHelicoid.PaperUnweightedPhysicalTraceZero,
   `TwoAxisHelicoid.PaperUpperHalfPlaneGreenKernelOffAnOmittedDisk,
+  `TwoAxisHelicoid.PaperUpperSignDerivative,
   `TwoAxisHelicoid.PaperVanishingCurvatureInOriginalPlaques,
   `TwoAxisHelicoid.PaperVariableHeightLeafHasGlobalHarmonicDisk,
   `TwoAxisHelicoid.PaperVerticalAxisEssential,
@@ -5646,7 +5745,11 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperWeakGraphHessianFullStability,
   `TwoAxisHelicoid.PaperWeakIsothermalCharts,
   `TwoAxisHelicoid.PaperWeakMinimalAtlas,
+  `TwoAxisHelicoid.PaperWeakReflectedLogPole,
+  `TwoAxisHelicoid.PaperWeakSignEdge,
+  `TwoAxisHelicoid.PaperWeakSignRectangle,
   `TwoAxisHelicoid.PaperWeakSourceEqualityOnPlane,
+  `TwoAxisHelicoid.PaperWeierstrassTransformationForms,
   `TwoAxisHelicoid.PaperWeightedCurvatureAtOpenChart,
   `TwoAxisHelicoid.PaperWeightedEntireStablePlane,
   `TwoAxisHelicoid.PaperWeightedOpenPhysicalCurvature,
@@ -5655,9 +5758,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners27 : Array Lean.Name := #[
   `TwoAxisHelicoid.PaperZeroEndPeriodsGivePrimitive,
   `TwoAxisHelicoid.PaperZeroPotentialOpenChartPlane,
   `TwoAxisHelicoid.ParamDiskCrosscutCounting,
-  `TwoAxisHelicoid.ParamDiskCrosscutCountingArcs]
-
-private def twoAxisHelicoidSingularSetGeometryOwners28 : Array Lean.Name := #[
+  `TwoAxisHelicoid.ParamDiskCrosscutCountingArcs,
   `TwoAxisHelicoid.ParamDiskCrosscutCountingCircle,
   `TwoAxisHelicoid.ParamDiskCrosscutCountingLength,
   `TwoAxisHelicoid.ParamDiskCrosscutCountingNest,
@@ -5715,8 +5816,10 @@ private def twoAxisHelicoidSingularSetGeometryOwners28 : Array Lean.Name := #[
   `TwoAxisHelicoid.PhysicalDifferentialHeightGerm,
   `TwoAxisHelicoid.PhysicalEndPeripheralResidue,
   `TwoAxisHelicoid.PhysicalFrameNormalDerivative,
+  `TwoAxisHelicoid.PhysicalGraphHolomorphicRemainder,
   `TwoAxisHelicoid.PhysicalGraphPunctureFilling,
   `TwoAxisHelicoid.PhysicalGraphPuncturePoleOrders,
+  `TwoAxisHelicoid.PhysicalGraphWindingElimination,
   `TwoAxisHelicoid.PhysicalHeightConjugate,
   `TwoAxisHelicoid.PhysicalHeightCriticalFiniteness,
   `TwoAxisHelicoid.PhysicalLevelThetaPhase,
@@ -5754,7 +5857,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners28 : Array Lean.Name := #[
   `TwoAxisHelicoid.PlanarJacobiPartialChart,
   `TwoAxisHelicoid.PlanarLocalInverse,
   `TwoAxisHelicoid.PlanarMetricEnergy,
-  `TwoAxisHelicoid.PlanarMinimalGraphSeparationEstimate,
+  `TwoAxisHelicoid.PlanarMinimalGraphSeparationEstimate]
+
+private def twoAxisHelicoidSingularSetGeometryOwners29 : Array Lean.Name := #[
   `TwoAxisHelicoid.PlanarMorseCoordinates,
   `TwoAxisHelicoid.PlanarMorseSquareCompletion,
   `TwoAxisHelicoid.PlanarNegativeDirection,
@@ -5821,6 +5926,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners28 : Array Lean.Name := #[
   `TwoAxisHelicoid.PolarRadialEnergy,
   `TwoAxisHelicoid.PolarStabilityArea,
   `TwoAxisHelicoid.PolarWeightedArea,
+  `TwoAxisHelicoid.PoleHolomorphicDifference,
   `TwoAxisHelicoid.PolynomialGaussLogFactor,
   `TwoAxisHelicoid.PolynomialHeightDerivative,
   `TwoAxisHelicoid.PolynomialHeightMeromorphic,
@@ -5857,9 +5963,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners28 : Array Lean.Name := #[
   `TwoAxisHelicoid.PositiveChordBox1022,
   `TwoAxisHelicoid.PositiveChordBox1023,
   `TwoAxisHelicoid.PositiveChordBox1024,
-  `TwoAxisHelicoid.PositiveChordBox1025]
-
-private def twoAxisHelicoidSingularSetGeometryOwners29 : Array Lean.Name := #[
+  `TwoAxisHelicoid.PositiveChordBox1025,
   `TwoAxisHelicoid.PositiveChordBox1026,
   `TwoAxisHelicoid.PositiveChordBox1027,
   `TwoAxisHelicoid.PositiveChordBox1028,
@@ -5948,13 +6052,16 @@ private def twoAxisHelicoidSingularSetGeometryOwners29 : Array Lean.Name := #[
   `TwoAxisHelicoid.PositiveSmoothGerm,
   `TwoAxisHelicoid.PositiveSquareRootAnalytic,
   `TwoAxisHelicoid.PositiveStripCorner,
+  `TwoAxisHelicoid.PowerRayRelativePhase,
   `TwoAxisHelicoid.PowerRightHalfPlaneSheets,
   `TwoAxisHelicoid.PrescribedPlanarSchoenflies,
   `TwoAxisHelicoid.PrimalSignSetup,
   `TwoAxisHelicoid.PrimitiveDoublePoleExpansion,
   `TwoAxisHelicoid.PrimitivePeriodNecessity,
   `TwoAxisHelicoid.ProductAnnulusBounds,
-  `TwoAxisHelicoid.ProductPerturbationBounds,
+  `TwoAxisHelicoid.ProductPerturbationBounds]
+
+private def twoAxisHelicoidSingularSetGeometryOwners30 : Array Lean.Name := #[
   `TwoAxisHelicoid.ProjectedHeightChart,
   `TwoAxisHelicoid.ProjectedSurfaceSecondDerivative,
   `TwoAxisHelicoid.ProjectedTangentVelocity,
@@ -5983,6 +6090,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners29 : Array Lean.Name := #[
   `TwoAxisHelicoid.PunctureCircleResidue,
   `TwoAxisHelicoid.PunctureClosedDiskPlane,
   `TwoAxisHelicoid.PunctureFilledMap,
+  `TwoAxisHelicoid.PunctureHeightChartComposition,
   `TwoAxisHelicoid.PunctureInverseChart,
   `TwoAxisHelicoid.PuncturePathLength,
   `TwoAxisHelicoid.PuncturePrimitiveResidue,
@@ -6059,9 +6167,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners29 : Array Lean.Name := #[
   `TwoAxisHelicoid.QuarterSpatialEarlyTopGroup006,
   `TwoAxisHelicoid.QuarterSpatialEarlyTopGroup007,
   `TwoAxisHelicoid.QuarterSpatialEarlyTopGroup008,
-  `TwoAxisHelicoid.QuarterSpatialLateHorizontalCover]
-
-private def twoAxisHelicoidSingularSetGeometryOwners30 : Array Lean.Name := #[
+  `TwoAxisHelicoid.QuarterSpatialLateHorizontalCover,
   `TwoAxisHelicoid.QuarterSpatialLateHorizontalGroup000,
   `TwoAxisHelicoid.QuarterSpatialLateHorizontalGroup001,
   `TwoAxisHelicoid.QuarterSpatialLateHorizontalGroup002,
@@ -6155,7 +6261,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners30 : Array Lean.Name := #[
   `TwoAxisHelicoid.RectangleHarmonicSpatialBounds,
   `TwoAxisHelicoid.RectangleIntermediateValue,
   `TwoAxisHelicoid.RectanglePhaseExtrema,
-  `TwoAxisHelicoid.RectanglePhaseGap,
+  `TwoAxisHelicoid.RectanglePhaseGap]
+
+private def twoAxisHelicoidSingularSetGeometryOwners31 : Array Lean.Name := #[
   `TwoAxisHelicoid.RectanglePoleIntegral,
   `TwoAxisHelicoid.RectanglePrimitive,
   `TwoAxisHelicoid.RectangleRealPartBound,
@@ -6261,9 +6369,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners30 : Array Lean.Name := #[
   `TwoAxisHelicoid.RightSignAll,
   `TwoAxisHelicoid.RightSignBox000,
   `TwoAxisHelicoid.RightSignBox001,
-  `TwoAxisHelicoid.RightSignBox002]
-
-private def twoAxisHelicoidSingularSetGeometryOwners31 : Array Lean.Name := #[
+  `TwoAxisHelicoid.RightSignBox002,
   `TwoAxisHelicoid.RightSignBox003,
   `TwoAxisHelicoid.RightSignBox004,
   `TwoAxisHelicoid.RightSignBox005,
@@ -6357,7 +6463,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners31 : Array Lean.Name := #[
   `TwoAxisHelicoid.RootDerivativeTail,
   `TwoAxisHelicoid.RootDerivativeTrace,
   `TwoAxisHelicoid.RootDyadicBounds,
-  `TwoAxisHelicoid.RootDyadicCell,
+  `TwoAxisHelicoid.RootDyadicCell]
+
+private def twoAxisHelicoidSingularSetGeometryOwners32 : Array Lean.Name := #[
   `TwoAxisHelicoid.RootDyadicHalfComposite,
   `TwoAxisHelicoid.RootDyadicLeft,
   `TwoAxisHelicoid.RootDyadicLeftCell000,
@@ -6463,9 +6571,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners31 : Array Lean.Name := #[
   `TwoAxisHelicoid.RootStrongDerivative,
   `TwoAxisHelicoid.RootUnitStrip,
   `TwoAxisHelicoid.RootVerticalBranch,
-  `TwoAxisHelicoid.RootVerticalConstants]
-
-private def twoAxisHelicoidSingularSetGeometryOwners32 : Array Lean.Name := #[
+  `TwoAxisHelicoid.RootVerticalConstants,
   `TwoAxisHelicoid.RootVerticalContinuity,
   `TwoAxisHelicoid.RootVerticalIncreasing,
   `TwoAxisHelicoid.RootVerticalLower,
@@ -6559,7 +6665,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners32 : Array Lean.Name := #[
   `TwoAxisHelicoid.SmoothRegionChartPartition,
   `TwoAxisHelicoid.SmoothRegionGreenIdentities,
   `TwoAxisHelicoid.SmoothRegionStokes,
-  `TwoAxisHelicoid.SmoothRegularHomotopyCap,
+  `TwoAxisHelicoid.SmoothRegularHomotopyCap]
+
+private def twoAxisHelicoidSingularSetGeometryOwners33 : Array Lean.Name := #[
   `TwoAxisHelicoid.SmoothSupportedHomeomorph,
   `TwoAxisHelicoid.SmoothSurfaceOrbit,
   `TwoAxisHelicoid.SmoothThinEndGraph,
@@ -6665,9 +6773,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners32 : Array Lean.Name := #[
   `TwoAxisHelicoid.SublinearSeparationMultiscale,
   `TwoAxisHelicoid.SupportedChartComplement,
   `TwoAxisHelicoid.SupportedPartialHomeomorph,
-  `TwoAxisHelicoid.SurfaceCurveChartLift]
-
-private def twoAxisHelicoidSingularSetGeometryOwners33 : Array Lean.Name := #[
+  `TwoAxisHelicoid.SurfaceCurveChartLift,
   `TwoAxisHelicoid.SurfaceDilationDifferential,
   `TwoAxisHelicoid.SurfaceDotLaplacian,
   `TwoAxisHelicoid.SurfaceFrameRemovableBasis,
@@ -6761,7 +6867,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners33 : Array Lean.Name := #[
   `TwoAxisHelicoid.ThinSlabPropII13DiskBase,
   `TwoAxisHelicoid.ThinSlabPropII13DiskBuf,
   `TwoAxisHelicoid.ThinSlabPropII13DiskCore,
-  `TwoAxisHelicoid.ThinSlabPropII13DiskCut,
+  `TwoAxisHelicoid.ThinSlabPropII13DiskCut]
+
+private def twoAxisHelicoidSingularSetGeometryOwners34 : Array Lean.Name := #[
   `TwoAxisHelicoid.ThinSlabPropII13DiskDisj,
   `TwoAxisHelicoid.ThinSlabPropII13DiskOrder,
   `TwoAxisHelicoid.ThinSlabPropII13DiskRad,
@@ -6867,9 +6975,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners33 : Array Lean.Name := #[
   `TwoAxisHelicoid.TorusLinearAutomorphisms,
   `TwoAxisHelicoid.TorusLocalHolomorphic,
   `TwoAxisHelicoid.TorusLoopBasisDisplacements,
-  `TwoAxisHelicoid.TorusManifoldC1Path]
-
-private def twoAxisHelicoidSingularSetGeometryOwners34 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TorusManifoldC1Path,
   `TwoAxisHelicoid.TorusMarkingChartGerm,
   `TwoAxisHelicoid.TorusMorseLevelGerms,
   `TwoAxisHelicoid.TorusNegationPeriodFixedPoints,
@@ -6963,7 +7069,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners34 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox004Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox004Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox004Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox004Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox004Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners35 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox004Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox004Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox004Cell014,
@@ -7069,9 +7177,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners34 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox006Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox006Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox006Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox006Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners35 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox006Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox006Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox006Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox007Cell000,
@@ -7165,7 +7271,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners35 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox009Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox009Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox009Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox009Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox009Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners36 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox009Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox009Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox009Cell014,
@@ -7271,9 +7379,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners35 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox011Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox011Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox011Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox011Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners36 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox011Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox011Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox011Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox012Cell000,
@@ -7367,7 +7473,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners36 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox014Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox014Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox014Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox014Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox014Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners37 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox014Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox014Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox014Cell014,
@@ -7473,9 +7581,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners36 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox016Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox016Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox016Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox016Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners37 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox016Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox016Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox016Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox017Cell000,
@@ -7569,7 +7675,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners37 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox019Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox019Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox019Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox019Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox019Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners38 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox019Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox019Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox019Cell014,
@@ -7675,9 +7783,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners37 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox021Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox021Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox021Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox021Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners38 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox021Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox021Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox021Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox022Cell000,
@@ -7771,7 +7877,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners38 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox024Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox024Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox024Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox024Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox024Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners39 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox024Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox024Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox024Cell014,
@@ -7877,9 +7985,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners38 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox026Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox026Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox026Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox026Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners39 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox026Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox026Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox026Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox027Cell000,
@@ -7973,7 +8079,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners39 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox029Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox029Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox029Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox029Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox029Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners40 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox029Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox029Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox029Cell014,
@@ -8079,9 +8187,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners39 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox031Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox031Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox031Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox031Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners40 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox031Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox031Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox031Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox032Cell000,
@@ -8175,7 +8281,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners40 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox034Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox034Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox034Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox034Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox034Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners41 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox034Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox034Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox034Cell014,
@@ -8281,9 +8389,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners40 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox036Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox036Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox036Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox036Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners41 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox036Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox036Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox036Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox037Cell000,
@@ -8377,7 +8483,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners41 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox039Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox039Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox039Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox039Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox039Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners42 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox039Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox039Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox039Cell014,
@@ -8483,9 +8591,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners41 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox041Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox041Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox041Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox041Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners42 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox041Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox041Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox041Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox042Cell000,
@@ -8579,7 +8685,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners42 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox044Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox044Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox044Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox044Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox044Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners43 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox044Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox044Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox044Cell014,
@@ -8685,9 +8793,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners42 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox046Cell034,
   `TwoAxisHelicoid.TraceDataMiddleBox046Cell035,
   `TwoAxisHelicoid.TraceDataMiddleBox046Cell036,
-  `TwoAxisHelicoid.TraceDataMiddleBox046Cell037]
-
-private def twoAxisHelicoidSingularSetGeometryOwners43 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataMiddleBox046Cell037,
   `TwoAxisHelicoid.TraceDataMiddleBox046Cell038,
   `TwoAxisHelicoid.TraceDataMiddleBox046Cell039,
   `TwoAxisHelicoid.TraceDataMiddleBox047Cell000,
@@ -8781,7 +8887,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners43 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox049Cell008,
   `TwoAxisHelicoid.TraceDataMiddleBox049Cell009,
   `TwoAxisHelicoid.TraceDataMiddleBox049Cell010,
-  `TwoAxisHelicoid.TraceDataMiddleBox049Cell011,
+  `TwoAxisHelicoid.TraceDataMiddleBox049Cell011]
+
+private def twoAxisHelicoidSingularSetGeometryOwners44 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataMiddleBox049Cell012,
   `TwoAxisHelicoid.TraceDataMiddleBox049Cell013,
   `TwoAxisHelicoid.TraceDataMiddleBox049Cell014,
@@ -8887,9 +8995,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners43 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataNegativeChordBox1004Group001,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1004Group002,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1004Group003,
-  `TwoAxisHelicoid.TraceDataNegativeChordBox1004Parameters]
-
-private def twoAxisHelicoidSingularSetGeometryOwners44 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataNegativeChordBox1004Parameters,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1005,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1005Group000,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1005Group001,
@@ -8983,7 +9089,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners44 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataNegativeChordBox1021Group001,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1021Group002,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1021Parameters,
-  `TwoAxisHelicoid.TraceDataNegativeChordBox1022,
+  `TwoAxisHelicoid.TraceDataNegativeChordBox1022]
+
+private def twoAxisHelicoidSingularSetGeometryOwners45 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataNegativeChordBox1022Group000,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1022Group001,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1022Group002,
@@ -9089,9 +9197,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners44 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataNegativeChordBox1042Group002,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1042Parameters,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1043,
-  `TwoAxisHelicoid.TraceDataNegativeChordBox1043Group000]
-
-private def twoAxisHelicoidSingularSetGeometryOwners45 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataNegativeChordBox1043Group000,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1043Group001,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1043Group002,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1043Parameters,
@@ -9185,7 +9291,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners45 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataNegativeChordBox1061Group001,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1061Group002,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1061Parameters,
-  `TwoAxisHelicoid.TraceDataNegativeChordBox1062,
+  `TwoAxisHelicoid.TraceDataNegativeChordBox1062]
+
+private def twoAxisHelicoidSingularSetGeometryOwners46 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataNegativeChordBox1062Group000,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1062Group001,
   `TwoAxisHelicoid.TraceDataNegativeChordBox1062Group002,
@@ -9291,9 +9399,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners45 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1003Group000,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1003Group001,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1003Group002,
-  `TwoAxisHelicoid.TraceDataPositiveChordBox1003Group003]
-
-private def twoAxisHelicoidSingularSetGeometryOwners46 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataPositiveChordBox1003Group003,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1003Group004,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1003Group005,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1003Group006,
@@ -9387,7 +9493,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners46 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1008Group000,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1008Group001,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1008Group002,
-  `TwoAxisHelicoid.TraceDataPositiveChordBox1008Group003,
+  `TwoAxisHelicoid.TraceDataPositiveChordBox1008Group003]
+
+private def twoAxisHelicoidSingularSetGeometryOwners47 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1008Group004,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1008Group005,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1008Group006,
@@ -9493,9 +9601,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners46 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1016Parameters,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1017,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1017Group000,
-  `TwoAxisHelicoid.TraceDataPositiveChordBox1017Group001]
-
-private def twoAxisHelicoidSingularSetGeometryOwners47 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataPositiveChordBox1017Group001,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1017Group002,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1017Group003,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1017Group004,
@@ -9589,7 +9695,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners47 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1029Group003,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1029Group004,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1029Parameters,
-  `TwoAxisHelicoid.TraceDataPositiveChordBox1030,
+  `TwoAxisHelicoid.TraceDataPositiveChordBox1030]
+
+private def twoAxisHelicoidSingularSetGeometryOwners48 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1030Group000,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1030Group001,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1030Group002,
@@ -9695,9 +9803,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners47 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1046Group002,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1046Group003,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1046Parameters,
-  `TwoAxisHelicoid.TraceDataPositiveChordBox1047]
-
-private def twoAxisHelicoidSingularSetGeometryOwners48 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataPositiveChordBox1047,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1047Group000,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1047Group001,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1047Group002,
@@ -9791,7 +9897,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners48 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1062Group000,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1062Group001,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1062Group002,
-  `TwoAxisHelicoid.TraceDataPositiveChordBox1062Group003,
+  `TwoAxisHelicoid.TraceDataPositiveChordBox1062Group003]
+
+private def twoAxisHelicoidSingularSetGeometryOwners49 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1062Parameters,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1063,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1063Group000,
@@ -9897,9 +10005,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners48 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1079Parameters,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1080,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1080Group000,
-  `TwoAxisHelicoid.TraceDataPositiveChordBox1080Group001]
-
-private def twoAxisHelicoidSingularSetGeometryOwners49 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataPositiveChordBox1080Group001,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1080Group002,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1080Group003,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1080Parameters,
@@ -9993,7 +10099,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners49 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1095Group002,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1095Group003,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1095Parameters,
-  `TwoAxisHelicoid.TraceDataPositiveChordBox1096,
+  `TwoAxisHelicoid.TraceDataPositiveChordBox1096]
+
+private def twoAxisHelicoidSingularSetGeometryOwners50 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataPositiveChordBox1096Group000,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1096Group001,
   `TwoAxisHelicoid.TraceDataPositiveChordBox1096Group002,
@@ -10099,9 +10207,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners49 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataRightSignBox013Parameters,
   `TwoAxisHelicoid.TraceDataRightSignBox014,
   `TwoAxisHelicoid.TraceDataRightSignBox014Group00,
-  `TwoAxisHelicoid.TraceDataRightSignBox014Group01]
-
-private def twoAxisHelicoidSingularSetGeometryOwners50 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataRightSignBox014Group01,
   `TwoAxisHelicoid.TraceDataRightSignBox014Group02,
   `TwoAxisHelicoid.TraceDataRightSignBox014Group03,
   `TwoAxisHelicoid.TraceDataRightSignBox014Parameters,
@@ -10195,7 +10301,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners50 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataRightSignBox029Group02,
   `TwoAxisHelicoid.TraceDataRightSignBox029Group03,
   `TwoAxisHelicoid.TraceDataRightSignBox029Parameters,
-  `TwoAxisHelicoid.TraceDataRightSignBox030,
+  `TwoAxisHelicoid.TraceDataRightSignBox030]
+
+private def twoAxisHelicoidSingularSetGeometryOwners51 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataRightSignBox030Group00,
   `TwoAxisHelicoid.TraceDataRightSignBox030Group01,
   `TwoAxisHelicoid.TraceDataRightSignBox030Group02,
@@ -10301,9 +10409,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners50 : Array Lean.Name := #[
   `TwoAxisHelicoid.TraceDataSpatialMeanLateCell005,
   `TwoAxisHelicoid.TraceDataSpatialMeanLateCell006,
   `TwoAxisHelicoid.TraceDataSpatialMeanLateCell007,
-  `TwoAxisHelicoid.TraceDataSpatialMeanLateCell008]
-
-private def twoAxisHelicoidSingularSetGeometryOwners51 : Array Lean.Name := #[
+  `TwoAxisHelicoid.TraceDataSpatialMeanLateCell008,
   `TwoAxisHelicoid.TraceDataSpatialMeanLateCell009,
   `TwoAxisHelicoid.TraceDataSpatialMeanLateCell010,
   `TwoAxisHelicoid.TraceDataSpatialMeanLateCell011,
@@ -10397,7 +10503,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners51 : Array Lean.Name := #[
   `TwoAxisHelicoid.TubeInteriorAvoidanceContact,
   `TwoAxisHelicoid.TubeInteriorAvoidanceMaximum,
   `TwoAxisHelicoid.TubeInteriorAvoidancePlanar,
-  `TwoAxisHelicoid.TubeInteriorAvoidanceRigid,
+  `TwoAxisHelicoid.TubeInteriorAvoidanceRigid]
+
+private def twoAxisHelicoidSingularSetGeometryOwners52 : Array Lean.Name := #[
   `TwoAxisHelicoid.TubeLiftContinuation,
   `TwoAxisHelicoid.TubeLocalDistance,
   `TwoAxisHelicoid.TubeLocalSides,
@@ -10503,9 +10611,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners51 : Array Lean.Name := #[
   `TwoAxisHelicoid.UniformMinimalTangentGraph,
   `TwoAxisHelicoid.UniformTangentGraphChartNormal,
   `TwoAxisHelicoid.UniformTangentGraphCompactness,
-  `TwoAxisHelicoid.UniformTangentGraphComplex]
-
-private def twoAxisHelicoidSingularSetGeometryOwners52 : Array Lean.Name := #[
+  `TwoAxisHelicoid.UniformTangentGraphComplex,
   `TwoAxisHelicoid.UniformTangentGraphControl,
   `TwoAxisHelicoid.UniformTangentGraphMinimal,
   `TwoAxisHelicoid.UniformTangentGraphTilt,
@@ -10513,6 +10619,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners52 : Array Lean.Name := #[
   `TwoAxisHelicoid.UniqueAsymptoticVerticalAxis,
   `TwoAxisHelicoid.UnitCurveThinTails,
   `TwoAxisHelicoid.UnitDirectionCornerLimit,
+  `TwoAxisHelicoid.UnitHeightPullback,
   `TwoAxisHelicoid.UnitIntervalCover,
   `TwoAxisHelicoid.UnitIntervalSlope,
   `TwoAxisHelicoid.UnitSpinorFrameCover,
@@ -10598,7 +10705,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners52 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Periodic.ImmersionLift,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Periodic.Smoothing,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Periodic.SmoothingFamilies,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Rademacher,
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Rademacher]
+
+private def twoAxisHelicoidSingularSetGeometryOwners53 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Retraction.Approximation,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Retraction.Ball,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Retraction.Compact,
@@ -10705,9 +10814,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners52 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.ConnectionLaplacian.IntegrationByParts.CovariantTwoTensor.Basic,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.ConnectionLaplacian.IntegrationByParts.CovariantTwoTensor.Pointwise,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.ConnectionLaplacian.IntegrationByParts.FirstOrder.CovariantDerivative,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.ConnectionLaplacian.IntegrationByParts.FirstOrder.DirichletPairing]
-
-private def twoAxisHelicoidSingularSetGeometryOwners53 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.ConnectionLaplacian.IntegrationByParts.FirstOrder.DirichletPairing,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.ConnectionLaplacian.IntegrationByParts.FirstOrder.LoweredCovariantDerivative,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.ConnectionLaplacian.IntegrationByParts.SecondOrder.Basic,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Elliptic.ConnectionLaplacian.Iterates,
@@ -10800,7 +10907,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners53 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.DivergenceTheorem.Green.GradientFormula,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.DivergenceTheorem.Green.Identities,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.DivergenceTheorem.HalfSpace,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.DivergenceTheorem.Local.ChartInvariance,
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.DivergenceTheorem.Local.ChartInvariance]
+
+private def twoAxisHelicoidSingularSetGeometryOwners54 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.DivergenceTheorem.Local.CoefficientPullback,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.DivergenceTheorem.Local.Formula,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.DivergenceTheorem.Local.IntegrationByParts,
@@ -10907,9 +11016,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners53 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Measure.UniformLimit,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.Measure.VolumeDensity,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.PlaneRotation,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.PlaneScaling]
-
-private def twoAxisHelicoidSingularSetGeometryOwners54 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.PlaneScaling,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.PolarAnnulus,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.PolarAnnulus.Centered,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Integration.PolarDisk,
@@ -11002,7 +11109,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners54 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Schauder.Holder.Cutoff,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Schauder.Holder.DerivativeExtension,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Schauder.Holder.DerivativeLimit,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Schauder.Holder.Extension,
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Schauder.Holder.Extension]
+
+private def twoAxisHelicoidSingularSetGeometryOwners55 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Schauder.Holder.HigherOrderComposition,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Schauder.Holder.Interpolation,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Schauder.Holder.IteratedDerivative,
@@ -11109,9 +11218,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners54 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.SupportAndDomain.IteratedSobolevSupportPromotion,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.TargetApproximation.Convex,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.TargetApproximation.Convolution,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.TargetApproximation.Energy]
-
-private def twoAxisHelicoidSingularSetGeometryOwners55 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.TargetApproximation.Energy,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.TargetApproximation.Subsets,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.Trace.BoundaryApproach,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Euclidean.Trace.BoundaryCompactness,
@@ -11204,7 +11311,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners55 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Solutions.WeakSolution,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Tensor.Chart.Components,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Tensor.PartitionOfUnity.WeightedNorm,
-  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Tensor.PartitionOfUnity.WeightedSobolevNorm,
+  `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Tensor.PartitionOfUnity.WeightedSobolevNorm]
+
+private def twoAxisHelicoidSingularSetGeometryOwners56 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.TensorHilbert.Hilbert.Defs,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Tools.ArzelaAscoli,
   `TwoAxisHelicoid.Vendor.Plateau.Analysis.Sobolev.Tools.Convolution,
@@ -11311,9 +11420,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners55 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.BallScaling,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Common,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Crossover,
-  `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Crossover.ExponentialIntegrability]
-
-private def twoAxisHelicoidSingularSetGeometryOwners56 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Crossover.ExponentialIntegrability,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Crossover.LocalIntegrability,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Crossover.LogGradient,
   `TwoAxisHelicoid.Vendor.Plateau.External.DeGiorgi.Crossover.ProductBound,
@@ -11406,7 +11513,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners56 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Compactness.CheegerGromov.NormalCoordinates.Metric.Basic,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Compactness.CheegerGromov.NormalCoordinates.Metric.Bounds,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Compactness.CheegerGromov.Pointed.Bounds.InjectivityRadius,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Compactness.CheegerGromov.Pointed.Defs,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Compactness.CheegerGromov.Pointed.Defs]
+
+private def twoAxisHelicoidSingularSetGeometryOwners57 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Compactness.CheegerGromov.Pointed.Metric.Instances,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Comparison.BonnetMyers.LengthBound,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Comparison.BonnetMyers.RicciBound,
@@ -11513,9 +11622,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners56 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.Laplacian.FrozenFrameTrace,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.Laplacian.TensorConnLaplacian,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.LeviCivita.AlongCurve,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.LeviCivita.Basic]
-
-private def twoAxisHelicoidSingularSetGeometryOwners57 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.LeviCivita.Basic,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.LeviCivita.Characterization.CanonicalConnection,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.LeviCivita.Characterization.Torsion,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.LeviCivita.Characterization.Uniqueness,
@@ -11608,7 +11715,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners57 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.TensorNabla.Regularity.Derivation,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.TensorNabla.Regularity.LocalFrame,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.TensorNabla.Regularity.Tensor0S,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.TensorNabla.Regularity.TensorRS,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.TensorNabla.Regularity.TensorRS]
+
+private def twoAxisHelicoidSingularSetGeometryOwners58 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.TensorNabla.Regularity.TotalNabla0S,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.TensorNabla.Tensor0S.Algebra.ContractionLeibniz,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Connection.TensorNabla.Tensor0S.Basic,
@@ -11715,9 +11824,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners57 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.DimensionThree.Reconstruction.RiemannFromRicci,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.DimensionThree.RicciReaction,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.DimensionTwo.RicciScalar,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.EuclideanQuadratic]
-
-private def twoAxisHelicoidSingularSetGeometryOwners58 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.EuclideanQuadratic,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.Metric.Defs,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.Metric.LeviCivita,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Curvature.Metric.Scaling,
@@ -11810,7 +11917,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners58 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Exponential.NormalCoordinates.Frame,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Exponential.NormalCoordinates.Framed,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Exponential.Radial,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Exponential.RadialGeodesic,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Exponential.RadialGeodesic]
+
+private def twoAxisHelicoidSingularSetGeometryOwners59 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Exponential.Smoothness.AtZero.Derivative,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Exponential.Smoothness.AtZero.IntrinsicDerivative,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Exponential.Smoothness.AtZero.Representation,
@@ -11917,9 +12026,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners58 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CompactSourceCurves,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CompactSourceDerivative,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CompactSourceEllipticity,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CompactSourceLipschitz]
-
-private def twoAxisHelicoidSingularSetGeometryOwners59 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CompactSourceLipschitz,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CompactSourceNeighborhood,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.CompactTangentBall,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Comparison.BallMonotonicity,
@@ -12012,7 +12119,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners59 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Pullback.Regularization,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Pullback.Retraction,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.QuadraticBounds.TimeSlab,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.QuadraticBounds.Unit,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.QuadraticBounds.Unit]
+
+private def twoAxisHelicoidSingularSetGeometryOwners60 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.RiemannianMetricTensor,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.ScalarCurveComparison,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Metric.Scaling,
@@ -12119,9 +12228,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners59 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Energy.LocalLowerSemicontinuity,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Energy.LocalWeakCompactness,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Energy.Locality,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Energy.MetricTargetCompactness]
-
-private def twoAxisHelicoidSingularSetGeometryOwners60 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Energy.MetricTargetCompactness,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Energy.MinimizingSequence,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Energy.NoncompactLimit,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.MinimalSurface.Plateau.Energy.NoncompactMinimizer,
@@ -12214,7 +12321,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners60 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Submanifold.SecondFundamentalForm.AlongCurve,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Submanifold.SecondFundamentalForm.MetricCompatibility,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Submanifold.SecondFundamentalForm.OpenImmersion,
-  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Submanifold.SecondFundamentalForm.Pointwise,
+  `TwoAxisHelicoid.Vendor.Plateau.Geometry.Submanifold.SecondFundamentalForm.Pointwise]
+
+private def twoAxisHelicoidSingularSetGeometryOwners61 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Submanifold.Variation.NormalMetricDerivative,
   `TwoAxisHelicoid.Vendor.Plateau.Geometry.Submanifold.Variation.SecondMetricDerivative,
   `TwoAxisHelicoid.Vendor.Plateau.Tensor.Alternating.Block,
@@ -12321,9 +12430,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners60 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Plateau.Topology.LoopSpace.InverseLipschitz,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.LoopSpace.JoinedLoop,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.LoopSpace.Lipschitz,
-  `TwoAxisHelicoid.Vendor.Plateau.Topology.LoopSpace.ManifoldComponent]
-
-private def twoAxisHelicoidSingularSetGeometryOwners61 : Array Lean.Name := #[
+  `TwoAxisHelicoid.Vendor.Plateau.Topology.LoopSpace.ManifoldComponent,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.LoopSpace.PeriodicDescent,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.LoopSpace.PeriodicExtension,
   `TwoAxisHelicoid.Vendor.Plateau.Topology.LoopSpace.PolarAnnulus,
@@ -12416,7 +12523,9 @@ private def twoAxisHelicoidSingularSetGeometryOwners61 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Schoenflies.CrosscutExists,
   `TwoAxisHelicoid.Vendor.Schoenflies.Curve,
   `TwoAxisHelicoid.Vendor.Schoenflies.Direction,
-  `TwoAxisHelicoid.Vendor.Schoenflies.Endgame,
+  `TwoAxisHelicoid.Vendor.Schoenflies.Endgame]
+
+private def twoAxisHelicoidSingularSetGeometryOwners62 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Schoenflies.FaceCycles,
   `TwoAxisHelicoid.Vendor.Schoenflies.FaceCyclesLand,
   `TwoAxisHelicoid.Vendor.Schoenflies.FaceCyclesProof,
@@ -12523,9 +12632,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners61 : Array Lean.Name := #[
   `TwoAxisHelicoid.Vendor.Schoenflies.Windows,
   `TwoAxisHelicoid.VerticalAxisContactTransversality,
   `TwoAxisHelicoid.VerticalAxisDividedDifference,
-  `TwoAxisHelicoid.VerticalBranchAnalytic]
-
-private def twoAxisHelicoidSingularSetGeometryOwners62 : Array Lean.Name := #[
+  `TwoAxisHelicoid.VerticalBranchAnalytic,
   `TwoAxisHelicoid.VerticalBranchContinuity,
   `TwoAxisHelicoid.VerticalBranchDerivative,
   `TwoAxisHelicoid.VerticalBranchLimit,
@@ -12568,6 +12675,7 @@ private def twoAxisHelicoidSingularSetGeometryOwners62 : Array Lean.Name := #[
   `TwoAxisHelicoid.WeightedStableCurvatureEstimate,
   `TwoAxisHelicoid.WeightedStableMass,
   `TwoAxisHelicoid.WeingartenFrameConstruction,
+  `TwoAxisHelicoid.WindingHeightNormalForm,
   `TwoAxisHelicoid.ZeroBranchBottomDerivative,
   `TwoAxisHelicoid.ZeroBranchFiniteOrientation,
   `TwoAxisHelicoid.ZeroBranchHorizontalPeriod,
