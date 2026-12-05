@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T15:50:18.669378+00:00",
-  "source_inventory_sha256": "79e88a3a9de0fed2ada2b4e73466c171a9fa5e9c1d5f631ecbbac8914099adf3",
-  "covered_module_count": 16507,
+  "generated_utc": "2026-12-05T15:58:39.213061+00:00",
+  "source_inventory_sha256": "becebaf6ccca257cea2c3bd6c0b58c88895f3b049f2270a8060b04672c954367",
+  "covered_module_count": 16516,
   "all_source_modules_covered": true,
   "audits": {
     "Audit.lean": {
@@ -204907,7 +204907,7 @@
     },
     "SingularSetGeometryAudit.lean": {
       "root": "TwoAxisHelicoidSingularSetGeometry",
-      "module_count": 13902,
+      "module_count": 13911,
       "modules": [
         "TwoAxisHelicoid.AbelianIntegralBoundaryDegree",
         "TwoAxisHelicoid.AbelianIntegralDevelopment",
@@ -208538,6 +208538,7 @@
         "TwoAxisHelicoid.PaperARealVerticalHeightDoublePoleAndOriginalOffAxisFlatteningForceTheTrueGaussLogarithmicDoublePoleAndCompactModel",
         "TwoAxisHelicoid.PaperAReciprocalEquatorialCurvatureBoundOnAnEntirePointedPlaneMakesFailureOfRadialDecayInEitherClosedHalfspaceEquivalentToUnboundedCurvatureTimesPositiveTranslatedHeightThere",
         "TwoAxisHelicoid.PaperARecurrentExactHeightOnOneTransverseExteriorPlaneForcesDivergentWholeComponentCountsOnEveryLargeSphere",
+        "TwoAxisHelicoid.PaperARefiningRadialFamilyOfHighCurvatureOriginalSamplesProducesTwoIntrinsicallyCloseMaterialCoresWhoseIntrinsicSeparationAndBothCurvatureScaleSpatialSeparationsDivergeInTheSameConfinementWindow",
         "TwoAxisHelicoid.PaperARegularAffineDiskOfOneActualFlatLevelPreventsTheFixedCoreComponentFromCrossingThatLevelInItsOwnPrescribedPhysicalBall",
         "TwoAxisHelicoid.PaperARegularCentralEquatorAtEveryScaleLiftsEveryFixedPhysicalPathFromAllAsymptoticallyEquatorialMaterialSeeds",
         "TwoAxisHelicoid.PaperARegularFlatPlaneAtNonzeroSignedHeightExcludesAllNoncoreSingularitiesFromItsEntireSideInAnyRawUnmarkedBlowdown",
@@ -208947,6 +208948,7 @@
         "TwoAxisHelicoid.PaperAtLeastTwoDistinctCartesianHeightDifferentialsAreEssentialAtEveryConformalFillingOfAnyOriginalSurface",
         "TwoAxisHelicoid.PaperAtMostOneOfTheThreeOriginalCartesianWeierstrassDifferentialsCanBeMeromorphicAtATwoAxisPuncture",
         "TwoAxisHelicoid.PaperAtOneOrdinaryIntermediateMagnificationOfEveryTrueFirstMergerAllOriginalCurvaturesVanishAndAllNormalLinesConvergeUniformlyOnTheEntireSignedClosedHalfspaceAwayFromTheOrigin",
+        "TwoAxisHelicoid.PaperAtTwoCoresConvergingToTheSameNonzeroTrueFlatLevelWhoseSpatialSeparationDominatesBothCurvatureLengthsTheActualSignedNormalHeightGapDominatesTheirPhysicalSeparation",
         "TwoAxisHelicoid.PaperAttachmentAtFirstMergerForcesPhysicalRadialCriticality",
         "TwoAxisHelicoid.PaperAveragedQuarterRadialFlux",
         "TwoAxisHelicoid.PaperAwayFromTheOriginEveryScaledOriginalShortPathControlsConjugate",
@@ -209022,6 +209024,7 @@
         "TwoAxisHelicoid.PaperBoundedGaussianCurvatureOnOneArbitraryActualGaussLatitudeForcesTheLogarithmicDoublePole",
         "TwoAxisHelicoid.PaperBoundedHarmonicTestsWithExhaustedPositiveSuperlevelsHaveZeroUpperIdealBoundaryValues",
         "TwoAxisHelicoid.PaperBoundedInwardFluxComparison",
+        "TwoAxisHelicoid.PaperBoundedOpenFiberRankLetsArbitrarilyManyLabelledStartingHeightsYieldPairwiseStrictlySeparatedClosedPositiveReturnIntervals",
         "TwoAxisHelicoid.PaperBoundedOpenHeightInterval",
         "TwoAxisHelicoid.PaperBoundedOperatorInverseJets",
         "TwoAxisHelicoid.PaperBoundedPhysicalPlaneCoverDisk",
@@ -209505,6 +209508,7 @@
         "TwoAxisHelicoid.PaperEveryFirstMergerHasArbitrarilyHighCurvatureMacroscopicSpiralCoresWhoseEntirePrescribedIntrinsicBallStaysBelowAnyPositiveHeightAboveItsGenuineUnitContact",
         "TwoAxisHelicoid.PaperEveryFirstMergerHasMacroscopicSpiralCoresOfArbitrarilyLargeAbsoluteCompanionHeightWhoseEntireIntrinsicBallStaysInTheEndAndBelowTheCentralCeiling",
         "TwoAxisHelicoid.PaperEveryFirstMergerHasOneSameFilterEmbeddedPointedPlaneAtNewCoresInsideItsExpandingOneSidedIntrinsicBallCarryingAllMacroscopicTurnCountsAndTruePrincipalCurvature",
+        "TwoAxisHelicoid.PaperEveryFirstMergerHasTwoActualOrderedControlledCoresAtVanishingIntrinsicDistanceFromItsOppositeSpiralWithGenuinePositiveNormalHeightGainDominatingBothCurvatureLengths",
         "TwoAxisHelicoid.PaperEveryFirstMergerSeedHasItsOwnActualPlanarHarmonicDiskAndTransverseSmallMaterialSectionsRelativeToEveryCentralPlane",
         "TwoAxisHelicoid.PaperEveryFirstMergerSuppliesOneOrdinaryIntermediateOriginalSequenceWithCoherentShallowAnalyticBarriersOnAllGrowingProjectionDisks",
         "TwoAxisHelicoid.PaperEveryFirstMergerWithIsolatedCentralSingularityExcludesSmallTransverseSectionsThroughItsDesignatedSeedWhoseBoundaryHeightVanish",
@@ -209536,6 +209540,7 @@
         "TwoAxisHelicoid.PaperEveryHighProperPunctureLevelCarriesASmallConnectedEnclosingContinuumOnItsExactLevel",
         "TwoAxisHelicoid.PaperEveryHolomorphicOnePointFillingOfTheActualSurfaceSuppliesAGenuineHolomorphicPuncturedDiskChart",
         "TwoAxisHelicoid.PaperEveryIdealAngleSeesGivenFlatCentralPlane",
+        "TwoAxisHelicoid.PaperEveryIdealWindowHasUniformlyUnboundedMarkedNormalFiberMultiplicityInOneOpenNeighborhoodOfEachCompactRegularCentralPlaneRegionOfANoncompactifiedEnd",
         "TwoAxisHelicoid.PaperEveryInfiniteDistinctFiberOfAFarBoundedHeightLeafAccumulatesAtATrueParallelFlatLevel",
         "TwoAxisHelicoid.PaperEveryInitiallyDetachedFirstMergerSeedHasActualBoundedHolomorphicGaussCoordinatesOfTheSamePositiveSizeWithAUniversalBoundOnItsOwnIntrinsicBall",
         "TwoAxisHelicoid.PaperEveryIntrinsicBallInsideOneTrueConformalChartHasSmoothDistanceConesWithTheirSharpGlobalSlope",
@@ -209782,6 +209787,7 @@
         "TwoAxisHelicoid.PaperFCSWeightedDisk",
         "TwoAxisHelicoid.PaperFailureOfPrescribedConformalFillingForcesUnboundedConnectingLengthInsideOneComponentOfEveryRegularOriginalBlowdownSphere",
         "TwoAxisHelicoid.PaperFailureOfPrescribedFillingForcesEveryLargeOriginalProportionalRingToHaveUniformWidthAgainstEveryMovingAffinePlane",
+        "TwoAxisHelicoid.PaperFailureOfThePrescribedFillingForcesArbitrarilyManyMutuallyInaccessibleOriginalNormalFiberSheetsAtEveryMovingRegularCentralPlaneBasepoint",
         "TwoAxisHelicoid.PaperFailureOfWeakChordArcAtOneUniversalFractionOfAPhysicalRadiusForcesActualOriginalCurvatureGreaterThanTwoOverThatRadiusInsideItsDoubleIntrinsicBall",
         "TwoAxisHelicoid.PaperFarHeightSecantFilling",
         "TwoAxisHelicoid.PaperFasterConjugateRenormalizationAnnihilatesEveryRegularMaterialDifferential",
@@ -211620,6 +211626,7 @@
         "TwoAxisHelicoid.PaperTheSameExteriorCKMRPotentialControlsEveryBoundedSubstripOfAnyTrueAxialLeaf",
         "TwoAxisHelicoid.PaperTheSameGenuineFirstMergerTypeProjectedDiskHasVanishingLipschitzSlopeOfItsPhysicalHeightOnOneFixedDisk",
         "TwoAxisHelicoid.PaperTheSameInitiallyDetachedFirstMergerSeedProducesAnImmersedHarmonicLimitDiskThroughTheNormalizedOriginAlongTheOriginalBlowdownUltrafilter",
+        "TwoAxisHelicoid.PaperTheSameMovingExactNormalFiberOverEveryCompactRegularCentralPlaneRegionHasUnboundedMarkedMultiplicityUniformlyOverTheEntireIdealCircle",
         "TwoAxisHelicoid.PaperTheSameOriginalAngularStripHasUniformlySublinearHeightOnItsEntireSector",
         "TwoAxisHelicoid.PaperTheSameTransverseOriginalMaterialCircleConnectsEveryPairByAPhysicalArcOfLengthAtMostEightTimesItsProjectedChord",
         "TwoAxisHelicoid.PaperTheScaledScalarEndCompanionOfAnyUnmarkedSurfaceCostsAtMostTheTruePhysicalPathBudgetPlusAVanishingErrorUniformlyForAllExteriorEndpointPairs",
@@ -211797,6 +211804,7 @@
         "TwoAxisHelicoid.PaperTwoFlatDisksForceSeparateComponents",
         "TwoAxisHelicoid.PaperTwoGenuinePlanarCyclesCannotHaveJustOneTopologicallyCrossingVertex",
         "TwoAxisHelicoid.PaperTwoIndependentRealMeromorphicProjectionsForceAllCoefficientsOfAPuncturedNullCurveToBeMeromorphic",
+        "TwoAxisHelicoid.PaperTwoIntrinsicallySeparatedHighCurvatureSamplesInOneSmallOriginalWindowGiveTwoControlledCoresWhoseMutualSpatialDistanceDominatesBothCurvatureLengths",
         "TwoAxisHelicoid.PaperTwoLiftsEnteringTheSameOpenProjectedHalfplaneHaveTheSameOriginalEndSide",
         "TwoAxisHelicoid.PaperTwoLinesGeometry",
         "TwoAxisHelicoid.PaperTwoLinesMeet",
@@ -211910,6 +211918,7 @@
         "TwoAxisHelicoid.PaperWholePlaneComponentsConcentratedOnArbitraryMaterialSpheresStillForceAFlatLeafAtAnySingleRegularContact",
         "TwoAxisHelicoid.PaperWindingOneCircleBoundsFullCore",
         "TwoAxisHelicoid.PaperWithoutAnyAxesEveryNonfillableOriginalEndHasUnboundedTwoSidedConormalPlaneSectionsOnEverySufficientlyDeepCircle",
+        "TwoAxisHelicoid.PaperWithoutConformalFillingShortPathsBetweenArbitrarilyLargeOppositeGroupsOfSheetsOnTheSameMovingNormalLineMustApproachActualBlowdownSingularities",
         "TwoAxisHelicoid.PaperZeroDoubleChargeTangents",
         "TwoAxisHelicoid.PaperZeroEndPeriodsGivePrimitive",
         "TwoAxisHelicoid.PaperZeroPotentialOpenChartPlane",
@@ -218812,7 +218821,7 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidSingularSetGeometry"
       ],
-      "audit_sha256": "40cbba0c8a20a7188849b46ac84e47c4d743b87d720dc1fe772fd21902ab6d8a"
+      "audit_sha256": "7d20091d02ae8f521431e11757d42d9d012eb267721ee877e1e48e3856220fda"
     }
   }
 }
