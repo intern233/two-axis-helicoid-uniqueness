@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T22:02:50.687682+00:00",
-  "source_inventory_sha256": "196dd6d27d4e096311915c2a7fda6840d0aa925368e9c57fc7d393809bb3bf8e",
-  "covered_module_count": 17470,
+  "generated_utc": "2026-12-05T22:07:36.631035+00:00",
+  "source_inventory_sha256": "76e89d72c69aaf25704542885fc325663fe3e2f3752aee15ebd9247031fe2d99",
+  "covered_module_count": 17478,
   "all_source_modules_covered": true,
   "audits": {
     "Audit.lean": {
@@ -232755,7 +232755,7 @@
     },
     "RawEndGeometryAudit.lean": {
       "root": "TwoAxisHelicoidRawEndGeometry",
-      "module_count": 13839,
+      "module_count": 13847,
       "modules": [
         "TwoAxisHelicoid.AbelianIntegralBoundaryDegree",
         "TwoAxisHelicoid.AbelianIntegralDevelopment",
@@ -236616,6 +236616,7 @@
         "TwoAxisHelicoid.PaperAnActualMinimalLogGraphAndItsExactFullTurnTranslateHaveTheSamePhysicalMeanCurvatureAndBothNormalizedJetsFollowFromTheSingleUnshiftedGraph",
         "TwoAxisHelicoid.PaperAnActualOnceTraversedPolarRayCoordinatesCircleFromAnySpecifiedStartingRayInEitherDirectionHasPhysicalSpeedAndTotalLengthBoundedByEightPiTimesItsTrueRadius",
         "TwoAxisHelicoid.PaperAnActualOriginalDiskBlowupPairHasASecondMaterialPointInsideItsAdjacentTurnsWithoutAnySlabAssumption",
+        "TwoAxisHelicoid.PaperAnActualPositiveTurnDifferenceHolomorphicOnADiskHasAngularAndRadialDerivativesBoundedByFourTimesItsCenterHeightGapDividedByTheLogarithmicRadius",
         "TwoAxisHelicoid.PaperAnAffinePlaneContainingOneParameterGermOfTheActualPointedMinimalSurfaceContainsItsEntireSpatialTrace",
         "TwoAxisHelicoid.PaperAnAlignedAnchoredFrameControlsTheVerticalPartOfEveryNearbyOriginalPhysicalChord",
         "TwoAxisHelicoid.PaperAnAnalyticInterpolationOfTheDistancesToTwoOppositeSlabFacePolesIsGloballyDominatedByEachDistanceIncludingAtInfinityAndAtBothPunctures",
@@ -237363,6 +237364,7 @@
         "TwoAxisHelicoid.PaperEveryGrowingControlCurvatureCoreAtAnyNonzeroSingularityOfAnyUnmarkedOriginalBlowdownHasOneUniversalEquatorialReciprocalCurvatureConeOnEveryActualIntermediateRadius",
         "TwoAxisHelicoid.PaperEveryHarmonicConformalDiskHasOneExteriorLogarithmicPotentialProperOnEveryClosedHeightWindowInAnyPrescribedFrame",
         "TwoAxisHelicoid.PaperEveryHarmonicImmersionHasPositiveTransverseRadiusHessian",
+        "TwoAxisHelicoid.PaperEveryHeightOfTheTruePhysicalSupportOfAnArbitraryUnmarkedBlowdownIsAnActualEntireFlatPlane",
         "TwoAxisHelicoid.PaperEveryHighMaterialBranchDisjointFromTheTrueAxisHasUniformSublinearHeightAtInfinity",
         "TwoAxisHelicoid.PaperEveryHighProperPunctureLevelCarriesASmallConnectedEnclosingContinuumOnItsExactLevel",
         "TwoAxisHelicoid.PaperEveryHolomorphicOnePointFillingOfTheActualSurfaceSuppliesAGenuineHolomorphicPuncturedDiskChart",
@@ -237454,6 +237456,7 @@
         "TwoAxisHelicoid.PaperEveryPositiveRangeOfRawProjectionRadiiContainsAnEntireSingularityFreeCylinderAnnulus",
         "TwoAxisHelicoid.PaperEveryPositiveSphereHasAGenuineParallelAffinePlaneOfTheSameUnmarkedBlowdownAndItsPlaneHeightsAccumulateAtZero",
         "TwoAxisHelicoid.PaperEveryPositiveSphereOfAnArbitraryOriginalBlowdownContainsAnActualCurvatureSingularityOrATrueDoubleSheet",
+        "TwoAxisHelicoid.PaperEveryPositiveTrueFullTurnGapOnAnEntireExteriorLogarithmicHalfPlaneHasAQuantitativeInverseQuadraticAngularLowerBoundFromItsOwnReferenceGap",
         "TwoAxisHelicoid.PaperEveryPositiveWidthRegularSlabLeafOfAnArbitraryOriginalBlowdownWithOneSingularityOnEachBoundingFaceHasAnActualNegativeCompactJacobiVariation",
         "TwoAxisHelicoid.PaperEveryPossibleMeromorphicHeightAxisHasAPoleOfOrderAtLeastTwoInEveryUnmarkedEndChart",
         "TwoAxisHelicoid.PaperEveryPrescribedConnectedOriginalEndChartRealizesOneOrientedPhysicalCompanion",
@@ -238196,6 +238199,7 @@
         "TwoAxisHelicoid.PaperNoInteriorNonzeroGenuineSingularityOfAnyFirstMergerCanBelongToBothTheCoreAndTheDetachedMaterialTracesInTheSameBall",
         "TwoAxisHelicoid.PaperNoIntermediateZoomAtAnOffOriginMaterialCurvatureCoreAdmitsCompleteRegularPlanarSectionsAtAnyOffsetEvenWhenAllOtherSupportLiesOnOnlyOneSide",
         "TwoAxisHelicoid.PaperNoMaterialContinuumCanSurroundTheCenterOfAnExteriorClosableEscapingCrosscutWhileAvoidingThatCrosscutAndItsConnectedExterior",
+        "TwoAxisHelicoid.PaperNoNoncentralAffineFlatFaceOfAnyOrdinaryUnmarkedBlowdownCanBoundAnOpenHeightGapContainingRegularMaterial",
         "TwoAxisHelicoid.PaperNoNonzeroCentralSingularFromWholeComponentHeights",
         "TwoAxisHelicoid.PaperNoOpenSpatialWindowAtAnyPointOfANonflatPointedGeodesicPlaneCanLoseAllCurvatureOfTheOriginalMaterial",
         "TwoAxisHelicoid.PaperNoOriginalCoreComponentCanCrossAPositiveHeightWindowOfUniformlyParallelSlabNormalsInsideAnyFixedBall",
@@ -238242,6 +238246,7 @@
         "TwoAxisHelicoid.PaperNormalTranslationOfTheActualGlobalHarmonicDiskAboveAnyAffineFacePreservesItsEmbeddingProjectionDerivativeAndConjugateAndMakesTheHeightStrictlyPositive",
         "TwoAxisHelicoid.PaperNormalWindowReparameterization",
         "TwoAxisHelicoid.PaperNormalWitnessesFromActualTangentDisks",
+        "TwoAxisHelicoid.PaperNormalizedActualTurnGapsFromHolomorphicHeightsOnExhaustingLogDisksForceVanishingAngularDeficitShiftAndAMovingZeroOnEveryPhysicalFullTurn",
         "TwoAxisHelicoid.PaperNormalizedAreaConcentration",
         "TwoAxisHelicoid.PaperNormalizedFlatGaussGerm",
         "TwoAxisHelicoid.PaperNormalizedFlatLeafChartAffine",
@@ -238283,6 +238288,7 @@
         "TwoAxisHelicoid.PaperOnEveryComplexLineAResidualSetHasInfiniteValenceAtAnyIsolatedEssentialSingularity",
         "TwoAxisHelicoid.PaperOnEveryEmbeddedConformalHarmonicPhysicalLeafAnyGenuineLocalConformalPatchPullsBackTheSameGlobalConjugateWithGradientBoundedByItsOwnLocalTrueHeightGradient",
         "TwoAxisHelicoid.PaperOnEveryFiniteCompletelyTransverseTrueNormalFiberOfTheActualOriginalSurfaceTwoCrossingsHaveTheSameNormalOrientationExactlyWhenAnOddNumberOfPhysicalSheetsSeparateThem",
+        "TwoAxisHelicoid.PaperOnEveryFixedLogWindowAroundMarkedPointsEscapingAlongIncreasingAnalyticDiskRadiiTheNormalizedTruePositiveHolomorphicTurnGapsFlattenWithAllFirstDerivatives",
         "TwoAxisHelicoid.PaperOnEveryGenuineTranslatedSecondaryLeafTheActualRadiallyCompletePositiveHalfspaceGeometryProvidesARealPlaneCoverWithAHarmonicConformalEntirePlaneOrDiskParameter",
         "TwoAxisHelicoid.PaperOnEveryOriginalSurfaceTheLiteralPrescribedGenusOneFillingAndProperlyRotatedEndFormsAreEquivalentToPositionalHelicoidExistence",
         "TwoAxisHelicoid.PaperOnEveryPhysicalAngularSectorTheQuadraticallySmallHorizontalComponentHasOneRadialLimitIndependentOfTheChosenAngleEvenForNonperiodicSectorEdges",
@@ -239335,6 +239341,7 @@
         "TwoAxisHelicoid.PaperTheEntirePuncturedRegularAnnulusAboutEverySpecifiedGenuineNonzeroFlatLevelSingularityHasOneUniqueSignedOddMaterialMonodromyIndependentOfAllRadiiRaysThinnessesScalesAndLowStartingSheets",
         "TwoAxisHelicoid.PaperTheEntireShallowExteriorPartOfOneActualNonflatPrimaryLeafHasAJointInjectiveRadialTransportAtEveryDilationWithStrictFiberOrderAndSquareRootHeightControl",
         "TwoAxisHelicoid.PaperTheEntireSufficientlyLowSupportFiberAboveARegularRoundFirstMergerColumnSplitsIntoFinitelyManyGenuineOrientedPrimaryLeafTurnHistoriesCapturingEveryDescendingSampleSequence",
+        "TwoAxisHelicoid.PaperTheExactAngularDerivativeOfAGenuineHolomorphicHeightTakesItsActualFullTurnAverageAtAnInteriorAngleAndItsOneTurnDifferenceIsTheAngularDerivativeOfTheTrueGap",
         "TwoAxisHelicoid.PaperTheExactConormalEquationsOnAnUnwrappedMinimalGraphControlTheEntireDifferentialOfOnePhysicalConjugateByTheHeightGradientInEveryDirection",
         "TwoAxisHelicoid.PaperTheExactHolomorphicQuadraticHornColumnPreimagesOfTheEquallySpacedTrueReturnSamplesHaveUniformlyPositiveAndBoundedVerticalGaps",
         "TwoAxisHelicoid.PaperTheExactInitiallyDetachedMaterialSeedOfAnyFirstMergerHasItsOwnUniformPositiveRadiusNormalProjectionDiskAcrossTheNormalizedOrigin",
@@ -239423,6 +239430,7 @@
         "TwoAxisHelicoid.PaperTheTangentsNearEveryActualNonzeroSingularityOfTheSameUnmarkedBlowdownObeyAUniformLinearHeightEstimateOnItsEquatorialCone",
         "TwoAxisHelicoid.PaperTheTraceOfTheClosureOfAnyTrueMaterialBallComponentIsRelativelyOpenOnEachRegularPartOfACentralFlatPlane",
         "TwoAxisHelicoid.PaperTheTransverseProjectionOfAnActualPrimaryRegularLeafHasARealAnalyticInverseSpatialGermWhoseActualCartesianMeanCurvatureIsZero",
+        "TwoAxisHelicoid.PaperTheTrueAngularDerivativeOfAnySequenceOfActualOrderedHolomorphicHeightsAgreesAsymptoticallyWithItsFullTurnAverageWheneverItsNormalizedDeficitHasStrictlySubcriticalRadialGrowth",
         "TwoAxisHelicoid.PaperTheTrueApproximantsOfEveryFlatTranslatedOriginalLimitDiskHaveUniformlyLowSingleValuedProjectedMaterialSectionsThroughTheirOwnExactCenters",
         "TwoAxisHelicoid.PaperTheTrueCartesianSlopeDifferenceOfTwoSmallSlopePhysicalGraphsOnAUnitLogDiskIsBoundedLinearlyByTheirPositivePhysicalSeparationDividedByTheActualHorizontalRadius",
         "TwoAxisHelicoid.PaperTheTrueComplexHeightIsTheAxialComponentOfEveryGeometricConormal",
@@ -246597,7 +246605,7 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidRawEndGeometry"
       ],
-      "audit_sha256": "30de0968fca8652d4ffaf3859c7ef8cd608a199c6fdf933d61c493f343a7a412"
+      "audit_sha256": "f80c98fdc1805a72a967c3098b38f93094a73dd04685d344931edc22e0932742"
     }
   }
 }
