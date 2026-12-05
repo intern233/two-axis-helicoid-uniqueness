@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T08:24:27.571186+00:00",
-  "source_inventory_sha256": "6b3ed4fa89880abb26f996384963142cf5712fd1bb260d11c0eee8c288f7c891",
-  "covered_module_count": 15686,
+  "generated_utc": "2026-12-05T08:30:16.128402+00:00",
+  "source_inventory_sha256": "11e2c8ea34a5054635a21e79b1e974c36fa2a40873884aca7479d9fd01cb6581",
+  "covered_module_count": 15699,
   "all_source_modules_covered": true,
   "audits": {
     "Audit.lean": {
@@ -202333,7 +202333,7 @@
     },
     "SingularSetGeometryAudit.lean": {
       "root": "TwoAxisHelicoidSingularSetGeometry",
-      "module_count": 12748,
+      "module_count": 12762,
       "modules": [
         "TwoAxisHelicoid.AbelianIntegralBoundaryDegree",
         "TwoAxisHelicoid.AbelianIntegralDevelopment",
@@ -205852,6 +205852,7 @@
         "TwoAxisHelicoid.PaperAMultipleHeightPoleHasAnActualProperHalfPlaneSheetDisjointFromTheEntireMarkedPositiveAxialComponent",
         "TwoAxisHelicoid.PaperANegativeDegreeActionOnATrueCompactCylindricalSectionHasTwoDifferentFixedPoints",
         "TwoAxisHelicoid.PaperAOneSidedHarmonicHeightCannotHaveProperSuperharmonicSlabsOnARoundEndWindow",
+        "TwoAxisHelicoid.PaperAPersistentCentralPlaneNormalToATrueContainedAxisForcesTheExactPhysicalHeightDoublePoleInEveryActualComplexPuncture",
         "TwoAxisHelicoid.PaperAPersistentCentralPlaneNormalToEitherContainedAxisForcesAGenuineHeightPoleInEveryOriginalPuncture",
         "TwoAxisHelicoid.PaperAPersistentTrueCentralAxisForcesTheFullRegularParallelPlaneFoliationAtEveryBlowdown",
         "TwoAxisHelicoid.PaperAProperConformalMinimalCollarCannotStayInAnyHalfspaceAlongAnOpenIdealEdge",
@@ -205958,6 +205959,7 @@
         "TwoAxisHelicoid.PaperActualOriginalTracksSingleLeafLoops",
         "TwoAxisHelicoid.PaperActualOuterSlabNormalsPassToEveryRawBlowdown",
         "TwoAxisHelicoid.PaperActualPatchApproximantImmersion",
+        "TwoAxisHelicoid.PaperActualPathsOfStrictlyHighHeightStartingOnOneProperHolomorphicHalfplaneBranchRemainOnThatVeryBranch",
         "TwoAxisHelicoid.PaperActualPhysicalConormalWithItsEntireOriginalEndTrace",
         "TwoAxisHelicoid.PaperActualPhysicalGaussPatchJets",
         "TwoAxisHelicoid.PaperActualPhysicalHalfPlaneSheetsObeyAnAffineHeightBarrierAtInfinity",
@@ -206106,6 +206108,7 @@
         "TwoAxisHelicoid.PaperAssociateRemainderVelocity",
         "TwoAxisHelicoid.PaperAsymptoticLineCoordinates",
         "TwoAxisHelicoid.PaperAsymptoticLineRuling",
+        "TwoAxisHelicoid.PaperAtAGenuineMeromorphicPoleAnArbitrarilySmallRelativePunctureMotionHasArbitrarilySmallRelativeHeight",
         "TwoAxisHelicoid.PaperAtANonzeroIsolatedAxialLevelEveryTrueSampleHasAShortPathToAnActualAxis",
         "TwoAxisHelicoid.PaperAtANonzeroTrueAxialSingularityAllOriginalConjugateHeightsVanish",
         "TwoAxisHelicoid.PaperAtEachPrescribedPhysicalHeightPlaneResidualExactConjugatesOccurEverywhereOnTheIdealCircle",
@@ -206152,6 +206155,7 @@
         "TwoAxisHelicoid.PaperBlowdownUniformCollarLocalization",
         "TwoAxisHelicoid.PaperBlowdownUniformDiskTopology",
         "TwoAxisHelicoid.PaperBothBoundariesOfFiniteRegularSlabsAreFullPlanes",
+        "TwoAxisHelicoid.PaperBothGenuineOppositeMaterialSheetsHaveAUniformTrueRadialHeightDerivativeOnTheSameMacroscopicInterval",
         "TwoAxisHelicoid.PaperBothOriginalAxisRaysMatchActualHalfPlaneSheetsAcrossTheirEntireCommonMaterialEdges",
         "TwoAxisHelicoid.PaperBothOriginalEndSidesAreActuallySampledAtEveryNonzeroMaterialLimitFixedByTheirExchangingSpatialSymmetry",
         "TwoAxisHelicoid.PaperBothPhysicalPolarHalfPlanesHaveGenuineStrictWallsAtOneAndTheSameCutoff",
@@ -206484,6 +206488,7 @@
         "TwoAxisHelicoid.PaperEssentialTwoAxisHeightsForceCompleteDisjointReflectedLevelLinesWithEscapingNearestPoints",
         "TwoAxisHelicoid.PaperEssentialTwoAxisHeightsHaveInfinitelyManyExchangedProperPhysicalLinesInEachGenericHighPlane",
         "TwoAxisHelicoid.PaperEveryActualControlledOriginalCurvatureCoreHasTwoStrictlyOppositelyOrientedMacroscopicInterleavingSheetsAndShortPathsToBoth",
+        "TwoAxisHelicoid.PaperEveryActualRadialMaterialSectionWithControlledTrueHeightDerivativeHasAnExplicitShortOriginalPath",
         "TwoAxisHelicoid.PaperEveryActualSampleApproachingANonzeroThirdAxisPointAtBlowdownHasZeroNormalComponentAlongThatAxis",
         "TwoAxisHelicoid.PaperEveryActualShortPhysicalPathControlsItsTrueEndConjugate",
         "TwoAxisHelicoid.PaperEveryActualTwoAxisGaussImageAtEveryDistanceEscapesThePolesOfAnyPrescribedDirection",
@@ -206511,6 +206516,8 @@
         "TwoAxisHelicoid.PaperEveryFixedPhysicalPathInARegularFlatLevelHasUniformActualSeededNormalLifts",
         "TwoAxisHelicoid.PaperEveryFlatLevelWithASingleSingularityIsOneDensePuncturedLeaf",
         "TwoAxisHelicoid.PaperEveryGenuineHalfTurnHasOneStrictHeightOrderThroughoutTheWholeMaterialAngularWindow",
+        "TwoAxisHelicoid.PaperEveryGenuineMaterialSampleProducesACurvatureCoreCapturingAllNearbySheets",
+        "TwoAxisHelicoid.PaperEveryGenuineMeromorphicAxialHeightPoleHasDegreeOneUnderPhysicalConeAttachmentAndOffAxisFlattening",
         "TwoAxisHelicoid.PaperEveryGenuineMinimalHeightGraphInAThinDiskHasAUniformOriginalSlopeBoundWithoutAnyInitialSlopeControl",
         "TwoAxisHelicoid.PaperEveryHighMaterialBranchDisjointFromTheTrueAxisHasUniformSublinearHeightAtInfinity",
         "TwoAxisHelicoid.PaperEveryHolomorphicOnePointFillingOfTheActualSurfaceSuppliesAGenuineHolomorphicPuncturedDiskChart",
@@ -206536,6 +206543,7 @@
         "TwoAxisHelicoid.PaperEveryOriginalMaterialSampleAtAnyNonzeroPointOfTheTrueAxisHasZeroAxialConjugateLimit",
         "TwoAxisHelicoid.PaperEveryOriginalSampleAtEveryPointOfANonzeroAxialSingularPlaneHasVanishingConjugateHeight",
         "TwoAxisHelicoid.PaperEveryOriginalSampleNearANonzeroAxialSingularityHasShortPathToItsExactAxisPoint",
+        "TwoAxisHelicoid.PaperEveryOriginalSampleNearANonzeroSingularityHasOneMacroscopicOppositePairCapturingEveryPointAtEightInnerRadii",
         "TwoAxisHelicoid.PaperEveryOriginalSampleOnALeafThatAdheresToANonzeroSingularityJoinsItsTrueAxisComponentInAnyContainingOpenRegion",
         "TwoAxisHelicoid.PaperEveryOriginalTwoAxisSurfaceHasAnUnconditionallyFillableInducedConformalEnd",
         "TwoAxisHelicoid.PaperEveryPhysicallyProperBoundedHeightWindowObeysWeakMaximum",
@@ -206545,6 +206553,7 @@
         "TwoAxisHelicoid.PaperEveryPositiveRangeOfRawProjectionRadiiContainsAnEntireSingularityFreeCylinderAnnulus",
         "TwoAxisHelicoid.PaperEveryPrescribedConnectedOriginalEndChartRealizesOneOrientedPhysicalCompanion",
         "TwoAxisHelicoid.PaperEveryRegularSingleSheetOfWholePhysicalComponentConcentrationHasAnEntireAffineHeightLeaf",
+        "TwoAxisHelicoid.PaperEverySeparateRealPositiveHeightRayFeedsTheMacroscopicMaterialTransportFromGenuineEquatorialSeeds",
         "TwoAxisHelicoid.PaperEverySingularHeightGapHasOnlySingleLeaves",
         "TwoAxisHelicoid.PaperEverySmallOriginalScaleAdmitsAWholeTwoAxisProjectionAnnulusWithUniformTrueCurvatureAndWidth",
         "TwoAxisHelicoid.PaperEverySpecifiedLineHasItsOwnResidualSetOfExactHeightsAtEveryIdealMark",
@@ -207198,6 +207207,7 @@
         "TwoAxisHelicoid.PaperOneSidedSlabBarrier",
         "TwoAxisHelicoid.PaperOneSidedTangentCrossingObstruction",
         "TwoAxisHelicoid.PaperOneTrueAxisForAllRawSingularities",
+        "TwoAxisHelicoid.PaperOneUniformRelativeErrorInThePunctureControlsAllTrueMeromorphicHeightSamplesNearTheEnd",
         "TwoAxisHelicoid.PaperOnlyTheCentralPlaneSpreadRemainsToForceTheFullRawSingularAxis",
         "TwoAxisHelicoid.PaperOpenHalfspaceCompactSlices",
         "TwoAxisHelicoid.PaperOpenHalfspaceLeafHeightRange",
@@ -207316,6 +207326,7 @@
         "TwoAxisHelicoid.PaperPeriodicCurveHomologyCuts",
         "TwoAxisHelicoid.PaperPeriodicallyLiftedLeafSpiral",
         "TwoAxisHelicoid.PaperPerronGreenDichotomy",
+        "TwoAxisHelicoid.PaperPersistentTrueAxialPlanesForceUniformSublinearGrowthForAllPhysicalCompanions",
         "TwoAxisHelicoid.PaperPhi0Holomorphic",
         "TwoAxisHelicoid.PaperPhysicalApproximationUniformForCompactPlaneWindows",
         "TwoAxisHelicoid.PaperPhysicalAreaGapHasRegularSupportingContact",
@@ -207752,6 +207763,7 @@
         "TwoAxisHelicoid.PaperRegularSupportingContactAlsoAtCentralOrigin",
         "TwoAxisHelicoid.PaperRegularSurfaceCurveCollar",
         "TwoAxisHelicoid.PaperRegularTruncationOfActualLeaf",
+        "TwoAxisHelicoid.PaperRelativeConformalPunctureMotionAlongOneActualMaterialPathExcludesEveryAdditionalHighHeightHalfplaneBranch",
         "TwoAxisHelicoid.PaperRelativeOscillationGradient",
         "TwoAxisHelicoid.PaperRemovableIsolatedOneSidedLeafContact",
         "TwoAxisHelicoid.PaperRemovableLeafChartChanges",
@@ -207975,6 +207987,7 @@
         "TwoAxisHelicoid.PaperTangentMarksOnOneControlledComponent",
         "TwoAxisHelicoid.PaperTangentWedgeSecants",
         "TwoAxisHelicoid.PaperTheActualAxialConjugateHasLinearGrowthWheneverItsCentralPlanePersistsThroughoutTheTrueBlowdowns",
+        "TwoAxisHelicoid.PaperTheActualConjugateHeightVanishesOnEveryBoundedMaterialBlowdownAndIsUniformlySublinearAtInfinity",
         "TwoAxisHelicoid.PaperTheActualEndConjugateDistinguishesTwoTrueMaterialPointsOverASpecifiedEndpointOfEveryMacroscopicTurnInterval",
         "TwoAxisHelicoid.PaperTheActualFlatteningAxisSelectsAMeromorphicPrimitivePoleAndAWeierstrassPoleOfOrderAtLeastTwo",
         "TwoAxisHelicoid.PaperTheActualGaussNormalHasUniformSmallHorizontalPartInEachMultigraphFrame",
@@ -208038,6 +208051,7 @@
         "TwoAxisHelicoid.PaperTheTwoGenuineOppositeMacroscopicSheetsCarrySpatiallyCloseMaterialPointsWhoseTrueConjugatesSeparateByTheRadialLength",
         "TwoAxisHelicoid.PaperTheTwoSidesOfEachGenuineAxialCutAtInfinityAreExchangedByTheTrueThirdHalfTurn",
         "TwoAxisHelicoid.PaperTheTwoStandardSignedTransverseRaysBothCarryCompatibleGenuineLogarithmicSheets",
+        "TwoAxisHelicoid.PaperTheTwoTrueRadialSheetsCanBothBeReachedFromTheirCommonCurvatureCoreWithLinearPhysicalCost",
         "TwoAxisHelicoid.PaperTheTwoTrueReflectionLociInTheAffineRhombicPunctureAreExactlyTheOrthogonalDiameters",
         "TwoAxisHelicoid.PaperTheUnconditionalTrueGaussQuotientOfATwoAxisOriginalIsNotMeromorphicAtAnyConformalFilling",
         "TwoAxisHelicoid.PaperTheWholeOriginalConjugateVectorHasACompactCutoffPreservingItsExactPhysicalEndLaw",
@@ -215084,7 +215098,7 @@
         "TwoAxisHelicoid.ZetaVerticalQuasi",
         "TwoAxisHelicoidSingularSetGeometry"
       ],
-      "audit_sha256": "c180b4287041b890db0f64e6eb45cdd96d84c537962c6dbf94c598e734135426"
+      "audit_sha256": "2e808305f575a6d765d8330e9a1291ad9820c940d98608f28c87400bc09c52f7"
     }
   }
 }
