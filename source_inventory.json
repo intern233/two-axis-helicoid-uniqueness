@@ -2,8 +2,8 @@
   "schema": 1,
   "entrypoint": "TwoAxisHelicoidManuscript",
   "created_utc": "2026-12-01T05:39:36.725632+00:00",
-  "module_count": 17594,
-  "total_source_bytes": 4495251855,
+  "module_count": 17611,
+  "total_source_bytes": 4495328694,
   "source_files": {
     "TwoAxisHelicoid.lean": {
       "module": "TwoAxisHelicoid",
@@ -43673,6 +43673,14 @@
         "TwoAxisHelicoid.PaperGeometricTransversalityInCollar"
       ]
     },
+    "TwoAxisHelicoid/PaperActualSignedAngularVelocitiesOfAllShallowPhysicalMinimalGraphsHaveUniformScaleIndependentOscillationContractionOnEveryNestedLogarithmicDisk.lean": {
+      "module": "TwoAxisHelicoid.PaperActualSignedAngularVelocitiesOfAllShallowPhysicalMinimalGraphsHaveUniformScaleIndependentOscillationContractionOnEveryNestedLogarithmicDisk",
+      "bytes": 3921,
+      "sha256": "c3c1d7ae90e1280f81bd2b15d3dc22cd57a0ccf47c7f65917bdd7466bf222ac4",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheActualSignedAngularDerivativeOfEveryShallowPhysicalMinimalLogarithmicGraphSatisfiesTheScaleInvariantInteriorHarnackBoundAboveEveryLocalFloor"
+      ]
+    },
     "TwoAxisHelicoid/PaperActualSingleLeafTransportsAllIdealLabels.lean": {
       "module": "TwoAxisHelicoid.PaperActualSingleLeafTransportsAllIdealLabels",
       "bytes": 3945,
@@ -45214,6 +45222,16 @@
         "TwoAxisHelicoid.PaperEveryProperRotationCarriesThePrescribedPhysicalUnitNormalAndOriginalFilledCoordinateExactly"
       ]
     },
+    "TwoAxisHelicoid/PaperAnActualOriginalFixedFrameSpiralsStrictMaterialTurnOrderAndItsArbitrarilyThinInnerWindowTransferExactlyToItsCanonicalPositiveRadianLogarithmicHeight.lean": {
+      "module": "TwoAxisHelicoid.PaperAnActualOriginalFixedFrameSpiralsStrictMaterialTurnOrderAndItsArbitrarilyThinInnerWindowTransferExactlyToItsCanonicalPositiveRadianLogarithmicHeight",
+      "bytes": 4850,
+      "sha256": "a12c833bb0aa21dee6b45539abd1aca0254f022e1ea1412c0387e1f09704b691",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheActualFixedFrameOrderedOriginalSpiralCanBeChosenArbitrarilyThinOnAnyPrescribedInitialRadialWindowAndKeepsThatSameMaterialOnEveryAdmissibleFartherContinuation",
+        "TwoAxisHelicoid.PaperAcrossTheWholeMiddleOfAnyTrackedOrderedMinimalLogarithmicRectangleItsPhysicalOneTurnCartesianSlopeJumpDecaysAtTheThreeQuartersPowerFromTheTrueInnerSeparation",
+        "TwoAxisHelicoid.PaperTheTruePhysicalHeightOfTheFixedFrameOriginalMaterialRectangleHasOneCanonicalPositiveAngleLogarithmicParameterOnItsWholeClosedWindow"
+      ]
+    },
     "TwoAxisHelicoid/PaperAnActualPositiveCurvatureSuccessorAtAFirstMergerForcesDefiniteIntrinsicCurvatureMassInABallContainedStrictlyAboveItsOriginalCore.lean": {
       "module": "TwoAxisHelicoid.PaperAnActualPositiveCurvatureSuccessorAtAFirstMergerForcesDefiniteIntrinsicCurvatureMassInABallContainedStrictlyAboveItsOriginalCore",
       "bytes": 3251,
@@ -45550,6 +45568,14 @@
         "TwoAxisHelicoid.PaperAFullRightHalfPlanePositiveHolomorphicFunctionWithFiniteRealSamplingBudgetHasImaginaryPartialSumsEscapingToOneInfinityOnEverySeparatedCoarselyLinearColumn"
       ]
     },
+    "TwoAxisHelicoid/PaperAnImprovementBetweenTwoMaterialMarksSeparatedFromTheRadialEdgesByFixedMultiplicativeCollarsForcesASingleAllScalePlaneOnTheUnmarkedOriginalSurface.lean": {
+      "module": "TwoAxisHelicoid.PaperAnImprovementBetweenTwoMaterialMarksSeparatedFromTheRadialEdgesByFixedMultiplicativeCollarsForcesASingleAllScalePlaneOnTheUnmarkedOriginalSurface",
+      "bytes": 4508,
+      "sha256": "fa32711eec46201529ddced6b1cfbcd7eb71c3343fc17cd800dec92e1a04283e",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperIfImprovedFiniteOriginalAnnuliControlTheEntireTailToArbitraryAccuracyThenOneFixedUnitPlaneIsPhysicallySampledAtAllOriginalScales"
+      ]
+    },
     "TwoAxisHelicoid/PaperAnInitialOrderedMultigraphAndNearbyUniformLocalGraphicalContinuationGenerateArbitrarilyLongWholeMaterialTrapezoidsWithoutAnyPrescribedSecondSheetOrCutSector.lean": {
       "module": "TwoAxisHelicoid.PaperAnInitialOrderedMultigraphAndNearbyUniformLocalGraphicalContinuationGenerateArbitrarilyLongWholeMaterialTrapezoidsWithoutAnyPrescribedSecondSheetOrCutSector",
       "bytes": 21164,
@@ -45564,6 +45590,15 @@
       "sha256": "7cf8f03fc35a670d820438a2cf950f091eb7fdd79364c3ee7ee2fc23bf8c4b24",
       "project_imports": [
         "TwoAxisHelicoid.PaperOneActualInitialOrderedMultigraphOnAnUnmarkedOriginalEndWithQuadraticCurvatureDecayContinuesToArbitrarilyLongLogarithmicTrapezoids"
+      ]
+    },
+    "TwoAxisHelicoid/PaperAnInteriorContactWithASmoothTestOnUniformLimitsOfPhysicalLogarithmicSheetEquationsForcesTheCorrectEuclideanLaplacianSignWithoutDerivativeConvergence.lean": {
+      "module": "TwoAxisHelicoid.PaperAnInteriorContactWithASmoothTestOnUniformLimitsOfPhysicalLogarithmicSheetEquationsForcesTheCorrectEuclideanLaplacianSignWithoutDerivativeConvergence",
+      "bytes": 4541,
+      "sha256": "3abdfff420526e43483fd191e9442791aa194e9abedd1eaae4ee98e3ffbf9c43",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheActualLocalLinearizedPhysicalOperatorsOnMovingLogarithmicChartsConvergeOnEveryFixedSmoothTestToItsGenuineEuclideanLaplacian",
+        "TwoAxisHelicoid.PaperParabolicOperatorLinearity"
       ]
     },
     "TwoAxisHelicoid/PaperAnIntrinsicallyEscapingSheetAtBoundedSpatialDistanceFromACurvatureCoreForcesASecondarySingularityInsideAnyClosedRegionWhoseComplementHasUniformCurvatureInAllTrueFinitePathWindows.lean": {
@@ -46261,6 +46296,15 @@
       "sha256": "d2045e5b333459ad509bad77c1d9d8a133236bfe79d846f7a9970e91a4b5ce41",
       "project_imports": [
         "TwoAxisHelicoid.PaperTheTransverseProjectionOfAnActualPrimaryRegularLeafHasARealAnalyticInverseSpatialGermWhoseActualCartesianMeanCurvatureIsZero"
+      ]
+    },
+    "TwoAxisHelicoid/PaperAnyContinuousPhysicalHeightLimitSatisfyingTheGenuineInteriorLaplacianContactTestLiesBelowItsActualHarmonicDiskComparisonWithMatchingBoundary.lean": {
+      "module": "TwoAxisHelicoid.PaperAnyContinuousPhysicalHeightLimitSatisfyingTheGenuineInteriorLaplacianContactTestLiesBelowItsActualHarmonicDiskComparisonWithMatchingBoundary",
+      "bytes": 3547,
+      "sha256": "00a90b3ab3d8439b65fe2ea4ac731e73a7fc88dda2a1821ecbb43e6e04b0021e",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheActualLocalLinearizedPhysicalOperatorsOnMovingLogarithmicChartsConvergeOnEveryFixedSmoothTestToItsGenuineEuclideanLaplacian",
+        "TwoAxisHelicoid.PoissonDiskBoundary"
       ]
     },
     "TwoAxisHelicoid/PaperAnyContinuousPhysicalUnitNormalOnAProperRegularOriginalSurfaceDefinesAnExactTransverseLevelFunction.lean": {
@@ -51566,6 +51610,15 @@
       "sha256": "e6f2daef2a75ee265c40bc9c918de796f0295806a00bc450b8bf2a13338878c0",
       "project_imports": [
         "TwoAxisHelicoid.SimplyConnectedLocalPrimitives"
+      ]
+    },
+    "TwoAxisHelicoid/PaperContinuousLocallyUniformLimitsOfTrueLogarithmicSheetEquationsWithVanishingDriftAndAsymptoticallyEuclideanPrincipalCoefficientsAreGenuinelyHarmonic.lean": {
+      "module": "TwoAxisHelicoid.PaperContinuousLocallyUniformLimitsOfTrueLogarithmicSheetEquationsWithVanishingDriftAndAsymptoticallyEuclideanPrincipalCoefficientsAreGenuinelyHarmonic",
+      "bytes": 3699,
+      "sha256": "7bc34b567b8d15edc7b603285ea6f9726432adcdbbbc966a9d29ce427b5c1738",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAnInteriorContactWithASmoothTestOnUniformLimitsOfPhysicalLogarithmicSheetEquationsForcesTheCorrectEuclideanLaplacianSignWithoutDerivativeConvergence",
+        "TwoAxisHelicoid.PaperAnyContinuousPhysicalHeightLimitSatisfyingTheGenuineInteriorLaplacianContactTestLiesBelowItsActualHarmonicDiskComparisonWithMatchingBoundary"
       ]
     },
     "TwoAxisHelicoid/PaperContinuousLowHornPair.lean": {
@@ -57653,6 +57706,15 @@
         "TwoAxisHelicoid.PaperTheTwoGenuineOppositeAngularSheetsConvergeToDifferentPrescribedIdealMarks"
       ]
     },
+    "TwoAxisHelicoid/PaperEveryOriginalUnmarkedEmbeddedMinimalPuncturedTorusHasOneFixedPlaneDirectionAtAllScalesAndItsEntireCentralPlaneIsPhysicallySampledInBothPositionAndNormal.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryOriginalUnmarkedEmbeddedMinimalPuncturedTorusHasOneFixedPlaneDirectionAtAllScalesAndItsEntireCentralPlaneIsPhysicallySampledInBothPositionAndNormal",
+      "bytes": 3313,
+      "sha256": "24aa735a5736af26c8f387e5014e608bb0b01991b150179faa9d1d5d50b54df7",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAnImprovementBetweenTwoMaterialMarksSeparatedFromTheRadialEdgesByFixedMultiplicativeCollarsForcesASingleAllScalePlaneOnTheUnmarkedOriginalSurface",
+        "TwoAxisHelicoid.PaperOnEveryUnmarkedOriginalEmbeddedMinimalPuncturedTorusTheActualSampledPlanesAtTheTwoUniformlyTrimmedRadiiOfEveryTrackedFiniteAnnulusImproveTheTrackingToleranceByAFactorOfEight"
+      ]
+    },
     "TwoAxisHelicoid/PaperEveryOriginalUnmarkedSurfaceWithUniformCoreConnectivityHasUnboundedRadiusTimesCurvatureAtInfinity.lean": {
       "module": "TwoAxisHelicoid.PaperEveryOriginalUnmarkedSurfaceWithUniformCoreConnectivityHasUnboundedRadiusTimesCurvatureAtInfinity",
       "bytes": 2355,
@@ -57698,6 +57760,17 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperAnOrderedLogarithmicSectionInAnyActualEmbeddedHarmonicDiskHasOneGlobalHorizontalComponentWithTheExactQuadraticSlopeLawIndependentlyOfItsAffineHeightOrigin",
         "TwoAxisHelicoid.PaperOneArbitraryGenuineLogarithmicGraphWithItsActualFullTurnSeparationPaysTheSharpRelativeHorizontalCostOnADeepSignedDomainFromOnlyNormalizedMinimalGraphJets"
+      ]
+    },
+    "TwoAxisHelicoid/PaperEveryPairOfActualLogarithmicCartesianSlopesOnATrackedOriginalMaterialRectangleBoundsTheDistanceOfTheTwoPhysicallySampledPlanesAtTheirTrueRadii.lean": {
+      "module": "TwoAxisHelicoid.PaperEveryPairOfActualLogarithmicCartesianSlopesOnATrackedOriginalMaterialRectangleBoundsTheDistanceOfTheTwoPhysicallySampledPlanesAtTheirTrueRadii",
+      "bytes": 4730,
+      "sha256": "5a5cb1dfe8855ec5e5a86febfd7f5c45595de54dc3e615026bf521e378fdef67",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperOnEveryActualFiniteFixedFrameOriginalMaterialSpiralTheCanonicalHeightIsAnalyticLogMinimalAndTheSingleNormalizedDominantHorizontalCoordinateHasItsTrueHolomorphicGaussMapAndExactDifferential",
+        "TwoAxisHelicoid.PaperTheUnorientedNormalsOfAnyTwoGenuineFixedFrameMaterialGraphsDifferByAtMostTwiceTheDifferenceOfTheirActualCartesianGradientsInTheOriginalSpatialFrame",
+        "TwoAxisHelicoid.PaperTheCanonicalLogarithmicCartesianGradientsAroundEveryAngularCircleInEveryTrueOriginalFixedFrameRectangleHaveArbitrarilySmallDiameterSimultaneouslyOverItsEntireRadialHorizon",
+        "TwoAxisHelicoid.PaperTheMeasuredPlaneNormalsAtAllOriginalScalesStayInOneFixedConeOnceEveryTrackedFiniteAnnulusStrictlyImprovesItsOuterPlaneTilt"
       ]
     },
     "TwoAxisHelicoid/PaperEveryPairOfFiniteJointContactsOfAnUnmarkedPhysicalMinimalDiskWithAnOriginalCompanionHasActualMaterialDifferenceSamples.lean": {
@@ -69521,6 +69594,15 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperIfAllOrdinaryBlowdownsOfAnUnmarkedOriginalSurfaceAreGenuineParallelFoliationsThenAtEveryLargePhysicalScaleOneUniformlyLipschitzCurveTracksAllHotOriginalHeightsAndAllOtherSheetsFlatten",
         "TwoAxisHelicoid.PaperEveryGenuineBlowdownOfEveryOriginalUnmarkedEmbeddedMinimalPuncturedTorusFoliatesAllOfSpaceByParallelPlanesWithOneProperSingularColumn"
+      ]
+    },
+    "TwoAxisHelicoid/PaperOnEveryUnmarkedOriginalEmbeddedMinimalPuncturedTorusTheActualSampledPlanesAtTheTwoUniformlyTrimmedRadiiOfEveryTrackedFiniteAnnulusImproveTheTrackingToleranceByAFactorOfEight.lean": {
+      "module": "TwoAxisHelicoid.PaperOnEveryUnmarkedOriginalEmbeddedMinimalPuncturedTorusTheActualSampledPlanesAtTheTwoUniformlyTrimmedRadiiOfEveryTrackedFiniteAnnulusImproveTheTrackingToleranceByAFactorOfEight",
+      "bytes": 6575,
+      "sha256": "458a342524c6e3897768dfb347704cf50c2d6f8974dfca4d60b1cd7861cc13a4",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTwoMarkedCartesianSlopesOnEveryTrueThinInnerFixedFrameOriginalSpiralStayCloseAcrossItsEntireRetainedRadialIntervalWithUniformCollars",
+        "TwoAxisHelicoid.PaperEveryPairOfActualLogarithmicCartesianSlopesOnATrackedOriginalMaterialRectangleBoundsTheDistanceOfTheTwoPhysicallySampledPlanesAtTheirTrueRadii"
       ]
     },
     "TwoAxisHelicoid/PaperOnEveryUnmarkedOriginalEmbeddedMinimalPuncturedTorusTheGenuineFirstMergerAlternativeIsImpossibleAndEveryFixedCoreCapturesAFixedFractionOfEveryLargeMaterialBall.lean": {
@@ -86960,6 +87042,16 @@
         "TwoAxisHelicoid.PaperAnActualMaterialAxialConjugateHasABoundedOnCompactSetsGlobalCutoff"
       ]
     },
+    "TwoAxisHelicoid/PaperTheActualCanonicalHeightGapAndTrueCartesianSlopeJumpOfTheGenuineFixedFrameOriginalSpiralObeyUniformFourthRootAndThreeQuartersRadialBoundsFromItsArbitrarilyThinPhysicalInnerAnnulus.lean": {
+      "module": "TwoAxisHelicoid.PaperTheActualCanonicalHeightGapAndTrueCartesianSlopeJumpOfTheGenuineFixedFrameOriginalSpiralObeyUniformFourthRootAndThreeQuartersRadialBoundsFromItsArbitrarilyThinPhysicalInnerAnnulus",
+      "bytes": 5758,
+      "sha256": "1dc94d98e5f0570e62f80c15b541722c017fc79d6edd2aa925a3371dca23d0bf",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAnActualOriginalFixedFrameSpiralsStrictMaterialTurnOrderAndItsArbitrarilyThinInnerWindowTransferExactlyToItsCanonicalPositiveRadianLogarithmicHeight",
+        "TwoAxisHelicoid.PaperOnEveryActualFiniteFixedFrameOriginalMaterialSpiralTheCanonicalHeightIsAnalyticLogMinimalAndTheSingleNormalizedDominantHorizontalCoordinateHasItsTrueHolomorphicGaussMapAndExactDifferential",
+        "TwoAxisHelicoid.PaperTheCanonicalPhysicalLogarithmicGraphOfEveryActualFixedFrameOriginalMaterialSpiralHasPointwiseZeroSpatialMeanCurvatureThroughoutItsWholeOpenRectangle"
+      ]
+    },
     "TwoAxisHelicoid/PaperTheActualCartesianSlopeJumpAcrossOneFullAngularTurnOfAnyOrderedSmallSlopePhysicalMinimalLogGraphIsBoundedByItsAbsolutePhysicalHeightGapDividedByTheActualRadius.lean": {
       "module": "TwoAxisHelicoid.PaperTheActualCartesianSlopeJumpAcrossOneFullAngularTurnOfAnyOrderedSmallSlopePhysicalMinimalLogGraphIsBoundedByItsAbsolutePhysicalHeightGapDividedByTheActualRadius",
       "bytes": 4005,
@@ -86985,6 +87077,15 @@
       "sha256": "507ce369344f7c11e0c02437f4297eaba32d65c7d4bf28ae93094ae5e56922a0",
       "project_imports": [
         "TwoAxisHelicoid.PaperPurelyPhysicalLocalHeightAndHorizontalErrorEstimatesForceStrictOrderOfTheActualHolomorphicallyAlignedHeightOnEveryReturnOfTheWholeSignedTarget"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTheActualCartesianSlopesAtTwoMarkedOriginalMaterialRadiiOnATrackedFixedFrameSpiralDifferByTheTwoCircleOscillationsItsTrueSeamJumpAndACubicFixedFrameError.lean": {
+      "module": "TwoAxisHelicoid.PaperTheActualCartesianSlopesAtTwoMarkedOriginalMaterialRadiiOnATrackedFixedFrameSpiralDifferByTheTwoCircleOscillationsItsTrueSeamJumpAndACubicFixedFrameError",
+      "bytes": 4755,
+      "sha256": "2e55acb5a69c724d3133ab78664b8ce111b72d8a1a2fa11de5054eb3e8b41ce5",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryInteriorTranslatedFullTurnWindowOfOneActualFixedFrameOriginalSpiralHasTheNormalizedDominantCoordinateAndExactStereographicGaussDifferentialsOfThePhysicalStokesEstimate",
+        "TwoAxisHelicoid.PaperTheCartesianSlopeOfAnActualShallowGraphIsLipschitzInItsStereographicNormalAndItsAngularMomentDriftHasAnAbsoluteCubicSlopeBound"
       ]
     },
     "TwoAxisHelicoid/PaperTheActualConjugateHeightVanishesOnEveryBoundedMaterialBlowdownAndIsUniformlySublinearAtInfinity.lean": {
@@ -87155,6 +87256,14 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperRecenteredEndLimit",
         "TwoAxisHelicoid.PaperTransverseLeafProjection"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTheActualLocalLinearizedPhysicalOperatorsOnMovingLogarithmicChartsConvergeOnEveryFixedSmoothTestToItsGenuineEuclideanLaplacian.lean": {
+      "module": "TwoAxisHelicoid.PaperTheActualLocalLinearizedPhysicalOperatorsOnMovingLogarithmicChartsConvergeOnEveryFixedSmoothTestToItsGenuineEuclideanLaplacian",
+      "bytes": 3190,
+      "sha256": "a081d8cdbde2c97f3004c1594e1c4a94162c26a82219ef9c2a5ec01b187a03b8",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperParabolicEllipticMaximum"
       ]
     },
     "TwoAxisHelicoid/PaperTheActualLogarithmicMaterialHeightAndItsCartesianSlopeAgreeWithAnyTrueLocalCartesianGraphThroughTheCanonicalExponentialCoordinate.lean": {
@@ -87532,6 +87641,16 @@
         "TwoAxisHelicoid.PaperCKMRArbitraryConformalChart",
         "TwoAxisHelicoid.PaperCKMRWeakComparison",
         "TwoAxisHelicoid.DiskMobiusDistance"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTheCanonicalLogarithmicCartesianGradientsAroundEveryAngularCircleInEveryTrueOriginalFixedFrameRectangleHaveArbitrarilySmallDiameterSimultaneouslyOverItsEntireRadialHorizon.lean": {
+      "module": "TwoAxisHelicoid.PaperTheCanonicalLogarithmicCartesianGradientsAroundEveryAngularCircleInEveryTrueOriginalFixedFrameRectangleHaveArbitrarilySmallDiameterSimultaneouslyOverItsEntireRadialHorizon",
+      "bytes": 5310,
+      "sha256": "f603232e0203f16e168005aa04cb48f140145d76aaf0b498de04556a980e879e",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAtEveryTruePhysicalRadiusInAnyTrackedFixedFrameAnnulusTheActualNormalDeterminedCartesianSlopesOfAllShallowOriginalMaterialSamplesHaveArbitrarilySmallDiameterIndependentOfTheFrameTolerance",
+        "TwoAxisHelicoid.PaperAnActualOriginalFixedFrameSpiralsStrictMaterialTurnOrderAndItsArbitrarilyThinInnerWindowTransferExactlyToItsCanonicalPositiveRadianLogarithmicHeight",
+        "TwoAxisHelicoid.PaperOnEveryActualFiniteFixedFrameOriginalMaterialSpiralTheCanonicalHeightIsAnalyticLogMinimalAndTheSingleNormalizedDominantHorizontalCoordinateHasItsTrueHolomorphicGaussMapAndExactDifferential"
       ]
     },
     "TwoAxisHelicoid/PaperTheCanonicalNormalPlaneOfEveryFirstMergerContainsRegularOriginCenteredRoundCircuitsOfArbitrarilyLargeExactRadii.lean": {
@@ -89505,6 +89624,15 @@
         "TwoAxisHelicoid.PaperTheLogarithmicHorizontalGaussFormOnATruePhysicalRectangleSatisfiesTheAngularRadialStokesIdentityFromTheUndividedGaussWedge"
       ]
     },
+    "TwoAxisHelicoid/PaperTheTrueAngularVelocityOfEverySmoothPhysicalMinimalLogarithmicSheetSolvesTheExactLinearEllipticEquationWithItsActualPrincipalAndDriftCoefficients.lean": {
+      "module": "TwoAxisHelicoid.PaperTheTrueAngularVelocityOfEverySmoothPhysicalMinimalLogarithmicSheetSolvesTheExactLinearEllipticEquationWithItsActualPrincipalAndDriftCoefficients",
+      "bytes": 4499,
+      "sha256": "42d63eee34081079a22d58bfb24ba0e85d70efd38ccd35d905de6c2c08ca7219",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheTrueLogarithmicMinimalGraphFluxEquationImpliesTheExactPolynomialNondivergenceEquationForItsFirstAndSecondHeightJetsWithoutAssumingAnyPhysicalConjugate",
+        "TwoAxisHelicoid.PaperEachSignedAngularFiniteDifferenceOfOneActualShallowMinimalLogarithmicGraphAboveAnyLocalAngularDerivativeFloorSatisfiesTheTrueUniformInteriorHarnackInequality"
+      ]
+    },
     "TwoAxisHelicoid/PaperTheTrueApproximantsOfEveryFlatTranslatedOriginalLimitDiskHaveUniformlyLowSingleValuedProjectedMaterialSectionsThroughTheirOwnExactCenters.lean": {
       "module": "TwoAxisHelicoid.PaperTheTrueApproximantsOfEveryFlatTranslatedOriginalLimitDiskHaveUniformlyLowSingleValuedProjectedMaterialSectionsThroughTheirOwnExactCenters",
       "bytes": 5433,
@@ -89617,6 +89745,15 @@
       "sha256": "e3d1bed8f5d06feff47262edde002f9d26ebdc3c3d2101006e33ff58786ab4aa",
       "project_imports": [
         "TwoAxisHelicoid.PaperAnOrderedPairOfActualMinimalGraphsOnALogarithmicRectangleControlsConsecutiveSeparationUniformlyUpToItsOuterAngularCollar"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTheTrueLogarithmicMinimalGraphFluxEquationImpliesTheExactPolynomialNondivergenceEquationForItsFirstAndSecondHeightJetsWithoutAssumingAnyPhysicalConjugate.lean": {
+      "module": "TwoAxisHelicoid.PaperTheTrueLogarithmicMinimalGraphFluxEquationImpliesTheExactPolynomialNondivergenceEquationForItsFirstAndSecondHeightJetsWithoutAssumingAnyPhysicalConjugate",
+      "bytes": 4739,
+      "sha256": "e90110cd9d834f3f6475dbaf287c90bf286721ff4f2798a779d0c5ea4dcd7686",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperEveryTrueAngularRotationAndVerticalTranslationOfOneShallowLogarithmicMinimalGraphPreservesItsPhysicalSlopeBoundAndExactNonlinearFluxEquation",
+        "TwoAxisHelicoid.PaperLogDifferenceCoefficientAlgebra"
       ]
     },
     "TwoAxisHelicoid/PaperTheTrueMaterialLogSheetHasOneHeightChiralityAcrossBothSidesOfItsStraightAxis.lean": {
@@ -89947,6 +90084,16 @@
       "sha256": "c2aa63f02ead7896bb78100bbec2ac087773b17aa63d4b5c2af6a2a2e8b36c57",
       "project_imports": [
         "TwoAxisHelicoid.PaperEachQuadraticAngularHornContainsAllUnitLogarithmicNeighborhoodsOfAnEntireTranslatedStrictlySuperlinearParabolicWedge"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTheUnorientedNormalsOfAnyTwoGenuineFixedFrameMaterialGraphsDifferByAtMostTwiceTheDifferenceOfTheirActualCartesianGradientsInTheOriginalSpatialFrame.lean": {
+      "module": "TwoAxisHelicoid.PaperTheUnorientedNormalsOfAnyTwoGenuineFixedFrameMaterialGraphsDifferByAtMostTwiceTheDifferenceOfTheirActualCartesianGradientsInTheOriginalSpatialFrame",
+      "bytes": 3771,
+      "sha256": "3eef851134e6bb098fbb13484e9d84d65eded35e1e3694208e28f265f76f7025",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperAtEveryTruePhysicalRadiusInAnyTrackedFixedFrameAnnulusTheActualNormalDeterminedCartesianSlopesOfAllShallowOriginalMaterialSamplesHaveArbitrarilySmallDiameterIndependentOfTheFrameTolerance",
+        "TwoAxisHelicoid.Vendor.Plateau.Analysis.Calculus.Retraction.Normalization",
+        "TwoAxisHelicoid.PaperPreconnectedNormalSignChoice"
       ]
     },
     "TwoAxisHelicoid/PaperTheUnorientedSpatialNormalOscillationAlongAnActualProjectedMaterialCircleControlsTheDiameterOfItsTrueCartesianSlopesWhenTheWholeCircleIsShallowInOneFixedFrame.lean": {
@@ -91762,6 +91909,16 @@
       "project_imports": [
         "TwoAxisHelicoid.PaperClosestSheetStableSeparator",
         "TwoAxisHelicoid.PaperRegularCompactGreenSubdisk"
+      ]
+    },
+    "TwoAxisHelicoid/PaperTwoMarkedCartesianSlopesOnEveryTrueThinInnerFixedFrameOriginalSpiralStayCloseAcrossItsEntireRetainedRadialIntervalWithUniformCollars.lean": {
+      "module": "TwoAxisHelicoid.PaperTwoMarkedCartesianSlopesOnEveryTrueThinInnerFixedFrameOriginalSpiralStayCloseAcrossItsEntireRetainedRadialIntervalWithUniformCollars",
+      "bytes": 5717,
+      "sha256": "2ae79be41327926b420d7cfaba63738850de2d0cfe5283a5cd76619643f4545f",
+      "project_imports": [
+        "TwoAxisHelicoid.PaperTheActualCartesianSlopesAtTwoMarkedOriginalMaterialRadiiOnATrackedFixedFrameSpiralDifferByTheTwoCircleOscillationsItsTrueSeamJumpAndACubicFixedFrameError",
+        "TwoAxisHelicoid.PaperTheActualCanonicalHeightGapAndTrueCartesianSlopeJumpOfTheGenuineFixedFrameOriginalSpiralObeyUniformFourthRootAndThreeQuartersRadialBoundsFromItsArbitrarilyThinPhysicalInnerAnnulus",
+        "TwoAxisHelicoid.PaperTheActualFixedFrameOrderedOriginalSpiralCanBeChosenArbitrarilyThinOnAnyPrescribedInitialRadialWindowAndKeepsThatSameMaterialOnEveryAdmissibleFartherContinuation"
       ]
     },
     "TwoAxisHelicoid/PaperTwoMaterialTransitionAnglesHaveEveryExactLatitude.lean": {
@@ -162150,26 +162307,25 @@
     },
     "TwoAxisHelicoidRawEndGeometry.lean": {
       "module": "TwoAxisHelicoidRawEndGeometry",
-      "bytes": 5717,
-      "sha256": "aacfbe9e087c6085e56d57563434fb90a3ef7a816cccd62fabd04fc6d3eb150b",
+      "bytes": 5133,
+      "sha256": "fe73bdbe422a591e57f79c18679171a60f7c7b58e16d0142baf48576b84be296",
       "project_imports": [
         "TwoAxisHelicoid.PaperAFiniteLowerBudgetOnTheTrueClippedAngularArcVariationsOnPhysicalProjectedCylindersInAnyMovingFrameForcesTheOriginalConformalFilling",
         "TwoAxisHelicoid.PaperAUniformBudgetOnTheClippedVerticalVariationOfActualSpatialSphereArcsInOneHighHeightWindowForcesTheUnmarkedOriginalDoublePoleWithoutAnyPointwiseSpiralingAssumption",
         "TwoAxisHelicoid.PaperAUniversalFiniteWidthInAnyOrderedPhysicalMultiGraphControlsItsFullTurnSlopeDifferenceAlongEveryFiniteRadialStripIndependentlyOfTheOuterRadius",
-        "TwoAxisHelicoid.PaperAcrossTheWholeMiddleOfAnyTrackedOrderedMinimalLogarithmicRectangleItsPhysicalOneTurnCartesianSlopeJumpDecaysAtTheThreeQuartersPowerFromTheTrueInnerSeparation",
+        "TwoAxisHelicoid.PaperActualSignedAngularVelocitiesOfAllShallowPhysicalMinimalGraphsHaveUniformScaleIndependentOscillationContractionOnEveryNestedLogarithmicDisk",
         "TwoAxisHelicoid.PaperAllPairsOfHighCurvatureOriginalMaterialPointsInEveryBoundedRescaledSpatialWindowOfAnUnmarkedSurfaceAreConfinedToTheSameMovingLinearConeUpToArbitrarilySmallPhysicalError",
         "TwoAxisHelicoid.PaperAnyGenuineCentralPlaneWithAnEmptyOpenSideOnAnOriginalBlowdownHasOnlyTheCollapsedCoreAsItsCurvatureSingularity",
         "TwoAxisHelicoid.PaperAnyGenuineOrderedHolomorphicLogarithmicHeightWithAnAngularDerivativeBelowTheFirstRadialModeIsEventuallyStrictlySpiralingAcrossEveryAngleWindowOfSmallExponentialWidth",
-        "TwoAxisHelicoid.PaperAtEveryTruePhysicalRadiusInAnyTrackedFixedFrameAnnulusTheActualNormalDeterminedCartesianSlopesOfAllShallowOriginalMaterialSamplesHaveArbitrarilySmallDiameterIndependentOfTheFrameTolerance",
         "TwoAxisHelicoid.PaperCofinalUncountableConnectedPhysicalSectionsAndBoundedCurvatureOnOneActualNormalLatitudeGiveEveryLiteralConclusionOfConstruction29OnAnUnmarkedOriginalSurface",
+        "TwoAxisHelicoid.PaperContinuousLocallyUniformLimitsOfTrueLogarithmicSheetEquationsWithVanishingDriftAndAsymptoticallyEuclideanPrincipalCoefficientsAreGenuinelyHarmonic",
         "TwoAxisHelicoid.PaperEachSufficientlyHotMarkOfAnUnmarkedOriginalSurfaceForcesAllTheActualMaterialInItsThinHeightSlabAwayFromThatOneColumnToFlattenInRescaledCurvatureAndGaussLineAtAllSufficientlyFarScales",
         "TwoAxisHelicoid.PaperEveryEquatorialSeedFamilyOfAnOriginalSurfaceExtendsJointlyToInfinityThroughPhysicalGaussControlledMaterialStripsWithExactProjectedRadialGrowthAndUniformSpatialEscape",
-        "TwoAxisHelicoid.PaperEveryInteriorTranslatedFullTurnWindowOfOneActualFixedFrameOriginalSpiralHasTheNormalizedDominantCoordinateAndExactStereographicGaussDifferentialsOfThePhysicalStokesEstimate",
+        "TwoAxisHelicoid.PaperEveryOriginalUnmarkedEmbeddedMinimalPuncturedTorusHasOneFixedPlaneDirectionAtAllScalesAndItsEntireCentralPlaneIsPhysicallySampledInBothPositionAndNormal",
         "TwoAxisHelicoid.PaperEveryPositiveWidthRegularSlabLeafOfAnArbitraryOriginalBlowdownWithOneSingularityOnEachBoundingFaceHasAnActualNegativeCompactJacobiVariation",
         "TwoAxisHelicoid.PaperEveryRemoteGrowingCurvatureCoreOfAnArbitraryUnmarkedOriginalBlowdownWithUnboundedOneSidedCurvatureProductsHasTrueShortSuccessorPairsWithAnyPrescribedOwnScaleRadius",
         "TwoAxisHelicoid.PaperEverySufficientlyFarEquatorialOriginalDiskExtendsItsSeedToTheNextExactLargerSphereAlongTheSameActualMaterialAndReturnsToTheSameStrictConeInTheNextSampledFrame",
         "TwoAxisHelicoid.PaperEverySufficientlyRemoteControlledOriginalBlowupPairHasInEveryPrescribedOrientedHeightWindowATrueShortlyAccessibleComparableCurvaturePairWithItsWholeExtrinsicDoubleControlBallInsideThatWindow",
-        "TwoAxisHelicoid.PaperIfImprovedFiniteOriginalAnnuliControlTheEntireTailToArbitraryAccuracyThenOneFixedUnitPlaneIsPhysicallySampledAtAllOriginalScales",
         "TwoAxisHelicoid.PaperInsideAnyCorridorOfAConnectedPieceOfTheGenuineCurvatureColumnThereAreActualOriginalPathsBetweenHotEndsWhichRealizeEveryPrescribedIntermediatePhysicalHeightExactly",
         "TwoAxisHelicoid.PaperNonfillableOriginalSurfacesForceInfiniteMeanActualCrossingsInHighWindowsEvenIfEachSphereUsesAnArbitraryNewPhysicalNormalDirection",
         "TwoAxisHelicoid.PaperOnAnyCompactBandOfComparablePhysicalScalesTwoSynchronizedUnmarkedOriginalBlowdownsHaveTheSamePlaneDirectionAndTheirUniqueNoncentralColumnsLineUpExactly",
@@ -162179,10 +162335,8 @@
         "TwoAxisHelicoid.PaperOnEveryOriginalUnmarkedSurfaceFiniteAverageSphereCrossingsInArbitrarilyHighHeightWindowsForceAnActualConformalPunctureAndMeromorphicPhysicalHeightDifferential",
         "TwoAxisHelicoid.PaperOnEveryUnmarkedOriginalEmbeddedMinimalPuncturedTorusAtEveryLargeScaleOneEntireUniformlyLipschitzPhysicalColumnSimultaneouslyTracksAllHotHeightsAndEveryOriginalSheetFlattensOutsideItsTube",
         "TwoAxisHelicoid.PaperOnEveryUnmarkedOriginalSurfaceAllSufficientlyFarMaterialWhoseRadialDirectionIsAlmostEquatorialHasArbitrarilySmallRadiusTimesCurvatureAndNormalLineTiltInItsOwnSpatialScale",
-        "TwoAxisHelicoid.PaperTheActualFixedFrameOrderedOriginalSpiralCanBeChosenArbitrarilyThinOnAnyPrescribedInitialRadialWindowAndKeepsThatSameMaterialOnEveryAdmissibleFartherContinuation",
-        "TwoAxisHelicoid.PaperTheCanonicalPhysicalLogarithmicGraphOfEveryActualFixedFrameOriginalMaterialSpiralHasPointwiseZeroSpatialMeanCurvatureThroughoutItsWholeOpenRectangle",
-        "TwoAxisHelicoid.PaperTheCartesianSlopeOfAnActualShallowGraphIsLipschitzInItsStereographicNormalAndItsAngularMomentDriftHasAnAbsoluteCubicSlopeBound",
         "TwoAxisHelicoid.PaperTheSmallFiniteGaussValueOfADominantCartesianGraphRecoversItsSlopeExactlyAndRecoversTheActualOriginalSpatialNormalInEitherCap",
+        "TwoAxisHelicoid.PaperTheTrueAngularVelocityOfEverySmoothPhysicalMinimalLogarithmicSheetSolvesTheExactLinearEllipticEquationWithItsActualPrincipalAndDriftCoefficients",
         "TwoAxisHelicoid.PaperUniformlyFiniteClippedHeightVariationInAnyWindowOnCofinalActualSpheresInArbitrarilyMovingDirectionsForcesTheConformalFillingOfTheBareOriginalSurface"
       ]
     },
@@ -162413,7 +162567,7 @@
     "TwoAxisHelicoidFirstMergerGeometry",
     "TwoAxisHelicoidRawEndGeometry"
   ],
-  "updated_utc": "2026-12-05T22:50:30.061504+00:00",
+  "updated_utc": "2026-12-05T22:58:13.041037+00:00",
   "alignment_peer_roots": [
     "TwoAxisHelicoidFinalAlignment",
     "TwoAxisHelicoidFinalAlignmentSupplement",
