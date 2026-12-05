@@ -70,9 +70,9 @@ python3 tools/verify_arxiv_scope.py --jobs 2
 
 论文在命题 4.6 中援引 Richards 曲面分类定理，将亏格一、单端的可定向曲面识别为穿孔环面。Lean 的曲面谓词直接使用该同胚；已验证的分类定理量化于这个谓词。
 
-配套投稿 `paper/two-axis-helicoid-uniqueness.tex` SHA-256 — `ee93d4140dbffcf38e43ddb11b89cb5fb916cb9e8dd52add0e3bbd33c7b853fc`
+配套投稿 `paper/two-axis-helicoid-uniqueness.tex` SHA-256 — `0fc2045b215d8782d9451da9f8cf89c4a02546683f96b3ffde142aa865ca48fc`
 
-配套投稿 `paper/two-axis-helicoid-uniqueness.pdf` SHA-256（101 页） — `40f89ab0406d40b0f88444bce54ea5f069eea10c75beec7f1404b1d61be459d6`
+配套投稿 `paper/two-axis-helicoid-uniqueness.pdf` SHA-256（101 页） — `3a890a746f67719542b911f5a49ee823af7134254d0090eef89dff84b120ce07`
 
 基线 TeX SHA-256 — `f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb`
 
