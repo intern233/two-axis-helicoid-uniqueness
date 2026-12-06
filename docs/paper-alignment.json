@@ -1,9 +1,9 @@
 {
   "generated_utc": "2026-12-03T10:09:50.191171+00:00",
-  "scope": "All 92 numbered environments in the immutable final manuscript; every top-level numbered item, shared context, and trailing conclusion is retained. Not a completeness percentage.",
+  "scope": "All 92 numbered environments in the final manuscript (all 92 mathematical environment texts preserved verbatim from the original reference manuscript; frontmatter, Formal verification summary, Acknowledgements, and Appendix A updated for the complete main branch). Not a completeness percentage.",
   "reference_sha256": {
-    "paper/two-axis-helicoid-uniqueness.tex": "f0e670ec1be6e8b67b1d2daf772e3917f1c9c1d804ec7737e20af5b57198c3eb",
-    "paper/two-axis-helicoid-uniqueness.pdf": "3ee776b00c0b24d24a8f77f2697ffbaa8842941721fe00dee443d3b89b28551c"
+    "paper/two-axis-helicoid-uniqueness.tex": "e5e22ea4eaf9e6b637d482c927104f62d39fbc3897d4e855065b8f57de6c6ffa",
+    "paper/two-axis-helicoid-uniqueness.pdf": "c927ff44ca7d32901b9d4b81fbe449f57df7c50f7aadeed45f37fea7665e015b"
   },
   "status_legend": {
     "matched": "The current statements/definitions and their stated scope have been inspected and matched, using the listed proofs. Server evidence is separate and source-hash-specific.",
@@ -21,7 +21,7 @@
       "number": "1.1",
       "environment": "conj",
       "tex_label": "conj:whw",
-      "tex_line": 220,
+      "tex_line": 247,
       "statement_tex": "\\begin{conj}[{\\cite[Conjecture~1]{WHW09}}]\\label{conj:whw}\nA properly immersed minimal surface in $\\mathbb R^3$ is called an \\emph{$\\mathcal He_1$} if it has genus $1$ and one end asymptotic to the helicoid, and if it contains a single vertical line (the axis) and a single horizontal line. There exists a unique embedded $\\mathcal He_1$.\n\\end{conj}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -92,7 +92,7 @@
       "number": "1.2",
       "environment": "thm",
       "tex_label": "thm:two-lines",
-      "tex_line": 272,
+      "tex_line": 299,
       "statement_tex": "\\begin{thm}\\label{thm:two-lines}\nLet $M_1,M_2\\subset\\mathbb R^3$ be connected, properly embedded minimal surfaces of genus $1$ with one end, that is, each $M_j$ is homeomorphic to a torus with one point removed. Assume that each $M_j$ contains two straight lines with orthogonal directions. Then $M_1$ and $M_2$ are similar: there exist a real number $\\lambda>0$ and a Euclidean isometry $U$ of $\\mathbb R^3$, orientation preserving or reversing, with\n$$M_2=\\lambda U(M_1).$$\n\\end{thm}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -306,7 +306,7 @@
       "number": "1.3",
       "environment": "cor",
       "tex_label": "cor:whw",
-      "tex_line": 279,
+      "tex_line": 306,
       "statement_tex": "\\begin{cor}\\label{cor:whw}\nThere exists an embedded $\\mathcal He_1$ \\cite[Theorem~1]{WHW09}, and any two embedded $\\mathcal He_1$ are similar. In particular, Conjecture~\\ref{conj:whw} holds up to similarity. Moreover, the surface constructed in \\cite[Theorem~1]{WHW09} and the surface constructed in \\cite[Theorem~1.1]{HW08} are similar.\n\\end{cor}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -412,7 +412,7 @@
       "number": "1.4",
       "environment": "rem",
       "tex_label": "rem:whw-scope",
-      "tex_line": 285,
+      "tex_line": 312,
       "statement_tex": "\\begin{rem}\\label{rem:whw-scope}\nRead the words ``asymptotic to the helicoid'' in Conjecture~\\ref{conj:whw} as: $\\operatorname{dist}(x,H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$, for some helicoid $H$ (Definition~\\ref{defn:helicoid}). Let $M$ be an embedded $\\mathcal He_1$, and let $\\Theta(x)=\\lambda U(x)$ be a similarity with $U(x)=Ax+b$, where $A$ is an orthogonal matrix with $Ae_3=\\pm e_3$ and $b\\in\\mathbb R^3$. Then $\\Theta(M)$ is an embedded $\\mathcal He_1$, also when the words ``(the axis)'' are read as the requirement that the vertical line be the axis of $H$.\n\nLet $H$ be a helicoid with $\\operatorname{dist}(x,H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$. Write $H=V(H_p)$ with $p\\neq0$ and $V(w)=A'w+b'$, $A'$ orthogonal (Definition~\\ref{defn:helicoid}). Then $\\Theta(V(w))=AA'(\\lambda w)+\\lambda(Ab'+b)$, so $\\Theta(H)=V'(H_{\\lambda p})$ with $V'(w)=AA'w+\\lambda(Ab'+b)$ (Definition-Lemma~\\ref{deflem:helicoid}(3)), and $\\Theta(H)$ is a helicoid. Since $|\\Theta(x)-\\Theta(y)|=\\lambda|x-y|$ for any $x,y\\in\\mathbb R^3$,\n$$\\operatorname{dist}\\big(\\Theta(x),\\Theta(H)\\big)=\\lambda\\operatorname{dist}(x,H)\\qquad(x\\in\\mathbb R^3).$$\nSince $A$ is orthogonal and $Ae_3=\\pm e_3$, the map $\\Theta$ maps vertical lines onto vertical lines and horizontal lines onto horizontal lines, and $\\Theta$ maps the axis of $H$ onto the axis of $\\Theta(H)$ (Definition-Lemma~\\ref{deflem:axis}). Since $M$ is not a cone with vertex $0$, $cM\\neq M$ for some $c>0$, so the set of embedded $\\mathcal He_1$ has more than $1$ element, and the word ``unique'' in Conjecture~\\ref{conj:whw} is read as unique up to similarity, which is the form of Corollary~\\ref{cor:whw}.\n\\end{rem}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -503,7 +503,7 @@
       "number": "1.5",
       "environment": "thm",
       "tex_label": "thm:class",
-      "tex_line": 301,
+      "tex_line": 328,
       "statement_tex": "\\begin{thm}\\label{thm:class}\nLet $\\mathcal C$ be the class of connected, properly embedded minimal surfaces $M\\subset\\mathbb R^3$ homeomorphic to a torus with one point removed that have a $C^1$ graph end (Definition~\\ref{defn:graph-end}) over a helicoid $H$ whose axis is contained in $M$ and that contain a straight line $\\ell$ with direction orthogonal to the axis of $H$ (Definition~\\ref{defn:class}). Let $t_0$ and $a_0$ be as in Definition-Theorem~\\ref{defthm:zero}, and let $g_1$, $X_0$, and $M_0=X_0(\\mathbb T_{t_0}\\backslash\\{0\\})$ be as in Definition-Theorem~\\ref{defthm:model}. Then the following hold:\n\\begin{enumerate}\n\\item The surface $M_0$ belongs to $\\mathcal C$, any $M\\in\\mathcal C$ is similar to $M_0$, and the map $X_0:\\mathbb T_{t_0}\\backslash\\{0\\}\\rightarrow\\mathbb R^3$ is a proper smooth embedding with image $M_0$.\n\\item Let $M\\in\\mathcal C$, let $H$ and $\\ell$ be a helicoid and a straight line for $M$ as in the definition of $\\mathcal C$, and let $U$ be a Euclidean isometry, of either orientation, that maps the axis of $H$ onto the $x_3$-axis and $\\ell$ onto the $x_1$-axis (such a $U$ exists by Proposition~\\ref{prop:standard}(3)). Then $U(M)$ is in standard position (Definition~\\ref{defn:standard}), and there exist a unit normal field $N$ of $U(M)$ and a biholomorphism $X:\\mathbb T_{t_0}\\backslash\\{0\\}\\rightarrow U(M)$, for the complex structure of $(U(M),N)$ (Definition~\\ref{defn:weierstrass}), with the following properties. The map $X$ extends to a biholomorphism of $\\mathbb T_{t_0}$ onto the compact Riemann surface $\\overline{U(M)}=U(M)\\cup\\{E\\}$ of Construction-Theorem~\\ref{consthm:bb}(2) that maps $0$ to $E$ and the class of $1$ to the origin of $\\mathbb R^3$, and the Gauss map $g$ of $(U(M),N)$ satisfies $g\\circ X=g_1$.\n\\item The numbers $t_0$ and $a_0$ satisfy\n$$\\frac{866227694384}{10^{12}}<t_0<\\frac{866227694385}{10^{12}}\\qquad\\text{and}\\qquad\\frac{5936860965140}{10^{13}}<a_0<\\frac{5936860965150}{10^{13}}.$$\n\\end{enumerate}\n\\end{thm}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -693,7 +693,7 @@
       "number": "2.1",
       "environment": "defn",
       "tex_label": "defn:helicoid",
-      "tex_line": 377,
+      "tex_line": 408,
       "statement_tex": "\\begin{defn}\\label{defn:helicoid}\nFor $p\\in\\mathbb R\\backslash\\{0\\}$ let\n$$H_p:\\mathbb R^2\\rightarrow\\mathbb R^3,\\qquad H_p(r,\\theta)=(r\\cos\\theta,\\ r\\sin\\theta,\\ p\\theta).$$\nThe image $H_p(\\mathbb R^2)$ is also denoted $H_p$, and $p$ is called the \\emph{pitch}. A \\emph{helicoid} is a subset $U(H_p)\\subset\\mathbb R^3$, where $U$ is a Euclidean isometry of $\\mathbb R^3$ (orientation preserving or reversing, translations included) and $p\\neq0$. A \\emph{similarity} of ratio $\\lambda>0$ is a map $\\Theta:\\mathbb R^3\\rightarrow\\mathbb R^3$, $\\Theta(x)=\\lambda U(x)$, with $U$ a Euclidean isometry, and two subsets $S,S'\\subset\\mathbb R^3$ are \\emph{similar} if $S'=\\Theta(S)$ for a similarity $\\Theta$.\n\\end{defn}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -764,7 +764,7 @@
       "number": "2.2",
       "environment": "deflem",
       "tex_label": "deflem:helicoid",
-      "tex_line": 383,
+      "tex_line": 414,
       "statement_tex": "\\begin{deflem}\\label{deflem:helicoid}\nLet $p\\neq0$. Then:\n\\begin{enumerate}\n\\item $|H_p(r,\\theta)|^2=r^2+p^2\\theta^2$, so\n$$\\min(1,|p|)|b|\\leq|H_p(b)|\\leq\\max(1,|p|)|b|\\quad\\text{for any }b\\in\\mathbb R^2.$$\nThe map $H_p$ is a proper embedding, so $H_p(\\mathbb R^2)$ is a properly embedded surface. Moreover\n$$H_p=\\{x\\in\\mathbb R^3:x_1\\sin(x_3/p)=x_2\\cos(x_3/p)\\}.$$\n\\item The vectors $\\partial_rH_p=(\\cos\\theta,\\sin\\theta,0)$ and $\\partial_\\theta H_p=(-r\\sin\\theta,r\\cos\\theta,p)$ are orthogonal, of lengths $1$ and $(r^2+p^2)^{1/2}$, and the induced metric is\n$$dr^2+(r^2+p^2)d\\theta^2.$$\nThe map\n$$N_p(r,\\theta)=\\frac{(p\\sin\\theta,\\ -p\\cos\\theta,\\ r)}{(r^2+p^2)^{1/2}}$$\nis a unit normal field of $H_p$. For a $C^1$ function $u$ on an open subset of $\\mathbb R^2$ the norm of the gradient for the induced metric is\n$$|\\nabla u|=\\Big(u_r^2+\\frac{u_\\theta^2}{r^2+p^2}\\Big)^{1/2}.$$\n\\item For $\\vartheta_0\\in\\mathbb R$ the screw motion\n$$x\\rightarrow(x_1\\cos\\vartheta_0-x_2\\sin\\vartheta_0,\\ x_1\\sin\\vartheta_0+x_2\\cos\\vartheta_0,\\ x_3+p\\vartheta_0)$$\nmaps $H_p(r,\\theta)$ to $H_p(r,\\theta+\\vartheta_0)$, hence $H_p$ onto $H_p$. Moreover $H_p(-r,\\theta+\\pi)=H_p(r,\\theta)+p\\pi e_3$, so $H_p+p\\pi e_3=H_p$. For $\\lambda>0$, $\\lambda H_p(r,\\theta)=H_{\\lambda p}(\\lambda r,\\theta)$, so $\\lambda H_p=H_{\\lambda p}$. The reflection $(x_1,x_2,x_3)\\rightarrow(x_1,-x_2,x_3)$ maps $H_p(r,\\theta)$ to $H_{-p}(r,-\\theta)$, hence $H_p$ onto $H_{-p}$. The half-turns $(x_1,x_2,x_3)\\rightarrow(-x_1,-x_2,x_3)$ and $(x_1,x_2,x_3)\\rightarrow(x_1,-x_2,-x_3)$ map $H_p(r,\\theta)$ to $H_p(-r,\\theta)$ and to $H_p(r,-\\theta)$, respectively, hence $H_p$ onto $H_p$.\n\\end{enumerate}\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -1118,7 +1118,7 @@
       "number": "2.3",
       "environment": "deflem",
       "tex_label": "deflem:axis",
-      "tex_line": 406,
+      "tex_line": 437,
       "statement_tex": "\\begin{deflem}\\label{deflem:axis}\nLet $p\\neq0$. The straight lines contained in $H_p$ are the $x_3$-axis and the rulings $\\{H_p(r,\\theta_0):r\\in\\mathbb R\\}$, $\\theta_0\\in\\mathbb R$. The ruling with parameter $\\theta_0$ is the horizontal line through $(0,0,p\\theta_0)$ with direction $(\\cos\\theta_0,\\sin\\theta_0,0)$, and it equals $H_p\\cap\\{x_3=p\\theta_0\\}$. Distinct rulings are disjoint, and the $x_3$-axis and any ruling have exactly one common point. If $V$ is a Euclidean isometry and $p'\\neq0$ with $V(H_p)=H_{p'}$, then $V$ maps the $x_3$-axis onto the $x_3$-axis and each ruling of $H_p$ onto a ruling of $H_{p'}$. Hence, for a helicoid $H=U(H_p)$, the line $U(x_3\\text{-axis})$, called the \\emph{axis} of $H$, and the lines $U(\\ell)$ for the rulings $\\ell$ of $H_p$, called the \\emph{rulings} of $H$, do not depend on the choice of $(U,p)$ with $H=U(H_p)$.\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -1249,7 +1249,7 @@
       "number": "2.4",
       "environment": "defn",
       "tex_label": "defn:weierstrass",
-      "tex_line": 418,
+      "tex_line": 449,
       "statement_tex": "\\begin{defn}\\label{defn:weierstrass}\nLet $M\\subset\\mathbb R^3$ be a connected minimal surface with a unit normal field $N$, or, more generally, let $X:Y\\rightarrow\\mathbb R^3$ be a conformal minimal immersion of a connected Riemann surface $Y$ with a unit normal field $N:Y\\rightarrow\\mathbb S^2$. In the second case $M$, $T_xM$, and $x_3$ below stand for $Y$, $dX(T_xY)$, and $x_3\\circ X$. Write $N=(n_1,n_2,n_3)$. The \\emph{complex structure} of $(M,N)$ is the structure of a Riemann surface on $M$ given by the conformal class of the induced metric and the orientation in which a basis $(v_1,v_2)$ of a tangent plane $T_xM$ is positive if and only if $v_1\\times v_2\\in\\mathbb R_{>0}N(x)$. Assume that the coordinate $x_3$ is not constant on $M$. The \\emph{Weierstrass data} of $(M,N)$ are the \\emph{Gauss map} $g$ and the \\emph{height differential} $dh$,\n$$g=\\frac{n_1+in_2}{1-n_3}\\quad(g^{-1}(\\infty)=N^{-1}(e_3))\\qquad\\text{and}\\qquad dh=dx_3+i{*dx_3}=2\\partial x_3,$$\nwhere $*$ is the Hodge star of the induced metric and orientation. We write\n$$\\Omega=\\frac{dg}g\\qquad\\text{and}\\qquad\\Phi=\\Big(\\tfrac12\\big(g^{-1}-g\\big),\\ \\tfrac i2\\big(g^{-1}+g\\big),\\ 1\\Big)dh.$$\nThe definitions of $g$ and $dh$ follow the convention of \\cite[(1.1)]{BB11a}, in which $\\operatorname{Re}dh=dx_3$ and $g$ is the stereographic projection of $N$.\n\\end{defn}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -1397,7 +1397,7 @@
       "number": "2.5",
       "environment": "lem",
       "tex_label": "lem:weierstrass",
-      "tex_line": 426,
+      "tex_line": 457,
       "statement_tex": "\\begin{lem}\\label{lem:weierstrass}\nLet $M$ (or $X$), $N$, $g$, and $dh$ be as in Definition~\\ref{defn:weierstrass}. Then:\n\\begin{enumerate}\n\\item The unit normal is\n$$N=\\frac{(2\\operatorname{Re}g,\\ 2\\Ima g,\\ |g|^2-1)}{|g|^2+1}.$$\nIn particular $|g|=1$ exactly at the points where $n_3=0$.\n\\item Replacing $N$ with $-N$ replaces the complex structure with the conjugate structure, $g$ with $-1/\\overline g$, and $dh$ with $\\overline{dh}$.\n\\item Let $R$ be a rotation of $\\mathbb R^3$, and equip $R(M)$ with the unit normal field $RN\\circ R^{-1}$ (for an immersion $X$: $R\\circ X$ with $RN$). Then $R:M\\rightarrow R(M)$ is biholomorphic, and the Weierstrass data $(g',dh')$ of $R(M)$ satisfy\n$$(g'\\circ R,R^*dh')=\\begin{cases}(e^{i\\vartheta_0}g,dh)&\\text{if $R$ is the rotation by the angle $\\vartheta_0$ about the $x_3$-axis,}\\\\(1/g,-dh)&\\text{if }R(x)=(x_1,-x_2,-x_3).\\end{cases}$$\nA homothety $x\\rightarrow\\lambda x$, $\\lambda>0$, with the normal field $N\\circ\\lambda^{-1}$ on the image (for $X$: $\\lambda X$ with $N$), is biholomorphic, does not change $g$, and multiplies $dh$ by $\\lambda$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -1616,7 +1616,7 @@
       "number": "2.6",
       "environment": "defprop",
       "tex_label": "defprop:lattice",
-      "tex_line": 445,
+      "tex_line": 476,
       "statement_tex": "\\begin{defprop}\\label{defprop:lattice}\nFor $t>0$ let $\\tau=1+it$, $\\Lambda_t=2\\mathbb Z+\\tau\\mathbb Z$ and $\\mathbb T_t=\\mathbb C/\\Lambda_t$, and let $\\wp_t$, $\\zeta_t$, $\\sigma_t$ be the Weierstrass functions of $\\Lambda_t$ defined by the series and the product of \\cite[23.2.4--23.2.6]{OOL+26}. Let\n$$\\eta(t)=\\zeta_t(1),\\quad e(t)=\\wp_t(1),\\quad \\nu(t)=\\frac\\pi t-\\eta(t),\\quad F(t)=\\eta(t)+e(t),\\quad\\text{and}\\quad G(t,a)=\\wp_t(a)-\\nu(t)$$\nfor $a\\in\\mathbb C\\backslash\\Lambda_t$. Then:\n\\begin{enumerate}\n\\setcounter{enumi}{-1}\n\\item We have $\\zeta_t'=-\\wp_t$ and $\\sigma_t'/\\sigma_t=\\zeta_t$. As $z\\rightarrow0$, $\\zeta_t(z)=z^{-1}+O(z^3)$ and $\\sigma_t(z)=z+O(z^5)$. The function $\\wp_t$ is elliptic for $\\Lambda_t$, the poles of $\\wp_t$ are the points of $\\Lambda_t$, of order $2$ with residue $0$, and $\\sigma_t$ is holomorphic on $\\mathbb C$ with simple zeros exactly at the points of $\\Lambda_t$.\n\\item $\\overline{\\Lambda_t}=\\Lambda_t$. Hence $\\wp_t(\\overline z)=\\overline{\\wp_t(z)}$, $\\zeta_t(\\overline z)=\\overline{\\zeta_t(z)}$, and $\\sigma_t(\\overline z)=\\overline{\\sigma_t(z)}$, the numbers $\\eta(t)$, $e(t)$, $\\nu(t)$, and $F(t)$ are real, and $G(t,a)\\in\\mathbb R$ for real $a\\notin\\Lambda_t$. The function $\\wp_t$ is even, and $\\zeta_t$ and $\\sigma_t$ are odd.\n\\item For $\\omega\\in\\Lambda_t$ the number $\\widehat\\eta_\\omega=\\zeta_t(z+\\omega)-\\zeta_t(z)$ does not depend on $z\\in\\mathbb C\\backslash\\Lambda_t$, the map $\\omega\\rightarrow\\widehat\\eta_\\omega$ is additive, and\n$$\\widehat\\eta_2=2\\eta(t),\\qquad\\widehat\\eta_\\tau=\\eta(t)\\tau-\\pi i,\\qquad\\text{and}\\qquad\\widehat\\eta_{2it}=2i\\big(t\\eta(t)-\\pi\\big).$$\n\\item For $\\omega\\in\\Lambda_t$ and $z\\in\\mathbb C$,\n$$\\sigma_t(z+\\omega)=\\pm\\exp\\{\\widehat\\eta_\\omega(z+\\omega/2)\\}\\sigma_t(z),$$\nwith the sign $+$ if $\\omega\\in2\\Lambda_t$ and the sign $-$ if $\\omega\\in\\Lambda_t\\backslash2\\Lambda_t$. In particular $\\sigma_t(z+2)=-e^{2\\eta(t)(z+1)}\\sigma_t(z)$.\n\\item For $z,a\\in\\mathbb C\\backslash\\Lambda_t$,\n$$\\wp_t(z)-\\wp_t(a)=-\\frac{\\sigma_t(z-a)\\sigma_t(z+a)}{\\sigma_t(z)^2\\sigma_t(a)^2}.$$\n\\end{enumerate}\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -1970,7 +1970,7 @@
       "number": "2.7",
       "environment": "lem",
       "tex_label": "lem:lattice-real",
-      "tex_line": 494,
+      "tex_line": 525,
       "statement_tex": "\\begin{lem}\\label{lem:lattice-real}\nLet $t>0$. Then:\n\\begin{enumerate}\n\\item We have\n$$\\Lambda_t\\cap\\mathbb R=2\\mathbb Z,\\qquad\\Lambda_t\\cap i\\mathbb R=2it\\mathbb Z,\\qquad\\{\\Ima\\omega:\\omega\\in\\Lambda_t\\}=t\\mathbb Z,\\qquad\\text{and}\\qquad it\\equiv1\\pmod{\\Lambda_t}.$$\nThe fixed set in $\\mathbb T_t$ of the involution $z\\rightarrow\\overline z$ is the circle $(\\mathbb R+\\Lambda_t)/\\Lambda_t$, the image of $[0,2]$. The fixed set of $z\\rightarrow-\\overline z$ is the circle $(i\\mathbb R+\\Lambda_t)/\\Lambda_t$, the image of $\\{iy:0\\leq y\\leq2t\\}$. Moreover\n$$\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\cap\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)=\\{0+\\Lambda_t,\\ 1+\\Lambda_t\\}.$$\n\\item Let $\\gamma$ be a closed curve in $\\mathbb T_t\\backslash\\{0\\}$ with homology class $\\omega\\in\\mathrm H_1(\\mathbb T_t;\\mathbb Z)=\\Lambda_t$. Then $\\int_\\gamma\\wp_t(z)dz=-\\widehat\\eta_\\omega$. In particular $\\int_\\gamma(\\wp_t(z)-\\nu(t))dz$ equals $-2\\pi/t$, $-\\pi/t$, or $0$ if $\\omega=2$, $\\omega=\\tau$, or $\\omega=2it$, respectively.\n\\item The maps $(t,z)\\rightarrow\\wp_t(z)$ and $(t,z)\\rightarrow\\zeta_t(z)$ are real-analytic on the open set\n$$\\{(t,z):t>0,\\ z\\in\\mathbb C\\backslash\\Lambda_t\\},$$\nthe map $(t,z)\\rightarrow\\sigma_t(z)$ is real-analytic on $(0,+\\infty)\\times\\mathbb C$, and the three maps are holomorphic in $z$. Hence $\\eta$, $e$, $\\nu$, and $F$ are real-analytic on $(0,+\\infty)$, and $G$ is real-analytic on $(0,+\\infty)\\times(0,1)$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -2264,7 +2264,7 @@
       "number": "2.8",
       "environment": "lem",
       "tex_label": "lem:wp-real",
-      "tex_line": 533,
+      "tex_line": 564,
       "statement_tex": "\\begin{lem}\\label{lem:wp-real}\nLet $t>0$. Then:\n\\begin{enumerate}\n\\item The zeros of $\\wp_t'$ in $\\mathbb T_t$ are exactly the classes of the points $1$, $\\tau/2$, and $1+\\tau/2$, and each of them is a simple zero.\n\\item The function $\\wp_t$ is real on $\\mathbb R\\backslash2\\mathbb Z$, and\n$$\\wp_t'(x)<0\\quad\\text{for }0<x<1,\\qquad\\lim_{x\\rightarrow0^+}\\wp_t(x)=+\\infty,$$\n$$\\wp_t(2-x)=\\wp_t(x)\\quad\\text{for }x\\in\\mathbb R\\backslash2\\mathbb Z,\\qquad\\text{and}\\qquad\\wp_t(1)=e(t).$$\nHence $\\wp_t$ maps $(0,1]$ bijectively and strictly decreasingly onto $[e(t),+\\infty)$.\n\\item The function $y\\rightarrow\\wp_t(iy)$ is real on $\\mathbb R\\backslash2t\\mathbb Z$ and strictly increasing on $(0,t]$, and\n$$\\lim_{y\\rightarrow0^+}\\wp_t(iy)=-\\infty,\\qquad\\wp_t(it)=e(t),\\qquad\\text{and}\\qquad\\wp_t(i(2t-y))=\\wp_t(iy).$$\nHence $\\wp_t(iy)\\leq e(t)$ for any $y\\in\\mathbb R\\backslash2t\\mathbb Z$, with equality exactly for $y\\in t+2t\\mathbb Z$.\n\\item Let $\\lambda_0\\in\\mathbb R$, and count the solutions $z\\in\\mathbb T_t$ of $\\wp_t(z)=\\lambda_0$ with multiplicity. If $\\lambda_0>e(t)$, they are $\\pm a$, both simple, with $a\\in(0,1)$ and $\\wp_t(a)=\\lambda_0$. If $\\lambda_0=e(t)$, the only solution is $1$, of multiplicity $2$. If $\\lambda_0<e(t)$, they are $\\pm iy$, both simple, with $y\\in(0,t)$ and $\\wp_t(iy)=\\lambda_0$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -2503,7 +2503,7 @@
       "number": "2.9",
       "environment": "consthm",
       "tex_label": "consthm:bb",
-      "tex_line": 564,
+      "tex_line": 595,
       "statement_tex": "\\begin{consthm}[{cf.~\\cite[Theorem~1.1, Corollaries~1.2 and~1.3]{BB11a}}]\\label{consthm:bb}\nLet $M\\subset\\mathbb R^3$ be a connected, properly embedded minimal surface homeomorphic to a torus with one point removed, and let $N$ be a unit normal field of $M$. Then:\n\\begin{enumerate}\n\\item $M$ is not contained in any plane, so for any rotation $R$ of $\\mathbb R^3$ the coordinate $x_3$ is not constant on $R(M)$ and the Weierstrass data of $R(M)$ with the unit normal field $RN\\circ R^{-1}$ are defined (Definition~\\ref{defn:weierstrass}).\n\\item With the complex structure of $(M,N)$, the surface $M$ is biholomorphic to $\\overline M\\backslash\\{E\\}$ for a compact Riemann surface $\\overline M$ of genus $1$ and a point $E\\in\\overline M$, and we identify $M$ with $\\overline M\\backslash\\{E\\}$.\n\\item There exist a rotation $U$ of $\\mathbb R^3$ and a real number $\\alpha'$ such that the $1$-forms $U^*dh'$ and $U^*\\Omega'$ on $M$ extend to meromorphic $1$-forms on $\\overline M$, each with a pole of order exactly $2$ at $E$, and $U^*\\Omega'-i\\alpha'U^*dh'$ is holomorphic at $E$, where $g'$, $dh'$ are the Weierstrass data of $M'=U(M)$ with the unit normal field $N'=UN\\circ U^{-1}$, and $\\Omega'=dg'/g'$.\n\\item There exists a helicoid $\\widehat H$ with $\\operatorname{dist}(x,\\widehat H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$.\n\\end{enumerate}\n\\end{consthm}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -2663,7 +2663,7 @@
       "number": "3.1",
       "environment": "defn",
       "tex_label": "defn:graph-end",
-      "tex_line": 592,
+      "tex_line": 623,
       "statement_tex": "\\begin{defn}\\label{defn:graph-end}\nLet $M\\subset\\mathbb R^3$, with the subspace topology, and let $p\\in\\mathbb R\\backslash\\{0\\}$. We say that $M$ has a \\emph{$C^1$ graph end} over $H_p$ if there exist a compact set $K\\subset M$, an open set $W\\subset\\mathbb R^2$ with compact complement $\\mathbb R^2\\backslash W$, and a function $u\\in C^1(W)$ such that the map\n$$\\Xi:W\\rightarrow\\mathbb R^3,\\qquad \\Xi(b)=H_p(b)+u(b)N_p(b),$$\nis a homeomorphism of $W$ onto $M\\backslash K$ and\n$$|u(b)|+|\\nabla u(b)|\\rightarrow0\\qquad\\text{as }|b|\\rightarrow+\\infty,\\ b\\in W,$$\nwith $|\\nabla u|$ as in Definition-Lemma~\\ref{deflem:helicoid}(2). For a helicoid $H$, we say that $M$ has a \\emph{$C^1$ graph end} over $H$ if there exist a Euclidean isometry $U$ and $p\\neq0$ with $H=U(H_p)$ such that $U^{-1}(M)$ has a $C^1$ graph end over $H_p$. For $R>0$ let $W_R=\\{b\\in\\mathbb R^2:|b|>R\\}$.\n\\end{defn}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -2720,7 +2720,7 @@
       "number": "3.2",
       "environment": "lem",
       "tex_label": "lem:graph-end-invariance",
-      "tex_line": 600,
+      "tex_line": 631,
       "statement_tex": "\\begin{lem}\\label{lem:graph-end-invariance}\nLet $M\\subset\\mathbb R^3$. Then:\n\\begin{enumerate}\n\\item If $M$ has a $C^1$ graph end over a helicoid $H$, then $U'^{-1}(M)$ has a $C^1$ graph end over $H_{p'}$ for any Euclidean isometry $U'$ and any $p'\\neq0$ with $H=U'(H_{p'})$.\n\\item Let $\\Theta(x)=\\lambda U(x)$ be a similarity, where $\\lambda>0$ and $U$ is a Euclidean isometry. If $M$ has a $C^1$ graph end over a helicoid $H$, then $\\Theta(M)$ has a $C^1$ graph end over the helicoid $\\Theta(H)$, and the axis of $\\Theta(H)$ is $\\Theta(Z_H)$, where $Z_H$ is the axis of $H$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -2787,7 +2787,7 @@
           "part": "item (2)",
           "tex": "Let $\\Theta(x)=\\lambda U(x)$ be a similarity, where $\\lambda>0$ and $U$ is a Euclidean isometry. If $M$ has a $C^1$ graph end over a helicoid $H$, then $\\Theta(M)$ has a $C^1$ graph end over the helicoid $\\Theta(H)$, and the axis of $\\Theta(H)$ is $\\Theta(Z_H)$, where $Z_H$ is the axis of $H$.",
           "semantic_status": "matched",
-          "alignment_note": "Combined similarity invariance of HasC1GraphEnd and IsHelicoidWithAxis for every similarity Theta(x) = c \u2022 U(x) with c > 0 and Euclidean isometry U (PaperSections1to4Alignment.paper_lemma_3_2_part_2).",
+          "alignment_note": "Combined similarity invariance of HasC1GraphEnd and IsHelicoidWithAxis for every similarity Theta(x) = c • U(x) with c > 0 and Euclidean isometry U (PaperSections1to4Alignment.paper_lemma_3_2_part_2).",
           "declared_names": [
             "graphEnd_isometry",
             "graphEnd_smul'",
@@ -2851,7 +2851,7 @@
       "number": "3.3",
       "environment": "claim",
       "tex_label": null,
-      "tex_line": 611,
+      "tex_line": 642,
       "statement_tex": "\\begin{claim}\nLet $V$ be a Euclidean isometry, let $DV\\in O(3)$ be the linear part of $V$, so that $V(x)=DVx+V(0)$, and let $p,p'\\neq0$ with $V(H_p)=H_{p'}$. Then:\n\\begin{enumerate}\n\\item $|p'|=|p|$, and there exist $\\epsilon_1,\\epsilon_2,\\epsilon_3\\in\\{1,-1\\}$ and $\\vartheta_1\\in\\mathbb R$ such that the map $\\iota_V:\\mathbb R^2\\rightarrow\\mathbb R^2$ defined by\n$$\\iota_V(r,\\theta)=(\\epsilon_1r,\\epsilon_2\\theta+\\vartheta_1)$$\nsatisfies\n$$V\\circ H_p=H_{p'}\\circ\\iota_V\\qquad\\text{and}\\qquad DV\\circ N_p=\\epsilon_3N_{p'}\\circ\\iota_V\\qquad\\text{on }\\mathbb R^2.$$\nMoreover $\\iota_V$ is an isometry from $(\\mathbb R^2,dr^2+(r^2+p^2)d\\theta^2)$ onto $(\\mathbb R^2,dr^2+(r^2+p'^2)d\\theta^2)$.\n\\item Let $M_1\\subset\\mathbb R^3$, let $K_1$, $W_1$, $u_1$ be as in Definition~\\ref{defn:graph-end} for $M_1$ and $H_p$, let $\\iota_V$ and $\\epsilon_3$ be as in (1), and let $u_1'=\\epsilon_3u_1\\circ\\iota_V^{-1}$. Then $V(K_1)$, $\\iota_V(W_1)$, $u_1'$ are as in Definition~\\ref{defn:graph-end} for $V(M_1)$ and $H_{p'}$, and $|\\nabla u_1'|\\circ\\iota_V=|\\nabla u_1|$ for the gradients in the induced metrics of $H_{p'}$ and $H_p$.\n\\end{enumerate}\n\\end{claim}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -2948,7 +2948,7 @@
       "number": "3.4",
       "environment": "defn",
       "tex_label": "defn:class",
-      "tex_line": 669,
+      "tex_line": 700,
       "statement_tex": "\\begin{defn}\\label{defn:class}\nLet $\\mathcal C$ be the class of all subsets $M\\subset\\mathbb R^3$ with the following properties:\n\\begin{enumerate}\n\\item $M$ is a connected, properly embedded minimal surface, that is, a smooth embedded $2$-dimensional submanifold of $\\mathbb R^3$ without boundary, closed in $\\mathbb R^3$, with mean curvature zero.\n\\item $M$, with the subspace topology, is homeomorphic to a torus with one point removed.\n\\item There exist a helicoid $H$ and a straight line $\\ell$ such that $M$ has a $C^1$ graph end over $H$ (Definition~\\ref{defn:graph-end}), the axis of $H$ is contained in $M$, $\\ell\\subset M$, and the direction of $\\ell$ is orthogonal to the direction of the axis of $H$.\n\\end{enumerate}\n\\end{defn}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -3129,7 +3129,7 @@
       "number": "3.5",
       "environment": "lem",
       "tex_label": "lem:class-invariance",
-      "tex_line": 678,
+      "tex_line": 709,
       "statement_tex": "\\begin{lem}\\label{lem:class-invariance}\nThe class $\\mathcal C$ is invariant under similarities: if $M\\in\\mathcal C$, $H$ and $\\ell$ are as in Definition~\\ref{defn:class}(3), and $\\Theta$ is a similarity, then $\\Theta(M)\\in\\mathcal C$, and Definition~\\ref{defn:class}(3) holds for $\\Theta(M)$ with $\\Theta(H)$ and $\\Theta(\\ell)$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -3147,7 +3147,7 @@
           "part": "statement",
           "tex": "\\begin{lem}\\label{lem:class-invariance}\nThe class $\\mathcal C$ is invariant under similarities: if $M\\in\\mathcal C$, $H$ and $\\ell$ are as in Definition~\\ref{defn:class}(3), and $\\Theta$ is a similarity, then $\\Theta(M)\\in\\mathcal C$, and Definition~\\ref{defn:class}(3) holds for $\\Theta(M)$ with $\\Theta(H)$ and $\\Theta(\\ell)$.\n\\end{lem}",
           "semantic_status": "matched",
-          "alignment_note": "Complete similarity invariance of both InClassC and the explicit Definition 3.4(3) witness IsClassCData(Theta(M), Theta(H), Theta(Z), Theta(ell)) for every similarity Theta(x) = c \u2022 V(x), c > 0, with either ambient orientation (PaperSections1to4Alignment.paper_lemma_3_5).",
+          "alignment_note": "Complete similarity invariance of both InClassC and the explicit Definition 3.4(3) witness IsClassCData(Theta(M), Theta(H), Theta(Z), Theta(ell)) for every similarity Theta(x) = c • V(x), c > 0, with either ambient orientation (PaperSections1to4Alignment.paper_lemma_3_5).",
           "declared_names": [
             "classC_similarity",
             "graphEnd_isometry",
@@ -3241,7 +3241,7 @@
       "number": "3.6",
       "environment": "lem",
       "tex_label": "lem:graph-end-exterior",
-      "tex_line": 688,
+      "tex_line": 719,
       "statement_tex": "\\begin{lem}\\label{lem:graph-end-exterior}\nLet $M\\subset\\mathbb R^3$ be a subset that is homeomorphic, with the subspace topology, to a torus with one point removed. Let $p\\neq0$, let $K$, $W$, $u$ be as in Definition~\\ref{defn:graph-end} for $M$ and $H_p$, and let $\\Xi(b)=H_p(b)+u(b)N_p(b)$ for $b\\in W$. Then:\n\\begin{enumerate}\n\\item $u$ is bounded on $W$.\n\\item There exists $R_0>0$ such that for any $R\\geq R_0$ we have $W_R\\subset W$, the set $K_R=M\\backslash\\Xi(W_R)$ is compact, and $K_R$, $W_R$, $u|_{W_R}$ are as in Definition~\\ref{defn:graph-end} for $M$ and $H_p$. Moreover $\\sup_{W_R}|u|\\rightarrow0$ as $R\\rightarrow+\\infty$.\n\\item For any sequence $b_j\\in W$, $|\\Xi(b_j)|\\rightarrow+\\infty$ if and only if $|b_j|\\rightarrow+\\infty$.\n\\item $\\operatorname{dist}(x,H_p)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$, and $\\operatorname{dist}(H_p(b),M)\\rightarrow0$ as $|b|\\rightarrow+\\infty$, $b\\in\\mathbb R^2$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -3285,7 +3285,7 @@
           "part": "item (2)",
           "tex": "There exists $R_0>0$ such that for any $R\\geq R_0$ we have $W_R\\subset W$, the set $K_R=M\\backslash\\Xi(W_R)$ is compact, and $K_R$, $W_R$, $u|_{W_R}$ are as in Definition~\\ref{defn:graph-end} for $M$ and $H_p$. Moreover $\\sup_{W_R}|u|\\rightarrow0$ as $R\\rightarrow+\\infty$.",
           "semantic_status": "matched",
-          "alignment_note": "Literal Euclidean round exteriors W_R (paperParameterNorm\u00b2=r\u00b2+\u03b8\u00b2), all sufficiently large R, original u, compact actual K_R=M\\\u039e(W_R), and actual restriction homeomorphism.",
+          "alignment_note": "Literal Euclidean round exteriors W_R (paperParameterNorm²=r²+θ²), all sufficiently large R, original u, compact actual K_R=M\\Ξ(W_R), and actual restriction homeomorphism.",
           "declared_names": [
             "original_graph_round_witnesses"
           ],
@@ -3349,7 +3349,7 @@
       "number": "3.7",
       "environment": "lem",
       "tex_label": "lem:lines-meet",
-      "tex_line": 734,
+      "tex_line": 765,
       "statement_tex": "\\begin{lem}\\label{lem:lines-meet}\nLet $M\\subset\\mathbb R^3$ be a connected, properly embedded minimal surface homeomorphic to a torus with one point removed, and let $\\ell_1,\\ell_2\\subset M$ be straight lines with orthogonal directions. Then:\n\\begin{enumerate}\n\\item $R_{\\ell_1}(M)=M$ and $R_{\\ell_2}(M)=M$.\n\\item $\\#(\\ell_1\\cap\\ell_2)=1$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -3422,7 +3422,7 @@
       "number": "3.8",
       "environment": "lem",
       "tex_label": "lem:line",
-      "tex_line": 763,
+      "tex_line": 794,
       "statement_tex": "\\begin{lem}\\label{lem:line}\nLet $p\\neq0$, and let $\\ell\\subset\\mathbb R^3$ be a straight line with $\\operatorname{dist}(x,H_p)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in\\ell$, in both directions along $\\ell$. Then either $\\ell$ is the $x_3$-axis, or $\\ell\\subset\\{x_3=z_0\\}$ for some $z_0\\in\\mathbb R$ and $\\ell$ is parallel to the vector $(\\cos(z_0/p),\\sin(z_0/p),0)$. Hence:\n\\begin{enumerate}\n\\item If $\\ell$ is not the $x_3$-axis and $\\ell$ intersects the $x_3$-axis, then $\\ell=\\{H_p(r,z_0/p):r\\in\\mathbb R\\}$ for some $z_0\\in\\mathbb R$, that is, $\\ell$ is a ruling of $H_p$. In particular $\\ell\\subset H_p$.\n\\item If $\\ell_1$ and $\\ell_2$ are straight lines with the property of $\\ell$ above, $\\ell_1\\cap\\ell_2\\neq\\emptyset$, and the directions of $\\ell_1$ and $\\ell_2$ are orthogonal, then one of $\\ell_1$, $\\ell_2$ is the $x_3$-axis and the other is a ruling of $H_p$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -3503,7 +3503,7 @@
       "number": "3.9",
       "environment": "defn",
       "tex_label": "defn:standard",
-      "tex_line": 805,
+      "tex_line": 836,
       "statement_tex": "\\begin{defn}\\label{defn:standard}\nLet $p\\neq0$. A surface $M\\in\\mathcal C$ is in \\emph{standard position} with pitch $p$ if $M$ has a $C^1$ graph end over $H_p$ and $M$ contains the $x_3$-axis and the $x_1$-axis. Then $M$ satisfies Definition~\\ref{defn:class}(3) with $H=H_p$ and $\\ell$ the $x_1$-axis, since the axis of $H_p$ is the $x_3$-axis (Definition-Lemma~\\ref{deflem:axis}), which is orthogonal to the $x_1$-axis. We write $Z$ for the $x_3$-axis, $L$ for the $x_1$-axis, and $O$ for the origin of $\\mathbb R^3$, so that\n$$R_Z(x)=(-x_1,-x_2,x_3)\\qquad\\text{and}\\qquad R_L(x)=(x_1,-x_2,-x_3).$$\n\\end{defn}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -3554,7 +3554,7 @@
       "number": "3.10",
       "environment": "prop",
       "tex_label": "prop:standard",
-      "tex_line": 810,
+      "tex_line": 841,
       "statement_tex": "\\begin{prop}\\label{prop:standard}\nLet $M\\in\\mathcal C$, let $H$ and $\\ell$ be as in Definition~\\ref{defn:class}(3), and let $Z_H$ be the axis of $H$. Then:\n\\begin{enumerate}\n\\item $\\ell\\cap Z_H$ consists of exactly one point $x_0$.\n\\item $\\ell$ is a ruling of $H$. In particular $\\ell\\subset H$.\n\\item There exists a Euclidean isometry $U$ with $U(Z_H)=Z$ and $U(\\ell)=L$. For any Euclidean isometry $U$ with $U(Z_H)=Z$ and $U(\\ell)=L$, there exists $p\\neq0$ with $U(H)=H_p$, and $U(M)\\in\\mathcal C$ is in standard position with pitch $p$.\n\\item Let $U$ be a Euclidean isometry with $U(Z_H)=Z$ and $U(\\ell)=L$, and let $p\\neq0$ be as in (3) with $U(H)=H_p$. Then the similarity $\\Theta$ defined by $\\Theta(x)=|p|^{-1}U(x)$ if $p>0$, and by $\\Theta(x)=|p|^{-1}(y_1,-y_2,y_3)$ with $y=U(x)$ if $p<0$, maps $M$ onto a surface of $\\mathcal C$ in standard position with pitch $1$.\n\\item If $M$ is in standard position with some pitch, then $R_Z(M)=M$, $R_L(M)=M$, and the half-turn $R_ZR_L(x)=(-x_1,x_2,-x_3)$ about the $x_2$-axis maps $M$ onto $M$.\n\\end{enumerate}\n\\end{prop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -3728,7 +3728,7 @@
       "number": "4.1",
       "environment": "deflem",
       "tex_label": "deflem:tube",
-      "tex_line": 861,
+      "tex_line": 892,
       "statement_tex": "\\begin{deflem}\\label{deflem:tube}\nLet $\\langle r\\rangle=(1+r^2)^{1/2}$, let $N_1(r,\\theta)=(\\sin\\theta,-\\cos\\theta,r)/\\langle r\\rangle$ be the unit normal field of $H_1$ of Definition-Lemma~\\ref{deflem:helicoid}(2), and let $\\mathcal T:\\mathbb R^2\\times(-1,1)\\rightarrow\\mathbb R^3$ be the map\n\\begin{align*}\n\\mathcal T(r,\\theta,s)&=H_1(r,\\theta)+sN_1(r,\\theta)\\\\\n&=\\Big(r\\cos\\theta+\\frac s{\\langle r\\rangle}\\sin\\theta,\\ r\\sin\\theta-\\frac s{\\langle r\\rangle}\\cos\\theta,\\ \\theta+\\frac{sr}{\\langle r\\rangle}\\Big).\n\\end{align*}\nThen:\n\\begin{enumerate}\n\\item $\\mathcal T$ is a $C^\\infty$ diffeomorphism of $\\mathbb R^2\\times(-1,1)$ onto the open set\n$$V_1:=\\{x\\in\\mathbb R^3:\\operatorname{dist}(x,H_1)<1\\},$$\nand $\\operatorname{dist}(\\mathcal T(r,\\theta,s),H_1)=|s|$.\n\\item Let $(\\operatorname{pr},\\operatorname{sd})=\\mathcal T^{-1}$, the \\emph{nearest-point projection} $\\operatorname{pr}$ with values in $\\mathbb R^2$ (so that $H_1\\circ\\operatorname{pr}$ is the nearest-point projection onto $H_1$) and the \\emph{signed distance} $\\operatorname{sd}$ with values in $(-1,1)$. For any $x\\in V_1$, the point $H_1(\\operatorname{pr}(x))$ is the unique point of $H_1$ nearest to $x$, $\\nabla\\operatorname{sd}(x)=N_1(\\operatorname{pr}(x))$, the kernel of $d\\operatorname{pr}_x$ is $\\mathbb RN_1(\\operatorname{pr}(x))$, and the derivative $D(\\nabla\\operatorname{sd})_x$ of the vector field $\\nabla\\operatorname{sd}$ has operator norm\n$$\\|D(\\nabla\\operatorname{sd})_x\\|\\leq\\frac1{1-|\\operatorname{sd}(x)|}.$$\nFor any $b=(r,\\theta)\\in\\mathbb R^2$, the linear map\n$$dN_1(b)\\circ(dH_1(b))^{-1}:T_{H_1(b)}H_1\\rightarrow\\mathbb R^3$$\nhas operator norm $\\langle r\\rangle^{-2}\\leq1$ for the Euclidean norms.\n\\item For $p\\neq0$, the map $(r,\\theta,s)\\rightarrow H_p(r,\\theta)+sN_p(r,\\theta)$ is a $C^\\infty$ diffeomorphism of $\\mathbb R^2\\times(-|p|,|p|)$ onto the open set $\\{x\\in\\mathbb R^3:\\operatorname{dist}(x,H_p)<|p|\\}$, and $\\operatorname{dist}(H_p(r,\\theta)+sN_p(r,\\theta),H_p)=|s|$.\n\\end{enumerate}\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -3878,7 +3878,7 @@
       "number": "4.2",
       "environment": "deflem",
       "tex_label": "deflem:angle",
-      "tex_line": 963,
+      "tex_line": 994,
       "statement_tex": "\\begin{deflem}\\label{deflem:angle}\nLet $M\\subset\\mathbb R^3$ be a properly embedded minimal surface with Gauss curvature $\\mathcal K$, and let $k_M:=\\sup_M(-\\mathcal K)^{1/2}$. Assume that $k_M<+\\infty$.\nLet $\\delta:(0,+\\infty)\\rightarrow[0,+\\infty]$ be the function\n$$\\delta(R)=\\sup\\{\\operatorname{dist}(x,H_1):x\\in M,\\ |x|\\geq R\\},$$\nwith $\\sup\\emptyset=0$. Let $N_1$, $\\operatorname{pr}$, and $\\operatorname{sd}$ be as in Definition-Lemma~\\ref{deflem:tube}, and let $R_0>0$ with $\\delta(R_0)\\leq1/4$. Then $\\delta(R')\\leq\\delta(R)$ for $0<R\\leq R'$. Any $x\\in M$ with $|x|\\geq R_0$ satisfies $\\operatorname{dist}(x,H_1)<1$ and\n$$|\\operatorname{sd}(x)|=\\operatorname{dist}(x,H_1)\\leq\\delta(|x|),$$\nand for any $x\\in M$ with $|x|\\geq R_0+1$ and any $V\\in T_xM$,\n$$|\\langle N_1(\\operatorname{pr}(x)),V\\rangle|\\leq\\Big(3+\\frac{k_M}2\\Big)\\delta(|x|-1)^{1/2}|V|.$$\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -3944,7 +3944,7 @@
       "number": "4.3",
       "environment": "lem",
       "tex_label": "lem:one-end",
-      "tex_line": 999,
+      "tex_line": 1030,
       "statement_tex": "\\begin{lem}\\label{lem:one-end}\nLet $M\\subset\\mathbb R^3$ be a properly embedded minimal surface with exactly one end, and let $R>0$. Then $M\\backslash\\overline{\\mathbb B}_R$ is non-empty and connected.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4002,7 +4002,7 @@
       "number": "4.4",
       "environment": "prop",
       "tex_label": "prop:graph-end",
-      "tex_line": 1006,
+      "tex_line": 1037,
       "statement_tex": "\\begin{prop}\\label{prop:graph-end}\nLet $M\\subset\\mathbb R^3$ be a properly embedded minimal surface with exactly one end and bounded Gauss curvature, and let $H$ be a helicoid. Assume that $\\operatorname{dist}(x,H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$. Then $M$ has a $C^1$ graph end over $H$.\n\\end{prop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4077,7 +4077,7 @@
       "number": "4.5",
       "environment": "prop",
       "tex_label": "prop:membership",
-      "tex_line": 1173,
+      "tex_line": 1204,
       "statement_tex": "\\begin{prop}\\label{prop:membership}\nLet $M\\subset\\mathbb R^3$ be a connected, properly embedded minimal surface homeomorphic to a torus with one point removed, and let $\\ell_1,\\ell_2\\subset M$ be straight lines with orthogonal directions. Let $\\widehat H$ be a helicoid as in Construction-Theorem~\\ref{consthm:bb}(4). Then $M$ has a $C^1$ graph end over $\\widehat H$, one of $\\ell_1$, $\\ell_2$ is the axis of $\\widehat H$, and the other is a ruling of $\\widehat H$. In particular $M\\in\\mathcal C$.\n\\end{prop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4092,7 +4092,7 @@
           "part": "statement",
           "tex": "\\begin{prop}\\label{prop:membership}\nLet $M\\subset\\mathbb R^3$ be a connected, properly embedded minimal surface homeomorphic to a torus with one point removed, and let $\\ell_1,\\ell_2\\subset M$ be straight lines with orthogonal directions. Let $\\widehat H$ be a helicoid as in Construction-Theorem~\\ref{consthm:bb}(4). Then $M$ has a $C^1$ graph end over $\\widehat H$, one of $\\ell_1$, $\\ell_2$ is the axis of $\\widehat H$, and the other is a ruling of $\\widehat H$. In particular $M\\in\\mathcal C$.\n\\end{prop}",
           "semantic_status": "matched",
-          "alignment_note": "From the original properly embedded minimal once-punctured torus and its two prescribed lines, an actual helicoidal asymptote exists. For every helicoid satisfying that asymptotic relation the graph is a C\u00b9 end, one of those same lines is its axis and the other is a ruling. Membership in the class C is also proved. The no-straight-line case belongs to Construction-Theorem 2.9, not to Proposition 4.5.",
+          "alignment_note": "From the original properly embedded minimal once-punctured torus and its two prescribed lines, an actual helicoidal asymptote exists. For every helicoid satisfying that asymptotic relation the graph is a C¹ end, one of those same lines is its axis and the other is a ruling. Membership in the class C is also proved. The no-straight-line case belongs to Construction-Theorem 2.9, not to Proposition 4.5.",
           "declared_names": [
             "paper_proposition_4_5_unconditional",
             "two_lines_asymptotic_helicoid",
@@ -4130,7 +4130,7 @@
       "number": "4.6",
       "environment": "prop",
       "tex_label": "prop:examples",
-      "tex_line": 1193,
+      "tex_line": 1224,
       "statement_tex": "\\begin{prop}\\label{prop:examples}\nLet $M_{\\text{WHW}}$ be an embedded $\\mathcal He_1$ in the sense of Conjecture~\\ref{conj:whw} (one exists by \\cite[Theorem~1]{WHW09}), and let $M_{\\text{HW}}$ be an embedded, symmetric, nonperiodic genus $1$ helicoid in the sense of \\cite[pp.~767--768]{HW08} (one exists by \\cite[Theorem~1.1]{HW08}). Then $M_{\\text{WHW}}\\in\\mathcal C$ and $M_{\\text{HW}}\\in\\mathcal C$. In particular $\\mathcal C\\neq\\emptyset$.\n\\end{prop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4224,7 +4224,7 @@
       "number": "5.1",
       "environment": "deflem",
       "tex_label": "deflem:half-turns",
-      "tex_line": 1209,
+      "tex_line": 1240,
       "statement_tex": "\\begin{deflem}\\label{deflem:half-turns}\nLet $M\\in\\mathcal C$ be in standard position, let $N$ be a unit normal field of $M$, equip $M$ with the complex structure of $(M,N)$, and let $\\overline M=M\\cup\\{E\\}$ be as in Construction-Theorem~\\ref{consthm:bb}(2). Then:\n\\begin{enumerate}\n\\item The restrictions $R_Z|_M$ and $R_L|_M$ are maps of $M$ onto $M$ and extend to antiholomorphic involutions $\\widehat R_Z$ and $\\widehat R_L$ of $\\overline M$ with $\\widehat R_Z(E)=\\widehat R_L(E)=E$.\n\\item $\\Fix(\\widehat R_Z)=Z\\cup\\{E\\}$ and $\\Fix(\\widehat R_L)=L\\cup\\{E\\}$, where $\\Fix$ denotes the fixed point set.\n\\item $\\rho:=\\widehat R_Z\\widehat R_L=\\widehat R_L\\widehat R_Z$ is a holomorphic involution of $\\overline M$ with $\\rho(E)=E$ whose restriction to $M$ is $R_ZR_L|_M$ (Proposition~\\ref{prop:standard}(5)).\n\\end{enumerate}\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4343,7 +4343,7 @@
       "number": "5.2",
       "environment": "lem",
       "tex_label": "lem:axis-normal",
-      "tex_line": 1230,
+      "tex_line": 1261,
       "statement_tex": "\\begin{lem}\\label{lem:axis-normal}\nLet $M\\in\\mathcal C$ be in standard position with pitch $p$, and let $N$ be a unit normal field of $M$. Then there exists $\\epsilon_0\\in\\{1,-1\\}$ with\n$$N(0,0,s)-\\epsilon_0\\operatorname{sgn}(p)\\big(\\sin(s/p),-\\cos(s/p),0\\big)\\rightarrow0\\qquad(|s|\\rightarrow+\\infty).$$\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [],
@@ -4387,7 +4387,7 @@
       "number": "5.3",
       "environment": "lem",
       "tex_label": "lem:rotation",
-      "tex_line": 1257,
+      "tex_line": 1288,
       "statement_tex": "\\begin{lem}\\label{lem:rotation}\nLet $M\\in\\mathcal C$ be in standard position with pitch $p$, let $N$ be a unit normal field of $M$, and let $g$, $dh$, $\\Omega=dg/g$ be the Weierstrass data of $(M,N)$. Let $\\overline M$, $E$, the rotation $U$, $\\alpha'\\in\\mathbb R$, and $g'$, $dh'$, $\\Omega'$ be as in Construction-Theorem~\\ref{consthm:bb}(2) and (3) for $(M,N)$. Then there exists $\\epsilon\\in\\{1,-1\\}$ with $Ue_3=\\epsilon e_3$, $U^*dh'=\\epsilon dh$, and $U^*\\Omega'=\\epsilon\\Omega$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [],
@@ -4441,7 +4441,7 @@
       "number": "5.4",
       "environment": "claim",
       "tex_label": "claim:direction",
-      "tex_line": 1313,
+      "tex_line": 1344,
       "statement_tex": "\\begin{claim}\\label{claim:direction}\nLet $\\mathbf e'\\in\\mathbb R^3$ be a unit vector. Assume that $dh_{\\mathbf e'}$ extends to a meromorphic $1$-form on a neighborhood of $E$ in $\\overline M$. Then $\\mathbf e'\\in\\{\\mathbf e,-\\mathbf e\\}$.\n\\end{claim}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -4450,7 +4450,7 @@
           "part": "statement",
           "tex": "\\begin{claim}\\label{claim:direction}\nLet $\\mathbf e'\\in\\mathbb R^3$ be a unit vector. Assume that $dh_{\\mathbf e'}$ extends to a meromorphic $1$-form on a neighborhood of $E$ in $\\overline M$. Then $\\mathbf e'\\in\\{\\mathbf e,-\\mathbf e\\}$.\n\\end{claim}",
           "semantic_status": "matched",
-          "alignment_note": "The literal prealignment direction e=U^{-1}e3 is retained: ANY unit e-prime whose actual directional height extends meromorphically must be \u00b1e. U and its meromorphic rotated height are exactly those supplied by the end construction. The proof uses actual physical-coordinate poles and an acyclic rotation-alignment argument.",
+          "alignment_note": "The literal prealignment direction e=U^{-1}e3 is retained: ANY unit e-prime whose actual directional height extends meromorphically must be ±e. U and its meromorphic rotated height are exactly those supplied by the end construction. The proof uses actual physical-coordinate poles and an acyclic rotation-alignment argument.",
           "declared_names": [
             "paper_claim_5_4"
           ],
@@ -4472,7 +4472,7 @@
       "number": "5.5",
       "environment": "defprop",
       "tex_label": "defprop:end",
-      "tex_line": 1370,
+      "tex_line": 1401,
       "statement_tex": "\\begin{defprop}\\label{defprop:end}\nLet $M\\in\\mathcal C$ be in standard position, let $N$ be a unit normal field of $M$, let $g$, $dh$, $\\Omega=dg/g$ be the Weierstrass data of $(M,N)$, and let $\\overline M=M\\cup\\{E\\}$ be as in Construction-Theorem~\\ref{consthm:bb}(2) for $(M,N)$. Then:\n\\begin{enumerate}\n\\item $dh$ extends to a meromorphic $1$-form on $\\overline M$ whose only pole is $E$, a pole of order $2$ with residue $0$.\n\\item $\\Omega$ extends to a meromorphic $1$-form on $\\overline M$ with a pole of order $2$ at $E$.\n\\item There exists a unique $\\alpha\\in\\mathbb R$ such that $\\Omega-i\\alpha dh$ is holomorphic at $E$. Moreover $\\alpha\\neq0$ and $\\operatorname{Res}_E\\Omega=0$.\n\\end{enumerate}\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4621,7 +4621,7 @@
       "number": "5.6",
       "environment": "lem",
       "tex_label": "lem:half-turn-data",
-      "tex_line": 1390,
+      "tex_line": 1421,
       "statement_tex": "\\begin{lem}\\label{lem:half-turn-data}\nLet $M\\in\\mathcal C$ be in standard position, let $N$ be a unit normal field of $M$ with Weierstrass data $g$, $dh$, $\\Omega=dg/g$, and let $\\widehat R_Z$, $\\widehat R_L$, $\\rho$ be as in Definition-Lemma~\\ref{deflem:half-turns}. Regard $g$ as a meromorphic function on $M$ and $dh$, $\\Omega$ as meromorphic $1$-forms on $\\overline M$ (Definition-Proposition~\\ref{defprop:end}). Then\n\\begin{alignat*}{3}\n\\widehat R_Z^*dh&=\\overline{dh},&\\qquad g\\circ\\widehat R_Z&=1/\\overline g,&&\\\\\n\\widehat R_L^*dh&=-\\overline{dh},& g\\circ\\widehat R_L&=-\\overline g,&&\\\\\n\\rho^*dh&=-dh,& g\\circ\\rho&=-1/g,&\\qquad\\rho^*\\Omega&=-\\Omega.\n\\end{alignat*}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4679,7 +4679,7 @@
       "number": "6.1",
       "environment": "defprop",
       "tex_label": "defprop:rhombic",
-      "tex_line": 1427,
+      "tex_line": 1458,
       "statement_tex": "\\begin{defprop}\\label{defprop:rhombic}\nLet $M\\in\\mathcal C$ be in standard position, let $N$ be a unit normal field of $M$, and let $\\overline M=M\\cup\\{E\\}$, $\\widehat R_Z$, $\\widehat R_L$, and $\\rho$ be as in Definition-Lemma~\\ref{deflem:half-turns}. Let $(*)$ be the following conditions on a number $t>0$ and a biholomorphism $J:\\overline M\\rightarrow\\mathbb T_t$:\n$$J(E)=0,\\qquad J\\circ\\widehat R_L=\\overline J,\\qquad\\text{and}\\qquad J\\circ\\widehat R_Z=-\\overline J.$$\nThen:\n\\begin{enumerate}\n\\item There exist $t>0$ and a biholomorphism $J:\\overline M\\rightarrow\\mathbb T_t$ satisfying $(*)$.\n\\item If $t>0$ and $J:\\overline M\\rightarrow\\mathbb T_t$ satisfy $(*)$, then $t$ and $-J$ satisfy $(*)$. If moreover $t'>0$ and a biholomorphism $J':\\overline M\\rightarrow\\mathbb T_{t'}$ satisfy $(*)$, then $t'=t$ and $J'\\in\\{J,-J\\}$.\n\\item If $t>0$ and $J:\\overline M\\rightarrow\\mathbb T_t$ satisfy $(*)$, then $J\\circ\\rho=-J$, $J(O)=1+\\Lambda_t$, and\n$$J(L)=\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\qquad\\text{and}\\qquad J(Z)=\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}.$$\n\\end{enumerate}\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4735,7 +4735,7 @@
           "part": "item (2)",
           "tex": "If $t>0$ and $J:\\overline M\\rightarrow\\mathbb T_t$ satisfy $(*)$, then $t$ and $-J$ satisfy $(*)$. If moreover $t'>0$ and a biholomorphism $J':\\overline M\\rightarrow\\mathbb T_{t'}$ satisfy $(*)$, then $t'=t$ and $J'\\in\\{J,-J\\}$.",
           "semantic_status": "matched",
-          "alignment_note": "ANY two biholomorphic markings J, J' of the SAME actual complex compactification, both zero-normalized and intertwining the actual reflection, give t' = t and J' = \u00b1J; no assumed affine lift or multiplier. Separately -J is proved biholomorphic and preserves the puncture and BOTH physical reflections. HEq only expresses equality before substituting the proven target parameter equality. Canonically built and release-verified.",
+          "alignment_note": "ANY two biholomorphic markings J, J' of the SAME actual complex compactification, both zero-normalized and intertwining the actual reflection, give t' = t and J' = ±J; no assumed affine lift or multiplier. Separately -J is proved biholomorphic and preserves the puncture and BOTH physical reflections. HEq only expresses equality before substituting the proven target parameter equality. Canonically built and release-verified.",
           "declared_names": [
             "paper_rhombic_marking_uniqueness",
             "paper_negative_rhombic_marking"
@@ -4766,7 +4766,7 @@
           "part": "item (3)",
           "tex": "If $t>0$ and $J:\\overline M\\rightarrow\\mathbb T_t$ satisfy $(*)$, then $J\\circ\\rho=-J$, $J(O)=1+\\Lambda_t$, and\n$$J(L)=\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\qquad\\text{and}\\qquad J(Z)=\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}.$$",
           "semantic_status": "matched",
-          "alignment_note": "For ANY zero-normalized marking of the actual OnePoint compactification intertwining the two actual half-turns, the physical origin maps to [1], the whole horizontal/vertical axes map exactly onto the real/imaginary projected lines minus the puncture, and their product is z\u21a6\u2212z. No assumed affine lift or fixed-set identification.",
+          "alignment_note": "For ANY zero-normalized marking of the actual OnePoint compactification intertwining the two actual half-turns, the physical origin maps to [1], the whole horizontal/vertical axes map exactly onto the real/imaginary projected lines minus the puncture, and their product is z↦−z. No assumed affine lift or fixed-set identification.",
           "declared_names": [
             "paper_actual_marked_axes"
           ],
@@ -4788,7 +4788,7 @@
       "number": "6.2",
       "environment": "setup",
       "tex_label": "setup:rhombic",
-      "tex_line": 1491,
+      "tex_line": 1522,
       "statement_tex": "\\begin{setup}\\label{setup:rhombic}\nLet $M$, $N$, $g$, $dh$, $\\Omega$, $t$, and $J$ be as follows, and let $\\overline M=M\\cup\\{E\\}$, $\\widehat R_Z$, $\\widehat R_L$, and $\\rho$ be as in Definition-Lemma~\\ref{deflem:half-turns} and $O$, $L$, and $Z$ as in Definition~\\ref{defn:standard}.\n\\begin{enumerate}\n\\item A surface $M\\in\\mathcal C$ in standard position and a unit normal field $N$ of $M$ with Weierstrass data $g$, $dh$, and $\\Omega=dg/g$.\n\\item The number $t>0$ and a biholomorphism $J:\\overline M\\rightarrow\\mathbb T_t$ as in Definition-Proposition~\\ref{defprop:rhombic}, by which we identify $\\overline M$ with $\\mathbb T_t$, so that $E=0$, $O=1$, $\\widehat R_L(z)=\\overline z$, $\\widehat R_Z(z)=-\\overline z$, $\\rho(z)=-z$, $L=\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}$, and $Z=\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}$.\n\\end{enumerate}\nFunctions and forms on $\\overline M$ are written as $\\Lambda_t$-periodic functions and forms of the coordinate $z\\in\\mathbb C$.\n\\end{setup}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -4934,7 +4934,7 @@
       "number": "6.3",
       "environment": "deflem",
       "tex_label": "deflem:height-differential",
-      "tex_line": 1500,
+      "tex_line": 1531,
       "statement_tex": "\\begin{deflem}\\label{deflem:height-differential}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}. Then there exists a unique $c\\in\\mathbb R\\backslash\\{0\\}$ with\n$$dh=ic\\big(\\wp_t(z)-\\nu(t)\\big)dz.$$\nFor a closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$ of homology class $2$, $\\tau$, or $2it$, the integral $\\int_\\gamma dh$ equals $-2\\pi ic/t$, $-\\pi ic/t$, or $0$, respectively. Replacing $J$ with $-J$ replaces $c$ with $-c$.\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4948,7 +4948,7 @@
           "part": "statement",
           "tex": "\\begin{deflem}\\label{deflem:height-differential}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}. Then there exists a unique $c\\in\\mathbb R\\backslash\\{0\\}$ with\n$$dh=ic\\big(\\wp_t(z)-\\nu(t)\\big)dz.$$\nFor a closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$ of homology class $2$, $\\tau$, or $2it$, the integral $\\int_\\gamma dh$ equals $-2\\pi ic/t$, $-\\pi ic/t$, or $0$, respectively. Replacing $J$ with $-J$ replaces $c$ with $-c$.\n\\end{deflem}",
           "semantic_status": "matched",
-          "alignment_note": "For the SAME original standard surface, ANY given normal-induced atlas, genuine holomorphic end and ANY admissible rhombic marking J, the ACTUAL height-plus-Hodge covector equals ic(wp\u2212nu)dz with a unique nonzero real c. Negative marking replaces c by \u2212c without changing N. The three numerical periods are proved; the actual integral singular-H1 class of EVERY closed punctured-torus curve controls every corresponding piecewise-C1 lifted integral, not merely the chosen straight generators.",
+          "alignment_note": "For the SAME original standard surface, ANY given normal-induced atlas, genuine holomorphic end and ANY admissible rhombic marking J, the ACTUAL height-plus-Hodge covector equals ic(wp−nu)dz with a unique nonzero real c. Negative marking replaces c by −c without changing N. The three numerical periods are proved; the actual integral singular-H1 class of EVERY closed punctured-torus curve controls every corresponding piecewise-C1 lifted integral, not merely the chosen straight generators.",
           "declared_names": [
             "paper_definition_lemma_6_3"
           ],
@@ -4970,7 +4970,7 @@
       "number": "6.4",
       "environment": "deflem",
       "tex_label": "deflem:height-zeros",
-      "tex_line": 1525,
+      "tex_line": 1556,
       "statement_tex": "\\begin{deflem}\\label{deflem:height-zeros}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}, and let $c$ be as in Definition-Lemma~\\ref{deflem:height-differential}. Then:\n\\begin{enumerate}\n\\item $|g|=1$ on $Z$, that is, at the points $iy$ with $y\\in\\mathbb R\\backslash2t\\mathbb Z$.\n\\item $\\nu(t)>e(t)$.\n\\item $dh$ has exactly two zeros in $\\mathbb T_t$, both simple, namely the classes of $a$ and $-a$, where $a$ is the unique solution in $(0,1)$ of $\\wp_t(a)=\\nu(t)$, that is, of $G(t,a)=0$. In particular $dh=ic\\big(\\wp_t(z)-\\wp_t(a)\\big)dz$.\n\\end{enumerate}\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -4993,7 +4993,7 @@
           "part": "item (1)",
           "tex": "$|g|=1$ on $Z$, that is, at the points $iy$ with $y\\in\\mathbb R\\backslash2t\\mathbb Z$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes \u00b1a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp\u2212wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -5014,7 +5014,7 @@
           "part": "item (2)",
           "tex": "$\\nu(t)>e(t)$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes \u00b1a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp\u2212wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -5035,7 +5035,7 @@
           "part": "item (3)",
           "tex": "$dh$ has exactly two zeros in $\\mathbb T_t$, both simple, namely the classes of $a$ and $-a$, where $a$ is the unique solution in $(0,1)$ of $\\wp_t(a)=\\nu(t)$, that is, of $G(t,a)=0$. In particular $dh=ic\\big(\\wp_t(z)-\\wp_t(a)\\big)dz$.",
           "semantic_status": "matched",
-          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes \u00b1a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp\u2212wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
+          "alignment_note": "On the SAME original standard surface, ANY given N/S/end and ANY admissible marking J, the actual stereographic Gauss map has norm1 on the entire vertical axis; nu exceeds wp(1); the actual height coefficient has precisely the two lattice classes ±a as simple zeros, with unique a in(0,1), literal G(t,a)=0 and full ic(wp−wp(a)) formula. No arbitrary marking or actual Gauss adapter is assumed away.",
           "declared_names": [
             "paper_definition_lemma_6_4"
           ],
@@ -5057,7 +5057,7 @@
       "number": "6.5",
       "environment": "lem",
       "tex_label": "lem:gauss-divisor",
-      "tex_line": 1541,
+      "tex_line": 1572,
       "statement_tex": "\\begin{lem}\\label{lem:gauss-divisor}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}, and let $a\\in(0,1)$ be as in Definition-Lemma~\\ref{deflem:height-zeros}. Then $g$ is holomorphic and without zeros on $\\mathbb T_t\\backslash\\{0,a,-a\\}$, and $g$ has a simple zero at one of the points $a$, $-a$ and a simple pole at the other. For exactly one $J'\\in\\{J,-J\\}$, in the identification of $\\overline M$ with $\\mathbb T_t$ by $J'$, the function $g$ has the simple zero at $a$ and the simple pole at $-a$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -5104,7 +5104,7 @@
       "number": "6.6",
       "environment": "defprop",
       "tex_label": "defprop:gm",
-      "tex_line": 1557,
+      "tex_line": 1588,
       "statement_tex": "\\begin{defprop}\\label{defprop:gm}\nLet $t>0$, $a\\in(0,1)$, and $m\\in\\mathbb Z$. We let $g_m$ be the meromorphic function on $\\mathbb C\\backslash\\Lambda_t$ given by\n$$g_m(z)=i\\exp\\{2(a-m)\\zeta_t(z)+2m\\eta(t)z\\}\\frac{\\sigma_t(z-a)}{\\sigma_t(z+a)}.$$\nThen $g_m$ is $\\Lambda_t$-periodic, holomorphic and without zeros on\n$$\\mathbb C\\backslash\\big(\\Lambda_t\\cup(a+\\Lambda_t)\\cup(-a+\\Lambda_t)\\big),$$\nhas a simple zero at $a$ and a simple pole at $-a$, and satisfies, for any $z\\in\\mathbb C\\backslash\\Lambda_t$ at which $g_m$ is holomorphic and without zeros,\n$$g_m(\\overline z)=-\\overline{g_m(z)},\\qquad g_m(-z)g_m(z)=-1,\\qquad\\text{and}\\qquad g_m(-\\overline z)\\overline{g_m(z)}=1.$$\nMoreover $g_m(1)=i$.\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -5248,7 +5248,7 @@
       "number": "6.7",
       "environment": "deflem",
       "tex_label": "deflem:gauss-log",
-      "tex_line": 1585,
+      "tex_line": 1616,
       "statement_tex": "\\begin{deflem}\\label{deflem:gauss-log}\nNotation and conditions as in Set-up~\\ref{setup:rhombic}, with $J$ replaced with $-J$ if necessary so that $g$ has the simple zero at $a$ and the simple pole at $-a$ (Lemma~\\ref{lem:gauss-divisor}), where $a\\in(0,1)$ is as in Definition-Lemma~\\ref{deflem:height-zeros}. Let $D_a$ be the meromorphic function on $\\mathbb C$ given by\n$$D_a(z)=\\zeta_t(z-a)-\\zeta_t(z+a).$$\nThen there exist a unique integer $m$ and a number $C\\in\\mathbb C\\backslash\\{0\\}$ with $g=-iCg_m$, where $g_m$ is the function of Definition-Proposition~\\ref{defprop:gm} for $(t,a,m)$, and\n$$\\Omega=\\frac{dg}g=\\Big(2(m-a)\\wp_t(z)+2m\\eta(t)+D_a(z)\\Big)dz.$$\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -5308,7 +5308,7 @@
       "number": "6.8",
       "environment": "defthm",
       "tex_label": "defthm:normal-form",
-      "tex_line": 1646,
+      "tex_line": 1677,
       "statement_tex": "\\begin{defthm}\\label{defthm:normal-form}\nLet $M\\in\\mathcal C$ be in standard position. Then there exist a unit normal field $N$ of $M$, numbers $t>0$, $a\\in(0,1)$, and $c\\in\\mathbb R\\backslash\\{0\\}$, an integer $m$, and a biholomorphism $X=(X_1,X_2,X_3):\\mathbb T_t\\backslash\\{0\\}\\rightarrow M$, for the complex structure of $(M,N)$, with the following properties, where $g$ and $dh$ are the Weierstrass data of $(M,N)$ pulled back by $X$, and $X$, $g$, $dh$ are also regarded as $\\Lambda_t$-periodic objects on $\\mathbb C\\backslash\\Lambda_t$:\n\\begin{enumerate}\n\\item $X$ is the restriction to $\\mathbb T_t\\backslash\\{0\\}$ of the inverse of a biholomorphism $\\overline M\\rightarrow\\mathbb T_t$ that maps $E$ to $0$, where $\\overline M=M\\cup\\{E\\}$ is as in Construction-Theorem~\\ref{consthm:bb}(2) for $(M,N)$, and $X(1)=O$. For $z\\in\\mathbb C\\backslash\\Lambda_t$,\n$$X(\\overline z)=R_L(X(z)),\\qquad X(-\\overline z)=R_Z(X(z)),\\qquad\\text{and}\\qquad X(-z)=\\big(-X_1(z),X_2(z),-X_3(z)\\big).$$\nThe map $X$ maps\n$$\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\ \\text{onto}\\ L\\qquad\\text{and}\\qquad\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\ \\text{onto}\\ Z.$$\n\\item $dh=ic(\\wp_t(z)-\\nu(t))dz$.\n\\item $\\wp_t(a)=\\nu(t)$, that is, $G(t,a)=0$.\n\\item $g=g_m$ (Definition-Proposition~\\ref{defprop:gm}).\n\\item $X(z)=\\operatorname{Re}\\int_1^z\\Phi$ for $z\\in\\mathbb C\\backslash\\Lambda_t$, where $\\Phi$ is the form of Definition~\\ref{defn:weierstrass} for $(M,N)$ pulled back by $X$, and the integral is taken along any path in $\\mathbb C\\backslash\\Lambda_t$ from $1$ to $z$. In particular $\\operatorname{Re}\\int_\\gamma\\Phi=0$ for any closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$.\n\\end{enumerate}\n\\end{defthm}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -5643,7 +5643,7 @@
       "number": "6.9",
       "environment": "setup",
       "tex_label": "setup:normal",
-      "tex_line": 1685,
+      "tex_line": 1716,
       "statement_tex": "\\begin{setup}\\label{setup:normal}\nLet $M$, $p$, $N$, $X=(X_1,X_2,X_3)$, $t$, $a$, $m$, $c$, $g$, $dh$, $\\Omega$, and $\\alpha$ be as follows.\n\\begin{enumerate}\n\\item A surface $M\\in\\mathcal C$ in standard position with pitch $p$, a unit normal field $N$ of $M$, numbers $t>0$, $a\\in(0,1)$, and $c\\in\\mathbb R\\backslash\\{0\\}$, an integer $m$, and a biholomorphism $X=(X_1,X_2,X_3):\\mathbb T_t\\backslash\\{0\\}\\rightarrow M$, for the complex structure of $(M,N)$, satisfying (1)--(5) of Definition-Theorem~\\ref{defthm:normal-form}.\n\\item The Weierstrass data $g$ and $dh$ of $(M,N)$ pulled back by $X$ to $\\mathbb T_t\\backslash\\{0\\}$ and written in the coordinate $z\\in\\mathbb C$, and $\\Omega=dg/g$.\n\\item The real number $\\alpha$ of Definition-Proposition~\\ref{defprop:end}(3) for $(M,N)$.\n\\end{enumerate}\n\\end{setup}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -5819,7 +5819,7 @@
       "number": "7.1",
       "environment": "lem",
       "tex_label": "lem:axial-integral",
-      "tex_line": 1698,
+      "tex_line": 1729,
       "statement_tex": "\\begin{lem}\\label{lem:axial-integral}\nLet $t>0$, $0<a<1$, and $m\\in\\mathbb Z$, and let\n$$\nf(z)=\\zeta_t(z-a)-\\zeta_t(z+a)+2m\\eta(t)+2(m-a)\\nu(t).\n$$\nThen:\n\\begin{enumerate}\n\\item The function $f$ is $\\Lambda_t$-periodic and even, $f(\\overline z)=\\overline{f(z)}$, and $f$ is holomorphic on\n$$\n\\mathbb C\\backslash\\big((a+\\Lambda_t)\\cup(-a+\\Lambda_t)\\big).\n$$\nThe imaginary axis $i\\mathbb R$ does not intersect $(a+\\Lambda_t)\\cup(-a+\\Lambda_t)$, and $f(iy)\\in\\mathbb R$ for $y\\in\\mathbb R$.\n\\item Along the imaginary axis,\n$$\n\\int_0^{2t}f(iy)dy=2\\pi(2m-1)\\qquad\\text{and}\\qquad\\int_0^tf(iy)dy=\\int_t^{2t}f(iy)dy=\\pi(2m-1).\n$$\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -5937,7 +5937,7 @@
       "number": "7.2",
       "environment": "defprop",
       "tex_label": "defprop:axis",
-      "tex_line": 1832,
+      "tex_line": 1863,
       "statement_tex": "\\begin{defprop}\\label{defprop:axis}\nNotation and conditions as in Set-up~\\ref{setup:normal}. Then:\n\\begin{enumerate}\n\\item For $0<y<2t$, $iy\\notin\\Lambda_t$ and $X(iy)=(0,0,X_3(iy))$. Moreover $X(it)=O$.\n\\item The map $y\\rightarrow X_3(iy)$ is a $C^\\infty$ diffeomorphism of $(0,2t)$ onto $\\mathbb R$ with\n$$\n\\frac{d}{dy}X_3(iy)=c\\big(\\nu(t)-\\wp_t(iy)\\big)\\neq0.\n$$\n\\item $|g(iy)|=1$ for $0<y<2t$. Let $\\varphi:(0,2t)\\rightarrow\\mathbb R$ be continuous with $g(iy)=e^{i\\varphi(y)}$ (such $\\varphi$ exist, and any two differ by a constant in $2\\pi\\mathbb Z$), and let $\\delta(y)=\\varphi(y)-\\alpha X_3(iy)$. Then $\\delta$ is $C^\\infty$ and extends continuously to $[0,2t]$.\n\\item $\\delta(t)-\\delta(0)=\\delta(2t)-\\delta(t)=\\pi(2m-1)$.\n\\item $\\alpha=1/p$.\n\\item For $y\\in(0,2t)$, $T_{X(iy)}M=T_{X(iy)}H_p$ if and only if $\\delta(y)-\\delta(t)\\in\\pi\\mathbb Z$.\n\\end{enumerate}\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -6088,7 +6088,7 @@
       "number": "7.3",
       "environment": "lem",
       "tex_label": "lem:intersection",
-      "tex_line": 1940,
+      "tex_line": 1971,
       "statement_tex": "\\begin{lem}[{cf.~\\cite[Theorem~2.5]{HW09}}]\\label{lem:intersection}\nLet $M\\in\\mathcal C$ be in standard position with pitch $p$. Then\n$$M\\cap H_p=Z\\cup L.$$\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -6125,7 +6125,7 @@
       "number": "7.4",
       "environment": "prop",
       "tex_label": "prop:m01",
-      "tex_line": 1964,
+      "tex_line": 1995,
       "statement_tex": "\\begin{prop}\\label{prop:m01}\nNotation and conditions as in Set-up~\\ref{setup:normal}. Then $m\\in\\{0,1\\}$.\n\\end{prop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -6163,7 +6163,7 @@
       "number": "8.1",
       "environment": "defn",
       "tex_label": "defn:spin",
-      "tex_line": 1991,
+      "tex_line": 2022,
       "statement_tex": "\\begin{defn}\\label{defn:spin}\nLet $Y$ be a connected Riemann surface with holomorphic cotangent bundle $\\mathbf K_Y$.\n\\begin{enumerate}\n\\item A \\emph{spin structure} on $Y$ is a pair $(\\mathcal S,\\mu)$ of a complex line bundle $\\mathcal S\\rightarrow Y$ and a smooth fiber-preserving surjective map $\\mu:\\mathcal S\\rightarrow\\mathbf K_Y$ with $\\mu(\\lambda\\varsigma)=\\lambda^2\\mu(\\varsigma)$ for $\\lambda\\in\\mathbb C$ \\cite[Definition~1]{KS96}. We write $\\mathcal S$ for $(\\mathcal S,\\mu)$ when $\\mu$ is clear. Two spin structures $(\\mathcal S,\\mu)$ and $(\\mathcal S',\\mu')$ are \\emph{isomorphic} if there exists a line bundle isomorphism $\\iota_0:\\mathcal S\\rightarrow\\mathcal S'$ with $\\mu'\\circ\\iota_0=\\mu$.\n\\item Let $(\\mathcal S,\\mu)$ be a spin structure on $Y$. For a Riemann surface $Y_1$ and a biholomorphism $F_0:Y_1\\rightarrow Y$, we denote by $F_0^*\\mathcal S$ the spin structure on $Y_1$ consisting of the pull-back bundle $F_0^*\\mathcal S$ and the map $(dF_0)^*\\circ\\mu$, where $(dF_0)^*:F_0^*\\mathbf K_Y\\rightarrow\\mathbf K_{Y_1}$ is the pull-back of $(1,0)$-forms.\n\\item The bundle $\\mathcal S$ carries a unique holomorphic structure for which a local section $\\varsigma$ is holomorphic if and only if $\\mu(\\varsigma)$ is holomorphic, and a meromorphic section is locally $f\\varsigma_0$ with $f$ meromorphic and $\\varsigma_0$ a holomorphic section without zeros.\n\\item Let $\\gamma$ be a smooth embedded closed curve in $Y$. A nowhere-zero smooth vector field $v$ along $\\gamma$ \\emph{lifts to $\\mathcal S$ along $\\gamma$} if there exists a smooth section $\\varsigma$ of $\\mathcal S$ along $\\gamma$ with $\\mu(\\varsigma)(v)\\in\\mathbb R_{>0}$ at each point of $\\gamma$. The quadratic form of \\cite[Section~2]{KS96} is\n$$\\mathfrak q_{\\mathcal S}:\\mathrm H_1(Y;\\mathbb Z/2)\\rightarrow\\mathbb Z/2,\\qquad\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\operatorname{wind}(\\gamma,v)+1,$$\nwhere $\\gamma$ is a smooth embedded closed curve representing $\\mathfrak c$, $v$ is a nowhere-zero smooth vector field along $\\gamma$ that lifts to $\\mathcal S$ along $\\gamma$, and $\\operatorname{wind}(\\gamma,v)\\in\\mathbb Z/2$ is the total turning number mod $2$ of $\\gamma'$ against $v$. The right side does not depend on the choices of $\\gamma$ and $v$ \\cite[Section~2, Theorem~1]{KS96}.\n\\item For $Y$ compact,\n$$\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=\\big(\\#\\mathrm H_1(Y;\\mathbb Z/2)\\big)^{-1/2}\\sum_{\\mathfrak c\\in \\mathrm H_1(Y;\\mathbb Z/2)}(-1)^{\\mathfrak q_{\\mathcal S}(\\mathfrak c)}\\in\\{1,-1\\},$$\nand $\\mathcal S$ is \\emph{even} if $\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=1$ and \\emph{odd} if $\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=-1$.\n\\item Let $X:Y\\rightarrow\\mathbb R^3$ be a conformal immersion. The $\\mathbb C^3$-valued $(1,0)$-form $\\partial X$ \\emph{lifts} to $(\\mathcal S,\\mu)$ if there exist smooth sections $\\varsigma_1,\\varsigma_2$ of $\\mathcal S$ with\n$$\\partial X=\\Big(\\mu(\\varsigma_1)-\\mu(\\varsigma_2),\\ i\\big(\\mu(\\varsigma_1)+\\mu(\\varsigma_2)\\big),\\ \\tfrac12\\big(\\mu(\\varsigma_1+\\varsigma_2)-\\mu(\\varsigma_1-\\varsigma_2)\\big)\\Big)$$\n\\cite[pp.~6--7]{KS96}. We denote by $\\mathcal S_X$ the spin structure on $Y$, unique up to isomorphism, to which $\\partial X$ lifts \\cite[Theorem~3(i)]{KS96}.\n\\end{enumerate}\n\\end{defn}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -6646,7 +6646,7 @@
       "number": "8.2",
       "environment": "lem",
       "tex_label": "lem:spin-forms",
-      "tex_line": 2011,
+      "tex_line": 2042,
       "statement_tex": "\\begin{lem}\\label{lem:spin-forms}\nLet $Y$ be a connected Riemann surface and $(\\mathcal S,\\mu)$ a spin structure on $Y$. Then:\n\\begin{enumerate}\n\\item If $\\overline Y$ is a compact Riemann surface of genus $1$, $y_0\\in\\overline Y$, and $Y=\\overline Y\\backslash\\{y_0\\}$, then $\\mathcal S\\cong\\overline{\\mathcal S}|_Y$ for a spin structure $\\overline{\\mathcal S}$ on $\\overline Y$, unique up to isomorphism.\n\\item For $\\mathfrak c_1,\\mathfrak c_2\\in \\mathrm H_1(Y;\\mathbb Z/2)$, with $\\cdot$ the intersection number mod $2$,\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c_1+\\mathfrak c_2)=\\mathfrak q_{\\mathcal S}(\\mathfrak c_1)+\\mathfrak q_{\\mathcal S}(\\mathfrak c_2)+\\mathfrak c_1\\cdot\\mathfrak c_2.$$\n\\item If $\\mathfrak c\\in \\mathrm H_1(Y;\\mathbb Z/2)$ is represented by a smooth embedded closed curve $\\gamma$ in a connected open set $Y'\\subset Y$, and $[\\gamma]_{Y'}\\in \\mathrm H_1(Y';\\mathbb Z/2)$ is the class of $\\gamma$, then\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c)=\\mathfrak q_{\\mathcal S|_{Y'}}([\\gamma]_{Y'}).$$\n\\item If $Y'\\subset Y$ is a connected open set, $\\gamma$ is a smooth embedded closed curve in $Y'$, and $\\mathcal S'$, $\\mathcal S''$ are spin structures on $Y'$ with $\\mathcal S'\\cong\\mathcal S''$, then\n$$\\mathfrak q_{\\mathcal S'}([\\gamma]_{Y'})=\\mathfrak q_{\\mathcal S''}([\\gamma]_{Y'}).$$\n\\item For a Riemann surface $Y_1$ and a biholomorphism $F_0:Y_1\\rightarrow Y$,\n$$\\mathfrak q_{F_0^*\\mathcal S}=\\mathfrak q_{\\mathcal S}\\circ(F_0)_*.$$\n\\item If $Y$ is compact, then\n$$\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=(-1)^{\\dim \\mathrm H^0(Y,\\mathcal S)}.$$\n\\item If $Y$ is compact of genus $1$ and $\\mathfrak c_1,\\mathfrak c_2$ is a basis of $\\mathrm H_1(Y;\\mathbb Z/2)$, then $\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=-1$ if and only if\n$$\\mathfrak q_{\\mathcal S}(\\mathfrak c_1)=\\mathfrak q_{\\mathcal S}(\\mathfrak c_2)=1.$$\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -7141,7 +7141,7 @@
           "part": "item (6)",
           "tex": "If $Y$ is compact, then\n$$\\operatorname{Arf}(\\mathfrak q_{\\mathcal S})=(-1)^{\\dim \\mathrm H^0(Y,\\mathcal S)}.$$",
           "semantic_status": "matched",
-          "alignment_note": "For every compact connected spin Riemann surface, the normalized Arf sign of its geometric singular-homology quadratic function equals (\u22121) to the complex dimension of the original holomorphic spin sections. The real smooth marking is constructed from the original geometry. The equality holds in every compatible holomorphic atlas, which the spin square also supplies.",
+          "alignment_note": "For every compact connected spin Riemann surface, the normalized Arf sign of its geometric singular-homology quadratic function equals (−1) to the complex dimension of the original holomorphic spin sections. The real smooth marking is constructed from the original geometry. The equality holds in every compatible holomorphic atlas, which the spin square also supplies.",
           "declared_names": [
             "original_compact_spin_surface_smoothly_marked",
             "paper_lemma_8_2_part_6_original_h0",
@@ -7258,7 +7258,7 @@
       "number": "8.3",
       "environment": "lem",
       "tex_label": "lem:spin-sections",
-      "tex_line": 2057,
+      "tex_line": 2088,
       "statement_tex": "\\begin{lem}\\label{lem:spin-sections}\nLet $Y$ be a connected Riemann surface and $X:Y\\rightarrow\\mathbb R^3$ a conformal immersion. Then:\n\\begin{enumerate}\n\\item $\\mathcal S_{X|_{Y'}}\\cong\\mathcal S_X|_{Y'}$ for any connected open subset $Y'\\subset Y$.\n\\item $\\mathcal S_{X\\circ F_0}\\cong F_0^*\\mathcal S_X$ for any biholomorphism $F_0:Y_1\\rightarrow Y$ of a connected Riemann surface $Y_1$.\n\\item If $X$ is minimal, $x_3\\circ X$ is not constant, and $g$, $dh$ are the Weierstrass data of $X$ (Definition~\\ref{defn:weierstrass}) for the unit normal field $N:Y\\rightarrow\\mathbb S^2$ of $X$ for which the complex structure of Definition~\\ref{defn:weierstrass} is that of $Y$, then $\\mathcal S_X$ has a holomorphic section $\\varsigma\\not\\equiv0$ with $\\mu(\\varsigma)=gdh/4$.\n\\item If $(\\mathcal S,\\mu)$ and $(\\mathcal S',\\mu')$ are spin structures on $Y$ with meromorphic sections $\\varsigma\\not\\equiv0$ of $\\mathcal S$ and $\\varsigma'\\not\\equiv0$ of $\\mathcal S'$ with $\\mu(\\varsigma)=\\mu'(\\varsigma')$, then $(\\mathcal S,\\mu)\\cong(\\mathcal S',\\mu')$. In particular, for $X$, $g$, and $dh$ as in (3), a spin structure $(\\mathcal S,\\mu)$ on $Y$ with a meromorphic section $\\varsigma\\not\\equiv0$ with $\\mu(\\varsigma)=gdh/4$ satisfies $(\\mathcal S,\\mu)\\cong\\mathcal S_X$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -7521,7 +7521,7 @@
       "number": "8.4",
       "environment": "lem",
       "tex_label": "lem:torus-spin",
-      "tex_line": 2088,
+      "tex_line": 2119,
       "statement_tex": "\\begin{lem}[{cf.~\\cite[Section~7, Table~1]{KS96} and \\cite[Theorem~3 and the example after it]{Ati71}}]\\label{lem:torus-spin}\nLet $t>0$ and let $(\\mathcal S,\\mu)$ be a spin structure on $\\mathbb T_t$. If $\\mathcal S$ has a meromorphic section $\\varsigma\\not\\equiv0$ with $\\mu(\\varsigma)=dz$, then $\\mathcal S$ is odd. If $\\mathcal S$ has a meromorphic section $\\varsigma\\not\\equiv0$ with $\\mu(\\varsigma)=(\\wp_t(z)-e(t))dz$, then $\\mathcal S$ is even.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -7638,7 +7638,7 @@
       "number": "8.5",
       "environment": "defprop",
       "tex_label": "defprop:spinor",
-      "tex_line": 2102,
+      "tex_line": 2133,
       "statement_tex": "\\begin{defprop}\\label{defprop:spinor}\nNotation and conditions as in Set-up~\\ref{setup:normal}. Let\n$$\\psi_m(z)=\\exp\\{(a-m)\\zeta_t(z)+m\\eta(t)z\\}\\frac{\\sigma_t(z-a)}{\\sigma_t(z)}\\qquad(z\\in\\mathbb C\\backslash\\Lambda_t).$$\nLet $\\chi_m:\\Lambda_t\\rightarrow\\{1,-1\\}$ be the character with $\\chi_m(2)=1$ and $\\chi_m(\\tau)=(-1)^m$. Let $\\mathcal S_m$ be the holomorphic line bundle $(\\mathbb C\\times\\mathbb C)/\\Lambda_t$ over $\\mathbb T_t$, where $\\omega\\in\\Lambda_t$ acts by\n$$(z,w)\\rightarrow(z+\\omega,\\chi_m(\\omega)w),$$\nand let $\\mu_m([z,w])=w^2dz$. Then:\n\\begin{enumerate}\n\\item $\\psi_m$ is holomorphic on $\\mathbb C\\backslash\\Lambda_t$, the zeros of $\\psi_m$ are the points of $a+\\Lambda_t$, all simple, and $\\psi_m(z+2)=\\psi_m(z)$ and $\\psi_m(z+\\tau)=(-1)^m\\psi_m(z)$. Hence $\\psi_m(z+\\omega)=\\chi_m(\\omega)\\psi_m(z)$ for $\\omega\\in\\Lambda_t$.\n\\item $gdh=c\\sigma_t(a)^{-2}\\psi_m(z)^2dz$ on $\\mathbb T_t\\backslash\\{0\\}$.\n\\item $(\\mathcal S_m,\\mu_m)$ is a spin structure on $\\mathbb T_t$. If $m$ is even, $\\mathcal S_m$ has a meromorphic section $\\varsigma\\not\\equiv0$ with $\\mu_m(\\varsigma)=dz$. If $m$ is odd, $\\mathcal S_m$ has a meromorphic section $\\varsigma\\not\\equiv0$ with\n$$\\mu_m(\\varsigma)=(\\wp_t(z)-e(t))dz.$$\nLet $\\iota_M:M\\rightarrow\\mathbb R^3$ be the inclusion. Then\n$$\\mathcal S_{\\iota_M\\circ X}\\cong\\mathcal S_m|_{\\mathbb T_t\\backslash\\{0\\}}.$$\n\\item $\\mathcal S_m$ is odd if $m$ is even, and even if $m$ is odd.\n\\end{enumerate}\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -8040,7 +8040,7 @@
       "number": "8.6",
       "environment": "lem",
       "tex_label": "lem:cap",
-      "tex_line": 2160,
+      "tex_line": 2191,
       "statement_tex": "\\begin{lem}\\label{lem:cap}\nLet $M\\in\\mathcal C$ and let $Q\\subset M$ be compact. Then there exist an open ball $\\mathbb B$ in $\\mathbb R^3$, a smooth compact embedded surface $\\Sigma$ in $\\mathbb R^3$ without boundary, and a homeomorphism $\\varphi:M\\cup\\{\\infty\\}\\rightarrow\\Sigma$ of the one-point compactification such that:\n\\begin{enumerate}\n\\item $Q\\subset\\mathbb B$.\n\\item $\\Sigma\\cap\\mathbb B=M\\cap\\mathbb B$.\n\\item $\\varphi(x)=x$ for $x\\in M\\cap\\mathbb B$.\n\\end{enumerate}\nIn particular $\\Sigma$ is homeomorphic to a torus.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -8210,7 +8210,7 @@
       "number": "8.7",
       "environment": "prop",
       "tex_label": "prop:cap-parity",
-      "tex_line": 2280,
+      "tex_line": 2311,
       "statement_tex": "\\begin{prop}\\label{prop:cap-parity}\nLet $M\\in\\mathcal C$, let $N$ be a unit normal field of $M$, equip $M$ with the complex structure of $(M,N)$, and let $\\overline M=M\\cup\\{E\\}$ be the compact Riemann surface of genus $1$ of Construction-Theorem~\\ref{consthm:bb}(2). Let $\\iota_M:M\\rightarrow\\mathbb R^3$ be the inclusion, let $\\mathcal S_{\\iota_M}$ be the spin structure on $M$ induced by $\\iota_M$ (Definition~\\ref{defn:spin}), and let $\\overline{\\mathcal S}_{\\iota_M}$ be the spin structure on $\\overline M$ with $\\overline{\\mathcal S}_{\\iota_M}|_M\\cong\\mathcal S_{\\iota_M}$, unique up to isomorphism by Lemma~\\ref{lem:spin-forms}(1). Then $\\overline{\\mathcal S}_{\\iota_M}$ is even.\n\\end{prop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -8285,7 +8285,7 @@
       "number": "8.8",
       "environment": "thm",
       "tex_label": "thm:m1",
-      "tex_line": 2325,
+      "tex_line": 2356,
       "statement_tex": "\\begin{thm}\\label{thm:m1}\nNotation and conditions as in Set-up~\\ref{setup:normal}. Then $m=1$.\n\\end{thm}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -8333,7 +8333,7 @@
       "number": "9.1",
       "environment": "deflem",
       "tex_label": "deflem:F",
-      "tex_line": 2366,
+      "tex_line": 2397,
       "statement_tex": "\\begin{deflem}\\label{deflem:F}\nFor an integer $n\\geq1$ let\n$$b_n=\\sum_{d\\mid n}(-1)^{d(n/d-1)}d,$$\nthe sum over the positive divisors $d$ of $n$. Then:\n\\begin{enumerate}\n\\item $1\\leq b_n\\leq\\sum_{d\\mid n}d\\leq n^2$ for $n\\geq1$.\n\\item For $t>0$,\n$$F(t)=\\frac{\\pi^2}4-2\\pi^2\\sum_{n\\geq1}\\frac{ne^{-\\pi nt}}{1-(-1)^ne^{-\\pi nt}}=\\frac{\\pi^2}4-2\\pi^2\\sum_{n\\geq1}b_ne^{-\\pi nt},$$\nand each series converges absolutely.\n\\item For any real $x$ with $0\\leq x<1$,\n$$\\sum_{n\\geq1}b_nx^n\\leq\\sum_{n\\geq1}n^2x^n=\\frac{x(1+x)}{(1-x)^3}.$$\n\\end{enumerate}\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -8523,7 +8523,7 @@
       "number": "9.2",
       "environment": "defprop",
       "tex_label": "defprop:F-zero",
-      "tex_line": 2407,
+      "tex_line": 2438,
       "statement_tex": "\\begin{defprop}\\label{defprop:F-zero}\nLet $b_n$ be as in Definition-Lemma~\\ref{deflem:F}. Then for $t>0$\n$$F'(t)=2\\pi^3\\sum_{n\\geq1}nb_ne^{-\\pi nt}>0.$$\nMoreover $F(t)\\rightarrow\\pi^2/4$ as $t\\rightarrow+\\infty$ and $F(t)\\rightarrow-\\infty$ as $t\\rightarrow0^+$. Hence $F$ has exactly one zero in $(0,+\\infty)$, denoted $t_*$, and $F(t)<0$ for $0<t<t_*$ and $F(t)>0$ for $t>t_*$. Let $T_*=1/t_*$.\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -8624,7 +8624,7 @@
       "number": "9.3",
       "environment": "lem",
       "tex_label": "lem:inversion",
-      "tex_line": 2423,
+      "tex_line": 2454,
       "statement_tex": "\\begin{lem}\\label{lem:inversion}\nLet $t>0$, and use the notation of Definition-Proposition~\\ref{defprop:lattice} for the parameters $t$ and $1/t$, so that $\\Lambda_{1/t}=2\\mathbb Z+(1+i/t)\\mathbb Z$ and $\\wp_{1/t}$, $\\zeta_{1/t}$, $\\sigma_{1/t}$ are the Weierstrass functions of $\\Lambda_{1/t}$. Then:\n\\begin{enumerate}\n\\item $\\Lambda_t=it\\Lambda_{1/t}$.\n\\item For $w\\in\\mathbb C\\backslash\\Lambda_{1/t}$, $\\wp_t(itw)=-t^{-2}\\wp_{1/t}(w)$ and $\\zeta_t(itw)=(it)^{-1}\\zeta_{1/t}(w)$. For $w\\in\\mathbb C$, $\\sigma_t(itw)=it\\sigma_{1/t}(w)$.\n\\item $t\\eta(t)+\\eta(1/t)/t=\\pi$ and $\\nu(t)-e(t)=F(1/t)/t^2$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -8746,7 +8746,7 @@
       "number": "9.4",
       "environment": "defprop",
       "tex_label": "defprop:root",
-      "tex_line": 2454,
+      "tex_line": 2485,
       "statement_tex": "\\begin{defprop}\\label{defprop:root}\nThe following hold:\n\\begin{enumerate}\n\\item For $t>0$, the equation $G(t,a)=0$ has a solution $a\\in(0,1)$ if and only if $\\nu(t)>e(t)$, and $\\nu(t)>e(t)$ if and only if $t<T_*$.\n\\item For $0<t<T_*$ the solution $a\\in(0,1)$ of $G(t,a)=0$ is unique. We denote it by $a(t)$.\n\\item For $t>0$ and $0<a<1$, $\\partial G/\\partial a(t,a)=\\wp_t'(a)<0$. Hence, if $0<t<T_*$, $a_-,a_+\\in(0,1)$, and $G(t,a_-)>0>G(t,a_+)$, then $a_-<a(t)<a_+$. If $t>0$ and there exist $a_-,a_+\\in(0,1)$ with $G(t,a_-)>0>G(t,a_+)$, then $t<T_*$.\n\\item The function $t\\rightarrow a(t)$ is real-analytic on $(0,T_*)$.\n\\end{enumerate}\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -8920,7 +8920,7 @@
       "number": "9.5",
       "environment": "defprop",
       "tex_label": "defprop:kernel",
-      "tex_line": 2473,
+      "tex_line": 2504,
       "statement_tex": "\\begin{defprop}\\label{defprop:kernel}\nFor $t>0$, $0<a<1$, and $z\\in\\mathbb C\\backslash\\Lambda_t$ let\n$$A_{t,a}(z)=\\exp\\{2(a-1)\\zeta_t(z)+2\\eta(t)z\\}\\frac{\\sigma_t(z-a)^2}{\\sigma_t(z)^2\\sigma_t(a)^2}.$$\nThen:\n\\begin{enumerate}\n\\item $A_{t,a}$ is holomorphic on $\\mathbb C\\backslash\\Lambda_t$, $A_{t,a}(z+\\omega)=A_{t,a}(z)$ for $\\omega\\in\\Lambda_t$, and the zeros of $A_{t,a}$ are the points of $a+\\Lambda_t$, each of order $2$. Moreover $A_{t,a}(\\overline z)=\\overline{A_{t,a}(z)}$.\n\\item The residue of $A_{t,a}$ at any point of $\\Lambda_t$ is $0$, and $A_{t,a}$ has a holomorphic primitive $\\Psi_{t,a}$ on $\\mathbb C\\backslash\\Lambda_t$. For $\\omega\\in\\Lambda_t$ the number\n$$\\mathfrak p_{t,a}(\\omega)=\\Psi_{t,a}(z+\\omega)-\\Psi_{t,a}(z)$$\ndoes not depend on $z$ or on the primitive. For a continuous closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$ of homology class $\\omega$ with a lift $\\widetilde\\gamma$, let\n$$\\int_\\gamma A_{t,a}(z)dz=\\Psi_{t,a}(\\widetilde\\gamma(1))-\\Psi_{t,a}(\\widetilde\\gamma(0)),$$\nwhich is the usual integral for piecewise $C^1$ curves. Then $\\int_\\gamma A_{t,a}(z)dz=\\mathfrak p_{t,a}(\\omega)$, the map $\\mathfrak p_{t,a}:\\Lambda_t\\rightarrow\\mathbb C$ is additive, and\n$$\\mathfrak p_{t,a}(\\overline\\omega)=\\overline{\\mathfrak p_{t,a}(\\omega)}.$$\n\\item The map $(t,a,z)\\rightarrow A_{t,a}(z)$ is real-analytic on the open set\n$$\\{(t,a,z):t>0,\\ 0<a<1,\\ z\\in\\mathbb C\\backslash\\Lambda_t\\}.$$\n\\end{enumerate}\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9167,7 +9167,7 @@
       "number": "9.6",
       "environment": "lem",
       "tex_label": "lem:kernel-gauss",
-      "tex_line": 2520,
+      "tex_line": 2551,
       "statement_tex": "\\begin{lem}\\label{lem:kernel-gauss}\nLet $t>0$ and $0<a<1$ with $\\wp_t(a)=\\nu(t)$, let $c\\in\\mathbb R\\backslash\\{0\\}$, let $dh=ic(\\wp_t(z)-\\nu(t))dz$, and let $g_1$ be the function of Definition-Proposition~\\ref{defprop:gm} with $m=1$. Then, as meromorphic $1$-forms on $\\mathbb C\\backslash\\Lambda_t$,\n$$g_1dh=cA_{t,a}(z)dz\\qquad\\text{and}\\qquad g_1^{-1}dh=-cA_{t,a}(-z)dz.$$\nIn particular $g_1dh$ and $g_1^{-1}dh$ are holomorphic on $\\mathbb C\\backslash\\Lambda_t$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9255,7 +9255,7 @@
       "number": "9.7",
       "environment": "defprop",
       "tex_label": "defprop:period",
-      "tex_line": 2538,
+      "tex_line": 2569,
       "statement_tex": "\\begin{defprop}\\label{defprop:period}\nFor $t>0$ let $\\gamma_t:[-1,1]\\rightarrow\\mathbb C$, $\\gamma_t(x)=-1+\\tfrac x2(1-it)$, and for $0<a<1$ let\n$$P(t,a)=\\int_{\\gamma_t}A_{t,a}(z)dz.$$\nThen the image of $\\gamma_t$ in $\\mathbb T_t$ is a closed curve in $\\mathbb T_t\\backslash\\{0\\}$ of homology class $1-it$, and\n$$P(t,a)=\\frac{1-it}2\\int_{-1}^1A_{t,a}(\\gamma_t(x))dx=\\mathfrak p_{t,a}(1-it)$$\n(see Definition-Proposition~\\ref{defprop:kernel}). Moreover $\\int_{-1}^1A_{t,a}(x+it/2)dx\\in\\mathbb R$, and\n$$\\operatorname{Re}P(t,a)=\\frac12\\int_{-1}^1A_{t,a}(x+it/2)dx=\\operatorname{Re}\\int_{-1/2}^{1/2}A_{t,a}(x+it/2)dx.$$\nThe function $(t,a)\\rightarrow\\operatorname{Re}P(t,a)$ is real-analytic on $(0,+\\infty)\\times(0,1)$. For $0<t<T_*$, with $a(t)$ as in Definition-Proposition~\\ref{defprop:root}(2), the \\emph{period function} is\n$$\\mathcal H(t)=\\operatorname{Re}P(t,a(t)),$$\nand $\\mathcal H$ is real-analytic on $(0,T_*)$.\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9396,7 +9396,7 @@
       "number": "9.8",
       "environment": "prop",
       "tex_label": "prop:period-reduction",
-      "tex_line": 2575,
+      "tex_line": 2606,
       "statement_tex": "\\begin{prop}\\label{prop:period-reduction}\nLet $0<t<T_*$, $a=a(t)$, and $c\\in\\mathbb R\\backslash\\{0\\}$, and on $\\mathbb C\\backslash\\Lambda_t$ let\n$$dh=ic(\\wp_t(z)-\\nu(t))dz,\\qquad g=g_1,\\qquad\\text{and}\\qquad\\Phi=\\Big(\\tfrac12(g^{-1}-g),\\ \\tfrac i2(g^{-1}+g),\\ 1\\Big)dh,$$\nwhere $g_1$ is the function of Definition-Proposition~\\ref{defprop:gm} with $m=1$. Then $g$ is a $\\Lambda_t$-periodic meromorphic function on $\\mathbb C\\backslash\\Lambda_t$, and the components of $\\Phi$ are $\\Lambda_t$-periodic holomorphic $1$-forms on $\\mathbb C\\backslash\\Lambda_t$, so $\\Phi$ is a holomorphic $\\mathbb C^3$-valued $1$-form on $\\mathbb T_t\\backslash\\{0\\}$. Each component of $\\Phi$ has a holomorphic primitive on $\\mathbb C\\backslash\\Lambda_t$, and integrals over continuous closed curves in $\\mathbb T_t\\backslash\\{0\\}$ are defined through the primitives as in Definition-Proposition~\\ref{defprop:kernel}(2). Moreover, $\\operatorname{Re}\\int_\\gamma\\Phi=0$ for any closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$ if and only if $\\mathcal H(t)=0$.\n\\end{prop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9471,7 +9471,7 @@
       "number": "10.1",
       "environment": "defprop",
       "tex_label": "defprop:dual",
-      "tex_line": 2611,
+      "tex_line": 2642,
       "statement_tex": "\\begin{defprop}\\label{defprop:dual}\nFor $t>0$ and $0<a<1$ let\n$$\\begin{gathered}\\kappa_0=\\frac{\\pi}{2t},\\quad \\kappa=\\frac{\\pi(1-a)}t,\\quad \\epsilon=\\frac{\\pi(a-\\frac12)}t,\\\\ q=e^{-\\kappa_0},\\quad Q=-q^2,\\quad \\varrho=e^{-\\pi a/t},\\quad\\text{and}\\quad \\beta=e^{-\\kappa}.\\end{gathered}$$\nThen\n$$0<q<1,\\qquad q^2<\\varrho<1,\\qquad q^2<\\beta<1,\\qquad\\text{and}\\qquad\\kappa>0.$$\nMoreover\n$$\\varrho\\beta=q^2,\\quad \\varrho=qe^{-\\epsilon},\\quad \\beta=qe^{\\epsilon},\\quad\\text{and}\\quad \\kappa=\\kappa_0-\\epsilon.$$\nLet $f(x)=x/(1-x)^2$ for $x\\in\\mathbb C\\backslash\\{1\\}$, and for $x\\in\\mathbb C\\backslash\\{0\\}$ with $x\\notin\\{Q^n:n\\in\\mathbb Z\\}$ let\n$$f_Q(x)=\\sum_{n\\in\\mathbb Z}f(Q^nx).$$\nThe series converges absolutely, $f(1/x)=f(x)$ for $x\\in\\mathbb C\\backslash\\{0,1\\}$, $f_Q(1/x)=f_Q(x)$, and\n$$f_Q(x)=f(x)+\\sum_{n\\geq1}\\big(f(Q^nx)+f(Q^n/x)\\big).$$\nIf $x\\in\\mathbb R$, then $f_Q(x)\\in\\mathbb R$.\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9595,7 +9595,7 @@
       "number": "10.2",
       "environment": "lem",
       "tex_label": "lem:dual-exp",
-      "tex_line": 2637,
+      "tex_line": 2668,
       "statement_tex": "\\begin{lem}\\label{lem:dual-exp}\nLet $t>0$ and $0<a<1$, and let $Q$ and $\\varrho$ be as in Definition-Proposition~\\ref{defprop:dual}. Then $e^{i\\pi(1+i/t)}=Q$, and $e^{i\\pi w}\\notin\\{Q^n:n\\in\\mathbb Z\\}$ for $w\\in\\mathbb C\\backslash\\Lambda_{1/t}$. Moreover $-ia/t\\notin\\Lambda_{1/t}$ and $e^{i\\pi(-ia/t)}=1/\\varrho$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9657,7 +9657,7 @@
       "number": "10.3",
       "environment": "lem",
       "tex_label": "lem:G-dual",
-      "tex_line": 2645,
+      "tex_line": 2676,
       "statement_tex": "\\begin{lem}\\label{lem:G-dual}\nLet $t>0$ and $0<a<1$, and let $q$, $Q$, $\\varrho$, $f$, and $f_Q$ be as in Definition-Proposition~\\ref{defprop:dual}. Then $\\varrho\\notin\\{Q^n:n\\in\\mathbb Z\\}$, and\n$$G(t,a)=\\frac{\\pi^2}{t^2}f_Q(\\varrho)=\\frac{\\pi^2}{t^2}\\Big(f(\\varrho)+\\sum_{n\\geq1}\\big(f(Q^n\\varrho)+f(Q^n/\\varrho)\\big)\\Big).$$\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9719,7 +9719,7 @@
       "number": "10.4",
       "environment": "lem",
       "tex_label": "lem:root-half",
-      "tex_line": 2684,
+      "tex_line": 2715,
       "statement_tex": "\\begin{lem}\\label{lem:root-half}\nThe following hold:\n\\begin{enumerate}\n\\item Let $t>0$, and let $q$, $Q$, $f$, and $f_Q$ be as in Definition-Proposition~\\ref{defprop:dual}. Then\n$$f_Q(q)=\\sum_{j\\geq0}\\frac{4q^{4j+2}}{(1-q^{4j+2})^2}>0.$$\n\\item $G(t,\\tfrac12)>0$ for $t>0$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9810,7 +9810,7 @@
       "number": "10.5",
       "environment": "lem",
       "tex_label": "lem:root-upper",
-      "tex_line": 2703,
+      "tex_line": 2734,
       "statement_tex": "\\begin{lem}\\label{lem:root-upper}\nLet $0<t\\leq1/4$, and let $q$, $Q$, $\\varrho$, $f$, and $f_Q$ be as in Definition-Proposition~\\ref{defprop:dual}. Then:\n\\begin{enumerate}\n\\item $q<1/100$.\n\\item $f_Q(q/2)<0$, that is, $G\\big(t,\\tfrac12+\\tfrac t\\pi\\log2\\big)<0$, where $\\tfrac12+\\tfrac t\\pi\\log2\\in(\\tfrac12,1)$.\n\\item $t<T_*$.\n\\item $q/2<\\varrho<q$ for $\\varrho$ taken at $a=a(t)$, and $\\tfrac12<a(t)<\\tfrac12+\\tfrac t\\pi\\log2$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -9983,7 +9983,7 @@
       "number": "10.6",
       "environment": "lem",
       "tex_label": "lem:root-balance",
-      "tex_line": 2740,
+      "tex_line": 2771,
       "statement_tex": "\\begin{lem}\\label{lem:root-balance}\nLet $0<t\\leq1/4$, so that $t<T_*$ by Lemma~\\ref{lem:root-upper}(3), and let $a=a(t)$, with the notation of Definition-Proposition~\\ref{defprop:dual}. Then $0<\\epsilon\\leq6q$ and $q<\\beta\\leq2q$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10034,7 +10034,7 @@
       "number": "10.7",
       "environment": "lem",
       "tex_label": "lem:small-parameters",
-      "tex_line": 2773,
+      "tex_line": 2804,
       "statement_tex": "\\begin{lem}\\label{lem:small-parameters}\nLet $0<t\\leq1/8$, so that $t<T_*$ by Lemma~\\ref{lem:root-upper}(3), and let $a=a(t)$, with the notation of Definition-Proposition~\\ref{defprop:dual}. Then\n\\begin{gather*}\n\\varrho\\leq q\\leq\\beta=e^{-\\kappa}\\leq2q,\\qquad\\kappa_0-6q\\leq\\kappa\\leq\\kappa_0<\\kappa+1,\\\\\n\\kappa>\\frac{25}2,\\qquad q<10^{-5},\\qquad\\text{and}\\qquad\\kappa q<10^{-4}.\n\\end{gather*}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10144,7 +10144,7 @@
       "number": "10.8",
       "environment": "deflem",
       "tex_label": "deflem:period-dual",
-      "tex_line": 2801,
+      "tex_line": 2832,
       "statement_tex": "\\begin{deflem}\\label{deflem:period-dual}\nLet $t>0$ and $0<a<1$. For $w\\in\\mathbb C\\backslash\\Lambda_{1/t}$ let\n$$\\mathcal A(w)=itA_{t,a}(itw),$$\nwhich is defined since $itw\\notin\\Lambda_t$, and which satisfies $A_{t,a}(z)dz=\\mathcal A(w)dw$ for $z=itw$. The line $\\{\\tfrac12+iy:y\\in\\mathbb R\\}$ does not intersect $\\Lambda_{1/t}$, and\n$$\\operatorname{Re}P(t,a)=-\\operatorname{Re}\\int_{-1/(2t)}^{1/(2t)}\\mathcal A\\big(\\tfrac12+iy\\big)idy.$$\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10201,7 +10201,7 @@
       "number": "10.9",
       "environment": "defprop",
       "tex_label": "defprop:product",
-      "tex_line": 2821,
+      "tex_line": 2852,
       "statement_tex": "\\begin{defprop}\\label{defprop:product}\nLet $t>0$ and $0<a<1$, let $q$, $Q$, $\\varrho$, $\\beta$, and $\\kappa$ be as in Definition-Proposition~\\ref{defprop:dual}, and let $\\mathcal A$ be as in Definition-Lemma~\\ref{deflem:period-dual}. Let\n\\begin{gather*}\n\\Pi_0=\\prod_{n\\geq1}(1-Q^n),\\qquad \\Pi(x)=\\prod_{n\\geq1}(1-Q^nx)(1-Q^n/x)\\quad(x\\in\\mathbb C\\backslash\\{0\\}),\\\\\n\\text{and}\\qquad C_0=\\frac{\\Pi_0^4}{(1-\\varrho)^2\\Pi(\\varrho)^2},\n\\end{gather*}\nand for $w\\in\\mathbb C\\backslash\\Lambda_{1/t}$, with $\\xi=e^{i\\pi w}$, let\n$$\\mathcal A_0(w)=\\frac{i\\pi^2}{t\\beta}\\frac{\\xi^2}{(1-\\xi)^2}\\exp\\Big(\\frac{2\\kappa\\xi}{1-\\xi}\\Big),$$\nand for $x\\in\\mathbb C\\backslash\\{0\\}$ with $\\Pi(x)\\neq0$ let\n$$\\mathcal R(x)=C_0\\Big(\\frac{(1-\\varrho x)\\Pi(\\varrho x)}{\\Pi(x)}\\Big)^2\\exp\\Big(-2\\kappa\\frac{x\\Pi'(x)}{\\Pi(x)}\\Big).$$\nThen the products converge absolutely and locally uniformly, $\\Pi$ is holomorphic on $\\mathbb C\\backslash\\{0\\}$, $\\Pi(1/x)=\\Pi(x)$, $\\Pi_0>0$, $\\Pi(\\varrho)>0$, and $C_0>0$. For $w\\in\\mathbb C\\backslash\\Lambda_{1/t}$ we have $\\xi\\neq1$ and $\\Pi(\\xi)\\neq0$, and\n$$\\mathcal A(w)=\\mathcal A_0(w)\\mathcal R(\\xi).$$\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10277,7 +10277,7 @@
       "number": "10.10",
       "environment": "setup",
       "tex_label": "setup:small",
-      "tex_line": 2905,
+      "tex_line": 2936,
       "statement_tex": "\\begin{setup}\\label{setup:small}\nLet $t$, $a$, $q$, $Q$, $\\varrho$, $\\beta$, $\\kappa_0$, $\\kappa$, $\\epsilon$, $\\Pi_0$, $\\Pi$, $C_0$, $\\mathcal A$, $\\mathcal A_0$, $\\mathcal R$, $\\Pi^\\circ$, $\\mathcal U$, $\\mathcal V$, and $B$ be as follows.\n\\begin{enumerate}\n\\item A number $t$ with $0<t\\leq1/8$, so that $t<T_*$ by Lemma~\\ref{lem:root-upper}(3), and $a=a(t)$.\n\\item The numbers $q$, $Q$, $\\varrho$, $\\beta$, $\\kappa_0$, $\\kappa$, and $\\epsilon$ of Definition-Proposition~\\ref{defprop:dual} for this $a$, and $\\Pi_0$, $\\Pi$, $C_0$, $\\mathcal A$, $\\mathcal A_0$, and $\\mathcal R$ as in Definition-Proposition~\\ref{defprop:product}.\n\\item For $x\\in\\mathbb C\\backslash\\{0\\}$, the functions\n$$\\Pi^\\circ(x)=\\prod_{n\\geq1}(1-Q^n\\varrho x)\\prod_{n\\geq2}\\Big(1-\\frac{Q^n}{\\varrho x}\\Big)\\qquad\\text{and}\\qquad \\mathcal U(x)=(1-\\varrho x)\\Big(1+\\frac\\beta x\\Big).$$\n\\item For $x\\in\\mathbb C\\backslash\\{0\\}$ with $\\Pi(x)\\neq0$, the function\n$$\\mathcal V(x)=C_0\\Pi^\\circ(x)^2\\Pi(x)^{-2}\\exp\\Big(-2\\kappa\\frac{x\\Pi'(x)}{\\Pi(x)}\\Big).$$\n\\item For $x>0$, the function $B(x)=\\beta/x+\\varrho x$.\n\\end{enumerate}\n\\end{setup}",
       "historical_appendix_candidates": null,
       "clauses": [
@@ -10286,7 +10286,7 @@
           "part": "shared hypotheses / definitions",
           "tex": "\\begin{setup}\\label{setup:small}\nLet $t$, $a$, $q$, $Q$, $\\varrho$, $\\beta$, $\\kappa_0$, $\\kappa$, $\\epsilon$, $\\Pi_0$, $\\Pi$, $C_0$, $\\mathcal A$, $\\mathcal A_0$, $\\mathcal R$, $\\Pi^\\circ$, $\\mathcal U$, $\\mathcal V$, and $B$ be as follows.\n",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10357,7 +10357,7 @@
           "part": "item (1)",
           "tex": "A number $t$ with $0<t\\leq1/8$, so that $t<T_*$ by Lemma~\\ref{lem:root-upper}(3), and $a=a(t)$.",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10428,7 +10428,7 @@
           "part": "item (2)",
           "tex": "The numbers $q$, $Q$, $\\varrho$, $\\beta$, $\\kappa_0$, $\\kappa$, and $\\epsilon$ of Definition-Proposition~\\ref{defprop:dual} for this $a$, and $\\Pi_0$, $\\Pi$, $C_0$, $\\mathcal A$, $\\mathcal A_0$, and $\\mathcal R$ as in Definition-Proposition~\\ref{defprop:product}.",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10499,7 +10499,7 @@
           "part": "item (3)",
           "tex": "For $x\\in\\mathbb C\\backslash\\{0\\}$, the functions\n$$\\Pi^\\circ(x)=\\prod_{n\\geq1}(1-Q^n\\varrho x)\\prod_{n\\geq2}\\Big(1-\\frac{Q^n}{\\varrho x}\\Big)\\qquad\\text{and}\\qquad \\mathcal U(x)=(1-\\varrho x)\\Big(1+\\frac\\beta x\\Big).$$",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10570,7 +10570,7 @@
           "part": "item (4)",
           "tex": "For $x\\in\\mathbb C\\backslash\\{0\\}$ with $\\Pi(x)\\neq0$, the function\n$$\\mathcal V(x)=C_0\\Pi^\\circ(x)^2\\Pi(x)^{-2}\\exp\\Big(-2\\kappa\\frac{x\\Pi'(x)}{\\Pi(x)}\\Big).$$",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10641,7 +10641,7 @@
           "part": "item (5)",
           "tex": "For $x>0$, the function $B(x)=\\beta/x+\\varrho x$.",
           "semantic_status": "definition-matched",
-          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t\u22641/8. Literal Pi-circ products retain starting indices n\u22651 and n\u22652; U uses beta=q\u00b2/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
+          "alignment_note": "All small-parameter notation uses the actual unique branch a(t). The allowed-domain inclusion and G(t,a(t))=0 are derived from 0<t≤1/8. Literal Pi-circ products retain starting indices n≥1 and n≥2; U uses beta=q²/rho, V uses the actual derivative of the convergent Pi product, and B is the displayed real expression. Earlier product/theta normalizations are proved independently; no estimates are assumed as setup conclusions.",
           "declared_names": [
             "manuscript_small_parameter_domain",
             "manuscript_small_remainder_product",
@@ -10713,7 +10713,7 @@
       "number": "10.11",
       "environment": "lem",
       "tex_label": "lem:small-factors",
-      "tex_line": 2918,
+      "tex_line": 2949,
       "statement_tex": "\\begin{lem}\\label{lem:small-factors}\nNotation and conditions as in Set-up~\\ref{setup:small}, and let $x\\in\\mathbb C$ with $q\\leq|x|\\leq1/q$. Then $\\Pi(x)\\neq0$, $\\mathcal R(x)=\\mathcal V(x)\\mathcal U(x)^2$, and $|\\mathcal V(x)-1|\\leq40\\kappa q$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10770,7 +10770,7 @@
       "number": "10.12",
       "environment": "lem",
       "tex_label": "lem:relative-error",
-      "tex_line": 3009,
+      "tex_line": 3040,
       "statement_tex": "\\begin{lem}\\label{lem:relative-error}\nNotation and conditions as in Set-up~\\ref{setup:small}, and let $x$ be a real number with $q\\leq x\\leq1/q$. Then\n$$\\mathcal U(ix)=1-q^2-iB(x)\\qquad\\text{and}\\qquad |\\mathcal R(ix)-1|\\leq100\\kappa q+4B(x)+3B(x)^2.$$\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10828,7 +10828,7 @@
       "number": "10.13",
       "environment": "defprop",
       "tex_label": "defprop:chord",
-      "tex_line": 3028,
+      "tex_line": 3059,
       "statement_tex": "\\begin{defprop}\\label{defprop:chord}\nLet $t>0$ and $0<a<1$, with the notation of Definition-Propositions~\\ref{defprop:dual} and~\\ref{defprop:product}. The function $y\\rightarrow\\mathcal A_0(\\tfrac12+iy)$ is continuous on $\\mathbb R$. Let\n$$\\mathcal H_0=-\\operatorname{Re}\\int_{-1/(2t)}^{1/(2t)}\\mathcal A_0\\big(\\tfrac12+iy\\big)idy,$$\nwhich depends on $t$ and $a$, and which is written $\\mathcal H_0(t)$ for $0<t<T_*$ and $a=a(t)$. Then\n$$\\mathcal H_0=\\frac{\\pi}{2t}\\int_{-\\tanh\\kappa_0}^{\\tanh\\kappa_0}e^{-\\kappa u}\\frac{(\\tanh^2\\kappa_0-u^2)\\cos(\\kappa\\operatorname{sech}\\kappa_0)+2\\operatorname{sech}\\kappa_0\\sin(\\kappa\\operatorname{sech}\\kappa_0)}{\\operatorname{sech}^2\\kappa_0+(u-1)^2}du.$$\n\\end{defprop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10878,7 +10878,7 @@
       "number": "10.14",
       "environment": "lem",
       "tex_label": "lem:comparison-lower",
-      "tex_line": 3101,
+      "tex_line": 3132,
       "statement_tex": "\\begin{lem}\\label{lem:comparison-lower}\nNotation and conditions as in Set-up~\\ref{setup:small}, and let $\\mathcal H_0(t)$ be as in Definition-Proposition~\\ref{defprop:chord}. Then\n$$\\mathcal H_0(t)>70\\frac\\pi t.$$\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10914,7 +10914,7 @@
       "number": "10.15",
       "environment": "lem",
       "tex_label": "lem:period-error",
-      "tex_line": 3160,
+      "tex_line": 3191,
       "statement_tex": "\\begin{lem}\\label{lem:period-error}\nNotation and conditions as in Set-up~\\ref{setup:small}, and let $\\mathcal H_0(t)$ be as in Definition-Proposition~\\ref{defprop:chord}. Then\n$$|\\mathcal H(t)-\\mathcal H_0(t)|<69\\frac\\pi t.$$\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -10950,7 +10950,7 @@
       "number": "10.16",
       "environment": "prop",
       "tex_label": "prop:small-t",
-      "tex_line": 3242,
+      "tex_line": 3273,
       "statement_tex": "\\begin{prop}\\label{prop:small-t}\nLet $0<t\\leq1/8$, so that $t<T_*$ by Lemma~\\ref{lem:root-upper}. Then\n$$\\mathcal H(t)>\\frac\\pi t>0.$$\n\\end{prop}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11007,7 +11007,7 @@
       "number": "11.1",
       "environment": "deflem",
       "tex_label": "deflem:theta",
-      "tex_line": 3258,
+      "tex_line": 3289,
       "statement_tex": "\\begin{deflem}\\label{deflem:theta}\nFor $t>0$ and $v\\in\\mathbb C$ let\n$$S(v;t)=\\sum_{n\\geq0}(-1)^{\\lfloor n/2\\rfloor}e^{-\\pi tn(n+1)/2}\\sin((2n+1)v).$$\nThe series converges absolutely and locally uniformly on $\\mathbb C$, so $S(\\cdot;t)$ is holomorphic on $\\mathbb C$. For $j\\in\\mathbb N$ let $S^{(j)}(v;t)$ denote the $j$-th derivative of $S(\\cdot;t)$ at $v$, and let $S'=S^{(1)}$ and $S''=S^{(2)}$. For any $j\\in\\mathbb N$, the series of $S(v;t)$ differentiated termwise $j$ times in $v$ converges absolutely to $S^{(j)}(v;t)$. Moreover $S'(0;t)\\neq0$, and $S(v_z;t)\\neq0$ for $z\\in\\mathbb C\\backslash\\Lambda_t$, where $v_z=\\pi z/2$. For $0<a<1$, $z\\in\\mathbb C\\backslash\\Lambda_t$, and $v_a=\\pi a/2$, all denominators below are non-zero, and\n$$A_{t,a}(z)=\\Big(\\frac{\\pi S'(0;t)}{2S(v_a;t)}\\Big)^2\\Big(\\frac{S(v_z-v_a;t)}{S(v_z;t)}\\Big)^2\\exp\\Big((a-1)\\pi\\frac{S'(v_z;t)}{S(v_z;t)}\\Big),$$\n\\begin{align*}\nG(t,a)&=\\frac{\\pi^2}4\\Big(\\Big(\\frac{S'(v_a;t)}{S(v_a;t)}\\Big)^2-\\frac{S''(v_a;t)}{S(v_a;t)}\\Big)-\\frac\\pi t,\\\\\nF(t)&=\\frac{\\pi^2}4\\Big(\\Big(\\frac{S'(\\pi/2;t)}{S(\\pi/2;t)}\\Big)^2-\\frac{S''(\\pi/2;t)}{S(\\pi/2;t)}\\Big).\n\\end{align*}\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11171,7 +11171,7 @@
       "number": "11.2",
       "environment": "lem",
       "tex_label": "lem:dictionary",
-      "tex_line": 3337,
+      "tex_line": 3368,
       "statement_tex": "\\begin{lem}\\label{lem:dictionary}\nThe following objects of \\cite{TAH26} coincide with objects of this paper:\n\\begin{enumerate}\n\\item For $t>0$ and $0<a<1$, \\texttt{ellipticFReal t} $=F(t)$, \\texttt{thetaG t a} $=G(t,a)$, and \\texttt{thetaA t a z} $=A_{t,a}(z)$ for $z\\in\\mathbb C\\backslash\\Lambda_t$.\n\\item For $t>0$ and $0<a<1$, \\texttt{thetaHorizontalPeriod t a} $=\\operatorname{Re}P(t,a)$.\n\\item \\texttt{ellipticCriticalT} $=t_*$ and \\texttt{ellipticVerticalUpper} $=T_*$.\n\\item For $0<t<T_*$, \\texttt{verticalA t} $=a(t)$ and $$\\text{\\texttt{actualPeriodAlong t}}=\\text{\\texttt{originalPeriodAlong t}}=\\mathcal H(t).$$\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11368,7 +11368,7 @@
       "number": "11.3",
       "environment": "lem",
       "tex_label": "lem:Tstar",
-      "tex_line": 3369,
+      "tex_line": 3400,
       "statement_tex": "\\begin{lem}\\label{lem:Tstar}\nThe number $T_*$ satisfies $7/5<T_*<141/100$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11424,7 +11424,7 @@
       "number": "11.4",
       "environment": "lem",
       "tex_label": "lem:positive",
-      "tex_line": 3380,
+      "tex_line": 3411,
       "statement_tex": "\\begin{lem}\\label{lem:positive}\nThe interval $[1/8,17/20]$ is contained in $(0,T_*)$, and $\\mathcal H(t)>3/10000$ for any $t$ with $1/8\\leq t\\leq17/20$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11483,7 +11483,7 @@
       "number": "11.5",
       "environment": "lem",
       "tex_label": "lem:negative",
-      "tex_line": 3387,
+      "tex_line": 3418,
       "statement_tex": "\\begin{lem}\\label{lem:negative}\nThe interval $[9/10,7/5]$ is contained in $(0,T_*)$, and $\\mathcal H(t)<-1/25$ for any $t$ with $9/10\\leq t\\leq7/5$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11542,7 +11542,7 @@
       "number": "11.6",
       "environment": "lem",
       "tex_label": "lem:derivative",
-      "tex_line": 3394,
+      "tex_line": 3425,
       "statement_tex": "\\begin{lem}\\label{lem:derivative}\nThe interval $[17/20,9/10]$ is contained in $(0,T_*)$, and $\\mathcal H'(t)<-1$ for any $t$ with $17/20\\leq t\\leq9/10$. Hence $\\mathcal H$ is strictly decreasing on $[17/20,9/10]$.\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11602,7 +11602,7 @@
       "number": "11.7",
       "environment": "lem",
       "tex_label": "lem:right-boxes",
-      "tex_line": 3403,
+      "tex_line": 3434,
       "statement_tex": "\\begin{lem}\\label{lem:right-boxes}\nThe following hold:\n\\begin{enumerate}\n\\item $G(t,9/10)>1/20$ for any $t$ with $7/5\\leq t\\leq141/100$.\n\\item $\\operatorname{Re}P(t,a)<-7/5$ for any $t$ and $a$ with $7/5\\leq t\\leq141/100$ and $9/10\\leq a<1$.\n\\end{enumerate}\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11679,7 +11679,7 @@
       "number": "11.8",
       "environment": "defthm",
       "tex_label": "defthm:zero",
-      "tex_line": 3423,
+      "tex_line": 3454,
       "statement_tex": "\\begin{defthm}\\label{defthm:zero}\nThe function $\\mathcal H$ of Definition-Proposition~\\ref{defprop:period} has exactly one zero in $(0,T_*)$. We denote the zero by $t_0$. It satisfies $17/20<t_0<9/10$ and $\\mathcal H'(t_0)<-1$, so it is a simple zero. Let $a_0=a(t_0)$.\n\\end{defthm}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11738,7 +11738,7 @@
       "number": "11.9",
       "environment": "deflem",
       "tex_label": "deflem:zero-t",
-      "tex_line": 3442,
+      "tex_line": 3473,
       "statement_tex": "\\begin{deflem}\\label{deflem:zero-t}\nLet $t_-=866227694384/10^{12}$ and $t_+=866227694385/10^{12}$. Then $17/20<t_-<t_+<9/10$ and $\\mathcal H(t_-)>0>\\mathcal H(t_+)$. Hence $t_-<t_0<t_+$.\n\\end{deflem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11826,7 +11826,7 @@
       "number": "11.10",
       "environment": "lem",
       "tex_label": "lem:zero-a",
-      "tex_line": 3458,
+      "tex_line": 3489,
       "statement_tex": "\\begin{lem}\\label{lem:zero-a}\nLet $t_\\pm$ be as in Definition-Lemma~\\ref{deflem:zero-t}, and let\n\\begin{align*}\na_-&=\\frac{4409686737850678150959633307219}{7427640235712281649394745344000},\\\\\na_+&=\\frac{4409686737857433550400689051219}{7427640235712281649394745344000}.\n\\end{align*}\nThen $[t_-,t_+]\\subset(0,T_*)$, and $a_-\\leq a(t)\\leq a_+$ for any $t\\in[t_-,t_+]$. Moreover\n$$\\frac{5936860965140}{10^{13}}<a_-<a_+<\\frac{5936860965150}{10^{13}}.$$\nHence\n$$\\frac{5936860965140}{10^{13}}<a_0<\\frac{5936860965150}{10^{13}}.$$\n\\end{lem}",
       "historical_appendix_candidates": {
         "declarations": [
@@ -11892,7 +11892,7 @@
       "number": "12.1",
       "environment": "defthm",
       "tex_label": "defthm:model",
-      "tex_line": 3496,
+      "tex_line": 3527,
       "statement_tex": "\\begin{defthm}\\label{defthm:model}\nLet $t_0$ and $a_0$ be as in Definition-Theorem~\\ref{defthm:zero}, and let $g_1$ be the function of Definition-Proposition~\\ref{defprop:gm} for $(t,a,m)=(t_0,a_0,1)$, that is,\n$$g_1(z)=i\\exp\\{2(a_0-1)\\zeta_{t_0}(z)+2\\eta(t_0)z\\}\\frac{\\sigma_{t_0}(z-a_0)}{\\sigma_{t_0}(z+a_0)}\\qquad(z\\in\\mathbb C\\backslash\\Lambda_{t_0}).$$\nLet\n$$\\Phi_0=\\Big(\\tfrac12\\big(g_1^{-1}-g_1\\big),\\ \\tfrac i2\\big(g_1^{-1}+g_1\\big),\\ 1\\Big)i\\big(\\wp_{t_0}(z)-\\nu(t_0)\\big)dz,$$\nand for $z\\in\\mathbb C\\backslash\\Lambda_{t_0}$ let $X_0(z)=\\operatorname{Re}\\int_1^z\\Phi_0$, the integral taken along a path in $\\mathbb C\\backslash\\Lambda_{t_0}$ from $1$ to $z$. Then:\n\\begin{enumerate}\n\\item $\\Phi_0$ is a holomorphic $\\Lambda_{t_0}$-periodic $\\mathbb C^3$-valued $1$-form on $\\mathbb C\\backslash\\Lambda_{t_0}$, $X_0(z)$ does not depend on the path, and $X_0(z+\\omega)=X_0(z)$ for $\\omega\\in\\Lambda_{t_0}$. Thus $X_0$ is a well-defined map $\\mathbb T_{t_0}\\backslash\\{0\\}\\rightarrow\\mathbb R^3$ with $X_0(1)=O$. Let $M_0=X_0(\\mathbb T_{t_0}\\backslash\\{0\\})$.\n\\item Notation and conditions as in Set-up~\\ref{setup:normal}. Then $m=1$, $t=t_0$, $a=a_0$, $X(z)=cX_0(z)$ for $z\\in\\mathbb T_{t_0}\\backslash\\{0\\}$, and $M=cM_0=\\{cx:x\\in M_0\\}$.\n\\end{enumerate}\n\\end{defthm}",
       "historical_appendix_candidates": {
         "declarations": [

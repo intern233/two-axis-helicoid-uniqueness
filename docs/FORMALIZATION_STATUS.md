@@ -6,7 +6,7 @@ The main development contains closed source proofs for the numbered mathematical
 
 ## Read the statements, not just the build result
 
-The [clause registry](paper-alignment.json) retains all 92 numbered environments of the unchanged [final manuscript](../paper/two-axis-helicoid-uniqueness.tex), with 228 clause/context entries. Each entry gives the paper text, semantic status, exact declaration and source line, public source hash, and the remaining obligation. These counts are an index, not a completion percentage.
+The [clause registry](paper-alignment.json) retains all 92 numbered environments of the [final manuscript](../paper/two-axis-helicoid-uniqueness.tex) (verbatim preserved from the original reference manuscript `f0e670ec`), with 228 clause/context entries. Each entry gives the paper text, semantic status, exact declaration and source line, public source hash, and the remaining obligation. These counts are an index, not a completion percentage.
 
 `matched` means the listed statement and its scope have been reviewed against the manuscript. `definition-matched` records an object or predicate, not a proof. `partial` identifies a narrower proved result and a remaining gap. `open` means a complete faithful proof is missing. `not-independently-audited` keeps a candidate correspondence unconfirmed. Shared context and interpretations are recorded separately.
 
@@ -61,4 +61,4 @@ Follow the pinned setup in the [README](../README.md), then run `python3 tools/v
 
 The separate alignment roots and their ownership audits cover the exact union recorded in the inventories. They avoid a per-process Linux memory-map limit; no dependency is omitted. Full server validation of the final public commit is recorded separately from earlier work-tree and isolated checks.
 
-The manuscript PDF and LaTeX source are unchanged. Their SHA-256 digests are recorded in the registry. The manuscript's introduction and Appendix A describe an earlier formal snapshot; the current code status is the one documented here.
+All 92 numbered mathematical environments of Sections 1–12 in the manuscript PDF and LaTeX source are preserved verbatim from the original reference manuscript (`f0e670ec`); the frontmatter, introduction's *Formal verification* subsection, *Acknowledgements*, Appendix A (92-row correspondence table), and `[TAH26]` have been updated to match the complete `main` formalization (`255de836` / `b436cbab`), and the current SHA-256 digests are recorded in the registry.

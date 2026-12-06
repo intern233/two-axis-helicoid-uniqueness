@@ -14,10 +14,10 @@ The final paper’s Theorem 1.2 assumes two straight lines with orthogonal direc
 
 | File | Contents |
 | --- | --- |
-| [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | Immutable final paper, 98 pages |
+| [Paper PDF](paper/two-axis-helicoid-uniqueness.pdf) | Complete final paper with authors, acknowledgements, and 92-row Appendix A, 101 pages |
 | [LaTeX source](paper/two-axis-helicoid-uniqueness.tex) | Source of the final paper |
 
-The paper's introduction and Appendix A describe the older formal snapshot at commit `e5d5b1de`. The source and acceptance checks below record the current development. The paper itself has not been changed during this alignment work.
+All 92 numbered mathematical environments in Sections 1–12 remain verbatim identical to the original reference manuscript (`f0e670ec`); the frontmatter (authors, affiliations, alphabetical-order footnote), the introduction's *Formal verification* subsection, the standalone *Acknowledgements* section, Appendix A (92-row correspondence table), and `[TAH26]` are updated to match the complete `main` formalization at verified Lean code commit `255de836` (`b436cbab`).
 
 ## Main statements and scope
 

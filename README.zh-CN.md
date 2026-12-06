@@ -14,10 +14,10 @@ Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathema
 
 | 文件 | 内容 |
 | --- | --- |
-| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | 保持不变的终稿，98 页 |
+| [论文 PDF](paper/two-axis-helicoid-uniqueness.pdf) | 含作者署名、致谢与 92 行完整附录 A 的终稿，101 页 |
 | [LaTeX 源码](paper/two-axis-helicoid-uniqueness.tex) | 终稿的排版源码 |
 
-论文引言及附录 A 描述的是提交 `e5d5b1de` 时的旧形式化快照。当前进展以本仓库源码及下述验收为准。本轮对齐工作没有修改论文。
+正文第 1–12 节全部 92 个编号数学环境与原始终稿（`f0e670ec`）逐字符一致；首页署名/单位/字母表顺序脚注、引言 *Formal verification* 小节、独立 *Acknowledgements* 节、附录 A（92 行完整对应表）及文献 `[TAH26]` 均已同步更新为完整 `main` 分支（已验证 Lean 代码提交 `255de836` / `b436cbab`）的当前状态。
 
 ## 主要命题与范围
 
