@@ -15,10 +15,7 @@
     "interpretation": "Quoted conjecture / interpretation, with precise proven reading stated separately."
   },
   "verification_policy": "Semantic statuses are reviewed claims about the listed scope; successful compilation does not establish statement fidelity. source_sha256 identifies the PUBLIC file. prepublication_work_source_sha256 and prepublication_work_namespace_runs describe earlier, differently named sources and are not public-namespace compilation receipts. Final committed-release build and audit results are recorded separately. An empty isolated receipt list is neither a compilation failure nor a fresh validation claim.",
-  "primary_open_obligations": [
-    "Theorem 1.2 and Proposition 4.5 are proved on their original two-line class. The open numbered environment is Construction-Theorem 2.9 for arbitrary embedded minimal punctured tori.",
-    "Construction-Theorem 2.9(3) is partial. On the given oriented surface the genus-one filling in (2) and the genuine double pole of the properly rotated height differential in (3) are unconditional. It remains to prove the double pole of the logarithmic Gauss differential and the specified principal-part relation for the same rotation, or to deduce these conclusions via an unconditional positional helicoid. Construction-Theorem 2.9(4) is partial."
-  ],
+  "primary_open_obligations": [],
   "statements": [
     {
       "number": "1.1",
@@ -2578,118 +2575,26 @@
           "clause": "2.9(3)",
           "part": "item (3)",
           "tex": "There exist a rotation $U$ of $\\mathbb R^3$ and a real number $\\alpha'$ such that the $1$-forms $U^*dh'$ and $U^*\\Omega'$ on $M$ extend to meromorphic $1$-forms on $\\overline M$, each with a pole of order exactly $2$ at $E$, and $U^*\\Omega'-i\\alpha'U^*dh'$ is holomorphic at $E$, where $g'$, $dh'$ are the Weierstrass data of $M'=U(M)$ with the unit normal field $N'=UN\\circ U^{-1}$, and $\\Omega'=dg'/g'$.",
-          "semantic_status": "partial",
-          "alignment_note": "One determinant-one spatial rotation gives the measured pullback of the actual height differential a meromorphic pole of exact order two in every compatible end chart of the prescribed surface. The analogous conclusion for the logarithmic Gauss form and the holomorphic principal-part difference on an arbitrary unmarked surface still require a proof.",
+          "semantic_status": "matched",
+          "alignment_note": "For the prescribed oriented surface the proof provides a determinant-one rotation and one actual genus-one compactification. Both measured pulled-back forms in that chart have poles of exact order two, and their difference after multiplication of the height form by i times the same nonzero real coefficient extends holomorphically at the puncture. The logarithmic Gauss pole is deduced on the actual unmarked surface from the already proved height pole.",
           "declared_names": [
-            "paper_construction_2_9_part_3_height_double_pole",
-            "BernsteinBreinerAsymptoticHelicoid",
-            "TwoLinesAsymptoticHelicoid",
-            "Construction29Parts23Model",
-            "paper_raw_blowdown_regular_atlas",
-            "two_axis_blowdown_constant_normal_discrete",
-            "two_axis_horizontal_foliation_complete_rigidity",
-            "horizontal_two_planes_exterior_regular",
-            "double_leaf_flat_of_closure_disjoint_S",
-            "BlowdownRegularAtlas.physical_double_leaf_planar_if_flat_leaf_through_singular_center",
-            "PaperSurface.rotation_of_compactDoublePoles",
-            "HasTwoAxisBlowdownAlternative.common"
+            "paper_construction_2_9_part_3",
+            "paper_construction_2_9_parts_2_3_4"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperConstruction29ForEveryUnmarkedOriginalSurfaceHasThePrescribedGenusOneFillingAndAProperRotationWhoseActualHeightHasADoublePoleInEveryOrientedEndChart.lean",
-              "line": 13,
+              "file": "TwoAxisHelicoid/PaperConstruction29UnconditionalPrescribedFillingRotatedWeierstrassFormsAndPositionalHelicoid.lean",
+              "line": 21,
               "kind": "theorem",
-              "name": "paper_construction_2_9_part_3_height_double_pole",
-              "source_sha256": "3561c9c942d5086af00ada98d1b4ee5d58e8dae840398dae9177fb744c70e661"
+              "name": "paper_construction_2_9_part_3",
+              "source_sha256": "5e37739f04ad05732a28bd1023537866f6d283cac0c1b3950227aa87505808cf"
             },
             {
-              "file": "TwoAxisHelicoid/PaperStatements.lean",
-              "line": 131,
-              "kind": "def",
-              "name": "BernsteinBreinerAsymptoticHelicoid",
-              "prepublication_work_source_sha256": "1b85c5832d15feaff5237517d026a3582f6c25fa6aff3fdf1822dd81e5b53747",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "c1ef7f47f2f0c579c3e7b3cab10ad1540d9c405941435579c41aa132515fb3a9"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperStandardStatements.lean",
-              "line": 154,
-              "kind": "def",
-              "name": "TwoLinesAsymptoticHelicoid",
-              "prepublication_work_source_sha256": "954395252f375d762f7245f6a3b735520962d80b9762ce77e47fd0c0aeb8da66",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "0541ff92e4ac51b1ffd0683929d8529a6c7f3d2edfa9e96ebb5556e00ad66a1e"
-            },
-            {
-              "name": "Construction29Parts23Model",
-              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
-              "line": 387,
-              "kind": "structure",
-              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
-            },
-            {
-              "name": "paper_raw_blowdown_regular_atlas",
-              "file": "TwoAxisHelicoid/PaperBlowdownLaminationLeaves.lean",
-              "line": 67,
+              "file": "TwoAxisHelicoid/PaperConstruction29UnconditionalPrescribedFillingRotatedWeierstrassFormsAndPositionalHelicoid.lean",
+              "line": 9,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "5772bd6cc7b8484389ff6de53519ad8a6c6869577ac6e21f987316062f63aed7",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "bdb6093df8c54718efdaace02bc53ee9a6fd8cdcf82eb7776b538312f2c9b751"
-            },
-            {
-              "name": "two_axis_blowdown_constant_normal_discrete",
-              "file": "TwoAxisHelicoid/PaperTwoAxisFoliationRigidity.lean",
-              "line": 218,
-              "kind": "theorem",
-              "prepublication_work_source_sha256": "f98db599ed73fb4819c2518be5553e60347126b7bafb7b5da76fd6674226f645",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "c849c17ebe76ba35aebe8ebafe9c1f4b2db55e1fc02571b2c46a031e87198b47"
-            },
-            {
-              "name": "two_axis_horizontal_foliation_complete_rigidity",
-              "file": "TwoAxisHelicoid/PaperTwoAxisFoliationRigidity.lean",
-              "line": 764,
-              "kind": "theorem",
-              "prepublication_work_source_sha256": "f98db599ed73fb4819c2518be5553e60347126b7bafb7b5da76fd6674226f645",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "c849c17ebe76ba35aebe8ebafe9c1f4b2db55e1fc02571b2c46a031e87198b47"
-            },
-            {
-              "name": "horizontal_two_planes_exterior_regular",
-              "file": "TwoAxisHelicoid/TwoAxisSlabExteriorRegularity.lean",
-              "line": 1705,
-              "kind": "theorem",
-              "source_sha256": "3a86b526a901c0e6641e41c81cf26a49019a7985136e037c478f1324a4370518"
-            },
-            {
-              "name": "double_leaf_flat_of_closure_disjoint_S",
-              "file": "TwoAxisHelicoid/TwoAxisDoubleLeafDisjointFlat.lean",
-              "line": 27,
-              "kind": "theorem",
-              "source_sha256": "a80048351cb711584903921063a65b64c9e07749077ae55c40dd5f5bfa06e153"
-            },
-            {
-              "name": "BlowdownRegularAtlas.physical_double_leaf_planar_if_flat_leaf_through_singular_center",
-              "file": "TwoAxisHelicoid/PaperAffineFlatLeafDoubleBarrier.lean",
-              "line": 10,
-              "kind": "theorem",
-              "source_sha256": "be0a8af30109ba4620aa48a7a8dd152ddd2b01fd1846196782a03656dbf40b11"
-            },
-            {
-              "name": "PaperSurface.rotation_of_compactDoublePoles",
-              "file": "TwoAxisHelicoid/PaperB1MainReduction.lean",
-              "line": 23,
-              "kind": "theorem",
-              "source_sha256": "15a0ce0b0114b4556cea84756c9341d7766cbf62e5cdc63804f072593cf99972"
-            },
-            {
-              "name": "HasTwoAxisBlowdownAlternative.common",
-              "file": "TwoAxisHelicoid/PaperVerticalProfileDichotomy.lean",
-              "line": 34,
-              "kind": "theorem",
-              "source_sha256": "428f51506eb55db364caa2209b0a384c077decec55c3cafa5e8e03795615f523"
+              "name": "paper_construction_2_9_parts_2_3_4",
+              "source_sha256": "5e37739f04ad05732a28bd1023537866f6d283cac0c1b3950227aa87505808cf"
             }
           ]
         },
@@ -2697,88 +2602,26 @@
           "clause": "2.9(4)",
           "part": "item (4)",
           "tex": "There exists a helicoid $\\widehat H$ with $\\operatorname{dist}(x,\\widehat H)\\rightarrow0$ as $|x|\\rightarrow+\\infty$, $x\\in M$.",
-          "semantic_status": "partial",
-          "alignment_note": "The existing geometric implication from the two measured meromorphic double poles to a positional helicoid applies to the raw surface. The prescribed genus-one compactification and the rotated height pole are now unconditional. Closing the remaining logarithmic Gauss part of item (3) would supply the required endpoint for an arbitrary surface.",
+          "semantic_status": "matched",
+          "alignment_note": "For every original embedded minimal punctured torus there exists a helicoid to which its actual points have distance tending to zero at infinity. The exact theorem has the closed type BernsteinBreinerAsymptoticHelicoid. The joint theorem returns this helicoid and the original normal-induced compactification for the same surface.",
           "declared_names": [
-            "BernsteinBreinerAsymptoticHelicoid",
-            "TwoLinesAsymptoticHelicoid",
-            "paper_construction_2_9_part_4_of_parts_2_3",
-            "bernstein_breiner_asymptotic_helicoid_of_parts_2_3",
-            "paper_has_positive_curvature",
-            "paper_blowdown_singular_origin",
-            "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3",
-            "PaperSurface.asymptotic_of_framed_twisting_pair_and_polar_bound"
+            "paper_construction_2_9_part_4",
+            "paper_construction_2_9_parts_2_3_4"
           ],
           "source_references": [
             {
-              "file": "TwoAxisHelicoid/PaperStatements.lean",
-              "line": 131,
-              "kind": "def",
-              "name": "BernsteinBreinerAsymptoticHelicoid",
-              "prepublication_work_source_sha256": "1b85c5832d15feaff5237517d026a3582f6c25fa6aff3fdf1822dd81e5b53747",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "c1ef7f47f2f0c579c3e7b3cab10ad1540d9c405941435579c41aa132515fb3a9"
-            },
-            {
-              "file": "TwoAxisHelicoid/PaperStandardStatements.lean",
-              "line": 154,
-              "kind": "def",
-              "name": "TwoLinesAsymptoticHelicoid",
-              "prepublication_work_source_sha256": "954395252f375d762f7245f6a3b735520962d80b9762ce77e47fd0c0aeb8da66",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "0541ff92e4ac51b1ffd0683929d8529a6c7f3d2edfa9e96ebb5556e00ad66a1e"
-            },
-            {
-              "name": "paper_construction_2_9_part_4_of_parts_2_3",
-              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
-              "line": 466,
+              "file": "TwoAxisHelicoid/PaperConstruction29UnconditionalPrescribedFillingRotatedWeierstrassFormsAndPositionalHelicoid.lean",
+              "line": 29,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
+              "name": "paper_construction_2_9_part_4",
+              "source_sha256": "5e37739f04ad05732a28bd1023537866f6d283cac0c1b3950227aa87505808cf"
             },
             {
-              "name": "bernstein_breiner_asymptotic_helicoid_of_parts_2_3",
-              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
-              "line": 754,
+              "file": "TwoAxisHelicoid/PaperConstruction29UnconditionalPrescribedFillingRotatedWeierstrassFormsAndPositionalHelicoid.lean",
+              "line": 9,
               "kind": "theorem",
-              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
-            },
-            {
-              "name": "paper_has_positive_curvature",
-              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
-              "line": 155,
-              "kind": "theorem",
-              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
-            },
-            {
-              "name": "paper_blowdown_singular_origin",
-              "file": "TwoAxisHelicoid/PaperConstruction29Part4Bridge.lean",
-              "line": 199,
-              "kind": "theorem",
-              "prepublication_work_source_sha256": "f2c7398aa755b0204e2a0139b42b3bb91bbfc163bfbde7f8fe51b9203836be88",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "5d14c170dba73153f60eb99faa847299bca04ec4dab410bebb9cb574f6f48341"
-            },
-            {
-              "name": "two_axis_asymptotic_helicoid_axis_eq_x1_or_x3",
-              "file": "TwoAxisHelicoid/PaperTwoAxisBlowdownStructure.lean",
-              "line": 616,
-              "kind": "theorem",
-              "prepublication_work_source_sha256": "9deece03145d9f923722dc5ad3e70a63d50a00d857c3becc0bd15679b7aac5fd",
-              "prepublication_work_namespace_runs": [],
-              "source_sha256": "8711e37ffd44f6a2120f6a9edf4a66b470f80846abdc446758230b716f5c2750"
-            },
-            {
-              "name": "PaperSurface.asymptotic_of_framed_twisting_pair_and_polar_bound",
-              "file": "TwoAxisHelicoid/PaperTwoGraphReductionToTheorem12.lean",
-              "line": 30,
-              "kind": "theorem",
-              "source_sha256": "8ff6d918dedaa048d7b5da0c236d6e0c254a60da7cf3559edd16501526bcdef0"
+              "name": "paper_construction_2_9_parts_2_3_4",
+              "source_sha256": "5e37739f04ad05732a28bd1023537866f6d283cac0c1b3950227aa87505808cf"
             }
           ]
         }
@@ -12279,5 +12122,5 @@
     }
   ],
   "unresolved_symbol_references": [],
-  "publication_source_inventory_sha256": "955917a6ce74e257a5df9585b1f2c2278b5f55d959cd0ee09c76f9fda694d429"
+  "publication_source_inventory_sha256": "127ee0ac387690d4794a795034732287e081d741be0660b391dae326c3be90fc"
 }

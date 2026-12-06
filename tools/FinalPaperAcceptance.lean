@@ -1,6 +1,7 @@
 import TwoAxisHelicoidPaper
 import TwoAxisHelicoid.PaperSphereTheorem15
 import TwoAxisHelicoid.PaperModelIntegralFormula
+import TwoAxisHelicoid.PaperConstruction29UnconditionalPrescribedFillingRotatedWeierstrassFormsAndPositionalHelicoid
 import TwoAxisHelicoid.PaperConstruction29Part4Bridge
 import Lean.Util.CollectAxioms
 import Lean.Meta.Basic
@@ -46,6 +47,7 @@ run_cmd do
 
   let checks : Array (Name × Name) := #[
     (`TwoAxisHelicoid.Paper.theorem_1_2, `TwoAxisHelicoid.Paper.Theorem12),
+    (`TwoAxisHelicoid.Paper.paper_construction_2_9_part_4, `TwoAxisHelicoid.Paper.BernsteinBreinerAsymptoticHelicoid),
     (`TwoAxisHelicoid.Paper.corollary_1_3, `TwoAxisHelicoid.Paper.Corollary13),
     (`TwoAxisHelicoid.Paper.corollary_1_3_axis_reading, `TwoAxisHelicoid.Paper.Corollary13AxisReading),
     (`TwoAxisHelicoid.Paper.corollary_1_3_hw08, `TwoAxisHelicoid.Paper.Corollary13HW08),
@@ -130,3 +132,39 @@ run_cmd do
       unless #[`propext, `Classical.choice, `Quot.sound].contains ax do
         throwError "MODEL_FORMULA_UNAPPROVED_AXIOM: {ax} in {proof}"
     logInfo m!"MODEL_FORMULA_CHECKED: {proof}; exact explicit statement and axioms"
+
+
+open TwoAxisHelicoid TwoAxisHelicoid.Paper Set Filter Complex Topology in
+open scoped Topology Manifold ContDiff in
+private def expectedUnmarkedConstruction : Prop :=
+  ∀ (s : PaperSurface) {M : Set E3}, s.image = M → ∀ {N : E3 → E3},
+    IsGeometricUnitNormalField M N → ∀ {S : ChartedSpace ℂ M},
+    IsComplexStructureOf M N S →
+    (letI := S
+     ∃ (E : PuncturedComplexEnd M) (J : OnePoint M ≃ₜ PeriodTorus s.modelTorus)
+       (R : E3 ≃ₗᵢ[ℝ] E3) (β : ℝ),
+       E.coord ∈ IsManifold.maximalAtlas 𝓘(ℂ,ℂ) ω M ∧ J OnePoint.infty = 0 ∧
+       (letI := compactifiedEndAtlas E
+        IsManifold 𝓘(ℂ,ℂ) ω (OnePoint M) ∧
+        IsLocalDiffeomorph 𝓘(ℂ,ℂ) 𝓘(ℂ,ℂ) ω (OnePoint.some : M → OnePoint M) ∧
+        InjOn (OnePoint.some : M → OnePoint M) univ ∧
+        range (OnePoint.some : M → OnePoint M) = {OnePoint.infty}ᶜ) ∧
+       paperRotationDeterminant R = 1 ∧ β ≠ 0 ∧
+       let h := rotatedMaterialHeightCoefficient N R E.coord
+       let w := paperChartRotatedOmega N R E.coord
+       MeromorphicAt h 0 ∧ meromorphicOrderAt h 0 = -2 ∧
+       MeromorphicAt w 0 ∧ meromorphicOrderAt w 0 = -2 ∧
+       ∃ Q : ℂ → ℂ, AnalyticAt ℂ Q 0 ∧ ∀ᶠ z in 𝓝[≠] (0:ℂ), w z - I*(β:ℂ)*h z = Q z) ∧
+    ∃ H : Set E3, IsHelicoid H ∧ DistTendsToZero M H
+
+open Lean Elab Command Meta in
+run_cmd do
+  let proof := `TwoAxisHelicoid.Paper.paper_construction_2_9_parts_2_3_4
+  let env ← getEnv
+  let some (.thmInfo info) := env.find? proof | throwError "FINAL_PAPER_INCOMPLETE: {proof}"
+  unless ← liftTermElabM (Meta.isDefEq info.type (mkConst ``expectedUnmarkedConstruction)) do
+    throwError "FINAL_PAPER_WRONG_TYPE: {proof}; expected the original compactification, both pulled-back forms and the positional helicoid"
+  for ax in ← collectAxioms proof do
+    unless #[`propext, `Classical.choice, `Quot.sound].contains ax do
+      throwError "FINAL_PAPER_UNAPPROVED_AXIOM: {ax} in {proof}"
+  logInfo m!"CONSTRUCTION_29_UNMARKED_CHECKED: {proof}"
