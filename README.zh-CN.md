@@ -36,6 +36,14 @@ Weber、Hoffman、Wolf 在 *An embedded genus-one helicoid*（*Annals of Mathema
 
 原始弱位置渐近读法的结论还以 `original_annals_theorem_one_one : OriginalPositionalTheoremOneOne` 和 `placed_original_annals_theorem_one_one : PlacedPositionalJointTheoremOneOne` 独立验收。曲面定义本身的题设是正常假设；把关于所有这类曲面的未证明定理作为额外参数，是另一回事，完整性验收会拒绝后者。
 
+### 范围、证明顺序与忠实性说明
+
+- **拓扑题设与 `[Ric63]`**：`PaperSurface` 通过同胚 `carrier ≃ₜ PuncturedPeriodTorus modelTorus` 直接编码定理 1.2 中的“单端亏格 1 适当嵌入极小曲面，即同胚于穿孔环面（that is, each M_j is homeomorphic to a torus with one point removed）”，与论文定理 1.2 原文表述一致；Richards 的非紧曲面分类定理 `[Ric63]` 本身未在 Lean 中单独形式化。
+- **历史文献实例的归属（`[WHW09]`、`[HW08]`）**：Lean 直接构造了模型曲面 `M₀`、证明 `𝒞 ≠ ∅`，并证明 `IsEmbeddedHe1`、`IsEmbeddedHe1AxisReading` 与 `IsHW08SymmetricNonperiodic` 的存在性与相似唯一性；将 `[WHW09, Theorem 1]` 与 `[HW08, Theorem 1.1]` 所构造的历史具体曲面归入上述曲面类属于文献对应，未在 Lean 中重证那两篇历史存在性论文。
+- **猜想 1.1（`interpretation`）**：`docs/paper-alignment.json` 中条目 `1.1` 标为 `interpretation`，因为原文引述的猜想省略了“在相似意义下唯一”且括号“(the axis)”存在两种读法；注记 1.4 澄清了范围，推论 1.3 已对两种读法分别给出闭合证明。
+- **部分中间结果的无环替代证明顺序（`6.8`、`7.2(2)`、`7.4`、`8.6`、`8.7`、`8.8`）**：这些条款的数学陈述均已忠实且无循环地证明（由 Lean 的无环导入图严格保证），但依赖顺序不同于论文行文——例如 `8.6`（`lem:cap`）与 `8.7`（`prop:cap-parity`）借助已独立闭合的 `𝒞` 类分类迁移显式封帽，而 `8.8`（`thm:m1`）通过几何分支排除证明而非经由 `8.6`/`8.7`。
+- **原命题文件逐字节冻结与历史注释**：`TwoAxisHelicoid/PaperStatements.lean` 与 `TwoAxisHelicoid/PaperStandardStatements.lean` 相对闭合前提交 `30dc6817` 刻意保持逐字节未改，以便审阅者通过 `git diff 30dc6817..HEAD -- TwoAxisHelicoid/PaperStatements.lean` 立即确认主命题未被修改或削弱；因此 `PaperStatements.lean:130`、`PaperStandardStatements.lean:153` 中的旧注释 `(not proved in Lean)` 及早期 `TwoAxisHelicoidFinalAlignment*.lean` 文件头注释反映的是当时快照，而 `Paper.paper_construction_2_9_part_4 : Paper.BernsteinBreinerAsymptoticHelicoid` 与 `Paper.theorem_1_2 : Paper.Theorem12` 现已无条件证明并通过 `FinalPaperAcceptance` 验收。
+
 <details>
 <summary>历史记录：12,660 个模块发布版的对应情况</summary>
 
@@ -70,6 +78,8 @@ lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
 
 公理审计按声明所属模块检查，覆盖私有声明和第三方命名空间，并检查清单中的全部导入模块，包括不产生声明的模块。仅允许 `propext`、`Classical.choice`、`Quot.sound`。`Audit.lean` 另外检查 617 个历史原稿见证声明。源码清单、类型检查与公理审计需要配合使用。
 
+当前完整版中，`lakefile.toml` 声明了 33 个库根模块（`TwoAxisHelicoid`、`TwoAxisHelicoidManuscript`、`TwoAxisHelicoidPaper`、至 `Supplement21` 的 22 个 `TwoAxisHelicoidFinalAlignment*` 入口，以及 8 个原始端几何与全亏格自旋入口 `TwoAxisHelicoidEndGeometry`、`TwoAxisHelicoidOpenSpinNaturality`、`TwoAxisHelicoidSpinResidues`、`TwoAxisHelicoidSingleLeafTopology`、`TwoAxisHelicoidSpinBoundaryGeometry`、`TwoAxisHelicoidSingularSetGeometry`、`TwoAxisHelicoidFirstMergerGeometry`、`TwoAxisHelicoidRawEndGeometry`）。对应的 32 个模块归属公理审计并集精确覆盖全部 17,798 个公开模块（零遗漏）；少量重叠模块在不同审计日志中出现 1–2 个声明数差异仅源于 Lean 4 对跨模块自动生成的共享 `.congr_simp` 引理的归属槽位去重，所有声明均经过公理审计。`tools/verify_release.py` 共执行 60 项检查（58 项 Lean 检查、`LeanVersion` 及构建验证）。
+
 使用当前提交中固定的 `lake-manifest.json`、`lakefile.toml` 与源码清单确定依赖和实际入口。
 
 <details>
@@ -85,7 +95,9 @@ lake env lean -DwarningAsError=true tools/AlignmentAudit.lean
 
 源码、依赖与编译产物均需磁盘空间。所选提交的模块清单与源码清单记录该版的具体规模。Git 忽略编译产物和本地缓存。
 
-[服务器验证记录](docs/validation-2026-12-01.json)完整记录了直至 GitHub 代码提交 `bc32bb00d5ee4bc1925c19c6ec1f6810f7b99f8c` 的精确提交验证：全部 12,660 个模块严格构建通过（`build_exit_code = 0`、`failed = 0`、`blocked = 0`），全部 24 个模块归属公理审计（`Audit`、`PaperAudit`、`AlignmentAudit`..`AlignmentSupplement21Audit`）、程序化 `StatementCheck`、`CheckPaperTheorems` 及全部 22 个加固刚性宇宙双射精确类型检查器（`CheckFinalAlignment`、`CheckFaithfulAlignment`、`CheckSection8Alignment`、`CheckSection8IntegerSpin`、`CheckSection8GeneralSurface`、`CheckConstruction29AndBlowdown`、`CheckTrackACM4AndSmoothSpin`、`CheckTrackA2SlabExterior`、`CheckTrackA2ConicalQuadratic`、`CheckTrackA2CoverAndHalfTurn`、`CheckTrackA2DisjointDoubleLeaf`、`CheckTrackA2AffineHalfspaceBarrier`、`CheckTrackA2AffineFlatBarrier`、`CheckTrackA2HarmonicAndIsolated`、`CheckTrackA2IsolatedOriginNonflat`、`CheckTrackBTwistingConeAndB1`、`CheckTrackBTwoGraphReduction`、`CheckTrackBVerticalProfileDichotomy`、`CheckUniversalCoverAndPerronUniformization`、`CheckUnconditionalDoubleLeafPlanarity`、`CheckBranch2HalfspaceRigidity`、`CheckSection8AllGenusMulticurveSpin`，共检验 157 条精确陈述、零未检类型 `extra` 声明）均以仅含 `[propext, Classical.choice, Quot.sound]` 且 `final_source_integrity = passed` 通过。唯一未完成门禁是 `FinalPaperAcceptance`（全部 4 个负对照、11 条闭合主定理与 2 条模型公式均通过，仅因闭合 `Paper.theorem_1_2 : Paper.Theorem12` 缺失而报告 `incomplete`），因此总验证器退出码仍为 1。构建采用按源码、依赖、工具链与产物哈希校验的内容寻址产物，并保留此前提交（`c54d7e7b`、`1bbcf74d`、`108bb2d0`、`f2833df1`、`7cf6962b`、`4d1a1e91`、`47894e03`）的历史记录。后续任何代码改动仍需针对其新提交另行验证。
+[完整服务器验证记录](docs/validation-2026-12-06.json)记录了 17,798 模块完整版在代码提交 `255de836e7da374eaa925cafb11ed8969734ee9e`（新编译 `4,836` 模块 + 内容寻址复用 `12,962` 模块，`release_receipt_sha256: 6e63fbd6...`）及文档对齐后继提交 `31d965ebf9957f029ee7c9fac4f80b292511e701`（复用全部 `17,798/17,798` 模块，`release_receipt_sha256: 21a4b26c...`）上的严格服务器验收结果：`-j1 -M16384 -DwarningAsError=true` 全部通过，60/60 项发布检查全部通过（`verifier_exit_code = 0`、`final_source_integrity = passed`），`FinalPaperAcceptance` 通过（含 4 项负对照、包括 `Paper.theorem_1_2 : Paper.Theorem12` 与 `Paper.paper_construction_2_9_part_4 : Paper.BernsteinBreinerAsymptoticHelicoid` 在内的 13 条闭合主定理、2 条模型公式与构造定理 2.9(2)–(4)），32 个模块归属公理审计精确覆盖全部 17,798 个公开模块且仅依赖 `[propext, Classical.choice, Quot.sound]`，并且对全部 17,798 个源码文件的独立词法扫描确认 `sorry`、`admit`、`axiom`、`unsafe`、`opaque`、`partial`、`native_decide`、`implemented_by`、`extern` 及元编程旁路全部为 0 命中。
+
+作为历史对照，早期的[服务器验证记录](docs/validation-2026-12-01.json)完整记录了直至 GitHub 代码提交 `bc32bb00d5ee4bc1925c19c6ec1f6810f7b99f8c` 的精确提交验证：全部 12,660 个模块严格构建通过（`build_exit_code = 0`、`failed = 0`、`blocked = 0`），全部 24 个模块归属公理审计（`Audit`、`PaperAudit`、`AlignmentAudit`..`AlignmentSupplement21Audit`）、程序化 `StatementCheck`、`CheckPaperTheorems` 及全部 22 个加固刚性宇宙双射精确类型检查器（`CheckFinalAlignment`、`CheckFaithfulAlignment`、`CheckSection8Alignment`、`CheckSection8IntegerSpin`、`CheckSection8GeneralSurface`、`CheckConstruction29AndBlowdown`、`CheckTrackACM4AndSmoothSpin`、`CheckTrackA2SlabExterior`、`CheckTrackA2ConicalQuadratic`、`CheckTrackA2CoverAndHalfTurn`、`CheckTrackA2DisjointDoubleLeaf`、`CheckTrackA2AffineHalfspaceBarrier`、`CheckTrackA2AffineFlatBarrier`、`CheckTrackA2HarmonicAndIsolated`、`CheckTrackA2IsolatedOriginNonflat`、`CheckTrackBTwistingConeAndB1`、`CheckTrackBTwoGraphReduction`、`CheckTrackBVerticalProfileDichotomy`、`CheckUniversalCoverAndPerronUniformization`、`CheckUnconditionalDoubleLeafPlanarity`、`CheckBranch2HalfspaceRigidity`、`CheckSection8AllGenusMulticurveSpin`，共检验 157 条精确陈述、零未检类型 `extra` 声明）均以仅含 `[propext, Classical.choice, Quot.sound]` 且 `final_source_integrity = passed` 通过。唯一未完成门禁是 `FinalPaperAcceptance`（全部 4 个负对照、11 条闭合主定理与 2 条模型公式均通过，仅因闭合 `Paper.theorem_1_2 : Paper.Theorem12` 缺失而报告 `incomplete`），因此总验证器退出码仍为 1。构建采用按源码、依赖、工具链与产物哈希校验的内容寻址产物，并保留此前提交（`c54d7e7b`、`1bbcf74d`、`108bb2d0`、`f2833df1`、`7cf6962b`、`4d1a1e91`、`47894e03`）的历史记录。后续任何代码改动仍需针对其新提交另行验证。
 
 ## 发布信息
 

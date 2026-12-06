@@ -22,7 +22,17 @@
 | 8.1 与 8.2 | 在连通自旋黎曼面的奇异同调上定义二次加细。限制相容性及双全纯自然性覆盖所有同调类。在任意亏格的紧曲面上，归一化几何 Arf 符号等于原自旋束全纯截面空间的复维数奇偶符号。[同调结论](../TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean) · [奇偶定理](../TwoAxisHelicoid/PaperSpinUnconditionalCompactAtiyahParity.lean) |
 | 第 1–12 节 | 其余编号命题、定义和设置均可按原文条款查阅其具体声明。[逐条索引](paper-alignment.json) |
 
-`PaperStatements.lean` 中 `BernsteinBreinerAsymptoticHelicoid` 的注释与早期 `TwoAxisHelicoidFinalAlignment*` 导入模块中关于定理 1.2 的注释记录当时的进展。当前闭合声明分别为 `paper_construction_2_9_part_4 : BernsteinBreinerAsymptoticHelicoid` 和 `theorem_1_2 : Theorem12`，逐条索引列出了各自的证明。[原命题文件](../TwoAxisHelicoid/PaperStatements.lean) · [早期导入入口](../TwoAxisHelicoidFinalAlignment.lean) · [论文原稿及附录 A](../paper/two-axis-helicoid-uniqueness.tex)
+## 范围、证明顺序与忠实性说明
+
+- **条款统计**：在 [paper-alignment.json](paper-alignment.json) 登记的全部 92 个编号环境（228 个条目）中，`172` 项为 `matched`、`23` 项为 `definition-matched`、`32` 项为 `shared-context`、`1` 项为 `interpretation`（猜想 1.1，由注记 1.4 澄清相似与双轴读法，并由推论 1.3 证明），`open` 与 `partial` 均为 `0`。
+- **拓扑编码（`[Ric63]`）**：`PaperSurface` 直接以 `carrier ≃ₜ PuncturedPeriodTorus modelTorus` 编码定理 1.2 的穿孔环面题设，与论文原文“that is, each M_j is homeomorphic to a torus with one point removed”一致；Richards 非紧曲面分类定理 `[Ric63]` 本身未在 Lean 中单独形式化。
+- **历史文献实例（`[WHW09]`、`[HW08]`）**：Lean 直接构造 `M₀`、证明 `𝒞 ≠ ∅`，并证明 `IsEmbeddedHe1`、`IsEmbeddedHe1AxisReading` 与 `IsHW08SymmetricNonperiodic` 类的存在性与相似唯一性；将 `[WHW09, Theorem 1]` 与 `[HW08, Theorem 1.1]` 的具体历史构造识别为这些类的成员属于文献对应。
+- **无环替代证明顺序（`6.8`、`7.2(2)`、`7.4`、`8.6`、`8.7`、`8.8`）**：上述各条的数学命题均已忠实且无循环地证明（由 Lean 无环模块导入图强制保证），但依赖顺序不同于论文正文（例如 `8.6`、`8.7` 借由已独立闭合的 `𝒞` 类分类迁移显式封帽，`8.8` 通过几何分支排除而非经由 `8.6`/`8.7` 证明）。
+- **原命题文件逐字节冻结与历史注释**：`TwoAxisHelicoid/PaperStatements.lean` 与 `TwoAxisHelicoid/PaperStandardStatements.lean` 相对闭合前提交 `30dc6817` 保持逐字节不变，以直接证明 `Theorem12`、`BernsteinBreinerAsymptoticHelicoid` 与 `PaperSurface` 从未被改动。因此 `PaperStatements.lean:130`、`PaperStandardStatements.lean:153` 中的旧注释 `(not proved in Lean)` 及早期 `TwoAxisHelicoidFinalAlignment*.lean` 文件头注释描述的是早期阶段；当前闭合声明分别为 `paper_construction_2_9_part_4 : BernsteinBreinerAsymptoticHelicoid` 和 `theorem_1_2 : Theorem12`。[原命题文件](../TwoAxisHelicoid/PaperStatements.lean) · [标准位置命题文件](../TwoAxisHelicoid/PaperStandardStatements.lean) · [早期导入入口](../TwoAxisHelicoidFinalAlignment.lean) · [论文原稿及附录 A](../paper/two-axis-helicoid-uniqueness.tex)
+
+## 完整 17,798 模块服务器验证记录
+
+完整 17,798 模块代码库在精确提交上的服务器验证记录保存在 [validation-2026-12-06.json](validation-2026-12-06.json)，涵盖代码提交 `255de836e7da374eaa925cafb11ed8969734ee9e`（`release_receipt_sha256: 6e63fbd6...`）与文档对齐提交 `31d965ebf9957f029ee7c9fac4f80b292511e701`（`release_receipt_sha256: 21a4b26c...`）：全部 `17,798/17,798` 模块在 `-j1 -M16384 -DwarningAsError=true` 下编译通过，60/60 项发布检查全部通过（`verifier_exit_code = 0`、`final_source_integrity = passed`、`FinalPaperAcceptance` 通过），32/32 个模块归属公理审计覆盖 100% 全部 17,798 个公开模块且仅依赖 `[propext, Classical.choice, Quot.sound]`，全库 17,798 文件敏感词扫描结果为 0 命中。
 
 <details>
 <summary>历史记录：12,660 个模块发布版当时的范围与缺口</summary>
