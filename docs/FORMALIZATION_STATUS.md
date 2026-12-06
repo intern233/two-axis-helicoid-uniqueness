@@ -2,7 +2,7 @@
 
 **English** | [简体中文](FORMALIZATION_STATUS.zh-CN.md)
 
-The original asymptotic Annals conjecture has closed Lean proofs. **The whole final paper is not yet faithfully formalized.** In particular, its broader Theorem 1.2 has no closed proof in this release. The completion check deliberately reports that missing theorem as a failure.
+The main development contains closed source proofs for the numbered mathematical claims. The final Construction-Theorem 2.9(2)–(4) compiled on the server under the strict settings and each audit reports only `propext`, `Classical.choice` and `Quot.sound`. Independent whole-project compilation from clean artifacts is in progress.
 
 ## Read the statements, not just the build result
 
@@ -12,7 +12,20 @@ The [clause registry](paper-alignment.json) retains all 92 numbered environments
 
 Source hashes refer to the published `TwoAxisHelicoid` files. Evidence explicitly labelled `prepublication_work_*` belongs to earlier differently named files; it must not be treated as a compilation receipt for the published file. Committed-release verification is separate.
 
-## What is closed, and what is missing
+## Closed paper statements
+
+| Item | Source and scope |
+| --- | --- |
+| 1.1, 1.2 and 1.3 | The quoted conjecture is read up to positive similarity. Corollary 1.3 gives existence and uniqueness under both readings of “the axis”. Theorem 1.2 requires only the original two-line and surface hypotheses. [Closed theorem](../TwoAxisHelicoid/PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction.lean) |
+| 2.9 | For the prescribed unit normal and its induced complex structure on the original surface, there is a genus-one filling and one proper rotation. Both pulled-back forms have double poles at the same puncture and their specified difference is holomorphic there. A helicoid satisfies the positional distance conclusion for every original surface. [Joint theorem](../TwoAxisHelicoid/PaperConstruction29UnconditionalPrescribedFillingRotatedWeierstrassFormsAndPositionalHelicoid.lean) |
+| 4.5 | Given the two orthogonal line directions the proof produces an asymptote. For every specified helicoidal asymptote it proves a single C¹ graph end, identifies the two supplied lines as axis and ruling in either order, and proves class membership. [Proposition 4.5](../TwoAxisHelicoid/PaperEveryOriginalPairOfOrthogonalContainedLinesGivesTheHelicoidAndAllConclusionsOfProposition45.lean) |
+| 8.1 and 8.2 | The quadratic refinement is defined on singular homology for connected spin Riemann surfaces. Restriction and biholomorphic naturality are proved on all classes. On compact surfaces of arbitrary genus the normalized geometric Arf sign equals the parity sign of the dimension of the original holomorphic section space. [Homology](../TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean) · [Parity](../TwoAxisHelicoid/PaperSpinUnconditionalCompactAtiyahParity.lean) |
+| Sections 1–12 | The registry supplies the precise clause and declarations, including definitions, for the remaining numbered items. [Clause index](paper-alignment.json) |
+
+The heading on `BernsteinBreinerAsymptoticHelicoid` in the original statements file records an earlier stage. Its current proof is `paper_construction_2_9_part_4 : BernsteinBreinerAsymptoticHelicoid`.
+
+<details>
+<summary>Historical scope and remaining questions in the 12,660-module release</summary>
 
 | Final-paper item | Current result |
 | --- | --- |
@@ -26,11 +39,13 @@ Source hashes refer to the published `TwoAxisHelicoid` files. Evidence explicitl
 
 The present geometric obstruction to Theorem 1.2 occurs between the proved blowdown lamination/one-sided multigraph barriers and the global foliation/compactification step: proving stability/parallel foliation and relative closedness of global blowdown leaves from raw embedded minimal-disk geometry (producing `Construction29Parts23Model`) remains open. These conclusions have not been inserted into the candidate-surface definition.
 
+</details>
+
 ## Reproduce the checks
 
 Follow the pinned setup in the [README](../README.md), then run `python3 tools/verify_release.py`. The script checks source and dependency inventories, a strict build, exact theorem types, and module-ownership axiom audits. Every published module must be covered, including modules defining no declarations. Only `propext`, `Classical.choice`, and `Quot.sound` are allowed.
 
-`tools/CheckPaperTheorems.lean` is a progress check and accepts explicitly conditional results. `tools/FinalPaperAcceptance.lean` requires `Paper.theorem_1_2 : Paper.Theorem12`, without an extra theorem argument, and tests negative controls against the conditional substitutes. **The latter check currently fails.** Even a future pass of this main-theorem check would not replace the clause-level review of all intermediate statements.
+`CheckPaperTheorems.lean` checks intermediate results, including conditional versions. `FinalPaperAcceptance.lean` checks the closed type of Theorem 1.2 with four negative controls, the original conjecture statements, and the joint conclusion and positional asymptote of Construction-Theorem 2.9. The clause index identifies the expected paper scope beyond these type checks.
 
 The separate alignment roots and their ownership audits cover the exact union recorded in the inventories. They avoid a per-process Linux memory-map limit; no dependency is omitted. Full server validation of the final public commit is recorded separately from earlier work-tree and isolated checks.
 

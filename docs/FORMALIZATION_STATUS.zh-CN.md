@@ -2,7 +2,7 @@
 
 [English](FORMALIZATION_STATUS.md) | **简体中文**
 
-含渐近螺旋端题设的原始 Annals 猜想已有闭合 Lean 证明。**整份终稿仍未完成忠实形式化。** 尤其是范围更宽的定理 1.2，本版本没有闭合证明。完整性检查会如实报告该定理缺失并失败。
+主分支已有论文编号结论的闭合源码。最后接入的一般构造定理 2.9(2)–(4) 已在服务器严格编译，逐项公理审计仅列出 `propext`、`Classical.choice`、`Quot.sound`。全库独立冷编译仍在进行。
 
 ## 核对命题，不能只看编译结果
 
@@ -12,7 +12,20 @@
 
 源码哈希对应公开的 `TwoAxisHelicoid` 文件。标为 `prepublication_work_*` 的证据来自改名前的工作文件，不能作为公开文件的编译回执。公开提交的完整验证另外记录。
 
-## 已闭合结论与缺口
+## 已闭合的论文陈述
+
+| 条目 | 源码与适用范围 |
+| --- | --- |
+| 1.1、1.2 与 1.3 | 原文引用的猜想按正相似等价理解。推论 1.3 对“轴”的两种读法分别给出存在性与唯一性。定理 1.2 仅以原始曲面和两条直线为题设。[闭合定理](../TwoAxisHelicoid/PaperTheOriginalTwoAxisUniquenessTheoremFromTheRegularTangentPetalObstruction.lean) |
+| 2.9 | 对原曲面给定的单位法向及其诱导复结构，构造亏格一紧化和同一个保向旋转。两个拉回微分在同一补点均有二阶极点，指定的差在该点全纯。对任意原曲面均推出位置距离趋于零的渐近螺旋面。[联合定理](../TwoAxisHelicoid/PaperConstruction29UnconditionalPrescribedFillingRotatedWeierstrassFormsAndPositionalHelicoid.lean) |
+| 4.5 | 给定两条方向正交的直线，证明先给出渐近螺旋面，再对任一指定的渐近螺旋面推出单层 C¹ 图端、两条原直线分别为轴与母线的二择以及曲面类成员资格。[命题 4.5](../TwoAxisHelicoid/PaperEveryOriginalPairOfOrthogonalContainedLinesGivesTheHelicoidAndAllConclusionsOfProposition45.lean) |
+| 8.1 与 8.2 | 在连通自旋黎曼面的奇异同调上定义二次加细。限制相容性及双全纯自然性覆盖所有同调类。在任意亏格的紧曲面上，归一化几何 Arf 符号等于原自旋束全纯截面空间的复维数奇偶符号。[同调结论](../TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean) · [奇偶定理](../TwoAxisHelicoid/PaperSpinUnconditionalCompactAtiyahParity.lean) |
+| 第 1–12 节 | 其余编号命题、定义和设置均可按原文条款查阅其具体声明。[逐条索引](paper-alignment.json) |
+
+原始命题文件中 `BernsteinBreinerAsymptoticHelicoid` 的注释描述早期阶段。现有证明为 `paper_construction_2_9_part_4 : BernsteinBreinerAsymptoticHelicoid`。
+
+<details>
+<summary>历史记录：12,660 个模块发布版当时的范围与缺口</summary>
 
 | 终稿部分 | 当前结果 |
 | --- | --- |
@@ -26,11 +39,13 @@
 
 定理 1.2 当前的几何断点位于已证明的爆破叠层/单侧多图障壁与全局叶状化/紧化步骤之间：尚缺从原始嵌入极小圆盘几何推出全局爆破叶的稳定性、平行叶状结构与相对闭性（以构造 `Construction29Parts23Model`）。这些结论没有被加入候选曲面的定义作为前提。
 
+</details>
+
 ## 复现检查
 
 按 [README](../README.zh-CN.md) 配置固定环境，再运行 `python3 tools/verify_release.py`。脚本检查源码与依赖清单、严格编译、精确命题类型及模块归属公理审计。每个公开模块都必须覆盖，包括没有声明的模块。公理仅允许 `propext`、`Classical.choice`、`Quot.sound`。
 
-`tools/CheckPaperTheorems.lean` 是允许显式条件性结果的进度检查。`tools/FinalPaperAcceptance.lean` 要求没有额外定理参数的 `Paper.theorem_1_2 : Paper.Theorem12`，并用负对照拒绝条件性替代品。**后一个检查目前失败。** 即使将来主定理检查通过，也不能代替全部中间命题的逐项核对。
+`CheckPaperTheorems.lean` 检查包括条件性归约在内的中间结果。`FinalPaperAcceptance.lean` 通过四项负对照检验定理 1.2 的闭合类型，并检查原猜想、构造定理 2.9 的联合结论及其位置渐近螺旋面。其余编号条款的论文范围可在逐条索引中查阅。
 
 各独立对齐入口及其归属审计共同覆盖清单记录的完整并集。拆分入口用于避免 Linux 单进程内存映射数量上限，没有省略依赖。最终公开提交的服务器验证与此前工作树检查、单文件检查分别记录。
 
