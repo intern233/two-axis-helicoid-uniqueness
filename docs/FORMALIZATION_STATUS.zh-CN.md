@@ -2,7 +2,7 @@
 
 [English](FORMALIZATION_STATUS.md) | **简体中文**
 
-主分支已有论文编号结论的闭合源码。最后接入的一般构造定理 2.9(2)–(4) 已在服务器严格编译，逐项公理审计仅列出 `propext`、`Classical.choice`、`Quot.sound`。全库独立冷编译仍在进行。
+主分支已有论文编号结论的闭合源码。最后接入的一般构造定理 2.9(2)–(4) 已在服务器严格编译，逐项公理审计仅列出 `propext`、`Classical.choice`、`Quot.sound`。整库验证按确切的 Git 提交查阅下述发布回执。
 
 ## 核对命题，不能只看编译结果
 
@@ -22,7 +22,7 @@
 | 8.1 与 8.2 | 在连通自旋黎曼面的奇异同调上定义二次加细。限制相容性及双全纯自然性覆盖所有同调类。在任意亏格的紧曲面上，归一化几何 Arf 符号等于原自旋束全纯截面空间的复维数奇偶符号。[同调结论](../TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean) · [奇偶定理](../TwoAxisHelicoid/PaperSpinUnconditionalCompactAtiyahParity.lean) |
 | 第 1–12 节 | 其余编号命题、定义和设置均可按原文条款查阅其具体声明。[逐条索引](paper-alignment.json) |
 
-原始命题文件中 `BernsteinBreinerAsymptoticHelicoid` 的注释描述早期阶段。现有证明为 `paper_construction_2_9_part_4 : BernsteinBreinerAsymptoticHelicoid`。
+`PaperStatements.lean` 中 `BernsteinBreinerAsymptoticHelicoid` 的注释与早期 `TwoAxisHelicoidFinalAlignment*` 导入模块中关于定理 1.2 的注释记录当时的进展。当前闭合声明分别为 `paper_construction_2_9_part_4 : BernsteinBreinerAsymptoticHelicoid` 和 `theorem_1_2 : Theorem12`，逐条索引列出了各自的证明。[原命题文件](../TwoAxisHelicoid/PaperStatements.lean) · [早期导入入口](../TwoAxisHelicoidFinalAlignment.lean) · [论文原稿及附录 A](../paper/two-axis-helicoid-uniqueness.tex)
 
 <details>
 <summary>历史记录：12,660 个模块发布版当时的范围与缺口</summary>
@@ -42,6 +42,8 @@
 </details>
 
 ## 复现检查
+
+在待查提交的干净检出目录中运行 `python3 tools/verify_release.py --jobs 1 --output ../release-check`，然后打开新生成的 `../release-check/receipt.json`。将 `git_head` 与 `git rev-parse HEAD` 的完整 SHA 比对。成功回执的 `status` 为 `passed`、`exit_code` 为 0、`final_source_integrity` 为 `passed`，各项检查的退出码和结果保存在 `checks`。核查完整编译还须确认 `skip_build` 为 `false`，且存在成功的 `Build`，或与同一提交匹配且通过 `ContentAddressedBuild` 的完整构建回执。若要声称从头编译，还需确认起始目录没有既有的本项目编译产物。旧发布的验证回执对应各自列出的提交。[发布验证脚本](../tools/verify_release.py) · [完整构建回执的校验规则](../tools/content_build_receipt.py)
 
 按 [README](../README.zh-CN.md) 配置固定环境，再运行 `python3 tools/verify_release.py`。脚本检查源码与依赖清单、严格编译、精确命题类型及模块归属公理审计。每个公开模块都必须覆盖，包括没有声明的模块。公理仅允许 `propext`、`Classical.choice`、`Quot.sound`。
 

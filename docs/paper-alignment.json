@@ -108,7 +108,7 @@
           "part": "statement",
           "tex": "\\begin{thm}\\label{thm:two-lines}\nLet $M_1,M_2\\subset\\mathbb R^3$ be connected, properly embedded minimal surfaces of genus $1$ with one end, that is, each $M_j$ is homeomorphic to a torus with one point removed. Assume that each $M_j$ contains two straight lines with orthogonal directions. Then $M_1$ and $M_2$ are similar: there exist a real number $\\lambda>0$ and a Euclidean isometry $U$ of $\\mathbb R^3$, orientation preserving or reversing, with\n$$M_2=\\lambda U(M_1).$$\n\\end{thm}",
           "semantic_status": "matched",
-          "alignment_note": "The unconditional declaration TwoAxisHelicoid.Paper.theorem_1_2 has exactly the original unmarked type Paper.Theorem12. Both axes may have arbitrary affine offsets. The proof derives an actual asymptotic helicoid in the contained-axis branches and rules out the perpendicular branch using the same once-traversed regular tangent petal on the same extraction and the same embedded surface. The source verification includes the standard three-axiom audit. The more general no-axis assertions in Section 2 and Proposition 4.5 remain separate.",
+          "alignment_note": "The unconditional declaration TwoAxisHelicoid.Paper.theorem_1_2 has exactly the original unmarked type Paper.Theorem12. Both axes may have arbitrary affine offsets. The proof derives an actual asymptotic helicoid in the contained-axis branches and rules out the perpendicular branch using the same once-traversed regular tangent petal on the same extraction and the same embedded surface. The source verification includes the standard three-axiom audit. Construction-Theorem 2.9 independently proves the end conclusions for every original surface. Proposition 4.5 proves the graph, axis and ruling conclusions for the two-line class.",
           "declared_names": [
             "theorem_1_2",
             "Theorem12",
@@ -2526,10 +2526,12 @@
           "part": "item (1)",
           "tex": "$M$ is not contained in any plane, so for any rotation $R$ of $\\mathbb R^3$ the coordinate $x_3$ is not constant on $R(M)$ and the Weierstrass data of $R(M)$ with the unit normal field $RN\\circ R^{-1}$ are defined (Definition~\\ref{defn:weierstrass}).",
           "semantic_status": "matched",
-          "alignment_note": "From the raw properly embedded minimal punctured torus and its given actual geometric unit normal: nonplanarity, height nonconstancy after every proper rotation, a constructed induced analytic atlas, and analytic height/meromorphic Gauss and logarithmic forms in every maximal chart. No end or axes premise. Parts (2)--(4) remain separate open obligations.",
+          "alignment_note": "For each original surface, its given geometric unit normal N and every proper rotation R, paper_construction_2_9_part_1 proves nonplanarity, nonconstant height and existence of an analytic atlas induced by the rotated normal. In every maximal finite chart, paper_chart_forms_regular gives holomorphic height, meromorphic Gauss map and meromorphic logarithmic Gauss differential. The rotation pullback identity below identifies the actual coefficients in charts of the original surface. The same coefficients extend at the marked point in 2.9(3).",
           "declared_names": [
             "paper_construction_2_9_part_1",
-            "geometric_unit_normal_has_induced_atlas"
+            "geometric_unit_normal_has_induced_atlas",
+            "paper_chart_forms_regular",
+            "a_proper_rotation_identifies_the_literal_pulled_back_chart_forms_with_both_measured_coefficients"
           ],
           "source_references": [
             {
@@ -2549,6 +2551,20 @@
               "prepublication_work_source_sha256": "1fb901cd0638dcb23b487d9d67d38558305965a583c2e37715b5ac65a90c515e",
               "prepublication_work_namespace_runs": [],
               "source_sha256": "04673c1a4e7ea3c5e083d8e693c3c7a16e26e2b469a7b051ecb790f482da47d0"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualWeierstrassCoefficients.lean",
+              "line": 43,
+              "kind": "theorem",
+              "name": "paper_chart_forms_regular",
+              "source_sha256": "a8ebc47fa99d04fc9b52456c2ba9539c6b95dd6a9bc16aca5de613ea7ae41749"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperEveryProperSpatialRotationPullsTheLiteralWeierstrassEndFormsBackToTheMeasuredOriginalParameterCoefficients.lean",
+              "line": 20,
+              "kind": "theorem",
+              "name": "a_proper_rotation_identifies_the_literal_pulled_back_chart_forms_with_both_measured_coefficients",
+              "source_sha256": "fc0d0dfb50bbc6da08a67907cf7bbf53c864f2742dfcc477b209e26c768b0afb"
             }
           ]
         },
@@ -2576,10 +2592,12 @@
           "part": "item (3)",
           "tex": "There exist a rotation $U$ of $\\mathbb R^3$ and a real number $\\alpha'$ such that the $1$-forms $U^*dh'$ and $U^*\\Omega'$ on $M$ extend to meromorphic $1$-forms on $\\overline M$, each with a pole of order exactly $2$ at $E$, and $U^*\\Omega'-i\\alpha'U^*dh'$ is holomorphic at $E$, where $g'$, $dh'$ are the Weierstrass data of $M'=U(M)$ with the unit normal field $N'=UN\\circ U^{-1}$, and $\\Omega'=dg'/g'$.",
           "semantic_status": "matched",
-          "alignment_note": "For the prescribed oriented surface the proof provides a determinant-one rotation and one actual genus-one compactification. Both measured pulled-back forms in that chart have poles of exact order two, and their difference after multiplication of the height form by i times the same nonzero real coefficient extends holomorphically at the puncture. The logarithmic Gauss pole is deduced on the actual unmarked surface from the already proved height pole.",
+          "alignment_note": "For the prescribed oriented surface the proof provides a determinant-one rotation and one actual genus-one compactification. Both measured pulled-back forms in that chart have poles of exact order two, and their difference after multiplication of the height form by i times the same nonzero real coefficient extends holomorphically at the puncture. The logarithmic Gauss pole is deduced on the actual unmarked surface from the already proved height pole. At finite points the rotation pullback identity identifies the two expressions with the height and logarithmic Gauss coefficients of the rotated immersion. The finite-chart regularity proved in 2.9(1) and the puncture-germ assertion together give the meromorphic extension on the compactification.",
           "declared_names": [
             "paper_construction_2_9_part_3",
-            "paper_construction_2_9_parts_2_3_4"
+            "paper_construction_2_9_parts_2_3_4",
+            "paper_chart_forms_regular",
+            "a_proper_rotation_identifies_the_literal_pulled_back_chart_forms_with_both_measured_coefficients"
           ],
           "source_references": [
             {
@@ -2595,6 +2613,20 @@
               "kind": "theorem",
               "name": "paper_construction_2_9_parts_2_3_4",
               "source_sha256": "5e37739f04ad05732a28bd1023537866f6d283cac0c1b3950227aa87505808cf"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperActualWeierstrassCoefficients.lean",
+              "line": 43,
+              "kind": "theorem",
+              "name": "paper_chart_forms_regular",
+              "source_sha256": "a8ebc47fa99d04fc9b52456c2ba9539c6b95dd6a9bc16aca5de613ea7ae41749"
+            },
+            {
+              "file": "TwoAxisHelicoid/PaperEveryProperSpatialRotationPullsTheLiteralWeierstrassEndFormsBackToTheMeasuredOriginalParameterCoefficients.lean",
+              "line": 20,
+              "kind": "theorem",
+              "name": "a_proper_rotation_identifies_the_literal_pulled_back_chart_forms_with_both_measured_coefficients",
+              "source_sha256": "fc0d0dfb50bbc6da08a67907cf7bbf53c864f2742dfcc477b209e26c768b0afb"
             }
           ]
         },
@@ -4217,7 +4249,7 @@
           "part": "item (1)",
           "tex": "The restrictions $R_Z|_M$ and $R_L|_M$ are maps of $M$ onto $M$ and extend to antiholomorphic involutions $\\widehat R_Z$ and $\\widehat R_L$ of $\\overline M$ with $\\widehat R_Z(E)=\\widehat R_L(E)=E$.",
           "semantic_status": "matched",
-          "alignment_note": "Actual arbitrary unit normal and its induced complex structure, actual ambient half-turns, compactified anti-holomorphic involutions, exact fixed sets, and commuting holomorphic product. For the stated standard-position class, a genuine holomorphic puncture compactification is now CONSTRUCTED internally for the SAME arbitrary given normal-induced atlas; no E or model atlas is an extra premise. The broader raw-surface compactification in 2.9(2) remains separate.",
+          "alignment_note": "Actual arbitrary unit normal and its induced complex structure, actual ambient half-turns, compactified anti-holomorphic involutions, exact fixed sets, and commuting holomorphic product. For the stated standard-position class, a genuine holomorphic puncture compactification is now CONSTRUCTED internally for the SAME arbitrary given normal-induced atlas; no E or model atlas is an extra premise. Construction-Theorem 2.9(2) supplies the conformal filling for the broader unmarked surface class.",
           "declared_names": [
             "paper_definition_lemma_5_1",
             "paper_standard_compactified_schwarz"
@@ -4248,7 +4280,7 @@
           "part": "item (2)",
           "tex": "$\\Fix(\\widehat R_Z)=Z\\cup\\{E\\}$ and $\\Fix(\\widehat R_L)=L\\cup\\{E\\}$, where $\\Fix$ denotes the fixed point set.",
           "semantic_status": "matched",
-          "alignment_note": "Actual arbitrary unit normal and its induced complex structure, actual ambient half-turns, compactified anti-holomorphic involutions, exact fixed sets, and commuting holomorphic product. For the stated standard-position class, a genuine holomorphic puncture compactification is now CONSTRUCTED internally for the SAME arbitrary given normal-induced atlas; no E or model atlas is an extra premise. The broader raw-surface compactification in 2.9(2) remains separate.",
+          "alignment_note": "Actual arbitrary unit normal and its induced complex structure, actual ambient half-turns, compactified anti-holomorphic involutions, exact fixed sets, and commuting holomorphic product. For the stated standard-position class, a genuine holomorphic puncture compactification is now CONSTRUCTED internally for the SAME arbitrary given normal-induced atlas; no E or model atlas is an extra premise. Construction-Theorem 2.9(2) supplies the conformal filling for the broader unmarked surface class.",
           "declared_names": [
             "paper_definition_lemma_5_1",
             "paper_standard_compactified_schwarz"
@@ -4279,7 +4311,7 @@
           "part": "item (3)",
           "tex": "$\\rho:=\\widehat R_Z\\widehat R_L=\\widehat R_L\\widehat R_Z$ is a holomorphic involution of $\\overline M$ with $\\rho(E)=E$ whose restriction to $M$ is $R_ZR_L|_M$ (Proposition~\\ref{prop:standard}(5)).",
           "semantic_status": "matched",
-          "alignment_note": "Actual arbitrary unit normal and its induced complex structure, actual ambient half-turns, compactified anti-holomorphic involutions, exact fixed sets, and commuting holomorphic product. For the stated standard-position class, a genuine holomorphic puncture compactification is now CONSTRUCTED internally for the SAME arbitrary given normal-induced atlas; no E or model atlas is an extra premise. The broader raw-surface compactification in 2.9(2) remains separate.",
+          "alignment_note": "Actual arbitrary unit normal and its induced complex structure, actual ambient half-turns, compactified anti-holomorphic involutions, exact fixed sets, and commuting holomorphic product. For the stated standard-position class, a genuine holomorphic puncture compactification is now CONSTRUCTED internally for the SAME arbitrary given normal-induced atlas; no E or model atlas is an extra premise. Construction-Theorem 2.9(2) supplies the conformal filling for the broader unmarked surface class.",
           "declared_names": [
             "paper_definition_lemma_5_1",
             "paper_standard_compactified_schwarz"
@@ -4672,7 +4704,7 @@
           "part": "item (1)",
           "tex": "There exist $t>0$ and a biholomorphism $J:\\overline M\\rightarrow\\mathbb T_t$ satisfying $(*)$.",
           "semantic_status": "matched",
-          "alignment_note": "For the SAME actual embedded surface with arbitrary unit normal and induced atlas, the given holomorphic puncture compactification admits a biholomorphic rhombic marking J, taking infinity to zero and simultaneously intertwining both actual half-turns. The proof constructs connected fixed circles, applies the proved genus-one uniformization, and derives the real lattice normalization. For the stated standard-position class, a genuine holomorphic puncture compactification is now CONSTRUCTED internally for the SAME arbitrary given normal-induced atlas; no E or model atlas is an extra premise. The broader raw-surface compactification in 2.9(2) remains separate.",
+          "alignment_note": "For the SAME actual embedded surface with arbitrary unit normal and induced atlas, the given holomorphic puncture compactification admits a biholomorphic rhombic marking J, taking infinity to zero and simultaneously intertwining both actual half-turns. The proof constructs connected fixed circles, applies the proved genus-one uniformization, and derives the real lattice normalization. For the stated standard-position class, a genuine holomorphic puncture compactification is now CONSTRUCTED internally for the SAME arbitrary given normal-induced atlas; no E or model atlas is an extra premise. Construction-Theorem 2.9(2) supplies the conformal filling for the broader unmarked surface class.",
           "declared_names": [
             "paper_actual_rhombic_marking_exists",
             "paper_standard_rhombic_marking_exists"
@@ -5296,7 +5328,7 @@
           "part": "shared hypotheses / definitions",
           "tex": "\\begin{defthm}\\label{defthm:normal-form}\nLet $M\\in\\mathcal C$ be in standard position. Then there exist a unit normal field $N$ of $M$, numbers $t>0$, $a\\in(0,1)$, and $c\\in\\mathbb R\\backslash\\{0\\}$, an integer $m$, and a biholomorphism $X=(X_1,X_2,X_3):\\mathbb T_t\\backslash\\{0\\}\\rightarrow M$, for the complex structure of $(M,N)$, with the following properties, where $g$ and $dh$ are the Weierstrass data of $(M,N)$ pulled back by $X$, and $X$, $g$, $dh$ are also regarded as $\\Lambda_t$-periodic objects on $\\mathbb C\\backslash\\Lambda_t$:\n",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Theorem 1.2 has its own closed proof, Paper.theorem_1_2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8"
@@ -5327,7 +5359,7 @@
           "part": "item (1)",
           "tex": "$X$ is the restriction to $\\mathbb T_t\\backslash\\{0\\}$ of the inverse of a biholomorphism $\\overline M\\rightarrow\\mathbb T_t$ that maps $E$ to $0$, where $\\overline M=M\\cup\\{E\\}$ is as in Construction-Theorem~\\ref{consthm:bb}(2) for $(M,N)$, and $X(1)=O$. For $z\\in\\mathbb C\\backslash\\Lambda_t$,\n$$X(\\overline z)=R_L(X(z)),\\qquad X(-\\overline z)=R_Z(X(z)),\\qquad\\text{and}\\qquad X(-z)=\\big(-X_1(z),X_2(z),-X_3(z)\\big).$$\nThe map $X$ maps\n$$\\big((\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\ \\text{onto}\\ L\\qquad\\text{and}\\qquad\\big((i\\mathbb R+\\Lambda_t)/\\Lambda_t\\big)\\backslash\\{0\\}\\ \\text{onto}\\ Z.$$",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Theorem 1.2 has its own closed proof, Paper.theorem_1_2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5378,7 +5410,7 @@
           "part": "item (2)",
           "tex": "$dh=ic(\\wp_t(z)-\\nu(t))dz$.",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Theorem 1.2 has its own closed proof, Paper.theorem_1_2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5433,7 +5465,7 @@
           "part": "item (3)",
           "tex": "$\\wp_t(a)=\\nu(t)$, that is, $G(t,a)=0$.",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Theorem 1.2 has its own closed proof, Paper.theorem_1_2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5488,7 +5520,7 @@
           "part": "item (4)",
           "tex": "$g=g_m$ (Definition-Proposition~\\ref{defprop:gm}).",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Theorem 1.2 has its own closed proof, Paper.theorem_1_2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -5529,7 +5561,7 @@
           "part": "item (5)",
           "tex": "$X(z)=\\operatorname{Re}\\int_1^z\\Phi$ for $z\\in\\mathbb C\\backslash\\Lambda_t$, where $\\Phi$ is the form of Definition~\\ref{defn:weierstrass} for $(M,N)$ pulled back by $X$, and the integral is taken along any path in $\\mathbb C\\backslash\\Lambda_t$ from $1$ to $z$. In particular $\\operatorname{Re}\\int_\\gamma\\Phi=0$ for any closed curve $\\gamma$ in $\\mathbb T_t\\backslash\\{0\\}$.",
           "semantic_status": "matched",
-          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. This does not close broad raw-surface Theorem 1.2.",
+          "alignment_note": "The actual standard-position surface has one fixed unit normal N, its induced complex structure, one biholomorphism X and compatible one-point compactification, the same nonzero real c, exact centered value, all three reflections and whole-axis images. Its actual sphere Gauss map, Hodge height form and all three coordinate-plus-Hodge forms equal the literal model data. Every actual continuous torus loop has a lift; its genuine complex-primitive increment has zero real part and agrees with ordinary integrals for every piecewise-C1 lift. The proof chooses (t,a,m)=(t0,a0,1) by the already closed class-C classification, a stronger existence result in an acyclic order different from the manuscript. Theorem 1.2 has its own closed proof, Paper.theorem_1_2.",
           "declared_names": [
             "HasFullCertifiedNormalForm",
             "paper_definition_theorem_6_8",
@@ -8267,7 +8299,7 @@
           "part": "statement",
           "tex": "\\begin{thm}\\label{thm:m1}\nNotation and conditions as in Set-up~\\ref{setup:normal}. Then $m=1$.\n\\end{thm}",
           "semantic_status": "matched",
-          "alignment_note": "The exact theorem statement holds for ANY original geometric normal-form tuple: same actual surface M, arbitrary given normal N and induced atlas S, actual biholomorphism X, actual height-plus-Hodge and stereographic Gauss formulas, both reflections and center. These are the normal-form setup conclusions; m=1 is derived, not assumed. The proof uses the independently proved actual branch exclusion and does not depend on the unfinished general-spin exposition clauses.",
+          "alignment_note": "The exact theorem statement holds for ANY original geometric normal-form tuple: same actual surface M, arbitrary given normal N and induced atlas S, actual biholomorphism X, actual height-plus-Hodge and stereographic Gauss formulas, both reflections and center. These are the normal-form setup conclusions; m=1 is derived, not assumed. The proof uses the geometric branch exclusion. Definition 8.1 and Lemma 8.2 give the general-surface spin statements separately.",
           "declared_names": [
             "paper_theorem_8_8",
             "paper_geometric_normal_form_rigidity"

@@ -4,7 +4,7 @@
 
 本仓库包含论文 *Proof of the Weber–Hoffman–Wolf conjecture* 及配套 Lean 4 代码。
 
-原始 Weber–Hoffman–Wolf 猜想在“轴”的两种读法下均有闭合 Lean 证明。终稿定理 1.2 适用于包含两条方向正交直线的适当嵌入极小穿孔环面，构造定理 2.9 适用于任意适当嵌入极小穿孔环面。逐条索引涵盖 92 个编号环境、228 条记录，其中包括定义和公共题设。端部定理已在服务器严格编译，公理审计仅列出 `propext`、`Classical.choice`、`Quot.sound`。整库从干净产物开始的独立复验正在进行。[命题与验证记录](docs/FORMALIZATION_STATUS.zh-CN.md)
+原始 Weber–Hoffman–Wolf 猜想在“轴”的两种读法下均有闭合 Lean 证明。终稿定理 1.2 适用于包含两条方向正交直线的适当嵌入极小穿孔环面，构造定理 2.9 适用于任意适当嵌入极小穿孔环面。逐条索引涵盖 92 个编号环境、228 条记录，其中包括定义和公共题设。端部定理已在服务器严格编译，公理审计仅列出 `propext`、`Classical.choice`、`Quot.sound`。整库验证结果按 Git 提交记录。核对时请使用与所查提交 SHA 完全相同的发布验证回执。[命题与验证记录](docs/FORMALIZATION_STATUS.zh-CN.md)
 
 ## 问题背景与论文
 

@@ -2,7 +2,7 @@
 
 **English** | [简体中文](FORMALIZATION_STATUS.zh-CN.md)
 
-The main development contains closed source proofs for the numbered mathematical claims. The final Construction-Theorem 2.9(2)–(4) compiled on the server under the strict settings and each audit reports only `propext`, `Classical.choice` and `Quot.sound`. Independent whole-project compilation from clean artifacts is in progress.
+The main development contains closed source proofs for the numbered mathematical claims. The final Construction-Theorem 2.9(2)–(4) compiled on the server under the strict settings and each audit reports only `propext`, `Classical.choice` and `Quot.sound`. Use the release receipt for the exact Git revision to check whole-project verification.
 
 ## Read the statements, not just the build result
 
@@ -22,7 +22,7 @@ Source hashes refer to the published `TwoAxisHelicoid` files. Evidence explicitl
 | 8.1 and 8.2 | The quadratic refinement is defined on singular homology for connected spin Riemann surfaces. Restriction and biholomorphic naturality are proved on all classes. On compact surfaces of arbitrary genus the normalized geometric Arf sign equals the parity sign of the dimension of the original holomorphic section space. [Homology](../TwoAxisHelicoid/PaperGeneralSpinHomologyClauses.lean) · [Parity](../TwoAxisHelicoid/PaperSpinUnconditionalCompactAtiyahParity.lean) |
 | Sections 1–12 | The registry supplies the precise clause and declarations, including definitions, for the remaining numbered items. [Clause index](paper-alignment.json) |
 
-The heading on `BernsteinBreinerAsymptoticHelicoid` in the original statements file records an earlier stage. Its current proof is `paper_construction_2_9_part_4 : BernsteinBreinerAsymptoticHelicoid`.
+The docstring on `BernsteinBreinerAsymptoticHelicoid` in `PaperStatements.lean` and comments on Theorem 1.2 in the early `TwoAxisHelicoidFinalAlignment*` import modules describe earlier verification stages. The current declarations are `paper_construction_2_9_part_4 : BernsteinBreinerAsymptoticHelicoid` and `theorem_1_2 : Theorem12`. The clause index links both to their proofs. [Original statements file](../TwoAxisHelicoid/PaperStatements.lean) · [Historical import module](../TwoAxisHelicoidFinalAlignment.lean) · [Manuscript and Appendix A](../paper/two-axis-helicoid-uniqueness.tex)
 
 <details>
 <summary>Historical scope and remaining questions in the 12,660-module release</summary>
@@ -42,6 +42,8 @@ The present geometric obstruction to Theorem 1.2 occurs between the proved blowd
 </details>
 
 ## Reproduce the checks
+
+In a clean checkout of the revision under review, run `python3 tools/verify_release.py --jobs 1 --output ../release-check` and open the new `../release-check/receipt.json`. Compare its `git_head` with the full SHA from `git rev-parse HEAD`. A successful receipt has `status` equal to `passed`, `exit_code` equal to 0, `final_source_integrity` equal to `passed`, and an outcome for each gate in `checks`. For build verification, also check that `skip_build` is `false` and that either `Build` passed or `ContentAddressedBuild` validated a complete build receipt for that exact revision. To establish a build from scratch, verify that the starting checkout had no pre-existing project artifacts. Historical receipts identify their own Git revisions. [Release verifier](../tools/verify_release.py) · [Build receipt validation](../tools/content_build_receipt.py)
 
 Follow the pinned setup in the [README](../README.md), then run `python3 tools/verify_release.py`. The script checks source and dependency inventories, a strict build, exact theorem types, and module-ownership axiom audits. Every published module must be covered, including modules defining no declarations. Only `propext`, `Classical.choice`, and `Quot.sound` are allowed.
 

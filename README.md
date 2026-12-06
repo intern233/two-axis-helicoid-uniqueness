@@ -4,7 +4,7 @@
 
 This repository contains the paper *Proof of the Weber–Hoffman–Wolf conjecture* and its Lean 4 development.
 
-The closed Lean theorems include the original Weber–Hoffman–Wolf conjecture under both readings of “the axis”, Theorem 1.2 for properly embedded minimal once-punctured tori containing two orthogonal line directions, and Construction-Theorem 2.9 for every properly embedded minimal once-punctured torus. The clause registry covers 92 numbered environments and 228 entries, including definitions and shared hypotheses. The final end theorems compiled under the strict server configuration and use only `propext`, `Classical.choice` and `Quot.sound`. The independent full build from clean artifacts is in progress. [Statement and verification record](docs/FORMALIZATION_STATUS.md)
+The closed Lean theorems include the original Weber–Hoffman–Wolf conjecture under both readings of “the axis”, Theorem 1.2 for properly embedded minimal once-punctured tori containing two orthogonal line directions, and Construction-Theorem 2.9 for every properly embedded minimal once-punctured torus. The clause registry covers 92 numbered environments and 228 entries, including definitions and shared hypotheses. The final end theorems compiled under the strict server configuration and use only `propext`, `Classical.choice` and `Quot.sound`. Whole-repository verification is recorded for individual Git commits. Use the release receipt whose full Git SHA matches the revision under review. [Statement and verification record](docs/FORMALIZATION_STATUS.md)
 
 ## Background and paper
 
